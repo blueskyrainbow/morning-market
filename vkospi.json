@@ -1,0 +1,12 @@
+{
+ "error": "no data",
+ "log": [
+  "finder mktsel=1 rows=171 hit=[]",
+  "finder mktsel=2 rows=40 hit=[]",
+  "finder mktsel=3 rows=53 hit=[]",
+  "finder mktsel=4 rows=39 hit=[]",
+  "finder mktsel=5 rows=40 hit=[]",
+  "finder mktsel= rows=40 hit=[]",
+  "investing.com err HTTP Error 403: Forbidden"
+ ]
+}
