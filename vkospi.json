@@ -1,12 +1,11 @@
 {
  "error": "no data",
  "log": [
-  "finder mktsel=1 rows=171 hit=[]",
-  "finder mktsel=2 rows=40 hit=[]",
-  "finder mktsel=3 rows=53 hit=[]",
-  "finder mktsel=4 rows=39 hit=[]",
-  "finder mktsel=5 rows=40 hit=[]",
-  "finder mktsel= rows=40 hit=[]",
+  "finder_drvidx  err HTTP Error 500: Internal Server Error",
+  "finder_drvprodidx  err HTTP Error 500: Internal Server Error",
+  "finder_derividx  err HTTP Error 500: Internal Server Error",
+  "finder_equidx mk= rows=40 sample=['코리아 밸류업 지수', 'KRX TMI', 'KRX 300', 'KRX 중대형 TMI', 'KRX 중형 TMI', 'KRX 소형 TMI']",
+  "finder_equidx mk=1 rows=171 sample=['코리아 밸류업 지수', 'KRX TMI', 'KRX 300', 'KRX 중대형 TMI', 'KRX 중형 TMI', 'KRX 소형 TMI']",
   "investing.com err HTTP Error 403: Forbidden"
  ]
 }
