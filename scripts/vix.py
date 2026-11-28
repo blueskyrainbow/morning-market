@@ -38,11 +38,12 @@ def main():
         "vix": last["vix"], "vix3m": last["vix3m"], "ratio": last["ratio"],
         "state": "백워데이션" if last["ratio"] >= 1 else "콘탱고", "streak_days": streak,
         "recent": hist,
+        "vix_history": [{"date": d, "value": round(v[d], 2)} for d in sorted(v)[-260:]],
         "fetched": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
     }
     try:
         old = json.load(open(path, encoding="utf-8"))
-        if old.get("recent") == hist:
+        if old.get("recent") == hist and "vix_history" in old:
             print("변화 없음", last); return
     except Exception:
         pass

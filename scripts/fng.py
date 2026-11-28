@@ -52,6 +52,7 @@ def main():
         "parts": [{"key": k, "name": n, "score": round(float(raw[k]["score"]), 1), "rating_ko": KO.get(raw[k].get("rating", ""), raw[k].get("rating", ""))}
                   for k, n in PARTS if k in raw and raw[k].get("score") is not None],
         "recent": [{"date": d, "value": v} for d, v in sorted(days.items())[-10:]],
+        "history": [{"date": d, "value": round(v, 1)} for d, v in sorted(days.items())[-300:]],
         "fetched": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
     }
     try:
