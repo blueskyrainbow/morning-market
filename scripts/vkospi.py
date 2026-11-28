@@ -29,6 +29,25 @@ def num(x):
         return None
 
 
+def last_bdays(n):
+    d, out = datetime.now(KST), []
+    if d.hour < 16:
+        d -= timedelta(days=1)
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d.strftime("%Y%m%d"))
+        d -= timedelta(days=1)
+    return out
+
+
+def find_row(rows):
+    for r in rows:
+        nm = str(r.get("IDX_NM", "")) + str(r.get("IDX_IND_NM", ""))
+        if "변동성" in nm or "VKOSPI" in nm.upper():
+            return r
+    return None
+
+
 def krx():
     ref = "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030101"
     try:
@@ -36,53 +55,46 @@ def krx():
     except Exception as e:
         log.append("krx loader: %s" % e)
     api = "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd"
-    end = datetime.now(KST)
-    start = end - timedelta(days=400)
-    s, e = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
-    # 1) 파생상품지수 finder 에서 VKOSPI 코드 찾기
-    code, fb = None, None
-    for bld in ["dbms/comm/finder/finder_drvidx", "dbms/comm/finder/finder_drvprodidx", "dbms/comm/finder/finder_derividx", "dbms/comm/finder/finder_equidx"]:
-        for mk in ["", "1", "2", "3", "4", "5", "6"]:
+    days = last_bdays(4)
+    combos = []
+    for hb in ["MDCSTAT01201", "MDCSTAT01001", "MDCSTAT01101", "MDCSTAT01301"]:
+        combos.append((hb, {}))
+    for mid in ["01", "02", "03", "04", "05", "06", "07", "08"]:
+        combos.append(("MDCSTAT00101", {"idxIndMidclssCd": mid}))
+    found = None
+    for hb, extra in combos:
+        for dd in days[:2]:
             try:
-                t = req(api, {"bld": bld, "mktsel": mk, "searchText": "", "locale": "ko_KR"}, ref)
-                rows = json.loads(t).get("block1", [])
+                t = req(api, dict({"bld": "dbms/MDC/STAT/standard/" + hb, "locale": "ko_KR", "trdDd": dd, "share": "2", "money": "3", "csvxls_isNo": "false"}, **extra), ref)
+                j = json.loads(t)
             except Exception as ex:
-                log.append("%s %s err %s" % (bld.split("/")[-1], mk, str(ex)[:80]))
+                log.append("%s %s err %s" % (hb, extra, str(ex)[:60]))
                 break
-            hit = [r for r in rows if "변동성" in r.get("codeName", "") or "VKOSPI" in r.get("codeName", "").upper()]
-            if rows and not hit and mk in ("", "1"):
-                log.append("%s mk=%s rows=%d sample=%s" % (bld.split("/")[-1], mk, len(rows), [r.get("codeName") for r in rows[:6]]))
-            if hit:
-                code, fb = hit[0], bld
-                log.append("FOUND %s mk=%s %s" % (bld.split("/")[-1], mk, hit[:2]))
-                break
-        if code:
+            rows = j.get("output") or j.get("OutBlock_1") or j.get("block1") or []
+            if not rows:
+                continue
+            r = find_row(rows)
+            log.append("%s %s %s rows=%d names=%s%s" % (hb, extra, dd, len(rows), [x.get("IDX_NM") for x in rows[:4]], " HIT" if r else ""))
+            if r:
+                found = (hb, extra, r)
             break
-    if not code:
+        if found:
+            break
+    if not found:
         return None
-    fi = fb.split("/")[-1]
-    base = {"locale": "ko_KR", "strtDd": s, "endDd": e, "share": "2", "money": "3", "csvxls_isNo": "false",
-            "tboxindIdx_%s0_0" % fi: code.get("codeName", ""), "codeNmindIdx_%s0_0" % fi: code.get("codeName", ""),
-            "indIdx": code.get("full_code", ""), "indIdx2": code.get("short_code", ""),
-            "tboxidxCd_%s0_0" % fi: code.get("codeName", ""), "idxCd": code.get("full_code", ""), "idxCd2": code.get("short_code", "")}
-    for hb in ["MDCSTAT01301", "MDCSTAT01201", "MDCSTAT01102", "MDCSTAT00301", "MDCSTAT01001", "MDCSTAT01401"]:
+    hb, extra, r = found
+    log.append("row=%s" % r)
+    out = {}
+    for dd in days:
         try:
-            t = req(api, dict(base, bld="dbms/MDC/STAT/standard/" + hb), ref)
-            j = json.loads(t)
-        except Exception as ex:
-            log.append("%s err %s" % (hb, str(ex)[:80]))
-            continue
-        rows = j.get("output") or j.get("block1") or []
-        log.append("%s rows=%d keys=%s first=%s" % (hb, len(rows), list(rows[0].keys())[:8] if rows else None, rows[0] if rows else None))
-        out = {}
-        for r in rows:
-            d = str(r.get("TRD_DD", "")).replace("/", "-")
-            v = num(r.get("CLSPRC_IDX") or r.get("TDD_CLSPRC"))
-            if len(d) == 10 and v:
-                out[d] = v
-        if len(out) > 5:
-            return out
-    return None
+            t = req(api, dict({"bld": "dbms/MDC/STAT/standard/" + hb, "locale": "ko_KR", "trdDd": dd, "share": "2", "money": "3", "csvxls_isNo": "false"}, **extra), ref)
+            rr = find_row(json.loads(t).get("output") or [])
+            v = rr and num(rr.get("CLSPRC_IDX"))
+            if v:
+                out["%s-%s-%s" % (dd[:4], dd[4:6], dd[6:])] = v
+        except Exception:
+            pass
+    return out or None
 
 
 def investing():
