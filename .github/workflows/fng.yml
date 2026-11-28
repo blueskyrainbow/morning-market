@@ -29,6 +29,8 @@ jobs:
         run: python3 scripts/vix.py vix.json
       - name: Fetch VKOSPI
         continue-on-error: true
+        env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: python3 scripts/vkospi.py vkospi.json
       - name: Commit
         run: |
