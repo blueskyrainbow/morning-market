@@ -1,11 +1,18 @@
 {
  "error": "no data",
  "log": [
-  "finder_drvidx  err HTTP Error 500: Internal Server Error",
-  "finder_drvprodidx  err HTTP Error 500: Internal Server Error",
-  "finder_derividx  err HTTP Error 500: Internal Server Error",
-  "finder_equidx mk= rows=40 sample=['코리아 밸류업 지수', 'KRX TMI', 'KRX 300', 'KRX 중대형 TMI', 'KRX 중형 TMI', 'KRX 소형 TMI']",
-  "finder_equidx mk=1 rows=171 sample=['코리아 밸류업 지수', 'KRX TMI', 'KRX 300', 'KRX 중대형 TMI', 'KRX 중형 TMI', 'KRX 소형 TMI']",
+  "MDCSTAT01201 {} err HTTP Error 400: Bad Request",
+  "MDCSTAT01001 {} err HTTP Error 400: Bad Request",
+  "MDCSTAT01101 {} err HTTP Error 400: Bad Request",
+  "MDCSTAT01301 {} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '01'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '02'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '03'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '04'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '05'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '06'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '07'} err HTTP Error 400: Bad Request",
+  "MDCSTAT00101 {'idxIndMidclssCd': '08'} err HTTP Error 400: Bad Request",
   "investing.com err HTTP Error 403: Forbidden"
  ]
 }
