@@ -124,8 +124,8 @@ def credit_series(days):
         for (a, va), (b, vb) in zip(pts, pts[1:]):
             if a <= dd <= b:
                 v = va + (vb - va) * (dd - a).days / max(1, (b - a).days); break
-        if v is None and pts and dd > pts[-1][0] and (dd - pts[-1][0]).days <= 10:
-            v = pts[-1][1]   # 마지막 보도 뒤 10일까지는 마지막 값을 유지
+        if v is None and pts and dd > pts[-1][0] and (dd - pts[-1][0]).days <= 30:
+            v = pts[-1][1]   # 마지막 보도 뒤 30일까지는 마지막 값을 유지
         out.append(v)
     return out, pts[-1]
 
@@ -260,7 +260,10 @@ def main():
         out_comps.append(o)
     cs = comp_score[last]
     peak20 = max(v for v in comp_score[max(0, last - 20):last + 1] if v is not None)
-    if cs >= 75:
+    max20 = max(v for v in comp_score[max(0, last - 20):last + 1] if v is not None)
+    if cs >= 75 and max20 >= 85 and cs <= max20 - 12:
+        state, sig = "과열 꺾임 경고", "과열권 안에서 20거래일 고점(%d) 대비 %d점 하락: 비중 축소 준비, 60일선 이탈이 겹치면 매도 관점" % (round(max20), round(max20 - cs))
+    elif cs >= 75:
         state, sig = "과열", "과열권 유지: 보유하되 신규 매수 축소, 트레일링 스탑 상향"
     elif peak20 >= 75:
         state, sig = "과열권 이탈", "최근 20거래일 안에 75 이상에서 내려옴: 매도 관점"
@@ -271,6 +274,12 @@ def main():
     else:
         state, sig = "냉각", "25 미만: 과열 신호 없음, 바닥 신호와 함께 분할 매수 검토"
     hist = [{"d": days[i], "s": comp_score[i], "k": close[i]} for i in range(max(0, last - 1249), last + 1) if comp_score[i] is not None]
+    events, prev = [], None
+    for p in hist:
+        a = p["s"] >= 75
+        if prev is not None and a != prev:
+            events.append({"d": p["d"], "type": "진입" if a else "이탈", "s": p["s"], "k": p["k"]})
+        prev = a
     data = {
         "updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
         "asof": days[last], "label": days[last][5:].replace("-", "/"),
@@ -279,6 +288,7 @@ def main():
         "kospi": close[last],
         "components": out_comps,
         "history": hist,
+        "events": events[-8:],
         "credit_last": None if not credit_last else {"date": credit_last[0].isoformat(), "value": credit_last[1]},
         "notes": "점수는 각 지표의 최근 5년(1,250거래일) 백분위(신용융자는 증가율 구간 점수). 종합 점수는 가중 평균(①② 0.5, 나머지 1). 시장 폭은 현재 시가총액 상위 200종목 기준(생존 편향 있음), 회전율·개인 순매수는 시가총액을 지수 수준으로 대신했다. 신용융자는 보도 값을 보간해 쓴다.",
         "diag": diag,
