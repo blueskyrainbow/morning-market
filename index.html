@@ -105,6 +105,13 @@ tr.on td{background:var(--hl)}
 .pe{font-weight:700;min-height:28px;padding:1px 0;margin:1px 0}.pe.on{color:var(--up)}
 #peFig{position:relative;height:280px}#peFig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
 .petabs{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 2px}
+#kheat .khtop{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}#kheat .khtop .big{min-width:1.6em}
+.kh td{vertical-align:middle}.kh td.kn b{display:block;font-size:16px}.kh td.kn small{color:var(--sub)}
+.khbar{position:relative;height:14px;background:var(--zone);min-width:110px;margin-top:2px}.khbar i{position:absolute;left:0;top:0;bottom:0}.khbar s{position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--sub);text-decoration:none}
+.khsc{display:flex;align-items:center;gap:8px;font-weight:800;font-variant-numeric:tabular-nums}.khsc small{font-weight:600}
+.khsp{width:170px;height:36px;display:block}
+#khFig{position:relative;height:320px}#khFig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
+#khRange .ind{border-bottom-color:transparent;margin-left:12px}#khRange .ind.on{border-bottom-color:var(--up);color:var(--up)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:2px 0 6px}
 .legend i{display:inline-block;width:18px;height:4px;margin-right:6px;vertical-align:middle}
 #chFig{position:relative;height:340px}
@@ -286,6 +293,20 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <div class="up" style="font-weight:600" id="vkDesc">+2.23% (11/27, 전일 58.40) · 26거래일 연속 50 위 · <a href="https://kr.investing.com/indices/kospi-volatility" target="_blank" rel="noopener">investing.com ↗</a></div>
     <div class="meter"><div class="scale"><span class="pin" id="vkPin" style="left:calc(83% - 2px)"></span></div><div class="ticks"><span>10</span><span>40</span><span>70</span></div></div>
     <div class="spark" id="vkChart" role="img" aria-label="VKOSPI 추이 그래프"><svg></svg></div><p class="sparkcap" id="vkCap">9/22부터 · KRX 종가</p>
+   </div>
+  </div>
+  <div style="margin-top:28px" id="kheat">
+   <div class="ph"><h3 id="kheatTitle">한국 과열도 지수 (코스피)</h3><span>0 냉각 — 100 과열 · 8개 지표 가중 평균 · 매일 장 마감 뒤 자동 계산</span></div>
+   <div class="khtop"><div class="big num" id="khBig">·</div><div><div style="font-size:20px;font-weight:800" id="khState">불러오는 중</div><div id="khSig"></div><div class="note" id="khPrev"></div></div></div>
+   <div class="scroll"><table class="kh">
+    <thead><tr><th>지표</th><th class="r">현재값</th><th>점수</th><th class="r">전일 / 1주 전 / 1개월 전</th><th>점수 추이 1년</th></tr></thead>
+    <tbody id="khBody"><tr><td colspan="5" class="note">kospi_heat.json 을 불러오는 중입니다.</td></tr></tbody>
+   </table></div>
+   <div class="chartbox">
+    <div class="ph"><h3>과열도와 코스피</h3><span id="khRange"><button type="button" class="ind" data-n="125">6M</button><button type="button" class="ind on" data-n="250">1Y</button><button type="button" class="ind" data-n="750">3Y</button><button type="button" class="ind" data-n="1250">5Y</button></span></div>
+    <div class="legend"><span><i style="background:var(--up)"></i>한국 과열도(왼쪽 축)</span><span><i style="background:#8aa0bd;opacity:.6"></i>KOSPI(면, 오른쪽 축)</span></div>
+    <div class="fig" id="khFig"><svg id="khSvg" role="img" aria-label="한국 과열도 지수와 코스피 추이"></svg></div>
+    <p class="note" id="khNote">읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(2025.11~2026.6처럼 과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다.</p>
    </div>
   </div>
   <div style="margin-top:28px">
@@ -654,6 +675,7 @@ const L=[
  ['am','bars','금리·환율·원자재 띠','#tape','미·한 국채금리, 기준금리, 하이일드 스프레드, 원/달러, WTI, 금, 비트코인','금리·환율이 크게 움직인 날 원인을 찾을 때',['금리','환율','유가','하이일드'],'매일 07:30 · 17:00'],
  ['mood','gauge','공포·탐욕 CHECK','#sentiment','CNN 공포·탐욕, VIX, VKOSPI와 미·한 과열도','급등락 다음 날 시장이 과열인지 공포인지 확인할 때',['CNN공포탐욕','VIX','VKOSPI'],'매일 07:30 · 17:00'],
  ['mood','target','바닥 신호 점검','#bottom','미국(NASDAQ 100·S&P 500) 7개·한국(코스피) 3개 바닥 신호의 충족·근접 판정','분할 매수 타이밍을 잴 때',['바닥신호','분할매수','VIX기간구조'],'매일 07:30 · 17:00'],
+ ['mood','gauge','한국 과열도 지수','#kheat','코스피 8개 지표(이격·속도·변동성·신용·레버리지·개인·쏠림·회전율)를 0~100으로 합친 점수와 1년 추이','한국 시장이 얼마나 뜨거운지, 과열권을 벗어났는지 볼 때',['과열도','코스피','신용융자'],'매일 16:10 · 07:10 자동 계산'],
  ['mood','peak','고점 신호 점검','#topUs','미국(NASDAQ 100·S&P 500) 7개·한국(코스피) 6개 고점 신호의 충족·근접 판정','비중을 줄이거나 매도 관점으로 돌아설 때를 잴 때',['고점신호','매도관점','과열'],'매일 07:30 · 17:00'],
  ['mood','line','Forward P/E 15년 추이','#peBox','S&P500·NASDAQ 100·코스피 12개월 선행 P/E와 S&P500 Forward EPS','지금 밸류에이션이 역사적으로 어디쯤인지 볼 때',['ForwardPE','EPS','밸류에이션'],'매일 07:30'],
  ['flow','flow','투자자별 순매수','#flows','코스피·코스닥 외국인·기관·개인 순매수와 상위 종목','외국인이 무엇을 사고파는지 확인할 때',['외국인','기관','순매수'],'매일 07:30 · 17:00'],
@@ -718,6 +740,34 @@ const vixLoad=async()=>{const li=document.getElementById('vixSig')||document.cre
  if(n)n.textContent=`VIX/VIX3M ${d.ratio.toFixed(4)}(${d.label}, VIX ${d.vix.toFixed(2)}·VIX3M ${d.vix3m.toFixed(2)})`;
  if(m&&d.ratio>1.05)m.textContent='미충족';else if(m&&d.ratio>=1&&m.textContent==='충족')m.textContent='근접'};
 vixLoad();setInterval(vixLoad,30*60*1000);
+/* 한국 과열도 지수: kospi_heat.json(GitHub Actions가 매일 계산)으로 표·그래프를 그림 */
+let KH=null,khN=250;
+const khCol=s=>s==null?'var(--sub)':s>=75?'var(--up)':s>=50?'#e08a00':s>=25?'#7fa3d6':'var(--dn)';
+const khLab=s=>s==null?'·':s>=75?'과열':s>=50?'과열 주의':s>=25?'낮음':'냉각';
+const khSpark=a=>{const p=a.map((v,i)=>v==null?null:[i,v]).filter(Boolean);if(p.length<2)return '';const W=170,H=36,n=a.length;const x=i=>(i/(n-1)*(W-4)+2).toFixed(1),y=v=>(H-2-(v/100)*(H-4)).toFixed(1);let d='',pen=false;a.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?'L':'M')+x(i)+','+y(v);pen=true});const last=p[p.length-1][1];return `<svg class="khsp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${y(50)}" y2="${y(50)}" stroke="currentColor" stroke-opacity=".15"/><path d="${d}" fill="none" stroke="${khCol(last)}" stroke-width="1.6"/></svg>`};
+const khDraw=()=>{const fig=document.getElementById('khFig'),svg=document.getElementById('khSvg');if(!KH||!fig)return;const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;
+ const h=KH.history.slice(-khN);if(h.length<2)return;const pl=40,pr=62,pt=14,pb=28,iw=W-pl-pr,ih=H-pt-pb,n=h.length;const X=i=>pl+i*iw/(n-1),Y=v=>pt+(100-v)/100*ih;
+ const ks=h.map(p=>p.k);let lo=Math.min(...ks),hi=Math.max(...ks);const pad=(hi-lo)*0.08||1;lo-=pad;hi+=pad;const YK=v=>pt+(hi-v)/(hi-lo)*ih;
+ let o=`<path d="M${X(0)},${pt+ih}${h.map((p,i)=>'L'+X(i).toFixed(1)+','+YK(p.k).toFixed(1)).join('')}L${X(n-1)},${pt+ih}Z" fill="#8aa0bd" fill-opacity=".22" stroke="#8aa0bd" stroke-opacity=".6"/>`;
+ [0,25,50,75,100].forEach(v=>{o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" stroke-opacity="${v===50?.5:.13}" ${v===25||v===75?'stroke-dasharray="4 4"':''}/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v}</text>`});
+ for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;o+=`<text x="${W-4}" y="${YK(v)+4}" text-anchor="end" font-size="12" fill="#5d7799">${Math.round(v).toLocaleString('ko-KR')}</text>`}
+ const step=Math.ceil(n/(W<520?4:7));h.forEach((p,i)=>{if(i%step===0&&i<n-step/2)o+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${p.d.slice(2,7).replace('-','.')}</text>`});
+ o+=`<path d="${h.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(p.s).toFixed(1)).join('')}" fill="none" stroke="var(--up)" stroke-width="2.2" stroke-dasharray="5 3"/>`;
+ const L=h[n-1];o+=`<rect x="${X(n-1)-22}" y="${Y(L.s)-10}" width="24" height="18" fill="${khCol(L.s)}"/><text x="${X(n-1)-10}" y="${Y(L.s)+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${Math.round(L.s)}</text>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
+const khApply=d=>{if(!d||!d.components)return;KH=d;const $=id=>document.getElementById(id);
+ $('khBig').textContent=d.score;$('khBig').style.color=khCol(d.score);$('khState').textContent=`${d.state} (${d.label} 마감, 코스피 ${d.kospi.toLocaleString('ko-KR')})`;$('khState').style.color=khCol(d.score);
+ $('khSig').innerHTML=`<b class="${/이탈|경고/.test(d.state)?'sell':''}">${d.signal}</b>`;
+ $('khPrev').textContent=`전일 ${d.d1??'·'} · 1주 전 ${d.w1??'·'} · 1개월 전 ${d.m1??'·'}${d.credit_last?` · 신용융자 최신 보도값 ${d.credit_last.value.toFixed(2)}조원(${d.credit_last.date})`:''}`;
+ $('khBody').innerHTML=d.components.map(c=>`<tr><td class="kn"><b>${c.name}${c.weight<1?' <small>(가중 0.5)</small>':''}</b><small>${c.desc}</small></td><td class="r"><b>${c.value}</b></td><td><div class="khsc" style="color:${khCol(c.score)}">${c.score??'·'} <small>${khLab(c.score)}</small></div><div class="khbar"><i style="width:${c.score||0}%;background:${khCol(c.score)}"></i><s></s></div></td><td class="r">${c.d1??'·'} / ${c.w1??'·'} / ${c.m1??'·'}</td><td>${khSpark(c.spark)}</td></tr>`).join('');
+ $('khNote').textContent=`읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다. ${d.notes} 계산 ${d.updated.slice(5,16).replace('T',' ')}(한국시간).`+(d.events&&d.events.length?` 최근 과열권(75) 진입·이탈: ${d.events.map(e=>`${e.d.slice(2).replace(/-/g,'.')} ${e.type}(코스피 ${Math.round(e.k).toLocaleString('ko-KR')})`).join(' → ')}.`:'');khDraw()};
+const khLoad=async()=>{const srcs=['kospi_heat.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/kospi_heat.json?t='+Date.now());
+ const rs=await Promise.allSettled(srcs.map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status))));
+ const ok=rs.filter(r=>r.status==='fulfilled'&&r.value&&r.value.components).map(r=>r.value).sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));
+ if(ok.length)khApply(ok[0])};
+document.getElementById('khRange').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;khN=+b.dataset.n;document.querySelectorAll('#khRange button').forEach(x=>x.classList.toggle('on',x===b));khDraw()});
+new ResizeObserver(khDraw).observe(document.getElementById('khFig'));
+khLoad();setInterval(khLoad,30*60*1000);
 /* 공포·탐욕·VIX·VKOSPI 꺾은선 그래프 */
 const SPK={};
 const spark=(id,pts,o)=>{const box=document.getElementById(id);if(!box||!pts||pts.length<2)return;SPK[id]=[pts,o];const svg=box.querySelector('svg');
