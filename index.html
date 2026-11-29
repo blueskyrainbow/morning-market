@@ -644,15 +644,17 @@ const IC={
  bars:'<svg viewBox="0 0 26 26"><rect x="3" y="13" width="5" height="10" fill="#1f5fd6"/><rect x="10.5" y="6" width="5" height="17" fill="#e4002b"/><rect x="18" y="10" width="5" height="13" fill="#0f2456"/></svg>',
  cal:'<svg viewBox="0 0 26 26"><rect x="3" y="5" width="20" height="18" rx="2.5" fill="#fff" stroke="#0f2456" stroke-width="2"/><rect x="3" y="5" width="20" height="6" fill="#ff6a13"/><path d="M8 3v5M18 3v5" stroke="#0f2456" stroke-width="2" stroke-linecap="round"/><rect x="7" y="14" width="4" height="4" fill="#0f2456"/></svg>',
  eye:'<svg viewBox="0 0 26 26"><path d="M2 13s4-7 11-7 11 7 11 7-4 7-11 7S2 13 2 13z" fill="#ffe7d6" stroke="#ff6a13" stroke-width="2"/><circle cx="13" cy="13" r="3.6" fill="#0f2456"/></svg>',
+ peak:'<svg viewBox="0 0 26 26"><path d="M2 22l8-12 4 5 3-4 7 11z" fill="#ffe3e8" stroke="#e4002b" stroke-width="2" stroke-linejoin="round"/><path d="M10 10V3M10 3l4 2-4 2" fill="#e4002b" stroke="#e4002b" stroke-width="1.6" stroke-linejoin="round"/></svg>',
  globe:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="#e8f1fd" stroke="#1f5fd6" stroke-width="2"/><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20" fill="none" stroke="#1f5fd6" stroke-width="1.6"/></svg>'
 };
-const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥','공포·탐욕, 밸류에이션, 바닥 신호'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
+const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥·고점','공포·탐욕, 밸류에이션, 바닥·고점 신호'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
 const L=[
  ['am','chat','미래에셋 텔레그램 시황','#tg','미래에셋증권 시황 채널(김석환·김주연) 최신 글을 시각순으로 모아 보기','아침 브리핑·장중 시황을 빠르게 훑을 때',['글로벌마켓브리핑','마켓클로징','장중시황'],'06~24시 15분 간격'],
  ['am','line','전일 시황 정리','#market','미국·한국 증시 마감 정리와 주요 종목 등락률','출근 직후 지난밤과 오늘 시장을 한 번에 볼 때',['미국증시','한국증시','종목등락'],'매일 07:30 · 17:00'],
  ['am','bars','금리·환율·원자재 띠','#tape','미·한 국채금리, 기준금리, 하이일드 스프레드, 원/달러, WTI, 금, 비트코인','금리·환율이 크게 움직인 날 원인을 찾을 때',['금리','환율','유가','하이일드'],'매일 07:30 · 17:00'],
  ['mood','gauge','공포·탐욕 CHECK','#sentiment','CNN 공포·탐욕, VIX, VKOSPI와 미·한 과열도','급등락 다음 날 시장이 과열인지 공포인지 확인할 때',['CNN공포탐욕','VIX','VKOSPI'],'매일 07:30 · 17:00'],
- ['mood','target','바닥 신호 점검','#bottom','NASDAQ 100·S&P 500 기준 7개 바닥 신호의 충족·근접 판정','분할 매수 타이밍을 잴 때',['바닥신호','분할매수','VIX기간구조'],'매일 07:30 · 17:00'],
+ ['mood','target','바닥 신호 점검','#bottom','미국(NASDAQ 100·S&P 500) 7개·한국(코스피) 3개 바닥 신호의 충족·근접 판정','분할 매수 타이밍을 잴 때',['바닥신호','분할매수','VIX기간구조'],'매일 07:30 · 17:00'],
+ ['mood','peak','고점 신호 점검','#topUs','미국(NASDAQ 100·S&P 500) 7개·한국(코스피) 6개 고점 신호의 충족·근접 판정','비중을 줄이거나 매도 관점으로 돌아설 때를 잴 때',['고점신호','매도관점','과열'],'매일 07:30 · 17:00'],
  ['mood','line','Forward P/E 15년 추이','#peBox','S&P500·NASDAQ 100·코스피 12개월 선행 P/E와 S&P500 Forward EPS','지금 밸류에이션이 역사적으로 어디쯤인지 볼 때',['ForwardPE','EPS','밸류에이션'],'매일 07:30'],
  ['flow','flow','투자자별 순매수','#flows','코스피·코스닥 외국인·기관·개인 순매수와 상위 종목','외국인이 무엇을 사고파는지 확인할 때',['외국인','기관','순매수'],'매일 07:30 · 17:00'],
  ['flow','bars','액티브 ETF 공통 매매','#etfCommon','블랙록·JP모건·캐피털그룹 등 주식형 액티브 ETF 30개가 함께 사고판 종목','미국 종목 아이디어를 찾을 때',['액티브ETF','미국종목'],'매일 07:30'],
