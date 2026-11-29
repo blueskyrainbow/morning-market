@@ -1,0 +1,36 @@
+name: kospi-heat
+# 한국 과열도 지수(kospi_heat.json) 계산
+# 한국시간 평일 16:10(장 마감 뒤, 오후 5시 갱신 전)·07:10(아침 갱신 전), 신용융자 기록이 바뀌면 바로
+on:
+  schedule:
+    - cron: "10 7 * * 1-5"
+    - cron: "10 22 * * 0-4"
+  push:
+    branches: [main]
+    paths: [".github/workflows/kospi_heat.yml", "scripts/kospi_heat.py", "kospi_credit.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kospi-heat
+  cancel-in-progress: false
+jobs:
+  heat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compute KOSPI heat index
+        run: python3 scripts/kospi_heat.py kospi_heat.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add kospi_heat.json
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "한국 과열도 지수 갱신"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin main && exit 0
+            sleep 5
+          done
+          exit 1
