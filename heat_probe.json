@@ -1,44 +1,58 @@
 {
- "run": "2026-11-29T22:01:31.100208+09:00",
- "pykrx_index": {
-  "error": "KeyError('지수명')",
-  "tb": "^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 4225, in _get_value\n    series = self._get_item_cache(col)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 4649, in _get_item_cache\n    loc = self.columns.get_loc(item)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py\", line 417, in get_loc\n    raise KeyError(key)\nKeyError: '지수명'\n"
+ "run": "2026-11-29T22:04:18.868760+09:00",
+ "krx_key_set": false,
+ "daum_index_days": {
+  "status": 200,
+  "ct": "application/json",
+  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":4915.680,\"change\":\"RISE\",\"changePrice\":204.470,\"accTradeVolume\":187629,\"accTradePrice\":13511015.000,\"individualStraightPurchasePrice\":-1791565484804.000,\"foreignStraightPurchasePrice\":1162455778869.000,\"institutionStraightPurchasePrice\":219002848678.000},{\"date\":\"2026-11-26 00:00:00\",\"tradePrice\":4711.210,\"change\":\"RISE\",\"changePrice\":13.700,\"accTradeVolume\":170996,\"accTradePrice\":12972566.000,\"individualStraightPurchasePrice\":-1074789193624.000,\"foreignStraightPurchasePrice\":-88557881055.000,\"institutionStraightPurchasePrice\":753511547538.000},{\"date\":\"2026-11-25 00:00:00\",\"tradePrice\":4697.510,\"change\":\"FALL\",\"ch"
  },
- "pykrx_inv": {
-  "cols": [],
-  "tail": []
+ "daum_investor_days": {
+  "error": "<HTTPError 500: ''>"
  },
- "pykrx_all": {
-  "error": "KeyError(\"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\")",
-  "tb": "columns._get_indexer_strict(key, \"columns\")[1]\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py\", line 6212, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py\", line 6261, in _raise_if_missing\n    raise KeyError(f\"None of [{key}] are in the [{axis_name}]\")\nKeyError: \"None of [Index(['시가', '고가', '저가', '종가'], dtype='object')] are in the [columns]\"\n"
+ "daum_investor_days2": {
+  "error": "<HTTPError 500: ''>"
  },
- "pykrx_etf": {
-  "cols": [],
-  "tail": []
+ "daum_etf": {
+  "status": 200,
+  "ct": "application/json",
+  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"symbolCode\":\"A122630\",\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":49935.000,\"tradeTime\":\"00:00:00\",\"change\":\"RISE\",\"changePrice\":4050.000,\"changeRate\":0.0882641386,\"prevClosingPrice\":45885.000,\"exchangeCountry\":\"KOREA\",\"openingPrice\":46010.000,\"highPrice\":50300.000,\"lowPrice\":45240.000,\"accTradePrice\":1623597485688.000,\"accTradeVolume\":33644501,\"periodTradePrice\":1623597485688.000,\"periodTradeVolume\":33644501,\"listedSharesCount\":69500000,\"totalAccTradePrice\":1627122673293.000,\"totalAccTradeVolume\":33715504},{\"symbolCode\":\"A122630\",\"date\":\"2026-11-26 00:00:00\",\"tradePrice\":45885.000,\"tradeTime\":\"00:00:00\",\"change\":\"RISE\",\"changePrice\":455.000,\"changeRate\":0."
  },
- "naver_index": {
-  "error": "<HTTPError 410: '410'>",
-  "tb": " = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 410: 410\n"
+ "naver_m_price": {
+  "status": 200,
+  "ct": "application/json;charset=UTF-8",
+  "body": "[{\"localTradedAt\":\"2026-11-27\",\"closePrice\":\"4,915.68\",\"compareToPreviousClosePrice\":\"204.47\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.34\",\"openPrice\":\"4,728.80\",\"highPrice\":\"4,922.94\",\"lowPrice\":\"4,682.43\"},{\"localTradedAt\":\"2026-11-26\",\"closePrice\":\"4,711.21\",\"compareToPreviousClosePrice\":\"13.70\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"0.29\",\"openPrice\":\"4,745.10\",\"highPrice\":\"4,817.77\",\"lowPrice\":\"4,704.65\"},{\"localTradedAt\":\"2026-11-25\",\"closePrice\":\"4,697.51\",\"compareToPreviousClosePrice\":\"-308.52\",\"compareToPreviousPrice\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuationsRatio\":\"-6.16\",\""
  },
- "naver_inv": {
-  "error": "<HTTPError 410: '410'>",
-  "tb": " = self.parent.error(\n               ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 559, in error\n    return self._call_chain(*args)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 410: 410\n"
+ "naver_m_basic": {
+  "status": 200,
+  "ct": "application/json;charset=UTF-8",
+  "body": "{\"stockEndType\":\"index\",\"itemCode\":\"KOSPI\",\"reutersCode\":\"KOSPI\",\"symbolCode\":\"KOSPI\",\"stockName\":\"코스피\",\"itemLogoUrl\":\"https://ssl.pstatic.net/imgstock/fn/real/logo/index/IndexKOSPI.svg\",\"itemLogoPngUrl\":\"https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/IndexKOSPI.png\",\"closePrice\":\"4,915.68\",\"compareToPreviousClosePrice\":\"204.47\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.34\",\"marketStatus\":\"CLOSE\",\"localTradedAt\":\"2026-11-27T20:15:00+09:00\",\"stockExchangeType\":{\"code\":\"KS\",\"zoneId\":\"Asia/Seoul\",\"nationType\":\"KOR\",\"delayTime\":0,\"startTime\":\"0900\",\"endTime\":\"1530\",\"closePriceSendTime\":\"1630\",\"nameKor\":\"코스피\",\"nameEng\":\"KOSPI\",\"stockType\":\"d"
  },
- "naver_fchart": [
-  "20261125|48350|48665|44895|45430|26484638",
-  "20261126|46350|48085|45585|45885|25683659",
-  "20261127|46010|50300|45240|49935|33715504"
- ],
- "freesis_STATSCU0100000060BO": {
-  "error": "URLError(TimeoutError('timed out'))",
-  "tb": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n"
+ "naver_m_trend": {
+  "status": 200,
+  "ct": "application/json;charset=UTF-8",
+  "body": "{\"bizdate\":\"20261127\",\"personalValue\":\"-17,916\",\"foreignValue\":\"+11,625\",\"institutionalValue\":\"+2,190\"}"
  },
- "freesis_STATSCU0100000070BO": {
-  "error": "URLError(TimeoutError('timed out'))",
-  "tb": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n"
+ "naver_api_trend": {
+  "error": "<HTTPError 404: 'Not Found'>"
  },
- "freesis_STATSCU0100000020BO": {
-  "error": "URLError(TimeoutError('timed out'))",
-  "tb": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1405, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error timed out>\n"
+ "naver_fchart_kospi": {
+  "status": 200,
+  "ct": "text/xml;charset=EUC-KR",
+  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KOSPI\" name=\"코스피\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"19900104\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|4809.0|4823.36|4672.55|4697.51|205391\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|4745.1|4817.77|4704.65|4711.21|170996\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|4728.8|4922.94|4682.43|4915.68|187629\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
+ },
+ "naver_fchart_kosdaq": {
+  "status": 200,
+  "ct": "text/xml;charset=EUC-KR",
+  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KOSDAQ\" name=\"코스닥\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"19960702\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|654.21|658.67|641.08|650.64|441495\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|658.46|673.57|654.8|655.71|416816\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|664.52|710.9|664.52|708.99|520313\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
+ },
+ "naver_fchart_kpi200": {
+  "status": 200,
+  "ct": "text/xml;charset=EUC-KR",
+  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KPI200\" name=\"코스피200\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"20060103\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|745.14|748.03|720.26|723.81|105673\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|732.15|744.86|725.98|727.08|82444\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|729.04|760.12|719.92|758.51|91007\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
+ },
+ "yahoo_ks11": {
+  "status": 200,
+  "ct": "application/json;charset=utf-8",
+  "body": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"KRW\",\"symbol\":\"^KS11\",\"exchangeName\":\"KSC\",\"fullExchangeName\":\"KSE\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":850262400,\"regularMarketTime\":1795777540,\"hasPrePostMarketData\":false,\"gmtoffset\":32400,\"timezone\":\"KST\",\"exchangeTimezoneName\":\"Asia/Seoul\",\"regularMarketPrice\":4915.68,\"regularMarketChangePercent\":4.34,\"fulldayPrice\":4915.68,\"fulldayChange\":204.47,\"fulldayChangePercent\":4.34,\"fiftyTwoWeekHigh\":9385.59,\"fiftyTwoWeekLow\":3892.08,\"regularMarketDayH"
  }
 }
