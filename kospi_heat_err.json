@@ -1,0 +1,12 @@
+{
+ "error": "Traceback (most recent call last):\n  File \"/home/runner/work/morning-market/morning-market/scripts/kospi_heat.py\", line 294, in <module>\n    main()\n    ~~~~^^\n  File \"/home/runner/work/morning-market/morning-market/scripts/kospi_heat.py\", line 255, in main\n    o = {\"key\": key, \"name\": nm, \"desc\": desc, \"weight\": w, \"value\": fmt(kind, raw[last], last),\n                                                                     ~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/morning-market/morning-market/scripts/kospi_heat.py\", line 247, in fmt\n    return \"%+,.0f억원\" % (v * close[i] / 1e8)\n           ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~\nValueError: unsupported format character ',' (0x2c) at index 2\n",
+ "diag": {
+  "kospi": [
+   "2019-03-06",
+   "2026-11-27",
+   1900
+  ],
+  "breadth_stocks": 200
+ },
+ "at": "2026-11-29T22:19:42.063319+09:00"
+}
