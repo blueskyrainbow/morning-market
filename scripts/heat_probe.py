@@ -1,88 +1,50 @@
-"""한국 과열도 지수용 데이터 소스 점검(일회성). 결과를 heat_probe.json 으로 저장."""
-import json, re, traceback, urllib.request
+"""한국 과열도 지수용 데이터 소스 점검(일회성, 2차). 결과를 heat_probe.json 으로 저장."""
+import json, os, traceback, urllib.request
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
-out = {"run": datetime.now(KST).isoformat()}
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+out = {"run": datetime.now(KST).isoformat(), "krx_key_set": bool(os.environ.get("KRX_API_KEY", "").strip())}
 
 
-def get(url, data=None, headers=None, enc="utf-8"):
-    h = dict(UA); h.update(headers or {})
-    r = urllib.request.Request(url, data=data, headers=h)
-    with urllib.request.urlopen(r, timeout=40) as f:
-        return f.read().decode(enc, "replace")
-
-
-def t(name, fn):
-    try:
-        out[name] = fn()
-    except Exception as e:
-        out[name] = {"error": repr(e)[:300], "tb": traceback.format_exc()[-600:]}
-
-
-def pykrx_index():
-    from pykrx import stock
-    df = stock.get_index_ohlcv("20261101", "20261127", "1001")
-    return {"cols": list(df.columns), "tail": df.tail(2).reset_index().astype(str).values.tolist()}
-
-
-def pykrx_inv():
-    from pykrx import stock
-    df = stock.get_market_trading_value_by_date("20261101", "20261127", "KOSPI")
-    return {"cols": list(df.columns), "tail": df.tail(2).reset_index().astype(str).values.tolist()}
-
-
-def pykrx_all():
-    from pykrx import stock
-    df = stock.get_market_ohlcv("20261127", market="KOSPI")
-    return {"n": len(df), "cols": list(df.columns), "head": df.head(2).reset_index().astype(str).values.tolist()}
-
-
-def pykrx_etf():
-    from pykrx import stock
-    df = stock.get_etf_ohlcv_by_date("20261101", "20261127", "122630")
-    return {"cols": list(df.columns), "tail": df.tail(2).reset_index().astype(str).values.tolist()}
-
-
-def naver_index():
-    h = get("https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1", enc="euc-kr")
-    rows = re.findall(r'<td class="date">([\d.]+)</td>(.*?)</tr>', h, re.S)
-    return [[d, re.findall(r'>\s*([\d,.\-+]+)\s*<', rest)] for d, rest in rows[:3]]
-
-
-def naver_inv():
-    h = get("https://finance.naver.com/sise/investorDealTrendDay.naver?bizdate=20261127&sosok=01&page=1", enc="euc-kr")
-    rows = re.findall(r'<td class="date2">([\d.]+)</td>(.*?)</tr>', h, re.S)
-    return [[d, re.findall(r'>\s*([\d,.\-+]+)\s*<', rest)] for d, rest in rows[:3]] or h[:800]
-
-
-def naver_fchart():
-    x = get("https://fchart.stock.naver.com/sise.nhn?symbol=122630&timeframe=day&count=3&requestType=0", enc="euc-kr")
-    return re.findall(r'data="([^"]+)"', x)
-
-
-def freesis(obj):
-    def f():
-        body = json.dumps({"dmSearch": {"tmpV40": "1000000", "tmpV41": "1", "tmpV1": "D", "tmpV45": "20261101", "tmpV46": "20261127", "OBJ_NM": obj}}).encode()
-        txt = get("https://freesis.kofia.or.kr/meta/getMetaDataList.do", data=body, headers={"Content-Type": "application/json; charset=UTF-8", "Referer": "https://freesis.kofia.or.kr/"})
+def get(url, headers=None, data=None):
+    h = {"User-Agent": UA}; h.update(headers or {})
+    r = urllib.request.Request(url, headers=h, data=data)
+    with urllib.request.urlopen(r, timeout=30) as f:
+        b = f.read()
+        ct = f.headers.get("Content-Type", "")
+    for enc in ("utf-8", "euc-kr"):
         try:
-            j = json.loads(txt)
-            ds = j.get("ds1") or j
-            return {"keys": list(j.keys())[:10], "rows": ds[:2] if isinstance(ds, list) else str(ds)[:600]}
+            return f.status if hasattr(f, "status") else 200, ct, b.decode(enc)
         except Exception:
-            return txt[:600]
-    return f
+            pass
+    return 200, ct, b.decode("utf-8", "replace")
 
 
-t("pykrx_index", pykrx_index)
-t("pykrx_inv", pykrx_inv)
-t("pykrx_all", pykrx_all)
-t("pykrx_etf", pykrx_etf)
-t("naver_index", naver_index)
-t("naver_inv", naver_inv)
-t("naver_fchart", naver_fchart)
-for o in ["STATSCU0100000060BO", "STATSCU0100000070BO", "STATSCU0100000020BO"]:
-    t("freesis_" + o, freesis(o))
+def t(name, url, headers=None, n=700, data=None):
+    try:
+        s, ct, txt = get(url, headers, data)
+        out[name] = {"status": s, "ct": ct, "body": txt[:n]}
+    except Exception as e:
+        out[name] = {"error": repr(e)[:300]}
+
+
+D = {"Referer": "https://finance.daum.net/"}
+t("daum_index_days", "https://finance.daum.net/api/market_index/days?page=1&perPage=3&market=KOSPI&pagination=true", D)
+t("daum_investor_days", "https://finance.daum.net/api/investor/days?page=1&perPage=3&market=KOSPI&pagination=true", D)
+t("daum_investor_days2", "https://finance.daum.net/api/investor/market/days?page=1&perPage=3&market=KOSPI&pagination=true", D)
+t("daum_etf", "https://finance.daum.net/api/quote/A122630/days?symbolCode=A122630&page=1&perPage=3&pagination=true", D)
+t("naver_m_price", "https://m.stock.naver.com/api/index/KOSPI/price?pageSize=3&page=1")
+t("naver_m_basic", "https://m.stock.naver.com/api/index/KOSPI/basic")
+t("naver_m_trend", "https://m.stock.naver.com/api/index/KOSPI/trend")
+t("naver_api_trend", "https://api.stock.naver.com/index/KOSPI/trend")
+t("naver_fchart_kospi", "https://fchart.stock.naver.com/sise.nhn?symbol=KOSPI&timeframe=day&count=3&requestType=0", n=500)
+t("naver_fchart_kosdaq", "https://fchart.stock.naver.com/sise.nhn?symbol=KOSDAQ&timeframe=day&count=3&requestType=0", n=500)
+t("naver_fchart_kpi200", "https://fchart.stock.naver.com/sise.nhn?symbol=KPI200&timeframe=day&count=3&requestType=0", n=500)
+t("yahoo_ks11", "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=5d&interval=1d", n=500)
+key = os.environ.get("KRX_API_KEY", "").strip()
+if key:
+    for nm, path in [("krx_kospi_dd", "idx/kospi_dd_trd"), ("krx_stk_bydd", "sto/stk_bydd_trd"), ("krx_etf_bydd", "etp/etf_bydd_trd")]:
+        t(nm, "https://data-dbg.krx.co.kr/svc/apis/%s?basDd=20261127" % path, {"AUTH_KEY": key}, n=900)
 json.dump(out, open("heat_probe.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(json.dumps(out, ensure_ascii=False)[:3000])
+print("done")
