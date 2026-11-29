@@ -1,58 +1,75 @@
 {
- "run": "2026-11-29T22:04:18.868760+09:00",
- "krx_key_set": false,
- "daum_index_days": {
-  "status": 200,
-  "ct": "application/json",
-  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":4915.680,\"change\":\"RISE\",\"changePrice\":204.470,\"accTradeVolume\":187629,\"accTradePrice\":13511015.000,\"individualStraightPurchasePrice\":-1791565484804.000,\"foreignStraightPurchasePrice\":1162455778869.000,\"institutionStraightPurchasePrice\":219002848678.000},{\"date\":\"2026-11-26 00:00:00\",\"tradePrice\":4711.210,\"change\":\"RISE\",\"changePrice\":13.700,\"accTradeVolume\":170996,\"accTradePrice\":12972566.000,\"individualStraightPurchasePrice\":-1074789193624.000,\"foreignStraightPurchasePrice\":-88557881055.000,\"institutionStraightPurchasePrice\":753511547538.000},{\"date\":\"2026-11-25 00:00:00\",\"tradePrice\":4697.510,\"change\":\"FALL\",\"ch"
+ "run": "2026-11-29T22:06:37.621136+09:00",
+ "daum_pp200": {
+  "n": 200,
+  "keys": [
+   "code",
+   "message",
+   "data",
+   "totalPages",
+   "totalCount",
+   "currentPage",
+   "pageSize"
+  ],
+  "total": 12445,
+  "pages": 63,
+  "first": {
+   "date": "2026-11-27 00:00:00",
+   "tradePrice": 4915.68,
+   "change": "RISE",
+   "changePrice": 204.47,
+   "accTradeVolume": 187629,
+   "accTradePrice": 13511015.0,
+   "individualStraightPurchasePrice": -1791565484804.0,
+   "foreignStraightPurchasePrice": 1162455778869.0,
+   "institutionStraightPurchasePrice": 219002848678.0
+  },
+  "last": "2026-02-03 00:00:00"
  },
- "daum_investor_days": {
-  "error": "<HTTPError 500: ''>"
+ "daum_lastpage": {
+  "n": 45,
+  "last": "1980-01-04 00:00:00"
  },
- "daum_investor_days2": {
-  "error": "<HTTPError 500: ''>"
+ "daum_kosdaq": {
+  "len": 687,
+  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":708.990,\"change\":\"RISE\",\"changePrice\":53.280,\"accTradeVolume\":520313,\"accTradePrice\":6794677.000,\"individualStraightPurchasePrice\":-882831331804.000,\"foreignStraightPurchasePrice\":295372652558.000,\"institutionStraightPurchasePrice\":589497185225.000},{\"date\":\"2026-11-26 00:00:00\",\"tradePrice\":655.710,\"change\":\"RISE\",\"chan"
  },
- "daum_etf": {
-  "status": 200,
-  "ct": "application/json",
-  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"symbolCode\":\"A122630\",\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":49935.000,\"tradeTime\":\"00:00:00\",\"change\":\"RISE\",\"changePrice\":4050.000,\"changeRate\":0.0882641386,\"prevClosingPrice\":45885.000,\"exchangeCountry\":\"KOREA\",\"openingPrice\":46010.000,\"highPrice\":50300.000,\"lowPrice\":45240.000,\"accTradePrice\":1623597485688.000,\"accTradeVolume\":33644501,\"periodTradePrice\":1623597485688.000,\"periodTradeVolume\":33644501,\"listedSharesCount\":69500000,\"totalAccTradePrice\":1627122673293.000,\"totalAccTradeVolume\":33715504},{\"symbolCode\":\"A122630\",\"date\":\"2026-11-26 00:00:00\",\"tradePrice\":45885.000,\"tradeTime\":\"00:00:00\",\"change\":\"RISE\",\"changePrice\":455.000,\"changeRate\":0."
+ "daum_etf_pp": {
+  "len": 98067,
+  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"symbolCode\":\"A252670\",\"date\":\"2026-11-27 00:00:00\",\"tradePrice\":125.000,\"tradeTime\":\"00:00:00\",\"change\":\"FALL\",\"changePrice\":-13.000,\"changeRate\":-0.0942028986,\"prevClosingPrice\":138.000,\"exchangeCountry\":\"KOREA\",\"openingPrice\":137.000,\"highPrice\":140.000,\"lowPri"
  },
- "naver_m_price": {
-  "status": 200,
-  "ct": "application/json;charset=UTF-8",
-  "body": "[{\"localTradedAt\":\"2026-11-27\",\"closePrice\":\"4,915.68\",\"compareToPreviousClosePrice\":\"204.47\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.34\",\"openPrice\":\"4,728.80\",\"highPrice\":\"4,922.94\",\"lowPrice\":\"4,682.43\"},{\"localTradedAt\":\"2026-11-26\",\"closePrice\":\"4,711.21\",\"compareToPreviousClosePrice\":\"13.70\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"0.29\",\"openPrice\":\"4,745.10\",\"highPrice\":\"4,817.77\",\"lowPrice\":\"4,704.65\"},{\"localTradedAt\":\"2026-11-25\",\"closePrice\":\"4,697.51\",\"compareToPreviousClosePrice\":\"-308.52\",\"compareToPreviousPrice\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuationsRatio\":\"-6.16\",\""
+ "naver_mv": {
+  "len": 5780,
+  "body": "{\"stockListSortType\":\"MARKET_VALUE\",\"stockListCategoryType\":\"KOSPI\",\"stocks\":[{\"stockType\":\"domestic\",\"stockEndType\":\"stock\",\"itemCode\":\"005930\",\"reutersCode\":\"005930\",\"stockName\":\"삼성전자\",\"sosok\":\"0\",\"closePrice\":\"179,500\",\"compareToPreviousClosePrice\":\"8,200\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.79\",\"accumulatedTradingVolume\":\"14,293,472\",\"accumulatedTradingValue\":\"2,518,101\",\"accumulatedTradingValueKrwHangeul\":\"2조 5,181억원\",\"localTradedAt\":\"2026-11-27T20:20:22+09:00\",\"marketValue\":\"10,494,070\",\"marketValueHangeul\":\"1,049조 4,070억원\",\"nav\":\"N/A\",\"threeMonthEarningRate\":\"N/A\",\"marketStatus\":\"CLOSE\",\"tradeStopType\":{\"code\":\"1\",\"text\":\"운영.Trading\",\"name\":\"TRADING\"},\"tradableStatus\":\"tradable\",\"tradableStatusCode\":\"ok\",\"tradableStatusUpdatedAt\":\"2026-11-27T08:01:45.3+09:00\",\"stockExchangeType\":{\"code\":\"KS\",\"zoneId\":\"Asia/Seoul\",\"nationType\":\"K"
  },
- "naver_m_basic": {
-  "status": 200,
-  "ct": "application/json;charset=UTF-8",
-  "body": "{\"stockEndType\":\"index\",\"itemCode\":\"KOSPI\",\"reutersCode\":\"KOSPI\",\"symbolCode\":\"KOSPI\",\"stockName\":\"코스피\",\"itemLogoUrl\":\"https://ssl.pstatic.net/imgstock/fn/real/logo/index/IndexKOSPI.svg\",\"itemLogoPngUrl\":\"https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/IndexKOSPI.png\",\"closePrice\":\"4,915.68\",\"compareToPreviousClosePrice\":\"204.47\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.34\",\"marketStatus\":\"CLOSE\",\"localTradedAt\":\"2026-11-27T20:15:00+09:00\",\"stockExchangeType\":{\"code\":\"KS\",\"zoneId\":\"Asia/Seoul\",\"nationType\":\"KOR\",\"delayTime\":0,\"startTime\":\"0900\",\"endTime\":\"1530\",\"closePriceSendTime\":\"1630\",\"nameKor\":\"코스피\",\"nameEng\":\"KOSPI\",\"stockType\":\"d"
+ "naver_mv2": {
+  "len": 5778,
+  "body": "{\"stockListSortType\":\"MARKET_VALUE\",\"stockListCategoryType\":\"ALL\",\"stocks\":[{\"stockType\":\"domestic\",\"stockEndType\":\"stock\",\"itemCode\":\"005930\",\"reutersCode\":\"005930\",\"stockName\":\"삼성전자\",\"sosok\":\"0\",\"closePrice\":\"179,500\",\"compareToPreviousClosePrice\":\"8,200\",\"compareToPreviousPrice\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuationsRatio\":\"4.79\",\"accumulatedTradingVolume\":\"14,293,472\",\"accumulatedTradingValue\":\"2,518,101\",\"accumulatedTradingValueKrwHangeul\":\"2조 5,181억원\",\"localTradedAt\":\"2026-11-27T20:20:22+09:00\",\"marketValue\":\"10,494,070\",\"marketValueHangeul\":\"1,049조 4,070억원\",\"nav\":\"N/A\",\""
  },
- "naver_m_trend": {
-  "status": 200,
-  "ct": "application/json;charset=UTF-8",
-  "body": "{\"bizdate\":\"20261127\",\"personalValue\":\"-17,916\",\"foreignValue\":\"+11,625\",\"institutionalValue\":\"+2,190\"}"
+ "daum_trend_rank": {
+  "len": 895,
+  "body": "{\"code\":200,\"message\":\"OK\",\"data\":[{\"rank\":1,\"rank\":1,\"code\":\"KR7005930003\",\"name\":\"삼성전자\",\"symbolCode\":\"A005930\",\"tradePrice\":179500.000,\"change\":\"RISE\",\"changePrice\":8200.000,\"changeRate\":0.0478692353,\"marketCap\":1049407010136000,\"listedShareCount\":5846278608,\"foreignRatio\":\"0.4584290556\"},{\"rank\":2,\"rank\":2,\"code\":\"KR7000660001\",\"name\":\"SK하이닉스\",\"symbolCode\":\"A000660\",\"tradePrice\":1111000.000,\"change\":\"RISE\",\"changePrice\":58000.000,\"changeRate\":0.0550807217,\"marketCap\":785253792323000,\"listedShareCount\":706799093,\"foreignRatio\":\"0.4922591433\"},{\"rank\":3,\"rank\":3,\"code\":\"KR7005931001\",\"name\":\"삼성전자우\",\"symbolCode\":\"A005935\",\"tradePrice\":145500.000,\"change\":\"RISE\",\"changePrice\":8500.000,\"changeRate\":0.0620437956,\"marketCap\":116745010036500,\"listedShareCount\":802371203,\"foreignRatio\":\"0.745985141\"}],\"totalPages\":829,\"currentPage\":1,\"pageSize\":3,\"totalCount\":2486,\"baseDate\":\"2026-11-27\"}"
  },
- "naver_api_trend": {
+ "fchart_samsung_long": {
+  "len": 119860,
+  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\n\t\t\t<chartdata symbol=\"005930\" name=\"삼성전자\" count=\"1800\" timeframe=\"day\" precision=\"0\" origintime=\"19900103\">\n\t\t\t\n\t\t\t\t<item data=\"20190729|46800|47050|46000|46100|6856846\" />\n\t\t\t\n\t\t\t\t<item data=\"20190730|46300|46850|46300|46550|5551014\" />\n\t\t"
+ },
+ "kofia_home": {
+  "error": "URLError(TimeoutError('timed out'))"
+ },
+ "kofia_http": {
+  "error": "URLError(TimeoutError('timed out'))"
+ },
+ "naver_m_deposit": {
+  "error": "<HTTPError 404: '404'>"
+ },
+ "naver_m_dep2": {
   "error": "<HTTPError 404: 'Not Found'>"
  },
- "naver_fchart_kospi": {
-  "status": 200,
-  "ct": "text/xml;charset=EUC-KR",
-  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KOSPI\" name=\"코스피\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"19900104\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|4809.0|4823.36|4672.55|4697.51|205391\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|4745.1|4817.77|4704.65|4711.21|170996\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|4728.8|4922.94|4682.43|4915.68|187629\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
+ "daum_deposit": {
+  "error": "<HTTPError 404: ''>"
  },
- "naver_fchart_kosdaq": {
-  "status": 200,
-  "ct": "text/xml;charset=EUC-KR",
-  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KOSDAQ\" name=\"코스닥\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"19960702\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|654.21|658.67|641.08|650.64|441495\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|658.46|673.57|654.8|655.71|416816\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|664.52|710.9|664.52|708.99|520313\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
- },
- "naver_fchart_kpi200": {
-  "status": 200,
-  "ct": "text/xml;charset=EUC-KR",
-  "body": "<?xml version=\"1.0\" encoding=\"EUC-KR\" ?>\n\n<protocol>\n\n\n\n\t\n\t\t\t<chartdata symbol=\"KPI200\" name=\"코스피200\" count=\"3\" timeframe=\"day\" precision=\"2\" origintime=\"20060103\">\n\t\t\t\n\t\t\t\t<item data=\"20261125|745.14|748.03|720.26|723.81|105673\" />\n\t\t\t\n\t\t\t\t<item data=\"20261126|732.15|744.86|725.98|727.08|82444\" />\n\t\t\t\n\t\t\t\t<item data=\"20261127|729.04|760.12|719.92|758.51|91007\" />\n\t\t\t\n\t\n\t\n\n\n\t</chartdata>\n</protocol>\n"
- },
- "yahoo_ks11": {
-  "status": 200,
-  "ct": "application/json;charset=utf-8",
-  "body": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"KRW\",\"symbol\":\"^KS11\",\"exchangeName\":\"KSC\",\"fullExchangeName\":\"KSE\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":850262400,\"regularMarketTime\":1795777540,\"hasPrePostMarketData\":false,\"gmtoffset\":32400,\"timezone\":\"KST\",\"exchangeTimezoneName\":\"Asia/Seoul\",\"regularMarketPrice\":4915.68,\"regularMarketChangePercent\":4.34,\"fulldayPrice\":4915.68,\"fulldayChange\":204.47,\"fulldayChangePercent\":4.34,\"fiftyTwoWeekHigh\":9385.59,\"fiftyTwoWeekLow\":3892.08,\"regularMarketDayH"
+ "daum_credit": {
+  "error": "<HTTPError 404: ''>"
  }
 }
