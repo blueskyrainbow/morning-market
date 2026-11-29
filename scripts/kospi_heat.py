@@ -290,4 +290,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        import traceback
+        json.dump({"error": traceback.format_exc()[-3000:], "diag": diag, "at": datetime.now(KST).isoformat()},
+                  open("kospi_heat_err.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        raise
