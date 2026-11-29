@@ -27,7 +27,8 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          [ -f kospi_heat.json ] && git add kospi_heat.json; [ -f kospi_heat_err.json ] && git add kospi_heat_err.json
+          git add -A -- kospi_heat.json 2>/dev/null || true
+          git add -A -- kospi_heat_err.json 2>/dev/null || true
           if git diff --staged --quiet; then echo "no change"; exit 0; fi
           git commit -m "한국 과열도 지수 갱신"
           for i in 1 2 3; do

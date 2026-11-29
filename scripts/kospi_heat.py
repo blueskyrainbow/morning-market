@@ -244,7 +244,7 @@ def main():
         if kind == "pp":
             return "%+.2f%%p" % (v * 100)
         if kind == "ind":
-            return "%+,.0f억원" % (v * close[i] / 1e8)
+            return "{:+,.0f}억원".format(v * close[i] / 1e8)
         if kind == "turn":
             return "%.1f조원" % (v * close[i] / 1e12)
         return str(v)
@@ -286,6 +286,9 @@ def main():
     for k in ("d1", "w1", "m1"):
         data[k] = None if data[k] is None else round(data[k])
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    import os
+    if os.path.exists("kospi_heat_err.json"):
+        os.remove("kospi_heat_err.json")
     print(data["asof"], data["score"], data["state"], [(c["key"], c["score"]) for c in out_comps], diag)
 
 
