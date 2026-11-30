@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR
 nav.scroll{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--hair);padding:8px 0;background:var(--bg)}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 12px;min-height:44px;border-radius:2px}
 nav a:hover,nav a:focus-visible{background:var(--zone);outline:2px solid var(--ink);outline-offset:-2px}
-@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+@media(min-width:900px){body>*:not(#top):not(script){margin-left:150px}nav.scroll{position:fixed;left:0;top:var(--navTop,0px);width:140px;max-height:calc(100vh - var(--navTop,0px));flex-direction:column;gap:2px;overflow-x:hidden;overflow-y:auto;border-bottom:0;border-right:1px solid var(--hair);padding:10px 8px;z-index:6;box-sizing:border-box}nav.scroll a{padding:8px 10px;min-height:0;font-size:15px}nav.scroll a.on{background:var(--zone);color:var(--up)}}
 h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;margin:22px 0 6px;text-wrap:balance;font-weight:800}
 .lede{font-size:17px;max-width:68ch;margin:0 0 22px;color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:stretch}
@@ -73,7 +73,7 @@ h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;
 .card{background:var(--zone);padding:16px 18px}
 .card h3{margin:0 0 4px;font-size:17px}
 .check{list-style:none;padding:0;margin:0}
-.check li{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:8px;padding:10px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.check li{display:grid;grid-template-columns:3.4em minmax(0,1fr) fit-content(42%);gap:8px;padding:10px 0;border-bottom:1px solid var(--hair);align-items:baseline}
 .mark{font-weight:800;font-size:15px}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -298,16 +298,18 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   <div style="margin-top:28px" id="kheat">
    <div class="ph"><h3 id="kheatTitle">한국 과열도 지수 (코스피)</h3><span>0 냉각 — 100 과열 · 8개 지표 가중 평균 · 매일 장 마감 뒤 자동 계산</span></div>
    <div class="khtop"><div class="big num" id="khBig">·</div><div><div style="font-size:20px;font-weight:800" id="khState">불러오는 중</div><div id="khSig"></div><div class="note" id="khPrev"></div></div></div>
-   <div class="scroll"><table class="kh">
-    <thead><tr><th>지표</th><th class="r">현재값</th><th>점수</th><th class="r">전일 / 1주 전 / 1개월 전</th><th>점수 추이 1년</th></tr></thead>
-    <tbody id="khBody"><tr><td colspan="5" class="note">kospi_heat.json 을 불러오는 중입니다.</td></tr></tbody>
-   </table></div>
+   
    <div class="chartbox">
     <div class="ph"><h3>과열도와 코스피</h3><span id="khRange"><button type="button" class="ind" data-n="125">6M</button><button type="button" class="ind on" data-n="250">1Y</button><button type="button" class="ind" data-n="750">3Y</button><button type="button" class="ind" data-n="1250">5Y</button></span></div>
     <div class="legend"><span><i style="background:var(--up)"></i>한국 과열도(왼쪽 축)</span><span><i style="background:#8aa0bd;opacity:.6"></i>KOSPI(면, 오른쪽 축)</span></div>
     <div class="fig" id="khFig"><svg id="khSvg" role="img" aria-label="한국 과열도 지수와 코스피 추이"></svg></div>
-    <p class="note" id="khNote">읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(2025.11~2026.6처럼 과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다.</p>
+
    </div>
+   <div class="scroll"><table class="kh">
+    <thead><tr><th>지표</th><th class="r">현재값</th><th>점수</th><th class="r">전일 / 1주 전 / 1개월 전</th><th>점수 추이 1년</th></tr></thead>
+    <tbody id="khBody"><tr><td colspan="5" class="note">kospi_heat.json 을 불러오는 중입니다.</td></tr></tbody>
+   </table></div>
+    <p class="note" id="khNote">읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(2025.11~2026.6처럼 과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다.</p>
   </div>
   <div style="margin-top:28px">
    <div>
@@ -761,7 +763,7 @@ const khDraw=()=>{const fig=document.getElementById('khFig'),svg=document.getEle
 const khApply=d=>{if(!d||!d.components)return;KH=d;const $=id=>document.getElementById(id);
  $('khBig').textContent=d.score;$('khBig').style.color=khCol(d.score);$('khState').textContent=`${d.state} (${d.label} 마감, 코스피 ${d.kospi.toLocaleString('ko-KR')})`;$('khState').style.color=khCol(d.score);
  $('khSig').innerHTML=`<b class="${/이탈|경고/.test(d.state)?'sell':''}">${d.signal}</b>`;
- $('khPrev').textContent=`전일 ${d.d1??'·'} · 1주 전 ${d.w1??'·'} · 1개월 전 ${d.m1??'·'}${d.credit_last?` · 신용융자 최신 보도값 ${d.credit_last.value.toFixed(2)}조원(${d.credit_last.date})`:''}`;
+ $('khPrev').textContent=(()=>{const h=d.history||[],n=h.length;if(n<2)return'';const c=(h[n-1].k/h[n-2].k-1)*100,g=(d.components||[]).find(x=>x.key==='gap200');return`코스피 ${d.label} ${h[n-1].k.toLocaleString('ko-KR',{maximumFractionDigits:2})}(${c>=0?'+':''}${c.toFixed(2)}%)${g?`, 200일선 대비 ${g.value}`:''}. 과열도는 '최근 5년 중 얼마나 뜨거운가'를 재므로 급락 뒤 반등일에는 거의 오르지 않습니다. `})()+`전일 ${d.d1??'·'} · 1주 전 ${d.w1??'·'} · 1개월 전 ${d.m1??'·'}${d.credit_last?` · 신용융자 최신 보도값 ${d.credit_last.value.toFixed(2)}조원(${d.credit_last.date})`:''}`;
  $('khBody').innerHTML=d.components.map(c=>`<tr><td class="kn"><b>${c.name}${c.weight<1?' <small>(가중 0.5)</small>':''}</b><small>${c.desc}</small></td><td class="r"><b>${c.value}</b></td><td><div class="khsc" style="color:${khCol(c.score)}">${c.score??'·'} <small>${khLab(c.score)}</small></div><div class="khbar"><i style="width:${c.score||0}%;background:${khCol(c.score)}"></i><s></s></div></td><td class="r">${c.d1??'·'} / ${c.w1??'·'} / ${c.m1??'·'}</td><td>${khSpark(c.spark)}</td></tr>`).join('');
  $('khNote').textContent=`읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다. ${d.notes} 계산 ${d.updated.slice(5,16).replace('T',' ')}(한국시간).`+(d.events&&d.events.length?` 최근 과열권(75) 진입·이탈: ${d.events.map(e=>`${e.d.slice(2).replace(/-/g,'.')} ${e.type}(코스피 ${Math.round(e.k).toLocaleString('ko-KR')})`).join(' → ')}.`:'');khDraw()};
 const khLoad=async()=>{const srcs=['kospi_heat.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/kospi_heat.json?t='+Date.now());
@@ -806,6 +808,13 @@ chartsLoad();setInterval(chartsLoad,30*60*1000);
 
 
 }
+</script>
+<script>
+(function(){const nav=document.querySelector('nav.scroll'),top=document.getElementById('top');if(!nav||!top)return;
+const links=[...nav.querySelectorAll('a[href^="#"]')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+function f(){const b=Math.max(0,top.getBoundingClientRect().bottom);document.documentElement.style.setProperty('--navTop',b+'px');
+let cur=0;secs.forEach((el,i)=>{if(el&&el.getBoundingClientRect().top<120)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();
 </script>
 </body>
 </html>
