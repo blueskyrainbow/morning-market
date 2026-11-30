@@ -28,7 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR
 nav.scroll{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--hair);padding:8px 0;background:var(--bg)}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 12px;min-height:44px;border-radius:2px}
 nav a:hover,nav a:focus-visible{background:var(--zone);outline:2px solid var(--ink);outline-offset:-2px}
-@media(min-width:900px){body>*:not(#top):not(script){margin-left:150px}nav.scroll{position:fixed;left:0;top:var(--navTop,0px);width:140px;max-height:calc(100vh - var(--navTop,0px));flex-direction:column;gap:2px;overflow-x:hidden;overflow-y:auto;border-bottom:0;border-right:1px solid var(--hair);padding:10px 8px;z-index:6;box-sizing:border-box}nav.scroll a{padding:8px 10px;min-height:0;font-size:15px}nav.scroll a.on{background:var(--zone);color:var(--up)}}
+#side{display:none}@media(min-width:900px){body>*:not(#top):not(script):not(#side){margin-left:212px}nav.scroll{display:none}#side{display:block;position:fixed;left:0;top:var(--navTop,0px);width:200px;max-height:calc(100vh - var(--navTop,0px));overflow-y:auto;border-right:1px solid var(--hair);background:var(--bg);padding:10px 8px 16px;z-index:6;box-sizing:border-box}#side .sc{display:block;width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:800;font-size:15px;color:var(--ink);padding:10px 8px 4px;cursor:pointer;border-top:1px solid var(--hair);margin-top:6px}#side .sc:first-child{border-top:0;margin-top:0}#side .sc:hover{color:var(--up)}#side a{display:block;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.3;padding:6px 8px 6px 18px;border-radius:2px;position:relative}#side a:before{content:'-';position:absolute;left:8px;color:var(--sub)}#side a:hover,#side a:focus-visible{background:var(--zone);outline:2px solid var(--ink);outline-offset:-2px}#side a.on{background:var(--zone);color:var(--up);font-weight:700}#side a .x{color:var(--sub);font-size:12px}}
 h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;margin:22px 0 6px;text-wrap:balance;font-weight:800}
 .lede{font-size:17px;max-width:68ch;margin:0 0 22px;color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:stretch}
@@ -173,6 +173,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 </style>
 </head>
 <body>
+<aside id="side" aria-label="바로가기 목록"></aside>
 <header class="hb-band" id="top">
  <div class="hb">
   <h1 class="brand"><em>IH</em> Market Compass</h1>
@@ -710,6 +711,8 @@ const render=()=>{const w=q.value.trim().toLowerCase();
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
 q.addEventListener('input',()=>{if(q.value&&cat!=='all'){cat='all';chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c==='all'))}render()});
 render();
+(()=>{const sd=document.getElementById('side');if(!sd)return;sd.innerHTML=CATS.map(([k,n])=>`<button type="button" class="sc" data-c="${k}">${esc(n)}</button>`+L.filter(r=>r[0]===k).map(r=>{const ext=r[3].startsWith('http');return`<a href="${esc(r[3])}"${ext?' target="_blank" rel="noopener"':''}>${esc(r[2])}${ext?' <span class="x">↗</span>':''}</a>`}).join('')).join('');
+sd.addEventListener('click',e=>{const b=e.target.closest('.sc');if(!b)return;const c=chips.querySelector(`.chip[data-c="${b.dataset.c}"]`);if(c)c.click();document.getElementById('links').scrollIntoView({behavior:'smooth'})})})();
 const clk=document.getElementById('clock');const tick=()=>{try{const f=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>(f.find(p=>p.type===t)||{}).value;clk.textContent=`${g('year')}.${g('month')}.${g('day')} (${g('weekday')}) ${g('hour')}:${g('minute')}`}catch(e){}};tick();setInterval(tick,30000);
 /* 텔레그램 피드: telegram.json(GitHub Actions가 15분마다 갱신)을 읽어 박스를 채움 */
 const tgBox=document.getElementById('tg');
@@ -810,11 +813,11 @@ chartsLoad();setInterval(chartsLoad,30*60*1000);
 }
 </script>
 <script>
-(function(){const nav=document.querySelector('nav.scroll'),top=document.getElementById('top');if(!nav||!top)return;
-const links=[...nav.querySelectorAll('a[href^="#"]')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+(function(){const sd=document.getElementById('side'),top=document.getElementById('top');if(!sd||!top)return;
 function f(){const b=Math.max(0,top.getBoundingClientRect().bottom);document.documentElement.style.setProperty('--navTop',b+'px');
-let cur=0;secs.forEach((el,i)=>{if(el&&el.getBoundingClientRect().top<120)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))}
-addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();
+const links=[...sd.querySelectorAll('a[href^="#"]')];let cur=null,best=-1e9;links.forEach(a=>{const el=document.querySelector(a.getAttribute('href'));if(!el)return;const t=el.getBoundingClientRect().top;if(t<140&&t>best){best=t;cur=a}});
+links.forEach(a=>a.classList.toggle('on',a===cur))}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);setTimeout(f,300);f()})();
 </script>
 </body>
 </html>
