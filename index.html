@@ -193,7 +193,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 <header class="band" style="padding-bottom:0;padding-top:12px">
  <div class="wrap">
   <nav class="scroll" aria-label="섹션">
-   <a href="#links">바로가기</a><a href="#market">시황</a><a href="#telegram">텔레그램</a><a href="#sentiment">공포·탐욕</a><a href="#topUs">고점 신호 점검</a><a href="#flows">수급</a><a href="#macro">경제지표</a><a href="#calendar">일정</a><a href="#view">투자 관점</a><a href="#sources">출처</a>
+   <a href="#links">바로가기</a><a href="#market">시황</a><a href="#telegram">텔레그램</a><a href="#sentiment">공포·탐욕</a><a href="#topUs">고점 신호 점검</a><a href="#flows">수급</a><a href="#macro">경제지표</a><a href="#krReal">실물경제</a><a href="#calendar">일정</a><a href="#view">투자 관점</a><a href="#sources">출처</a>
   </nav>
   <h2 class="find">코스피는 11월 수출 사상 최대(1,216억달러, +100.2%)와 외국인 9천억원대 순매수에 4거래일 연속 올라 5,284.58(+1.21%)로 마감했지만, 장중 5,393에서 100p 넘게 밀린 전강후약. 코스닥은 -0.66%. 미국은 S&amp;P500이 200일선 문턱에 멈춘 채 오늘 밤 ISM 제조업·JOLTS를 맞습니다</h2>
   <p class="lede">한국 12/1(화) 마감: 코스피 +1.21%(+63.41p) 5,284.58, 코스닥 -0.66%(-4.83p) 731.72. 코스피는 5,275.40으로 출발해 장중 5,393.06까지 올랐다가 개인·기관 차익 매물에 오름폭의 절반 넘게 반납했습니다. 외국인은 코스피에서 9,251억원(블록미디어·글로벌이코노믹·위키트리. 뉴스핌·이투데이는 1조966억원)을 사 4거래일 연속 상승을 이끌었고, 이번에는 삼성전자(5,933억원)를 SK하이닉스(1,465억원)보다 많이 샀습니다. 삼성전자 +0.78%(193,200원), SK하이닉스 +1.86%(1,260,000원). 09:00 발표된 11월 수출은 1,216억4천만달러(+100.2%)로 사상 최대였고, 반도체가 629억8천만달러(+264.9%)로 전체의 51.8%였습니다. 다만 반도체 수출 증가율은 1~10일 +331.2%, 1~20일 +294.4%에서 월간 +264.9%로 두 번 연속 낮아졌습니다. 원/달러 1,326.1원(+1.3원), 국고 3년물 3.693%(+1.9bp)·10년물 3.860%(+1.9bp). VKOSPI는 12/1 51.02로 11/27 59.70보다 14.5% 내려왔습니다(11/30 종가는 미확인). 미국은 11/30 S&amp;P500 +0.65%(7,344.73)·나스닥 +1.45%(24,479.21)였지만 200일선(7,371)을 넘지 못했고, 오늘 밤 12/2 00:00 ISM 제조업·JOLTS와 새벽 마벨·크라우드스트라이크 실적이 다음 변수입니다(미국 지수 선물 움직임은 이번 갱신에서 확인하지 못했습니다). CNN 공포·탐욕 29(공포), VIX 21.96, 하이일드 스프레드 3.60%p(ICE 11/30).</p>
@@ -450,8 +450,12 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <tbody id="cliBody"></tbody>
   </table></div>
   <p class="note">2026년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED에서 가져왔습니다(한국 KORLOLITOAASTSAM 11/16 갱신, 미국 USALOLITOAASTSAM). 미국 1~5월은 이번 조회에서 확인하지 못해 비웠습니다. 빨간색은 전월 대비 상승, 파란색은 하락입니다.</p>
-  <div id="krReal" class="sec" style="margin-top:40px">
-  <h2 style="font-size:1.35em">3-1. 한국 실물경제: 수출·산업활동</h2>
+ </div>
+</section>
+
+<section class="band sec" id="krReal">
+ <div class="wrap">
+  <h2>한국 실물경제: 수출·산업활동</h2>
   <p class="say">수출은 11월 1,216억달러(+100.2%)로 사상 최대지만 반도체가 52%를 차지하는 '반도체 1개 엔진' 구조입니다. 반면 10월 산업활동은 생산·소비·투자가 모두 전월보다 줄었고, 경기 동행·선행 순환변동치가 함께 꺾였습니다. 수출주는 보유하되 낸드 가격 하락과 일평균 수출 증가율 둔화를 감시하고, 내수주는 <b>매도 관점</b>입니다. 지표 이름을 누르면 아래에 그래프가 열립니다.</p>
   <div class="grid2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr));gap:24px">
   <div>
@@ -497,7 +501,6 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <div class="legend" id="krLegend"></div>
    <div class="fig" id="krFig"><svg id="krSvg" role="img" aria-label="한국 실물경제 추이 그래프"></svg></div>
    <p class="note" id="krNote"></p>
-  </div>
   </div>
  </div>
 </section>
