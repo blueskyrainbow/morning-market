@@ -1,24 +1,24 @@
-import urllib.request, json, re
+import urllib.request, json, re, io, zipfile
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36","Accept":"*/*"}
-def g(u,n=400):
+def get(u):
+    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read()
+import subprocess,sys
+subprocess.run([sys.executable,"-m","pip","install","-q","openpyxl"])
+import openpyxl
+for t in ["cggr","cgdv","cgus","cggo","cgdg"]:
     try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30);b=r.read()
-        t=b.decode('utf-8','replace');print("OK",len(b),u,"\n   ",t[:n].replace("\n"," | "),flush=True);return t
-    except Exception as e: print("ERR",u,e,flush=True)
-for u in ["https://m.stock.naver.com/api/index/KOSPI/trend?bizdate=20261127",
-          "https://m.stock.naver.com/api/index/KOSPI/trend?page=1&pageSize=10&bizdate=20261201",
-          "https://m.stock.naver.com/api/index/KOSPI/trend?startIdx=0&pageSize=10",
-          "https://m.stock.naver.com/api/index/KOSDAQ/trend",
-          "https://m.stock.naver.com/api/index/KOSPI/investor/trend?pageSize=10",
-          "https://m.stock.naver.com/api/index/KOSPI/price?pageSize=5&page=1",
-          "https://m.stock.naver.com/api/stock/005930/trend?pageSize=10&bizdate=20261120"]:
-    g(u,500)
-t=g("https://www.ishares.com/us/product-screener/product-screener-v3.1.jsn?dcrPath=/templatedata/config/product-screener-v3/data/en/us-ishares/ishares-product-screener-backend-config&siteEntryPassthrough=true",10)
-if t:
-    d=json.loads(t)
-    for k,v in d.items():
-        tk=v.get("localExchangeTicker")
-        if tk in ("BAI","DYNF","BLCV"):
-            print("ISH",tk,k,v.get("productPageUrl"),v.get("fundName"))
-            url="https://www.ishares.com"+v.get("productPageUrl")+"/1467271812596.ajax?fileType=csv&fileName=%s_holdings&dataType=fund"%tk
-            g(url,900)
+        b=get("https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/%s/download/daily-holdings?audience=advisor&redirect=true"%t)
+        wb=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+        ws=wb.worksheets[0];rows=list(ws.iter_rows(values_only=True))
+        print("CG",t,len(rows),wb.sheetnames)
+        for r in rows[:12]: print("   ",r)
+    except Exception as e: print("CGERR",t,e)
+for pid,slug,tk in [(331795,"ishares-large-cap-value-active-etf","BLCV"),(307283,"ishares-u-s-equity-factor-rotation-active-etf","DYNF"),(339081,"ishares-a-i-innovation-and-tech-active-etf","BAI")]:
+    try:
+        h=get("https://www.ishares.com/us/products/%d/%s"%(pid,slug)).decode("utf-8","replace")
+        ls=sorted(set(re.findall(r'(/us/products/[^"\']+?\.ajax\?fileType=csv[^"\']*)',h)))
+        print("ISH",tk,ls[:5])
+        for l in ls[:2]:
+            c=get("https://www.ishares.com"+l.replace("&amp;","&")).decode("utf-8-sig","replace")
+            print("   CSV",l,"\n",c[:1200])
+    except Exception as e: print("ISHERR",tk,e)
