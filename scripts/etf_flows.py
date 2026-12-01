@@ -20,10 +20,12 @@ SNAP = os.path.join(ROOT, "etf_snap")
 
 ARK = ["ARKK", "ARKW", "ARKQ", "ARKG", "ARKF", "ARKX"]
 CG = ["CGGR", "CGDV", "CGUS", "CGGO", "CGDG"]
+JPM = {"JGRO": "46654Q609", "JAVA": "46641Q167", "JEPI": "46641Q332", "JEPQ": "46654Q203", "JPEF": "46654Q781"}
 ISH = {"BAI": (339081, "ishares-a-i-innovation-and-tech-active-etf"),
        "DYNF": (307283, "ishares-u-s-equity-factor-rotation-active-etf"),
        "BLCV": (331795, "ishares-large-cap-value-active-etf")}
-MGR = {**{t: "ARK" for t in ARK}, **{t: "캐피털그룹" for t in CG}, **{t: "블랙록" for t in ISH}}
+MGR = {**{t: "ARK" for t in ARK}, **{t: "캐피털그룹" for t in CG}, **{t: "블랙록" for t in ISH}, **{t: "JP모건" for t in JPM},
+       **{t: "피델리티" for t in ("FBCG", "FMAG", "FGRO")}, **{t: "T로우" for t in ("TCHP", "TCAF", "TGRW", "TSPA", "TEQI", "TDVG")}, **{t: "알저" for t in ("ATFV", "CNEQ")}}
 KO = {"NVDA": "엔비디아", "MSFT": "마이크로소프트", "AAPL": "애플", "AMZN": "아마존", "GOOGL": "알파벳A", "GOOG": "알파벳C",
       "META": "메타", "TSLA": "테슬라", "AVGO": "브로드컴", "AMD": "AMD", "TSM": "TSMC", "NFLX": "넷플릭스", "ANT": "앤트로픽",
       "SPCX": "스페이스X", "PLTR": "팔란티어", "CRWV": "코어위브", "COIN": "코인베이스", "HOOD": "로빈후드", "SHOP": "쇼피파이",
@@ -36,7 +38,10 @@ KO = {"NVDA": "엔비디아", "MSFT": "마이크로소프트", "AAPL": "애플",
       "ZS": "지스케일러", "SQ": "블록", "XYZ": "블록", "PYPL": "페이팔", "DKNG": "드래프트킹스", "BABA": "알리바바", "PDD": "PDD",
       "CRCL": "서클", "BMNR": "비트마인", "TXN": "텍사스 인스트루먼트", "KLAC": "KLA", "LRCX": "램리서치", "AMAT": "어플라이드 머티리얼즈",
       "GEV": "GE 버노바", "VST": "비스트라", "CEG": "컨스텔레이션", "BRK.B": "버크셔", "ABBV": "애브비", "PFE": "화이자",
-      "MRK": "머크", "GS": "골드만삭스", "BAC": "뱅크오브아메리카", "WFC": "웰스파고", "PG": "P&G", "KO": "코카콜라", "PEP": "펩시코"}
+      "MRK": "머크", "RBRK": "루브릭", "RKT": "로켓 컴퍼니스", "CDNS": "케이던스", "INSM": "인스메드", "APP": "앱러빈", "CMG": "치폴레",
+      "BLK": "블랙록", "RYAAY": "라이언에어", "FIX": "컴포트 시스템즈", "PM": "필립모리스", "BKNG": "부킹홀딩스", "COR": "센코라",
+      "WDC": "웨스턴디지털", "AMT": "아메리칸 타워", "NXPI": "NXP", "TMUS": "T모바일", "CIEN": "시에나", "ARGX": "아젠엑스", "AUR": "오로라",
+      "TWST": "트위스트 바이오", "INTC": "인텔", "STX": "시게이트", "PANW": "팔로알토", "GS": "골드만삭스", "BAC": "뱅크오브아메리카", "WFC": "웰스파고", "PG": "P&G", "KO": "코카콜라", "PEP": "펩시코"}
 
 
 def get(url, timeout=40):
@@ -138,6 +143,29 @@ def cg_fetch(f):
     return asof, hold
 
 
+def jpm_fetch(f):
+    u = ("https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=%s&country=us&role=adv"
+         "&fundType=N_ETF&locale=en-US&isUnderlyingHolding=false&isProxyHolding=false") % JPM[f]
+    rows = xlsx_mini.rows(get(u), 0)
+    asof = None
+    for c in rows[0]:
+        if c and "As of Date" in str(c):
+            m, d, y = str(c).split()[-1].split("/")
+            asof = "%s-%02d-%02d" % (y, int(m), int(d))
+    hdr = rows[1]
+    i_t, i_n, i_y, i_s, i_v = (hdr.index("Ticker"), hdr.index("Security Description"), hdr.index("Security Type"),
+                               hdr.index("Shares/Par"), hdr.index("Market Value (USD)"))
+    hold = {}
+    for r in rows[2:]:
+        if len(r) <= max(i_t, i_s, i_v) or not r[i_t] or "STOCK" not in str(r[i_y] or "").upper():
+            continue
+        try:
+            hold[str(r[i_t]).strip()] = [float(r[i_s]), float(r[i_v]), (r[i_n] or "").strip()]
+        except (TypeError, ValueError):
+            pass
+    return asof, hold
+
+
 def ish_fetch(f):
     pid, slug = ISH[f]
     for u in ("https://www.ishares.com/us/products/%d/%s/1467271812596.ajax?fileType=csv&fileName=%s_holdings&dataType=fund" % (pid, slug, f),
@@ -216,7 +244,8 @@ def main():
         got = [e for e in ev if e["fund"] == f]
         cover[f] = {"from": start, "to": end, "src": "ARK 일일 매매 공시", "n": len(got)}
 
-    for f, fetch in [(x, cg_fetch) for x in CG] + [(x, ish_fetch) for x in ISH]:
+    first_snap = {}
+    for f, fetch in [(x, cg_fetch) for x in CG] + [(x, jpm_fetch) for x in JPM] + [(x, ish_fetch) for x in ISH]:
         snap = load_snap(f)
         try:
             asof, hold = fetch(f)
@@ -226,6 +255,8 @@ def main():
         except Exception as e:
             errors.append("%s: %s" % (f, e))
             print("snap fail", f, e, flush=True)
+        if snap:
+            first_snap[f] = min(snap)
         ev, info = snap_trades(f, snap, start, end)
         events += ev
         if info:
@@ -233,6 +264,27 @@ def main():
         elif snap:
             cover[f] = {"from": None, "to": max(snap), "src": "보유 내역 쌓는 중", "n": 0}
         time.sleep(0.3)
+
+    # 자동 집계가 덮지 못하는 날짜는 보도 기반 기록(etf_manual.json)으로 채운다
+    try:
+        man = json.load(open(os.path.join(ROOT, "etf_manual.json"), encoding="utf-8")).get("events", [])
+    except Exception:
+        man = []
+    nman = 0
+    for m in man:
+        f, d = m["fund"], m["d"]
+        if not (start <= d <= end) or f in ARK or f not in MGR:
+            continue
+        if f in first_snap and d > first_snap[f]:
+            continue
+        events.append({"fund": f, "tk": m["tk"], "name": m.get("name") or m["tk"], "dir": m["dir"], "usd": m.get("usd"),
+                       "d": d, "note": m.get("note", "")})
+        c = cover.setdefault(f, {"from": None, "to": None, "src": "", "n": 0})
+        c["n"] = c.get("n", 0) + 1
+        c["manual"] = c.get("manual", 0) + 1
+        c["src"] = (c.get("src") or "") + ("" if "보도" in (c.get("src") or "") else " + 보도")
+        nman += 1
+    print("manual merged", nman, flush=True)
 
     by = {}
     for e in events:
@@ -285,7 +337,7 @@ def main():
         "updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
         "window": win, "label": "%s~%s" % (md(start), md(end)),
         "rows": main_rows + ark_rows, "n_common": len(main_rows), "n_ark": len(ark_rows),
-        "active": active, "cover": cover, "errors": errors[:10],
+        "active": active, "cover": cover, "errors": errors[:10], "manual": nman,
     }
     json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("saved", out["label"], "common", len(main_rows), "ark", len(ark_rows), "active", active, flush=True)

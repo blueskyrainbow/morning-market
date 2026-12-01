@@ -1,0 +1,366 @@
+{
+ "note": "자동 집계가 시작되기 전 날짜(캐피털그룹·JP모건은 12/1 이전, 블랙록은 전부)를 채우는 보도 기반 매매 기록. 환매·설정에 따른 일괄 증감으로 보이는 날(BAI 11/25 40종목 일괄 매도, CGGR 11/24 82종목 축소 중 매도분)은 신호에서 뺐다.",
+ "src": "GuruFocus 일일 보유 변동 보도",
+ "events": [
+  {
+   "fund": "CGGR",
+   "tk": "RBRK",
+   "name": "Rubrik",
+   "dir": 1,
+   "usd": 43400000.0,
+   "d": "2026-11-24",
+   "note": "신규",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "RKT",
+   "name": "Rocket Cos",
+   "dir": 1,
+   "usd": 17400000.0,
+   "d": "2026-11-24",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "CDNS",
+   "name": "Cadence Design",
+   "dir": 1,
+   "usd": 8400000.0,
+   "d": "2026-11-24",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "ANT",
+   "name": "Anthropic",
+   "dir": 1,
+   "usd": 102300000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "PANW",
+   "name": "Palo Alto Networks",
+   "dir": 1,
+   "usd": 51400000.0,
+   "d": "2026-11-27",
+   "note": "신규",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "AUR",
+   "name": "Aurora Innovation",
+   "dir": 1,
+   "usd": 1100000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "INSM",
+   "name": "Insmed",
+   "dir": -1,
+   "usd": 91400000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "MSFT",
+   "name": "Microsoft",
+   "dir": -1,
+   "usd": null,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "APP",
+   "name": "AppLovin",
+   "dir": -1,
+   "usd": null,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "V",
+   "name": "Visa",
+   "dir": -1,
+   "usd": null,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGR",
+   "tk": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "dir": -1,
+   "usd": null,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGGO",
+   "tk": "TSM",
+   "name": "Taiwan Semiconductor",
+   "dir": 1,
+   "usd": 51400000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGDG",
+   "tk": "BLK",
+   "name": "BlackRock",
+   "dir": 1,
+   "usd": 36400000.0,
+   "d": "2026-11-27",
+   "note": "신규",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGDG",
+   "tk": "TSM",
+   "name": "Taiwan Semiconductor",
+   "dir": 1,
+   "usd": 9100000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGDG",
+   "tk": "RYAAY",
+   "name": "Ryanair",
+   "dir": 1,
+   "usd": 5600000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGDG",
+   "tk": "AVGO",
+   "name": "Broadcom",
+   "dir": -1,
+   "usd": 17600000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGUS",
+   "tk": "AMZN",
+   "name": "Amazon",
+   "dir": 1,
+   "usd": 2600000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "CGUS",
+   "tk": "TSM",
+   "name": "Taiwan Semiconductor",
+   "dir": 1,
+   "usd": 1000000.0,
+   "d": "2026-11-27",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "AMZN",
+   "name": "Amazon",
+   "dir": 1,
+   "usd": 4600000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "FIX",
+   "name": "Comfort Systems",
+   "dir": 1,
+   "usd": 4400000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "PM",
+   "name": "Philip Morris",
+   "dir": 1,
+   "usd": 3000000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "AAPL",
+   "name": "Apple",
+   "dir": 1,
+   "usd": 3000000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "MSFT",
+   "name": "Microsoft",
+   "dir": 1,
+   "usd": 1900000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "NVDA",
+   "name": "NVIDIA",
+   "dir": -1,
+   "usd": 65500000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "AVGO",
+   "name": "Broadcom",
+   "dir": -1,
+   "usd": 38500000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JGRO",
+   "tk": "BKNG",
+   "name": "Booking Holdings",
+   "dir": -1,
+   "usd": 29900000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JAVA",
+   "tk": "COR",
+   "name": "Cencora",
+   "dir": 1,
+   "usd": 30300000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JAVA",
+   "tk": "WDC",
+   "name": "Western Digital",
+   "dir": 1,
+   "usd": 20000000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JAVA",
+   "tk": "AMT",
+   "name": "American Tower",
+   "dir": 1,
+   "usd": 18700000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JAVA",
+   "tk": "PEP",
+   "name": "PepsiCo",
+   "dir": 1,
+   "usd": 7800000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JAVA",
+   "tk": "NXPI",
+   "name": "NXP Semiconductors",
+   "dir": -1,
+   "usd": 18400000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JEPQ",
+   "tk": "GOOG",
+   "name": "Alphabet C",
+   "dir": -1,
+   "usd": 3500000.0,
+   "d": "2026-11-23",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JEPQ",
+   "tk": "SPCX",
+   "name": "SpaceX",
+   "dir": 1,
+   "usd": 1100000.0,
+   "d": "2026-11-24",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JEPQ",
+   "tk": "PANW",
+   "name": "Palo Alto Networks",
+   "dir": 1,
+   "usd": 1000000.0,
+   "d": "2026-11-24",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JEPQ",
+   "tk": "TMUS",
+   "name": "T-Mobile US",
+   "dir": 1,
+   "usd": 400000.0,
+   "d": "2026-11-24",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "JEPQ",
+   "tk": "SPCX",
+   "name": "SpaceX",
+   "dir": 1,
+   "usd": 1100000.0,
+   "d": "2026-11-25",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  }
+ ]
+}
