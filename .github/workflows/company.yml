@@ -1,0 +1,38 @@
+name: company
+# 기업분석 종가·기업뉴스(company.json): 한국시간 06:50·07:15(아침 갱신 전)·12:10·16:40·21:10, 목록·스크립트가 바뀌면 바로
+on:
+  schedule:
+    - cron: "50 21 * * *"
+    - cron: "15 22 * * *"
+    - cron: "10 3 * * *"
+    - cron: "40 7 * * *"
+    - cron: "10 12 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/company.yml", "scripts/company.py", "companies.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: company
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch prices and news
+        run: python3 -u scripts/company.py company.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add company.json
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "기업분석 종가·기업뉴스 갱신"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin main && exit 0
+            sleep 5
+          done
+          exit 1
