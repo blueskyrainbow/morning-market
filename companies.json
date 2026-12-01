@@ -1,4 +1,24 @@
-{"list": [
- {"tk": "GOOGL", "name": "알파벳(구글)", "q": "구글 OR 알파벳 OR Alphabet"},
- {"tk": "MSFT", "name": "마이크로소프트", "q": "마이크로소프트 OR Microsoft"}
-]}
+{
+ "list": [
+  {
+   "tk": "GOOGL",
+   "name": "알파벳(구글)",
+   "q": "구글 OR 알파벳 OR Alphabet",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google"
+   ]
+  },
+  {
+   "tk": "MSFT",
+   "name": "마이크로소프트",
+   "q": "마이크로소프트 OR Microsoft",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google"
+   ]
+  }
+ ]
+}

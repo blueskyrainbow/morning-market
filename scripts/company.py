@@ -23,7 +23,7 @@ def price(tk):
         except Exception as e:
             print("price fail", tk, host, e, flush=True)
     return None
-def news(q, n=12):
+def news(q, n=12, skip=()):
     u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:7d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
     root = ET.fromstring(get(u))
     out, seen = [], set()
@@ -32,7 +32,7 @@ def news(q, n=12):
         src = (it.find("source").text if it.find("source") is not None else "") or ""
         if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
         key = re.sub(r"\W", "", t)[:40]
-        if not t or key in seen: continue
+        if not t or key in seen or src in skip or re.search(r"(?i)free download|download e|설치 무료", t): continue
         seen.add(key)
         try: dt = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
         except Exception: dt = None
@@ -47,7 +47,7 @@ def main(path):
     for c in cfg:
         tk = c["tk"]; o = old.get("items", {}).get(tk, {})
         p = price(tk) or o.get("price")
-        try: nw = news(c["q"]) or o.get("news", [])
+        try: nw = news(c["q"], skip=tuple(c.get("skip_src", []))) or o.get("news", [])
         except Exception as e:
             print("news fail", tk, e, flush=True); nw = o.get("news", [])
         items[tk] = {"name": c["name"], "price": p, "news": nw}
