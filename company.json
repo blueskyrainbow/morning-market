@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:30:26+09:00",
+ "updated": "2026-12-01T23:31:16+09:00",
  "items": {
   "GOOGL": {
    "name": "알파벳(구글)",
@@ -55,8 +55,14 @@
     {
      "t": "구글 지도 공세에…네카오, AI 강화 맞불",
      "src": "뉴스토마토",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VlZnMFBIckNkTlo1WjdibUdIZ0FheVB3anNMcXUyQXQxek01VnlrN3BzT0tDT0p1V0VHdkZEeUI5Q1RLeklBSGxHVkI2U0ppbTJEUDV4aTU0RzRLUXVxbw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZEIzXzB5YXhQRFpBX3NyVEdwYkJ1UG41NTFFZmxfYnprdXltSE9WZkZUQk52ZWxzU3lMRmZ6UElRU1FWU3pLRWF0QnhLa3hyVmZ5cFkzRjV3RHRkdFow?oc=5",
      "d": "2026-12-01 16:40"
+    },
+    {
+     "t": "구글, 검색 기록 AI 학습 거부 허용…개인정보 통제권 확대",
+     "src": "엠에스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mbmFMRXU3OFJ6Z3RZOGR2SlBENm9GMkd2WjkxdHh0R01TN0RmRlV4UzJBOHBBc0Vwb3o1VUdmMHoyT3VKWkUyTGVvLWtNTnlNcjR6RWpMYTZZRkptV2JsQjRLMjYxaUVLbFMyQ2c2Uk7SAXBBVV95cUxOZm5hTEV1NzhSemd0WThkdkpQRDZvRjJHdlo5MXR4dEdNUzdEZkZVeFMyQThwQXNFcG96NVVHZjB6Mk91SlpFMkxlby1rTU55TXI0ekVqTGE2WUZKbVdibEI0SzI2MWlFS2xTMkNnNlJO?oc=5",
+     "d": "2026-12-01 16:20"
     },
     {
      "t": "구글 AI와 서울시향이 함께 빚어낸 성탄의 선율…‘서울의 고요한 밤’ 세계 초연",
@@ -75,12 +81,6 @@
      "src": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZazkyWlJBamJJWWgxeWZoQ21qd0F0ZDNSeXItSTg4R284dWJiYlVibFppSmNveC1MYlRaWUhzNlRYTUdNbnBma0lpMzZ5R3BKYVRSbmowRmh0LVN1OGVIZkhhSGVaeXM?oc=5",
      "d": "2026-12-01 15:23"
-    },
-    {
-     "t": "구글 이어 아마존도 AI 반도체 외부 판매, 삼성전자 HBM과 파운드리 고객사 다변화 기회",
-     "src": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMXhlZkhyWkg1dHl1VHM0LXQ2R1hMRWVnYWZZTUNkZk9ERkp1cmZVV2dKQkNETTRhbXVlN080VzdoNzVYNm1fNHBQaWdmZkZnUDZ3UGVlRlRQTnRlQkVpNlZKdE5PQ2FfWHVNM2phMkxpM3M?oc=5",
-     "d": "2026-12-01 15:19"
     }
    ]
   },
@@ -124,12 +124,6 @@
      "d": "2026-12-01 16:11"
     },
     {
-     "t": "모닥불 섬 - Free download and play on Windows",
-     "src": "Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2hJd0lrVWdGNElkdG5PTlhic2ttTVZqTUNmYWVqRGlXbUFfb3gtT2FJYnNNSUZPNDBMNDJPeXEyTTYzTUs4RFFTRFZpQVRySmFpMVVSZTd1NzVhZUZJdGhlSkpKb3gybnZYZ1NETnU3a2NBQTJTaG9BQmlEUXpwWkd2VjY3R01oYk5SXw?oc=5",
-     "d": "2026-12-01 15:35"
-    },
-    {
      "t": "인핸스, MS와 글로벌 AI 사업 확대...온톨로지 기반 에이전트OS 주목",
      "src": "더에이아이",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSWdTVXkwaUhpeFJkcG9qa3hxQ3ZiQkhqeDdKc3Z0V0xjbTcxZDZITHlmSGlFLVhJc0tBbHpjQVA0TzRnYm42NFlvTElzRzZtVDNVQk1Ka2NjRzdzZG0xQ0VlNEFpa0hpZGpz?oc=5",
@@ -148,22 +142,28 @@
      "d": "2026-12-01 15:22"
     },
     {
-     "t": "Microsoft, Entra ID에 자동화된 사기 방지용 CAPTCHA 검사 도입",
-     "src": "Mezha.net",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY3YxdC1mMU04cUh5bm5uREJ4WjQtUkVKRDkwNzBLMXl5VU5zMHRueUNaaXlYVlp4VWhQMndWY0dZT3JOdGkteVRlMERyOE0wNXl0RmhzUEx3dm1KZi1SVEd1RUo0N1ZiRC1vZGotU0JySDM4SmFrVnV0bVQ3ZkFzUmdnRk5JVzhuREdoQ21abmg0cFJISm9OeXFPSDY?oc=5",
-     "d": "2026-12-01 14:02"
-    },
-    {
      "t": "EU, AWS·마이크로소프트 애저 '게이트키퍼' 지정 임박…추가 의무 부과",
      "src": "디지털투데이",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTXUzQV91eGFJTkxxcmU3d3ZBc3NRMjB3Q0Q3MTJWNDNpZlJoSEo1TFRUMk9WQ2FZZXhqSGU2T1pnM0JHelptS3U5eVF0YWw4QnVCUUFFSmY2NGFVQUdndzNkNFhMbXhxZUY0SF9lZDFIOHM?oc=5",
      "d": "2026-12-01 13:45"
     },
     {
-     "t": "이유식 식단표 - 초기 중기 후기 4주 식단 - Download e installazione gratuiti in Windows",
-     "src": "Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN0tNN3pKZ3lKajY5UVhQaTBHbXVOT0NmcDVtdjFVMEI5T2s1T1RrWWZhcTRtdXlvTUM1d1N2ZWJmcDhUZDI5UElUVFJCX1VwaE9vUDRrQ2gyclg3MlIxSHlTWVBUUHY3TVBwa2ZqTFhqQzY4V3lUSjFubXRBdE9LUlFtZjdmc1VDTm9wQkJvQmFES0F0RkpuTENLRGtXd3lsTkUzajdfa3A5RzJVU1JDbUtBYlZIQXFwUEEwOXYxajJtQ09nUTB2cTZiRlN6WVpkWGRLQWR6Sm1fY3o5T3ZVWFk1NGFMSnUxOVBaMkFJU1NTakk0OGNPZE9UN2dLbkJQdGtuY19wb1VYOW1lVlRvSV9XeUdYRVVl?oc=5",
-     "d": "2026-12-01 13:26"
+     "t": "아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bjhmaFdySmtoY3dvOHZwQlRZb1pzdU40QWlpa1UwOTdXeHVyYnBUUDJ3LU1EQ1hrXzRpUnVEWENZVjlzd2ZiYmU5RG1rTk1zRWNQSkJJcmozeGxzblJqbVRHOGcxeW1nTFE?oc=5",
+     "d": "2026-12-01 13:18"
+    },
+    {
+     "t": "인핸스, MS 글로벌 고객사례로 소개 “재고 분석, 수주→하루”",
+     "src": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NlBuTjdhUTQ1blQyV01pcHk4aTRPU0NMNDhTR3FRekc1QjJlS0F2OXZQbWRUUy1Ca2l2UktMS1AtTGxJZV9JMEFNMjhKTkU2WTlEcFJWeHVrMzlyYThndHJSSzk?oc=5",
+     "d": "2026-12-01 11:07"
+    },
+    {
+     "t": "삼성전자 자회사 플랙트그룹, 美 MS 우수 협력사상…\"AI 데이터센터 공조 사업 확대\"",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52Y1hYZkg5czhKRHh0Wm9lVG4xSEhNNGt1VVdPSlIxQmlyeW11SHJQWE4zY1NnYzhNY0ZGYWNYa2cyUUcxbGxPck1KTWNlaDhFT3paYWtsTFF5Z0E1enZ0MtIBeEFVX3lxTE15ODFTMnkwRjcwcldLYnl0NVQ2ODBBZWg3OXJiQlFBSTZQYlB4cjFVS1VlVFJucTUteUJYZXBCTHhlSDBYU25aOXRZZWlpTjZMcG9lR0YtNXdjeFZoSTAtVDhQOVFfaEI0dWE5WTlUUEk5YWoxdUxJeQ?oc=5",
+     "d": "2026-12-01 10:57"
     }
    ]
   }
