@@ -27,7 +27,13 @@ def get(url, tries=2, timeout=20):
 
 
 def fred(sid):
-    t = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=%s" % (sid, START.isoformat()))
+    url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=%s" % (sid, START.isoformat())
+    try:
+        t = get(url, tries=1, timeout=90)
+    except Exception:
+        req = urllib.request.Request(url, headers={"User-Agent": "curl/8.5.0", "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            t = r.read().decode("utf-8", "replace")
     out = {}
     for row in csv.reader(io.StringIO(t)):
         if len(row) >= 2 and row[0][:1].isdigit():
@@ -119,8 +125,8 @@ def weekly(series, digits):
 
 SPEC = [
     # key, 띠 이름, 단위, 소수, 원천 목록, 기준선, 설명
-    ("us10", "미국 10년물", "%", 3, [("fred", "DGS10")], None, "FRED DGS10(미 재무부 10년 만기 국채 수익률, 일별)"),
-    ("us2", "미국 2년물", "%", 3, [("fred", "DGS2")], None, "FRED DGS2(2년 만기 국채 수익률, 일별)"),
+    ("us10", "미국 10년물", "%", 3, [("fred", "DGS10"), ("yahoo", "^TNX")], None, "FRED DGS10(미 재무부 10년 만기 국채 수익률, 일별). FRED 접속 실패 시 Yahoo ^TNX"),
+    ("us2", "미국 2년물", "%", 3, [("fred", "DGS2"), ("yahoo", "2YY=F")], None, "FRED DGS2(2년 만기 국채 수익률, 일별). FRED 접속 실패 시 Yahoo 2YY=F(CBOT 2년물 금리 선물)"),
     ("hy", "미국 하이일드 스프레드", "%p", 2, [("fred", "BAMLH0A0HYM2")], 4, "FRED BAMLH0A0HYM2(ICE BofA 미국 하이일드 OAS, 1~2영업일 늦음). 점선 4%p는 위험자산 축소 경계선"),
     ("ffr", "미국 기준금리", "%", 2, [("fred", "DFEDTARU")], None, "FRED DFEDTARU(연방기금 목표금리 상단)"),
     ("s102", "미국 10년-2년 금리차", "%p", 2, [("fred", "T10Y2Y")], 0, "FRED T10Y2Y. 0 아래는 장단기 금리 역전"),
