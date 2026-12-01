@@ -7,7 +7,9 @@
    "skip_src": [
     "Microsoft",
     "Google Play",
-    "Google"
+    "Google",
+    "Apple",
+    "App Store"
    ]
   },
   {
@@ -17,7 +19,153 @@
    "skip_src": [
     "Microsoft",
     "Google Play",
-    "Google"
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "AAPL",
+   "name": "애플",
+   "q": "애플 아이폰 OR 애플 주가 OR Apple",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "AMZN",
+   "name": "아마존",
+   "q": "아마존 OR Amazon OR AWS",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "META",
+   "name": "메타",
+   "q": "메타 플랫폼스 OR 메타 저커버그 OR Meta Platforms",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "SPCX",
+   "name": "스페이스X",
+   "q": "스페이스X OR SpaceX OR 스타링크",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "AVGO",
+   "name": "브로드컴",
+   "q": "브로드컴 OR Broadcom",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "CRWD",
+   "name": "크라우드스트라이크",
+   "q": "크라우드스트라이크 OR CrowdStrike",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "PLTR",
+   "name": "팔란티어",
+   "q": "팔란티어 OR Palantir",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "NVDA",
+   "name": "엔비디아",
+   "q": "엔비디아 OR Nvidia",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "BE",
+   "name": "블룸에너지",
+   "q": "블룸에너지 OR \"Bloom Energy\"",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "MU",
+   "name": "마이크론",
+   "q": "마이크론 OR Micron",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "AMD",
+   "name": "AMD",
+   "q": "AMD 리사 수 OR AMD 주가 OR AMD 반도체",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "VRT",
+   "name": "버티브",
+   "q": "버티브 OR Vertiv",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
    ]
   }
  ]
