@@ -1,0 +1,36 @@
+name: tape-history
+# 금리·환율·원자재 띠 지표 2년 추이(tape_hist.json)
+# 한국시간 07:15(아침 갱신 전)·16:45(오후 5시 갱신 전), 스크립트가 바뀌면 바로
+on:
+  schedule:
+    - cron: "15 22 * * *"
+    - cron: "45 7 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/tape.yml", "scripts/tape_hist.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tape-history
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch tape history
+        run: python3 scripts/tape_hist.py tape_hist.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add tape_hist.json
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "금리·환율·원자재 추이 갱신"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin main && exit 0
+            sleep 5
+          done
+          exit 1
