@@ -13,15 +13,16 @@ TODAY = datetime.now(KST).date()
 START = TODAY - timedelta(days=740)
 
 
-def get(url, tries=3):
+def get(url, tries=2, timeout=20):
+    err = None
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa
             err = e
-            time.sleep(2 + i * 3)
+            time.sleep(2)
     raise err
 
 
@@ -56,14 +57,20 @@ def ecos_daily(code, cache):
     have = dict(cache or {})
     last = max(have) if have else None
     d0 = (date.fromisoformat(last) - timedelta(days=7)) if last else START
+    fails = 0
     while d0 <= TODAY:
         d1 = min(d0 + timedelta(days=13), TODAY)
         url = "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/817Y002/D/%s/%s/%s" % (
             d0.strftime("%Y%m%d"), d1.strftime("%Y%m%d"), code)
         try:
             rows = json.loads(get(url)).get("StatisticSearch", {}).get("row", [])
-        except Exception:
+            fails = 0
+        except Exception as e:
             rows = []
+            fails += 1
+            print("  ECOS fail", code, d0, e, flush=True)
+            if fails >= 3:
+                break
         for r in rows:
             t = r["TIME"]
             have["%s-%s-%s" % (t[:4], t[4:6], t[6:8])] = float(r["DATA_VALUE"])
@@ -140,6 +147,7 @@ def main():
     base = None
     for key, name, unit, dg, srcs, ref, note in SPEC:
         ser, used = None, None
+        print("fetch", key, flush=True)
         for kind, sid in srcs:
             try:
                 if kind == "fred":

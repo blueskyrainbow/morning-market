@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch tape history
-        run: python3 scripts/tape_hist.py tape_hist.json
+        run: python3 -u scripts/tape_hist.py tape_hist.json
       - name: Commit
         run: |
           git config user.name "github-actions"
