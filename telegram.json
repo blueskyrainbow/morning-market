@@ -1,8 +1,17 @@
 {
  "channel": "globalmktinsight",
  "channel_url": "https://t.me/globalmktinsight",
- "updated": "2026-12-01T12:18+09:00",
+ "updated": "2026-12-01T14:36+09:00",
  "posts": [
+  {
+   "id": 8010,
+   "time": "2026-12-01T14:11+09:00",
+   "label": "12/01 14:11",
+   "title": "2026년 11월 외화증권예탁결제 결산",
+   "excerpt": "순매수 결제금액 TOP5(억 달러) 1. 디렉시온 반도체 Bull 3배 ETF($SOXL) 31.6 2. 엔비디아($NVDA) 7.6 3. 프로셰어즈 QQQ Bull 3배 ETF(…",
+   "fwd": null,
+   "url": "https://t.me/globalmktinsight/8010"
+  },
   {
    "id": 8009,
    "time": "2026-12-01T10:37+09:00",
@@ -101,15 +110,6 @@
    "excerpt": "",
    "fwd": null,
    "url": "https://t.me/globalmktinsight/7997"
-  },
-  {
-   "id": 7996,
-   "time": "2026-11-30T10:09+09:00",
-   "label": "11/30 10:09",
-   "title": "(안내) MSCI 리밸런싱 매매 발생일",
-   "excerpt": "오늘은 MSCI 리밸런싱 매매가 이뤄지는 날입니다(12/1 적용). 지난 번 공유드린 것처럼 MSCI GSI에서는 별도로 편출입이 없었고, Small Cap에서만 편입(5)/편출(…",
-   "fwd": null,
-   "url": "https://t.me/globalmktinsight/7996"
   }
  ]
 }
