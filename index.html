@@ -109,7 +109,7 @@ tr.on td{background:var(--hl)}
 .kh td{vertical-align:middle}.kh td.kn b{display:block;font-size:16px}.kh td.kn small{color:var(--sub)}
 .khbar{position:relative;height:14px;background:var(--zone);min-width:110px;margin-top:2px}.khbar i{position:absolute;left:0;top:0;bottom:0}.khbar s{position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--sub);text-decoration:none}
 .khsc{display:flex;align-items:center;gap:8px;font-weight:800;font-variant-numeric:tabular-nums}.khsc small{font-weight:600}
-.khsp{width:170px;height:36px;display:block}
+.khsp{width:170px;height:50px;display:block;overflow:visible}
 #khFig{position:relative;height:320px}#khFig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
 #khRange .ind{border-bottom-color:transparent;margin-left:12px}#khRange .ind.on{border-bottom-color:var(--up);color:var(--up)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:2px 0 6px}
@@ -563,6 +563,17 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 </footer>
 
 <script>
+/* 고점·저점 표시: P=[[x,y,v,라벨],...] */
+var hlFmt=v=>{const a=Math.abs(v);return a>=1000?Math.round(v).toLocaleString('ko-KR'):(+v.toFixed(a>=100?1:2)).toLocaleString('ko-KR',{maximumFractionDigits:2})};
+var hlMark=(P,col,W,top,bot,fs,U)=>{U=U||[];P=P.filter(p=>p[2]!=null&&isFinite(p[2]));if(P.length<2)return '';fs=fs||12;let hi=P[0],lo=P[0];P.forEach(p=>{if(p[2]>hi[2])hi=p;if(p[2]<lo[2])lo=p});if(hi[2]===lo[2])return '';
+ const t=(p,up)=>{const tx=`${up?'고':'저'} ${hlFmt(p[2])}${p[3]?` (${p[3]})`:''}`;const est=tx.length*fs*0.58;let x=p[0],an='middle';if(x-est/2<2){an='start';x=Math.max(2,x-4)}else if(x+est/2>W-2){an='end';x=Math.min(W-2,x+4)}
+  const x0=an==='start'?x:an==='end'?x-est:x-est/2,x1=x0+est,base=up?Math.max(top+fs,p[1]-7):Math.min(bot-2,p[1]+fs+5),dy=fs+3;
+  const hit=y=>U.some(b=>x0<b[1]&&x1>b[0]&&y-fs<b[3]&&y>b[2]);let y=base;
+  for(const c of up?[0,-1,1,-2,2,3]:[0,1,-1,2,-2,-3]){const yy=Math.min(bot+fs,Math.max(top+fs-6,base+c*dy));if(!hit(yy)){y=yy;break}}
+  U.push([x0,x1,y-fs,y]);
+  return `<circle cx="${p[0]}" cy="${p[1]}" r="${fs>11?4:2.6}" fill="var(--bg)" stroke="${col}" stroke-width="2"/><text x="${x}" y="${y}" text-anchor="${an}" font-size="${fs}" font-weight="700" fill="${col}" stroke="var(--bg)" stroke-width="3" paint-order="stroke">${up?'▲':'▼'}${tx}</text>`};
+ return t(hi,true)+t(lo,false)};
+
 {
 const fmt=(c,u='%')=>{const s=c>0?'▲':c<0?'▼':'';const cls=c>0?'up':c<0?'dn':'fl';return `<span class="${cls}">${s}${Math.abs(c).toLocaleString('ko-KR',{maximumFractionDigits:2})}${u}</span>`};
 const board=[
@@ -677,11 +688,12 @@ const drawTo=(d,svg,fig)=>{if(!d)return;const W=fig.clientWidth,H=fig.clientHeig
  let o='';const sw=n>1?iw/(n-1):iw;(d.rec||[]).forEach(([a,b])=>{const x0=Math.max(pl,X(a)-sw/2),x1=Math.min(W-pr,X(b)+sw/2);o+=`<rect x="${x0}" y="${pt}" width="${Math.max(2,x1-x0)}" height="${ih}" fill="#8a8a8a" fill-opacity=".28"><title>미국 경기침체(NBER)</title></rect>`});for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" stroke-opacity=".12"/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v.toFixed(Math.abs(hi-lo)<3?2:1)}</text>`;if(R.length){const v2=lo2+(hi2-lo2)*k/4;o+=`<text x="${W-4}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="${c[1]}" opacity=".85">${v2.toFixed(0)}</text>`}}
  if(d.ref!=null)o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(d.ref)}" y2="${Y(d.ref)}" stroke="currentColor" stroke-dasharray="4 4" stroke-opacity=".55"/>`;
  const step=W<520?Math.ceil(n/4):Math.ceil(n/8);d.x.forEach((l,i)=>{if(i===n-1||(i%step===0&&X(n-1)-X(i)>40))o+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${l}</text>`});
- const used=[];d.s.forEach(([nm,a],j)=>{const col=scol(d,j,c);const th=(d.thin||[]).includes(j);Y=R.includes(j)?Y2:Y1;
+ const used=[],HU=[];let HM='';d.s.forEach(([nm,a],j)=>{const col=scol(d,j,c);const th=(d.thin||[]).includes(j);Y=R.includes(j)?Y2:Y1;
   if(d.bar){const bw=Math.max(3,iw/n/(d.s.length+1));a.forEach((v,i)=>{if(v==null)return;const x=X(i)-bw*d.s.length/2+j*bw,y0=Y(0),y=Y(v);o+=`<rect x="${x}" y="${Math.min(y,y0)}" width="${bw-1}" height="${Math.abs(y0-y)}" fill="${col}"/>`})}
   else{let path='',pen=false;a.forEach((v,i)=>{if(v==null){if(!d.join)pen=false;return}path+=(pen?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1);pen=true});o+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="${th?1.8:2.5}"/>`;a.forEach((v,i)=>{if(v!=null&&!(th||n>60))o+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${n>14?2:3}" fill="${col}"><title>${nm} ${d.x[i]}: ${v}</title></circle>`})}
+  {const bw=d.bar?Math.max(3,iw/n/(d.s.length+1)):0;HM+=hlMark(a.map((v,i)=>[d.bar?X(i)-bw*d.s.length/2+j*bw+bw/2-0.5:X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU)}
   let li=-1;a.forEach((v,i)=>{if(v!=null)li=i});let ly=li>=0?Y(a[li])+4+(d.s.length>2?j*13-4:(j?12:-4)):0;while(used.some(u=>Math.abs(u-ly)<14))ly+=14;used.push(ly);if(li>=0)o+=`<text x="${X(li)+6}" y="${ly}" font-size="13" font-weight="700" fill="${col}">${a[li]}</text>`});
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
+ o+=HM;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 const draw=()=>drawTo(C[cur],svg,fig);
 
 const KR={"exAmt": {"t": "월간 수출·수입액", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["수출", [608, 695, 658, 676, 874, 857, 875, 1020, 992, 982, 1213, 1154, 1216]], ["수입", [513, 574, 573, 522, 609, 622, 608, 661, 686, 635, 711, 728, 730]]], "n": "산업통상부 11월 수출입 동향(12/1) 월별 표. 11월 수출 1,216억달러로 역대 1위, 9월 1,213억달러가 2위입니다."}, "exDay": {"t": "일평균 수출", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["일평균 수출", [27.0, 29.0, 28.0, 35.6, 38.0, 35.7, 42.7, 45.3, 41.3, 44.7, 56.4, 52.5, 52.9]]], "n": "조업일수로 나눈 수출액(산업통상부). 9월 56.4억달러가 역대 최대, 11월 52.9억달러(전년비 +95.9%)로 3개월 연속 50억달러 위. 고점 신호 ⑫는 일평균 수출 증가율이 2개월 연속 둔화하면 충족입니다."}, "exChip": {"t": "반도체·전체 수출 증가율 (전년 동월비)", "u": "%", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["반도체", [38.6, 43.2, 102.8, 160.6, 151.4, 173.4, 169.4, 199.5, 178.8, 209.0, 262.8, 259.4, 264.9]], ["전체 수출", [7.9, 13.3, 33.9, 29.4, 50.5, 47.7, 52.9, 70.4, 63.4, 68.6, 84.0, 93.9, 100.2]]], "n": "산업통상부 월별 표. 반도체 증가율은 10월 259.4%로 한 번 꺾였다가 11월 264.9%로 다시 올랐습니다. 2026년 내내 높은 증가율이 이어져 내년에는 기저효과로 증가율이 낮아질 수밖에 없습니다."}, "exMem": {"t": "메모리 고정거래가격", "u": "달러", "x": ["26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["D램 DDR5 16Gb", [45.0, 46.5, 48.0, 50.0, 51.0]], ["낸드 128Gb", [30.0, 30.5, 30.6, 30.6, 28.2]]], "n": "산업통상부 보도자료 인용 고정거래가격. 11월 낸드가 28.2달러로 처음 내려갔고 D램은 상승폭이 2달러→1달러로 줄었습니다. 고점 신호 ⑨(D램 가격 상승률 둔화)와 함께 봅니다."}, "iaProd": {"bar": 1, "sc": [0, 1, 2, 3], "t": "생산·소비 전월비 (계절조정)", "u": "%", "x": ["", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전산업생산", [null, 0.1, -1.2, 3.2, -2.1, null]], ["광공업", [null, 0.7, -4.6, 9.0, -3.6, null]], ["서비스업", [null, -1.3, 0.7, 0.8, -1.6, null]], ["소매판매", [null, -2.5, -1.8, 3.5, -4.2, null]]], "ref": 0, "n": "국가데이터처 10월 산업활동동향(11/30). 9월 급증 뒤 10월 네 지표가 모두 감소했습니다. 8·9·10월은 잠정치입니다."}, "iaRet": {"bar": 1, "t": "소매판매 증감률", "u": "%", "x": ["", "25.10", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전월비", [null, 2.8, -2.5, -1.8, 3.5, -4.2, null]], ["전년동월비", [null, 0.7, -0.9, -0.2, -0.5, -2.7, null]]], "ref": 0, "n": "국가데이터처. 전년동월비는 7월부터 4개월 연속 마이너스, 10월 -2.7%로 감소폭이 커졌습니다. 내수 소비주 매도 관점의 근거입니다."}, "iaCyc": {"t": "경기 동행·선행지수 순환변동치", "u": "2020=100, 100 = 장기 추세", "x": ["24.01", "24.02", "24.03", "24.04", "24.05", "24.06", "24.07", "24.08", "24.09", "24.10", "24.11", "24.12", "25.01", "25.02", "25.03", "25.04", "25.05", "25.06", "25.07", "25.08", "25.09", "25.10", "25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10"], "s": [["동행", [100.8, 100.8, 100.6, 100.4, 100.1, 100.1, 99.7, 99.6, 99.7, 100.1, 99.8, 99.7, 99.4, 99.4, 99.7, 99.8, 99.5, 99.7, 99.7, 99.9, 99.9, 99.5, 99.3, 99.1, 99.1, 99.7, 100.1, 100.3, 99.9, 100.4, 101.2, 101.7, 102.2, 101.8]], ["선행", [99.3, 99.4, 99.4, 99.6, 99.6, 99.7, 99.5, 99.4, 99.3, 99.2, 99.2, 98.9, 98.5, 98.5, 98.7, 98.8, 98.9, 99.0, 99.4, 99.8, 99.7, 99.6, 99.8, 100.2, 100.7, 101.2, 101.8, 102.3, 102.9, 103.8, 104.2, 104.2, 104.1, 103.7]]], "ref": 100, "n": "한국은행 ECOS 901Y067(국가데이터처 경기종합지수). 선행지수는 2025년 1월 98.5에서 2026년 7~8월 104.2까지 올라 정점을 찍고 9월 104.1, 10월 103.7로 2개월 연속 하락. 동행지수도 10월 101.8로 꺾였습니다."}};
@@ -838,7 +850,7 @@ vixLoad();setInterval(vixLoad,30*60*1000);
 let KH=null,khN=250;
 const khCol=s=>s==null?'var(--sub)':s>=75?'var(--up)':s>=50?'#e08a00':s>=25?'#7fa3d6':'var(--dn)';
 const khLab=s=>s==null?'·':s>=75?'과열':s>=50?'과열 주의':s>=25?'낮음':'냉각';
-const khSpark=a=>{const p=a.map((v,i)=>v==null?null:[i,v]).filter(Boolean);if(p.length<2)return '';const W=170,H=36,n=a.length;const x=i=>(i/(n-1)*(W-4)+2).toFixed(1),y=v=>(H-2-(v/100)*(H-4)).toFixed(1);let d='',pen=false;a.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?'L':'M')+x(i)+','+y(v);pen=true});const last=p[p.length-1][1];return `<svg class="khsp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${y(50)}" y2="${y(50)}" stroke="currentColor" stroke-opacity=".15"/><path d="${d}" fill="none" stroke="${khCol(last)}" stroke-width="1.6"/></svg>`};
+const khSpark=a=>{const p=a.map((v,i)=>v==null?null:[i,v]).filter(Boolean);if(p.length<2)return '';const W=170,H=50,n=a.length;const x=i=>(i/(n-1)*(W-4)+2).toFixed(1),y=v=>(H-12-(v/100)*(H-24)).toFixed(1);let d='',pen=false;a.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?'L':'M')+x(i)+','+y(v);pen=true});const last=p[p.length-1][1];return `<svg class="khsp" viewBox="0 0 ${W} ${H}"><line x1="0" x2="${W}" y1="${y(50)}" y2="${y(50)}" stroke="currentColor" stroke-opacity=".15"/><path d="${d}" fill="none" stroke="${khCol(last)}" stroke-width="1.6"/>${hlMark(a.map((v,i)=>[+x(i),v==null?0:+y(v),v,""]),"currentColor",W,0,H,10)}</svg>`};
 const khDraw=()=>{const fig=document.getElementById('khFig'),svg=document.getElementById('khSvg');if(!KH||!fig)return;const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;
  const h=KH.history.slice(-khN);if(h.length<2)return;const pl=40,pr=62,pt=14,pb=28,iw=W-pl-pr,ih=H-pt-pb,n=h.length;const X=i=>pl+i*iw/(n-1),Y=v=>pt+(100-v)/100*ih;
  const ks=h.map(p=>p.k);let lo=Math.min(...ks),hi=Math.max(...ks);const pad=(hi-lo)*0.08||1;lo-=pad;hi+=pad;const YK=v=>pt+(hi-v)/(hi-lo)*ih;
@@ -847,6 +859,7 @@ const khDraw=()=>{const fig=document.getElementById('khFig'),svg=document.getEle
  for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;o+=`<text x="${W-4}" y="${YK(v)+4}" text-anchor="end" font-size="12" fill="#5d7799">${Math.round(v).toLocaleString('ko-KR')}</text>`}
  const step=Math.ceil(n/(W<520?4:7));h.forEach((p,i)=>{if(i%step===0&&i<n-step/2)o+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${p.d.slice(2,7).replace('-','.')}</text>`});
  o+=`<path d="${h.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(p.s).toFixed(1)).join('')}" fill="none" stroke="var(--up)" stroke-width="2.2" stroke-dasharray="5 3"/>`;
+ const KU=[[X(n-1)-24,X(n-1)+4,Y(h[n-1].s)-10,Y(h[n-1].s)+8]];o+=hlMark(h.map((p,i)=>[X(i),YK(p.k),p.k,p.d.slice(2,10).replace(/-/g,'.')]),'#5d7799',W,pt,pt+ih,11,KU)+hlMark(h.map((p,i)=>[X(i),Y(p.s),p.s,p.d.slice(2,10).replace(/-/g,'.')]),'var(--up)',W,pt,pt+ih,11,KU);
  const L=h[n-1];o+=`<rect x="${X(n-1)-22}" y="${Y(L.s)-10}" width="24" height="18" fill="${khCol(L.s)}"/><text x="${X(n-1)-10}" y="${Y(L.s)+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${Math.round(L.s)}</text>`;
  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 const khApply=d=>{if(!d||!d.components)return;KH=d;const $=id=>document.getElementById(id);
@@ -877,7 +890,7 @@ const spark=(id,pts,o)=>{const box=document.getElementById(id);if(!box||!pts||pt
  let dpath='',prev=null;pts.forEach(p=>{const gap=prev&&(Date.parse(p.date)-Date.parse(prev.date))>(o.gapDays||12)*864e5;dpath+=(dpath&&!gap?'L':'M')+X(p.date).toFixed(1)+' '+Y(p.value).toFixed(1);prev=p});
  const last=pts[pts.length-1];
  g+=`<path d="${dpath}" fill="none" stroke="#0d6fb0" stroke-width="2" stroke-linejoin="round"/><circle cx="${X(last.date)}" cy="${Y(last.value)}" r="3.5" fill="#0d6fb0"/>`;
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
+ g+=hlMark(pts.map(p=>[X(p.date),Y(p.value),p.value,p.date.slice(5,10).replace('-','/')]),'#0d6fb0',W,pt,pt+ih,11);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
 const sparkRO=new ResizeObserver(es=>es.forEach(e=>{const k=e.target.id;if(SPK[k])spark(k,...SPK[k])}));
 ['fngChart','vixChart','vkChart'].forEach(id=>{const el=document.getElementById(id);if(el)sparkRO.observe(el)});
 const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/'+f+'?t='+Date.now());
