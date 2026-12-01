@@ -95,7 +95,8 @@ td small{color:var(--sub);display:block;font-size:13px}
 .view{background:var(--hl);border-top:6px solid var(--up)}
 .view ol{margin:0;padding-left:1.3em}.view li{margin-bottom:12px;max-width:80ch}
 .sell{color:var(--dn);font-weight:800}.buy{color:var(--up);font-weight:800}
-.note{font-size:13px;color:var(--sub)}
+.note{font-size:13px;color:var(--sub)}.corpT{font-size:14px}.corpT th{font-size:12px;line-height:1.3;vertical-align:bottom;white-space:nowrap}.corpT td{white-space:nowrap}.corpT td small{display:block;color:var(--sub);font-size:11px}#corpNewsList details{border-top:1px solid var(--hair);padding:10px 0}#corpNewsList summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none}#corpNewsList summary::-webkit-details-marker{display:none}#corpNewsList summary::before{content:'▸ ';color:var(--up)}#corpNewsList details[open] summary::before{content:'▾ '}#corpNewsList summary small{font-weight:400;color:var(--sub);font-size:13px;margin-left:8px}#corpNewsList ol{margin:10px 0 4px;padding-left:22px}#corpNewsList li{margin:6px 0}#corpNewsList li a{color:var(--ink);text-decoration:none;font-weight:600}#corpNewsList li a:hover{color:var(--up);text-decoration:underline}#corpNewsList li span{color:var(--sub);font-size:13px;margin-left:6px}
+
 .ind{font:inherit;font-weight:800;color:var(--ink);background:none;border:0;border-bottom:2px solid var(--up);padding:2px 0;min-height:32px;cursor:pointer;text-align:left}
 .ind:hover,.ind:focus-visible{color:var(--up);outline:none}
 #chRange[hidden]{display:none!important}#chRange .ind{border-bottom-color:transparent}#chRange .ind.on{border-bottom-color:var(--up);color:var(--up)}
@@ -193,7 +194,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 <header class="band" style="padding-bottom:0;padding-top:12px">
  <div class="wrap">
   <nav class="scroll" aria-label="섹션">
-   <a href="#links">바로가기</a><a href="#market">시황</a><a href="#telegram">텔레그램</a><a href="#sentiment">공포·탐욕</a><a href="#topUs">고점 신호 점검</a><a href="#flows">수급</a><a href="#macro">경제지표</a><a href="#krReal">실물경제</a><a href="#calendar">일정</a><a href="#view">투자 관점</a><a href="#sources">출처</a>
+   <a href="#links">바로가기</a><a href="#market">시황</a><a href="#telegram">텔레그램</a><a href="#sentiment">공포·탐욕</a><a href="#topUs">고점 신호 점검</a><a href="#corp">기업분석</a><a href="#flows">수급</a><a href="#macro">경제지표</a><a href="#krReal">실물경제</a><a href="#calendar">일정</a><a href="#view">투자 관점</a><a href="#sources">출처</a>
   </nav>
   <h2 class="find">코스피는 11월 수출 사상 최대(1,216억달러, +100.2%)와 외국인 9천억원대 순매수에 4거래일 연속 올라 5,284.58(+1.21%)로 마감했지만, 장중 5,393에서 100p 넘게 밀린 전강후약. 코스닥은 -0.66%. 미국은 S&amp;P500이 200일선 문턱에 멈춘 채 오늘 밤 ISM 제조업·JOLTS를 맞습니다</h2>
   <p class="lede">한국 12/1(화) 마감: 코스피 +1.21%(+63.41p) 5,284.58, 코스닥 -0.66%(-4.83p) 731.72. 코스피는 5,275.40으로 출발해 장중 5,393.06까지 올랐다가 개인·기관 차익 매물에 오름폭의 절반 넘게 반납했습니다. 외국인은 코스피에서 9,251억원(블록미디어·글로벌이코노믹·위키트리. 뉴스핌·이투데이는 1조966억원)을 사 4거래일 연속 상승을 이끌었고, 이번에는 삼성전자(5,933억원)를 SK하이닉스(1,465억원)보다 많이 샀습니다. 삼성전자 +0.78%(193,200원), SK하이닉스 +1.86%(1,260,000원). 09:00 발표된 11월 수출은 1,216억4천만달러(+100.2%)로 사상 최대였고, 반도체가 629억8천만달러(+264.9%)로 전체의 51.8%였습니다. 다만 반도체 수출 증가율은 1~10일 +331.2%, 1~20일 +294.4%에서 월간 +264.9%로 두 번 연속 낮아졌습니다. 원/달러 1,326.1원(+1.3원), 국고 3년물 3.693%(+1.9bp)·10년물 3.860%(+1.9bp). VKOSPI는 12/1 51.02로 11/27 59.70보다 14.5% 내려왔습니다(11/30 종가는 미확인). 미국은 11/30 S&amp;P500 +0.65%(7,344.73)·나스닥 +1.45%(24,479.21)였지만 200일선(7,371)을 넘지 못했고, 오늘 밤 12/2 00:00 ISM 제조업·JOLTS와 새벽 마벨·크라우드스트라이크 실적이 다음 변수입니다(미국 지수 선물 움직임은 이번 갱신에서 확인하지 못했습니다). CNN 공포·탐욕 29(공포), VIX 21.96, 하이일드 스프레드 3.60%p(ICE 11/30).</p>
@@ -390,6 +391,23 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     지금 충족된 ⑨⑩과 근접한 ⑪⑫은 새 매도 신호라기보다 이미 지나간 6월 고점을 확인해 주는 신호입니다. 지수가 고점 대비 약 -44%인 지금은 반등 때 삼성전자·SK하이닉스·코스피가 60일선을 되찾는지가 핵심이고, 회복에 실패한 반등은 비중을 줄이는 기회로 봅니다(매도 관점). ⑨ D램은 구형 DDR4 현물가가 내려가는 중이지만, AI용 메모리는 내년 물량까지 사실상 완판이고 10월 PC용 DDR4 8Gb 고정거래가는 27.5달러(+5.77%)로 역대 최고였습니다. 그래서 계약가 상승률까지 꺾이는지가 다음 확인 포인트입니다. 선행성 사례: 올해 D램 현물가는 2월 상승 속도가 크게 줄고 3월 한 달 -5.2% 떨어진 뒤, 6월에 코스피가 고점을 쳤습니다. ⑩ 코스피 60일선은 종가 기준 약 5,968(kospi_heat.json 종가 자료에 12/1 종가를 더해 계산)로, 12/1 5,284.58은 아직 11.4% 아래입니다. 삼성전자·SK하이닉스 60일선 값은 이번에 확인하지 못했습니다. 4거래일 +12% 반등이 12/1처럼 5,400 문턱에서 밀리며 60일선 회복 전에 꺾이면 반등 매도 관점이 유효합니다. ⑪ 이익은 아직 늘고 있습니다(하나증권 집계, 9월 말 대비 +11%). 올해 주가가 이익보다 먼저 꺾였기 때문에 후행 지표로 둡니다. ⑫ 12/1 발표 11월 일평균 수출 증가율은 +96.0%로 11/1~10(+97.7%)보다 처음 낮아져 '근접'으로 바꿨습니다(11/1~20 일평균 증가율은 확인하지 못함). 반도체만 보면 1~10일 +331.2% → 1~20일 +294.4% → 월간 +264.9%로 이미 두 번 연속 둔화했고, 수출액은 사상 최대(1,216억달러)입니다. 12월 1~10일(12/11 발표)에도 낮아지면 '충족'입니다. 출처: 금융투자협회(시사경제·파이낸셜뉴스 보도), 한국거래소(서울신문 11/29), D램익스체인지·트렌드포스(머니투데이 2026/2·3·11월 보도), 하나증권(아이뉴스24), 관세청(KDI 경제정보센터·SBS Biz·MTN), 산업통상부 11월 수출입동향(파이낸셜뉴스·데일리안 12/1).</p>
    </div>
   </div>
+ </div>
+</section>
+
+<section class="band sec" id="corp">
+ <div class="wrap">
+  <h2>기업분석과 뉴스</h2>
+  <p class="say" id="corpSay">성장률(향후 3년 EPS 증가율)에 섹터 PEG를 곱해 적정 PER을 구하고, 자기자본이익률(ROE)이 섹터 평균 총자산이익률(ROA)보다 얼마나 높은지로 ±30% 안에서 보정해 적정주가를 냅니다. 주가는 매일 자동으로 바뀌고 적정주가·상승여력도 함께 다시 계산됩니다.</p>
+  <h3 id="corpVal" style="margin:8px 0 8px">기업분석</h3>
+  <div class="scroll"><table class="corpT">
+   <thead><tr><th>Ticker</th><th class="r">주가<br><small id="corpPxD">종가</small></th><th class="r">P/E<br>(Fwd)</th><th class="r">ROE</th><th class="r">EPS<br>Revision<br><small>(3개월 상·하향 건수)</small></th><th class="r">Sector<br>PEG</th><th class="r">Sector<br>ROA</th><th class="r">EPS 성장<br>1년차</th><th class="r">EPS 성장<br>2년차</th><th class="r">EPS 성장<br>3년차</th><th class="r">평균성장률<br>조정</th><th class="r">Average<br>EPS growth</th><th class="r">PEG</th><th class="r">적정 PER<br><small>성장성만</small></th><th class="r">적정주가</th><th class="r">적정 PER<br><small>성장성+수익성</small></th><th class="r">적정주가</th><th class="r">상승여력</th></tr></thead>
+   <tbody id="corpBody"></tbody>
+  </table></div>
+  <ul class="check" id="corpView" style="margin-top:14px"></ul>
+  <p class="note" id="corpNote">입력값: Seeking Alpha(11/27~11/30 확인) — Fwd P/E(Non-GAAP, 주가÷12개월 선행 EPS로 매일 재계산), ROE(Return on Common Equity, TTM), 섹터 중앙값 PEG Non-GAAP(FWD)·Return on Total Assets(GOOGL은 커뮤니케이션 서비스, MSFT는 정보기술 섹터). EPS Revision 등급은 유료라 최근 3개월 상·하향 건수로 대신 적었습니다. EPS 성장률은 컨센서스(Non-GAAP): GOOGL 2026E 13.09·2027E 15.29(StockAnalysis·Yahoo, 11/24), 2028E 18.16(TIKR 정규화 EPS 보도) / MSFT 회계연도(6월 결산) FY27E 20.03(StockAnalysis 11/24)·FY28E 23.79·FY29E 29.27(TheRightTrader, FY29는 애널리스트 8명). 계산식은 사용자 엑셀 양식과 같습니다: 적정 PER(성장성) = 평균성장률(조정값이 있으면 조정값)×100×섹터 PEG, 수익성 보정 = ROE가 섹터 ROA보다 10%p 이상 높으면 1+ln(1+차이), 낮으면 1−ln(1+차이), 0.7~1.3 사이로 제한, 적정주가 = 주가×적정 PER÷현재 P/E.</p>
+  <h3 id="corpNews" style="margin:30px 0 8px">기업뉴스</h3>
+  <p class="note" style="margin-top:0">기업명을 누르면 최근 7일 뉴스가 펼쳐집니다. 구글 뉴스(한국어) 검색 결과를 하루 5번 자동으로 모읍니다. 제목을 누르면 원문으로 갑니다. <span id="corpNewsUpd"></span></p>
+  <div id="corpNewsList"></div>
  </div>
 </section>
 
@@ -699,6 +717,26 @@ const drawTo=(d,svg,fig)=>{if(!d)return;const W=fig.clientWidth,H=fig.clientHeig
  o+=HM;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 const draw=()=>drawTo(C[cur],svg,fig);
 
+/* 기업분석·기업뉴스 */
+const CO=[
+ {tk:'GOOGL',name:'알파벳(구글)',px:295.16,pxd:'2026-11-30',feps:13.087,roe:.4505,rev:'↑0 ↓48',secPeg:1.18,secRoa:.0225,g:[['2026E',.2109],['2027E',.1681],['2028E',.1877]],adj:null},
+ {tk:'MSFT',name:'마이크로소프트',px:487.20,pxd:'2026-11-30',feps:20.083,roe:.3422,rev:'↑28 ↓3',secPeg:1.04,secRoa:.0343,g:[['FY27E',.1591],['FY28E',.1877],['FY29E',.2303]],adj:null}];
+const coCalc=c=>{const pe=c.px/c.feps,avg=c.g.reduce((a,x)=>a+x[1],0)/c.g.length,gr=c.adj||avg,peg=pe/(avg*100),per1=gr*100*c.secPeg,f1=c.px*per1/pe<0?c.px*.9:c.px*per1/pe;
+ const d=c.roe-c.secRoa;let fac=c.roe>c.secRoa?(d<.1?1:1+Math.log(1+d)):1-Math.log(1+(c.secRoa-c.roe));if(!isFinite(fac))fac=1;fac=Math.min(1.3,Math.max(.7,fac));
+ const per2=per1*fac,f2=c.px*per2/pe<0?c.px*.9:c.px*per2/pe;return {pe,avg,peg,per1,f1,per2,f2,fac,up:f2/c.px-1}};
+const coRender=()=>{const pc=v=>(v*100).toFixed(1)+'%',n2=v=>v.toFixed(2),usd=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+ document.getElementById('corpPxD').textContent=CO.map(c=>c.pxd.slice(5).replace('-','/')).filter((v,i,a)=>a.indexOf(v)===i).join('·')+' 종가';
+ document.getElementById('corpBody').innerHTML=CO.map(c=>{const r=coCalc(c);return `<tr><td><b>${c.tk}</b><small>${c.name}</small></td><td class="r">${usd(c.px)}${c.chg!=null?`<small class="${c.chg>=0?'up':'dn'}">${c.chg>=0?'+':''}${c.chg.toFixed(2)}%</small>`:''}</td><td class="r">${n2(r.pe)}</td><td class="r">${pc(c.roe)}</td><td class="r">${c.rev}</td><td class="r">${n2(c.secPeg)}</td><td class="r">${pc(c.secRoa)}</td>${c.g.map(x=>`<td class="r">${pc(x[1])}<small>${x[0]}</small></td>`).join('')}<td class="r">${c.adj?pc(c.adj):'·'}</td><td class="r">${pc(r.avg)}</td><td class="r">${n2(r.peg)}</td><td class="r">${n2(r.per1)}</td><td class="r">${usd(r.f1)}</td><td class="r">${n2(r.per2)}<small>보정 ×${r.fac.toFixed(2)}</small></td><td class="r"><b>${usd(r.f2)}</b></td><td class="r"><b class="${r.up>=0?'up':'dn'}">${r.up>=0?'+':''}${pc(r.up)}</b></td></tr>`}).join('');
+ document.getElementById('corpView').innerHTML=CO.map(c=>{const r=coCalc(c);const [cls,lab,txt]=r.up>=.2?['buy','분할 매수 관점',`적정주가 ${usd(r.f2)}까지 ${pc(r.up)} 여력. 현재 P/E ${n2(r.pe)}배는 성장률(연 ${pc(r.avg)})에 비해 PEG ${n2(r.peg)}로 비싸지 않습니다.`]:r.up>=0?['fl','보유 · 추격 매수 자제',`적정주가 ${usd(r.f2)}로 여력 ${pc(r.up)}뿐입니다. 신규 매수는 적정주가 대비 -15% 아래(${usd(r.f2*.85)})에서 나눠 삽니다.`]:['sell','매도 관점',`주가가 적정주가 ${usd(r.f2)}보다 ${pc(-r.up)} 높습니다. 반등 때 비중을 줄입니다.`];
+  return `<li><span class="mark ${cls==='sell'?'dn':cls==='buy'?'up':'fl'}" style="min-width:auto">${c.tk}</span><span><b class="${cls}">${lab}</b> ${txt}${c.tk==='GOOGL'?' 다만 3분기 설비투자 확대로 잉여현금흐름이 적자로 돌아섰고 3개월간 올해 EPS 추정치가 하향(48건) 일색이라, 한 번에 사지 말고 3번 나눠 담습니다.':c.tk==='MSFT'?' 추정치 상향(28건)이 이어지고 있어 매도 관점은 아닙니다.':''}</span><span class="num"></span></li>`}).join('');};
+coRender();
+(async()=>{const srcs=['company.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.unshift('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/company.json?t='+Date.now());
+ let J=null;for(const u of srcs){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){J=await r.json();break}}catch(e){}}if(!J||!J.items)return;
+ CO.forEach(c=>{const it=J.items[c.tk];if(it&&it.price&&it.price.date>=c.pxd){c.px=it.price.close;c.pxd=it.price.date;c.chg=it.price.chg}});coRender();
+ const esc=t=>String(t).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+ document.getElementById('corpNewsList').innerHTML=Object.entries(J.items).map(([tk,it])=>`<details><summary>${esc(it.name)} (${tk})<small>${(it.news||[]).length}건 · 최근 ${(it.news||[])[0]?esc(it.news[0].d.slice(5)):'·'}</small></summary><ol>${(it.news||[]).map(n=>`<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.t)}</a><span>${esc(n.src)} · ${esc(n.d.slice(5))}</span></li>`).join('')}</ol></details>`).join('');
+ document.getElementById('corpNewsUpd').textContent='수집 '+J.updated.slice(5,16).replace('T',' ')+'(한국시간).'})();
+
 const KR={"exAmt": {"t": "월간 수출·수입액", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["수출", [608, 695, 658, 676, 874, 857, 875, 1020, 992, 982, 1213, 1154, 1216]], ["수입", [513, 574, 573, 522, 609, 622, 608, 661, 686, 635, 711, 728, 730]]], "n": "산업통상부 11월 수출입 동향(12/1) 월별 표. 11월 수출 1,216억달러로 역대 1위, 9월 1,213억달러가 2위입니다."}, "exDay": {"t": "일평균 수출", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["일평균 수출", [27.0, 29.0, 28.0, 35.6, 38.0, 35.7, 42.7, 45.3, 41.3, 44.7, 56.4, 52.5, 52.9]]], "n": "조업일수로 나눈 수출액(산업통상부). 9월 56.4억달러가 역대 최대, 11월 52.9억달러(전년비 +95.9%)로 3개월 연속 50억달러 위. 고점 신호 ⑫는 일평균 수출 증가율이 2개월 연속 둔화하면 충족입니다."}, "exChip": {"t": "반도체·전체 수출 증가율 (전년 동월비)", "u": "%", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["반도체", [38.6, 43.2, 102.8, 160.6, 151.4, 173.4, 169.4, 199.5, 178.8, 209.0, 262.8, 259.4, 264.9]], ["전체 수출", [7.9, 13.3, 33.9, 29.4, 50.5, 47.7, 52.9, 70.4, 63.4, 68.6, 84.0, 93.9, 100.2]]], "n": "산업통상부 월별 표. 반도체 증가율은 10월 259.4%로 한 번 꺾였다가 11월 264.9%로 다시 올랐습니다. 2026년 내내 높은 증가율이 이어져 내년에는 기저효과로 증가율이 낮아질 수밖에 없습니다."}, "exMem": {"t": "메모리 고정거래가격", "u": "달러", "x": ["26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["D램 DDR5 16Gb", [45.0, 46.5, 48.0, 50.0, 51.0]], ["낸드 128Gb", [30.0, 30.5, 30.6, 30.6, 28.2]]], "n": "산업통상부 보도자료 인용 고정거래가격. 11월 낸드가 28.2달러로 처음 내려갔고 D램은 상승폭이 2달러→1달러로 줄었습니다. 고점 신호 ⑨(D램 가격 상승률 둔화)와 함께 봅니다."}, "iaProd": {"bar": 1, "sc": [0, 1, 2, 3], "t": "생산·소비 전월비 (계절조정)", "u": "%", "x": ["", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전산업생산", [null, 0.1, -1.2, 3.2, -2.1, null]], ["광공업", [null, 0.7, -4.6, 9.0, -3.6, null]], ["서비스업", [null, -1.3, 0.7, 0.8, -1.6, null]], ["소매판매", [null, -2.5, -1.8, 3.5, -4.2, null]]], "ref": 0, "n": "국가데이터처 10월 산업활동동향(11/30). 9월 급증 뒤 10월 네 지표가 모두 감소했습니다. 8·9·10월은 잠정치입니다."}, "iaRet": {"bar": 1, "t": "소매판매 증감률", "u": "%", "x": ["", "25.10", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전월비", [null, 2.8, -2.5, -1.8, 3.5, -4.2, null]], ["전년동월비", [null, 0.7, -0.9, -0.2, -0.5, -2.7, null]]], "ref": 0, "n": "국가데이터처. 전년동월비는 7월부터 4개월 연속 마이너스, 10월 -2.7%로 감소폭이 커졌습니다. 내수 소비주 매도 관점의 근거입니다."}, "iaCyc": {"t": "경기 동행·선행지수 순환변동치", "u": "2020=100, 100 = 장기 추세", "x": ["24.01", "24.02", "24.03", "24.04", "24.05", "24.06", "24.07", "24.08", "24.09", "24.10", "24.11", "24.12", "25.01", "25.02", "25.03", "25.04", "25.05", "25.06", "25.07", "25.08", "25.09", "25.10", "25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10"], "s": [["동행", [100.8, 100.8, 100.6, 100.4, 100.1, 100.1, 99.7, 99.6, 99.7, 100.1, 99.8, 99.7, 99.4, 99.4, 99.7, 99.8, 99.5, 99.7, 99.7, 99.9, 99.9, 99.5, 99.3, 99.1, 99.1, 99.7, 100.1, 100.3, 99.9, 100.4, 101.2, 101.7, 102.2, 101.8]], ["선행", [99.3, 99.4, 99.4, 99.6, 99.6, 99.7, 99.5, 99.4, 99.3, 99.2, 99.2, 98.9, 98.5, 98.5, 98.7, 98.8, 98.9, 99.0, 99.4, 99.8, 99.7, 99.6, 99.8, 100.2, 100.7, 101.2, 101.8, 102.3, 102.9, 103.8, 104.2, 104.2, 104.1, 103.7]]], "ref": 100, "n": "한국은행 ECOS 901Y067(국가데이터처 경기종합지수). 선행지수는 2025년 1월 98.5에서 2026년 7~8월 104.2까지 올라 정점을 찍고 9월 104.1, 10월 103.7로 2개월 연속 하락. 동행지수도 10월 101.8로 꺾였습니다."}};
 (()=>{const box=document.getElementById('krBox'),sv=document.getElementById('krSvg'),fg=document.getElementById('krFig');let k=null;
 const dr=()=>{if(k&&!box.hidden)drawTo(KR[k],sv,fg)};
@@ -774,7 +812,7 @@ const IC={
  peak:'<svg viewBox="0 0 26 26"><path d="M2 22l8-12 4 5 3-4 7 11z" fill="#ffe3e8" stroke="#e4002b" stroke-width="2" stroke-linejoin="round"/><path d="M10 10V3M10 3l4 2-4 2" fill="#e4002b" stroke="#e4002b" stroke-width="1.6" stroke-linejoin="round"/></svg>',
  globe:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="#e8f1fd" stroke="#1f5fd6" stroke-width="2"/><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20" fill="none" stroke="#1f5fd6" stroke-width="1.6"/></svg>'
 };
-const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥·고점','공포·탐욕, 밸류에이션, 바닥·고점 신호'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
+const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥·고점','공포·탐욕, 밸류에이션, 바닥·고점 신호'],['corp','기업분석과 뉴스','미국 주요 기업 적정주가와 최근 뉴스'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
 const L=[
  ['am','chat','미래에셋 텔레그램 시황','#tg','미래에셋증권 시황 채널(김석환·김주연) 최신 글을 시각순으로 모아 보기','아침 브리핑·장중 시황을 빠르게 훑을 때',['글로벌마켓브리핑','마켓클로징','장중시황'],'06~24시 15분 간격'],
  ['am','line','전일 시황 정리','#market','미국·한국 증시 마감 정리와 주요 종목 등락률','출근 직후 지난밤과 오늘 시장을 한 번에 볼 때',['미국증시','한국증시','종목등락'],'매일 07:30 · 17:00'],
@@ -784,6 +822,8 @@ const L=[
  ['mood','gauge','한국 과열도 지수','#kheat','코스피 8개 지표(이격·속도·변동성·신용·레버리지·개인·쏠림·회전율)를 0~100으로 합친 점수와 1년 추이','한국 시장이 얼마나 뜨거운지, 과열권을 벗어났는지 볼 때',['과열도','코스피','신용융자'],'매일 16:10 · 07:10 자동 계산'],
  ['mood','peak','고점 신호 점검','#topUs','미국(NASDAQ 100·S&P 500) 6개·한국(코스피) 6개 고점 신호의 충족·근접 판정','비중을 줄이거나 매도 관점으로 돌아설 때를 잴 때',['고점신호','매도관점','과열'],'매일 07:30 · 17:00'],
  ['mood','line','Forward P/E 15년 추이','#peBox','S&P500·NASDAQ 100·코스피 12개월 선행 P/E와 S&P500 Forward EPS','지금 밸류에이션이 역사적으로 어디쯤인지 볼 때',['ForwardPE','EPS','밸류에이션'],'매일 07:30'],
+ ['corp','target','기업분석','#corpVal','GOOGL·MSFT 적정 PER·적정주가·상승여력(성장률×섹터 PEG, ROE 보정)','미국 대형주 비중을 늘리거나 줄일 때',['적정주가','PEG','GOOGL','MSFT'],'주가 매일 자동'],
+ ['corp','chat','기업뉴스','#corpNews','GOOGL·MSFT 최근 7일 국내 뉴스, 기업명을 누르면 펼침','종목 상담 전 최근 이슈를 확인할 때',['기업뉴스','GOOGL','MSFT'],'하루 5번 자동'],
  ['flow','flow','투자자별 순매수','#flows','코스피·코스닥 외국인·기관·개인 순매수와 상위 종목','외국인이 무엇을 사고파는지 확인할 때',['외국인','기관','순매수'],'매일 07:30 · 17:00'],
  ['flow','bars','액티브 ETF 공통 매매','#etfCommon','블랙록·JP모건·캐피털그룹 등 주식형 액티브 ETF 30개가 함께 사고판 종목','미국 종목 아이디어를 찾을 때',['액티브ETF','미국종목'],'매일 07:30'],
  ['macro','line','경제지표 추이','#macro','경기선행지수, 성장률, CPI·PCE, 금리, 고용, 하이일드 스프레드 2년 그래프','지표 발표 전후 흐름을 확인할 때',['CPI','고용','장단기금리차'],'발표 시 반영'],
