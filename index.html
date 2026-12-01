@@ -114,10 +114,10 @@ tr.on td{background:var(--hl)}
 #khRange .ind{border-bottom-color:transparent;margin-left:12px}#khRange .ind.on{border-bottom-color:var(--up);color:var(--up)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:2px 0 6px}
 .legend i{display:inline-block;width:18px;height:4px;margin-right:6px;vertical-align:middle}
-#chFig{position:relative;height:340px}
+#chFig{position:relative;height:340px}#krFig{position:relative;height:320px}#krFig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}#krBox[hidden]{display:none}#krReal td:first-child{white-space:nowrap}#krReal .ph a{font-size:14px;font-weight:700;white-space:nowrap}
 #chFig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
 td.sig{white-space:nowrap}
-@media(max-width:600px){#chFig{height:260px}.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--hair)}.stack td{border:0;padding:3px 0}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}.flows .row{grid-template-columns:7.4em minmax(0,1fr) minmax(0,1fr) 4.8em}}
+@media(max-width:600px){#chFig,#krFig{height:260px}.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--hair)}.stack td{border:0;padding:3px 0}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}.flows .row{grid-template-columns:7.4em minmax(0,1fr) minmax(0,1fr) 4.8em}}
 footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wrap:anywhere}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.movers,.three{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}.sched li{grid-template-columns:4.8em minmax(0,1fr);gap:12px}.sched .d{font-size:20px}.flows .row{grid-template-columns:7.4em minmax(0,1fr) minmax(0,1fr) 4.8em;font-size:13px}.row{grid-template-columns:6em minmax(0,1fr) 3.8em;font-size:13px}}
@@ -381,10 +381,10 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <ul class="check" id="topKrList">
      <li id="topCredit"><span class="mark fl">미충족</span><span>[선행] 신용융자 잔고 사상 최대 경신 중(1개월 +5% 이상)</span><span class="num">25.0조원 (11/27, 6/24 최대 38.6조 대비 -35%)</span></li>
      <li id="topFlow"><span class="mark fl">미충족</span><span>[선행] 코스피 고점 -10% 이내에서 외국인 1개월 -10조 이상 순매도·원/달러 상승</span><span class="num">외국인 3거래일 연속 순매수(11/27~12/1 +5.2조), 고점 대비 약 -43% · 원/달러 1,326.1원(+1.3원)</span></li>
-     <li id="topDram"><span class="mark dn">충족</span><span>[선행] D램 가격 상승률 둔화(현물가 1개월 -5% 이상 또는 계약가 상승률 2회 연속 둔화)</span><span class="num">DDR4 16Gb 현물 79달러, 1개월 -5% (11/18, 9월 초 93달러)</span></li>
+     <li id="topDram"><span class="mark dn">충족</span><span>[선행] D램 가격 상승률 둔화(현물가 1개월 -5% 이상 또는 계약가 상승률 2회 연속 둔화)</span><span class="num">DDR4 16Gb 현물 79달러, 1개월 -5% (11/18, 9월 초 93달러). 고정가 DDR5 16Gb 11월 51.0달러(+2.0%, 10월 +4.2%), 낸드 128Gb 28.2달러(-7.8%, 첫 하락)</span></li>
      <li id="topMa60"><span class="mark dn">충족</span><span>[확인] 주도주(삼성전자·SK하이닉스)와 코스피 60일선 이탈·회복 실패</span><span class="num">코스피 5,284.58 (12/1) &lt; 60일선 약 5,968(-11.4%)</span></li>
      <li id="topEps"><span class="mark dn">근접</span><span>[후행] 코스피 12개월 선행 이익 상향 속도 둔화(3개월 변화율 고점 대비 절반 이하)</span><span class="num">12개월 예상 순이익 1,104조원, 9월 말 대비 +11%</span></li>
-     <li id="topChip"><span class="mark dn">근접</span><span>[후행] 일평균 수출 증가율(전년비) 고점 통과(2회 연속 둔화)</span><span class="num">11월 일평균 +96.0% (11/1~10 +97.7%에서 1회 둔화)</span></li>
+     <li id="topChip"><span class="mark dn">근접</span><span>[후행] 일평균 수출 증가율(전년비) 고점 통과(2회 연속 둔화)</span><span class="num">11월 확정 일평균 +95.9%(12/1, 52.9억달러). 11/1~10 +97.7%에서 1회 둔화, 월 수출 증가율은 10월 +93.9% → 11월 +100.2%로 재가속</span></li>
     </ul>
     <p class="note">판정 기준: ⑦ 사상 최대 경신이면서 1개월 +5% 이상 충족·사상 최대의 95% 이상 근접 ⑧ 세 조건 모두 충족(고점권 조건이 빠지면 하락 추세의 매도로 보고 미충족) ⑨ DRAMeXchange·TrendForce 기준 현물가 1개월 -5% 이상 또는 월간 계약가 상승률 2회 연속 둔화 충족·하나만 근접 ⑩ 삼성전자·SK하이닉스·코스피가 모두 60일선 아래 5거래일 이상 충족·일부만 근접 ⑪ FnGuide 컨센서스 3개월 변화율이 직전 고점의 절반 이하 충족·상향이 이어지지만 속도가 느려졌으면 근접 ⑫ 관세청 10일·20일·월간 일평균 수출 증가율 2회 연속 둔화 충족·1회 근접.
     지금 충족된 ⑨⑩과 근접한 ⑪⑫은 새 매도 신호라기보다 이미 지나간 6월 고점을 확인해 주는 신호입니다. 지수가 고점 대비 약 -44%인 지금은 반등 때 삼성전자·SK하이닉스·코스피가 60일선을 되찾는지가 핵심이고, 회복에 실패한 반등은 비중을 줄이는 기회로 봅니다(매도 관점). ⑨ D램은 구형 DDR4 현물가가 내려가는 중이지만, AI용 메모리는 내년 물량까지 사실상 완판이고 10월 PC용 DDR4 8Gb 고정거래가는 27.5달러(+5.77%)로 역대 최고였습니다. 그래서 계약가 상승률까지 꺾이는지가 다음 확인 포인트입니다. 선행성 사례: 올해 D램 현물가는 2월 상승 속도가 크게 줄고 3월 한 달 -5.2% 떨어진 뒤, 6월에 코스피가 고점을 쳤습니다. ⑩ 코스피 60일선은 종가 기준 약 5,968(kospi_heat.json 종가 자료에 12/1 종가를 더해 계산)로, 12/1 5,284.58은 아직 11.4% 아래입니다. 삼성전자·SK하이닉스 60일선 값은 이번에 확인하지 못했습니다. 4거래일 +12% 반등이 12/1처럼 5,400 문턱에서 밀리며 60일선 회복 전에 꺾이면 반등 매도 관점이 유효합니다. ⑪ 이익은 아직 늘고 있습니다(하나증권 집계, 9월 말 대비 +11%). 올해 주가가 이익보다 먼저 꺾였기 때문에 후행 지표로 둡니다. ⑫ 12/1 발표 11월 일평균 수출 증가율은 +96.0%로 11/1~10(+97.7%)보다 처음 낮아져 '근접'으로 바꿨습니다(11/1~20 일평균 증가율은 확인하지 못함). 반도체만 보면 1~10일 +331.2% → 1~20일 +294.4% → 월간 +264.9%로 이미 두 번 연속 둔화했고, 수출액은 사상 최대(1,216억달러)입니다. 12월 1~10일(12/11 발표)에도 낮아지면 '충족'입니다. 출처: 금융투자협회(시사경제·파이낸셜뉴스 보도), 한국거래소(서울신문 11/29), D램익스체인지·트렌드포스(머니투데이 2026/2·3·11월 보도), 하나증권(아이뉴스24), 관세청(KDI 경제정보센터·SBS Biz·MTN), 산업통상부 11월 수출입동향(파이낸셜뉴스·데일리안 12/1).</p>
@@ -450,6 +450,55 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <tbody id="cliBody"></tbody>
   </table></div>
   <p class="note">2026년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED에서 가져왔습니다(한국 KORLOLITOAASTSAM 11/16 갱신, 미국 USALOLITOAASTSAM). 미국 1~5월은 이번 조회에서 확인하지 못해 비웠습니다. 빨간색은 전월 대비 상승, 파란색은 하락입니다.</p>
+  <div id="krReal" class="sec" style="margin-top:40px">
+  <h2 style="font-size:1.35em">3-1. 한국 실물경제: 수출·산업활동</h2>
+  <p class="say">수출은 11월 1,216억달러(+100.2%)로 사상 최대지만 반도체가 52%를 차지하는 '반도체 1개 엔진' 구조입니다. 반면 10월 산업활동은 생산·소비·투자가 모두 전월보다 줄었고, 경기 동행·선행 순환변동치가 함께 꺾였습니다. 수출주는 보유하되 낸드 가격 하락과 일평균 수출 증가율 둔화를 감시하고, 내수주는 <b>매도 관점</b>입니다. 지표 이름을 누르면 아래에 그래프가 열립니다.</p>
+  <div class="grid2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr));gap:24px">
+  <div>
+   <div class="ph"><h3>수출입 동향 (11월, 산업통상부 12/1 11:00)</h3><a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view?mno=&amp;pageIndex=1&amp;rowPageC=0&amp;displayAuthor=&amp;searchCategory=0&amp;schClear=on&amp;startDtD=&amp;endDtD=&amp;searchCondition=1&amp;searchKeyword=" target="_blank" rel="noopener">보도자료 ↗</a></div>
+   <div class="scroll"><table>
+    <thead><tr><th>지표</th><th class="r">11월</th><th class="r">전년비</th><th class="r">10월</th></tr></thead>
+    <tbody id="krExBody">
+     <tr data-row="exAmt"><td><button type="button" class="ind" data-k="exAmt">수출액</button></td><td class="r">1,216.4억$</td><td class="r up">+100.2%</td><td class="r">1,154억$ (+93.9%)</td></tr>
+     <tr data-row="exDay"><td><button type="button" class="ind" data-k="exDay">일평균 수출</button></td><td class="r">52.9억$</td><td class="r up">+95.9%</td><td class="r">52.5억$</td></tr>
+     <tr data-row="exAmt"><td><b>수입액</b></td><td class="r">730.3억$</td><td class="r up">+42.4%</td><td class="r">728억$ (+36.0%)</td></tr>
+     <tr><td><b>무역수지</b></td><td class="r">+486.1억$</td><td class="r">22개월 흑자</td><td class="r">+426억$</td></tr>
+     <tr data-row="exChip"><td><button type="button" class="ind" data-k="exChip">반도체 수출</button></td><td class="r">629.8억$</td><td class="r up">+264.9%</td><td class="r">564억$ (+259.4%)</td></tr>
+     <tr><td><b>반도체 외 수출</b></td><td class="r">586.6억$</td><td class="r up">+35%</td><td class="r">·</td></tr>
+     <tr data-row="exMem"><td><button type="button" class="ind" data-k="exMem">메모리 고정가</button></td><td class="r">D램 51.0$ · 낸드 28.2$</td><td class="r">D램 +2.0% · <span class="dn">낸드 -7.8%</span></td><td class="r">50.0$ · 30.6$</td></tr>
+     <tr><td><b>지역</b></td><td colspan="3"><small>중국 306억$(+154%), 미국 262억$(+153%), 아세안 224억$(+114%), EU 66억$(+24%), 중동 18억$(-17%)</small></td></tr>
+    </tbody>
+   </table></div>
+   <p class="note">메모리 고정가는 보도자료 인용(D램 DDR5 16Gb, 낸드 128Gb MLC, 달러). 1~11월 누적 수출 1조 518억달러, 누적 수지 +3,436억달러. 반도체 비중 51.8%. 관세청 10일·20일 잠정치는 매월 11일·21일 반영합니다.</p>
+   <p class="say" style="margin-top:8px"><span class="sell">매도 관점 대기</span> 반도체 수출 +265%는 기저효과가 커 내년 상반기부터 증가율이 자연히 꺾입니다. 숫자보다 가격이 먼저입니다. 11월 낸드 고정가가 -7.8%로 첫 하락, D램은 +2%로 상승폭 축소. 일평균 수출 증가율이 2개월 연속 둔화하면(고점 신호 ⑫ 충족) 반도체 비중을 단계적으로 줄이는 매도 관점으로 전환합니다.</p>
+  </div>
+  <div>
+   <div class="ph"><h3>산업활동 동향 (10월, 국가데이터처 11/30 08:00)</h3><a href="https://mods.go.kr/board.es?mid=a10301050100&amp;bid=216" target="_blank" rel="noopener">보도자료 ↗</a></div>
+   <div class="scroll"><table>
+    <thead><tr><th>지표</th><th class="r">전월비</th><th class="r">전년비</th><th class="r">9월 전월비</th></tr></thead>
+    <tbody id="krIaBody">
+     <tr data-row="iaProd"><td><button type="button" class="ind" data-k="iaProd">전산업생산</button></td><td class="r dn">-2.1%</td><td class="r up">+8.3%</td><td class="r">+3.2%</td></tr>
+     <tr data-row="iaProd"><td><button type="button" class="ind" data-k="iaProd">광공업생산</button></td><td class="r dn">-3.6%</td><td class="r up">+16.1%</td><td class="r">+9.0%</td></tr>
+     <tr><td><b>반도체 생산</b></td><td class="r dn">-7.4%</td><td class="r up">+30.0%</td><td class="r">·</td></tr>
+     <tr><td><b>서비스업생산</b></td><td class="r dn">-1.6%</td><td class="r up">+4.5%</td><td class="r">+0.8%</td></tr>
+     <tr data-row="iaRet"><td><button type="button" class="ind" data-k="iaRet">소매판매</button></td><td class="r dn">-4.2%</td><td class="r dn">-2.7%</td><td class="r">+3.5%</td></tr>
+     <tr><td><b>설비투자</b></td><td class="r dn">-0.9%</td><td class="r up">+23.6%</td><td class="r">+5.4%</td></tr>
+     <tr><td><b>건설기성</b></td><td class="r dn">-5.6%</td><td class="r up">+15.3%</td><td class="r">+5.6%</td></tr>
+     <tr><td><b>제조업 가동률</b></td><td class="r">74.7%</td><td class="r">·</td><td class="r">76.8%</td></tr>
+     <tr data-row="iaCyc"><td><button type="button" class="ind" data-k="iaCyc">동행·선행 순환변동치</button></td><td class="r dn">101.8 · 103.7</td><td class="r">각 -0.4p</td><td class="r">102.2 · 104.1</td></tr>
+    </tbody>
+   </table></div>
+   <p class="note">농림어업 제외, 계절조정 전월비. 9월 전월비 칸은 잠정치. 순환변동치는 한국은행 ECOS(901Y067)와 보도자료가 일치합니다.</p>
+   <p class="say" style="margin-top:8px"><span class="sell">매도 관점</span> 내수 소비주(유통·화장품 내수·음식료). 소매판매가 전월비 -4.2%, 전년비 -2.7%로 수출 호황이 소비로 번지지 않고 있습니다. 선행지수 순환변동치는 7~8월 104.2를 정점으로 2개월 연속 하락했습니다. 반등 때마다 내수주 비중을 줄이는 쪽이 유리합니다.</p>
+  </div>
+  </div>
+  <div class="chartbox" id="krBox" hidden>
+   <div class="ph"><h3 id="krTitle">추이</h3><span id="krUnit"></span></div>
+   <div class="legend" id="krLegend"></div>
+   <div class="fig" id="krFig"><svg id="krSvg" role="img" aria-label="한국 실물경제 추이 그래프"></svg></div>
+   <p class="note" id="krNote"></p>
+  </div>
+  </div>
  </div>
 </section>
 
@@ -634,6 +683,15 @@ const drawTo=(d,svg,fig)=>{if(!d)return;const W=fig.clientWidth,H=fig.clientHeig
   let li=-1;a.forEach((v,i)=>{if(v!=null)li=i});let ly=li>=0?Y(a[li])+4+(d.s.length>2?j*13-4:(j?12:-4)):0;while(used.some(u=>Math.abs(u-ly)<14))ly+=14;used.push(ly);if(li>=0)o+=`<text x="${X(li)+6}" y="${ly}" font-size="13" font-weight="700" fill="${col}">${a[li]}</text>`});
  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 const draw=()=>drawTo(C[cur],svg,fig);
+
+const KR={"exAmt": {"t": "월간 수출·수입액", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["수출", [608, 695, 658, 676, 874, 857, 875, 1020, 992, 982, 1213, 1154, 1216]], ["수입", [513, 574, 573, 522, 609, 622, 608, 661, 686, 635, 711, 728, 730]]], "n": "산업통상부 11월 수출입 동향(12/1) 월별 표. 11월 수출 1,216억달러로 역대 1위, 9월 1,213억달러가 2위입니다."}, "exDay": {"t": "일평균 수출", "u": "억 달러", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["일평균 수출", [27.0, 29.0, 28.0, 35.6, 38.0, 35.7, 42.7, 45.3, 41.3, 44.7, 56.4, 52.5, 52.9]]], "n": "조업일수로 나눈 수출액(산업통상부). 9월 56.4억달러가 역대 최대, 11월 52.9억달러(전년비 +95.9%)로 3개월 연속 50억달러 위. 고점 신호 ⑫는 일평균 수출 증가율이 2개월 연속 둔화하면 충족입니다."}, "exChip": {"t": "반도체·전체 수출 증가율 (전년 동월비)", "u": "%", "x": ["25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["반도체", [38.6, 43.2, 102.8, 160.6, 151.4, 173.4, 169.4, 199.5, 178.8, 209.0, 262.8, 259.4, 264.9]], ["전체 수출", [7.9, 13.3, 33.9, 29.4, 50.5, 47.7, 52.9, 70.4, 63.4, 68.6, 84.0, 93.9, 100.2]]], "n": "산업통상부 월별 표. 반도체 증가율은 10월 259.4%로 한 번 꺾였다가 11월 264.9%로 다시 올랐습니다. 2026년 내내 높은 증가율이 이어져 내년에는 기저효과로 증가율이 낮아질 수밖에 없습니다."}, "exMem": {"t": "메모리 고정거래가격", "u": "달러", "x": ["26.07", "26.08", "26.09", "26.10", "26.11"], "s": [["D램 DDR5 16Gb", [45.0, 46.5, 48.0, 50.0, 51.0]], ["낸드 128Gb", [30.0, 30.5, 30.6, 30.6, 28.2]]], "n": "산업통상부 보도자료 인용 고정거래가격. 11월 낸드가 28.2달러로 처음 내려갔고 D램은 상승폭이 2달러→1달러로 줄었습니다. 고점 신호 ⑨(D램 가격 상승률 둔화)와 함께 봅니다."}, "iaProd": {"bar": 1, "sc": [0, 1, 2, 3], "t": "생산·소비 전월비 (계절조정)", "u": "%", "x": ["", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전산업생산", [null, 0.1, -1.2, 3.2, -2.1, null]], ["광공업", [null, 0.7, -4.6, 9.0, -3.6, null]], ["서비스업", [null, -1.3, 0.7, 0.8, -1.6, null]], ["소매판매", [null, -2.5, -1.8, 3.5, -4.2, null]]], "ref": 0, "n": "국가데이터처 10월 산업활동동향(11/30). 9월 급증 뒤 10월 네 지표가 모두 감소했습니다. 8·9·10월은 잠정치입니다."}, "iaRet": {"bar": 1, "t": "소매판매 증감률", "u": "%", "x": ["", "25.10", "26.07", "26.08", "26.09", "26.10", ""], "s": [["전월비", [null, 2.8, -2.5, -1.8, 3.5, -4.2, null]], ["전년동월비", [null, 0.7, -0.9, -0.2, -0.5, -2.7, null]]], "ref": 0, "n": "국가데이터처. 전년동월비는 7월부터 4개월 연속 마이너스, 10월 -2.7%로 감소폭이 커졌습니다. 내수 소비주 매도 관점의 근거입니다."}, "iaCyc": {"t": "경기 동행·선행지수 순환변동치", "u": "2020=100, 100 = 장기 추세", "x": ["24.01", "24.02", "24.03", "24.04", "24.05", "24.06", "24.07", "24.08", "24.09", "24.10", "24.11", "24.12", "25.01", "25.02", "25.03", "25.04", "25.05", "25.06", "25.07", "25.08", "25.09", "25.10", "25.11", "25.12", "26.01", "26.02", "26.03", "26.04", "26.05", "26.06", "26.07", "26.08", "26.09", "26.10"], "s": [["동행", [100.8, 100.8, 100.6, 100.4, 100.1, 100.1, 99.7, 99.6, 99.7, 100.1, 99.8, 99.7, 99.4, 99.4, 99.7, 99.8, 99.5, 99.7, 99.7, 99.9, 99.9, 99.5, 99.3, 99.1, 99.1, 99.7, 100.1, 100.3, 99.9, 100.4, 101.2, 101.7, 102.2, 101.8]], ["선행", [99.3, 99.4, 99.4, 99.6, 99.6, 99.7, 99.5, 99.4, 99.3, 99.2, 99.2, 98.9, 98.5, 98.5, 98.7, 98.8, 98.9, 99.0, 99.4, 99.8, 99.7, 99.6, 99.8, 100.2, 100.7, 101.2, 101.8, 102.3, 102.9, 103.8, 104.2, 104.2, 104.1, 103.7]]], "ref": 100, "n": "한국은행 ECOS 901Y067(국가데이터처 경기종합지수). 선행지수는 2025년 1월 98.5에서 2026년 7~8월 104.2까지 올라 정점을 찍고 9월 104.1, 10월 103.7로 2개월 연속 하락. 동행지수도 10월 101.8로 꺾였습니다."}};
+(()=>{const box=document.getElementById('krBox'),sv=document.getElementById('krSvg'),fg=document.getElementById('krFig');let k=null;
+const dr=()=>{if(k&&!box.hidden)drawTo(KR[k],sv,fg)};
+const sh=key=>{k=key;const d=KR[key],c=cols();box.hidden=false;document.getElementById('krTitle').textContent=d.t+' 추이';document.getElementById('krUnit').textContent='단위: '+d.u;
+ document.getElementById('krLegend').innerHTML=d.s.map(([nm],j)=>`<span><i style="background:${scol(d,j,c)}"></i>${nm}</span>`).join('');document.getElementById('krNote').textContent=d.n;
+ document.querySelectorAll('#krReal tr[data-row]').forEach(r=>r.classList.toggle('on',r.dataset.row===key));dr()};
+document.getElementById('krReal').addEventListener('click',e=>{const b=e.target.closest('.ind');if(!b||!KR[b.dataset.k])return;sh(b.dataset.k);box.scrollIntoView({behavior:'smooth',block:'nearest'})});
+new ResizeObserver(dr).observe(fg)})();
 const show=k=>{cur=k;const d=C[k];const c=cols();document.getElementById('chTitle').textContent=d.t+' 추이';document.getElementById('chUnit').textContent='단위: '+d.u;
  document.getElementById('chLegend').innerHTML=d.s.map(([nm],j)=>`<span><i style="background:${scol(d,j,c)}"></i>${nm}</span>`).join('')+(d.rec&&d.rec.length?'<span><i style="background:#8a8a8a;opacity:.5"></i>미국 경기침체(NBER)</span>':'');
  const rg=document.getElementById('chRange');const isS=k==='spread'||k==='spreadL';rg.hidden=!isS;if(isS)rg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));document.getElementById('chNote').textContent=d.n;
@@ -714,6 +772,7 @@ const L=[
  ['flow','flow','투자자별 순매수','#flows','코스피·코스닥 외국인·기관·개인 순매수와 상위 종목','외국인이 무엇을 사고파는지 확인할 때',['외국인','기관','순매수'],'매일 07:30 · 17:00'],
  ['flow','bars','액티브 ETF 공통 매매','#etfCommon','블랙록·JP모건·캐피털그룹 등 주식형 액티브 ETF 30개가 함께 사고판 종목','미국 종목 아이디어를 찾을 때',['액티브ETF','미국종목'],'매일 07:30'],
  ['macro','line','경제지표 추이','#macro','경기선행지수, 성장률, CPI·PCE, 금리, 고용, 하이일드 스프레드 2년 그래프','지표 발표 전후 흐름을 확인할 때',['CPI','고용','장단기금리차'],'발표 시 반영'],
+ ['macro','bars','한국 실물경제: 수출·산업활동','#krReal','산업통상부 월간 수출입동향(반도체·일평균 수출·메모리 가격)과 국가데이터처 산업활동동향(생산·소비·투자·경기 순환변동치)','매월 1일 수출, 월말 산업활동 발표 뒤 수출주·내수주 비중을 정할 때',['수출입동향','반도체수출','산업활동','경기선행'],'매월 1일·월말 발표 시 반영'],
  ['macro','cal','일정','#calendar','한·미 실적, FOMC, 금통위, 지수 변경, 휴장','이번 주 이벤트 매매를 준비할 때',['FOMC','금통위','실적발표'],'매일 07:30 · 17:00'],
  ['macro','eye','투자 관점','#view','데이터에 근거한 매도 관점·분할 매수 관점·매수 우위 정리','고객 상담 전 오늘의 결론만 볼 때',['매도관점','분할매수'],'매일 07:30 · 17:00'],
  ['ext','chat','미래에셋증권 시황 텔레그램','https://t.me/globalmktinsight','Fact & Insight 채널 원문','원문 차트·첨부 자료가 필요할 때',['텔레그램'],'채널'],
