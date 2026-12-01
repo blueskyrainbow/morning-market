@@ -1,0 +1,36 @@
+name: kr-flows
+# 한국 수급 최근 5거래일 합산(flows.json)
+# 한국시간 평일 15:53·16:23·16:47(오후 5시 갱신 전), 18:17(확정치), 07:43(아침 갱신 전)
+on:
+  schedule:
+    - cron: "53 6 * * 1-5"
+    - cron: "23 7 * * 1-5"
+    - cron: "47 7 * * 1-5"
+    - cron: "17 9 * * 1-5"
+    - cron: "43 22 * * 0-4"
+  push:
+    branches: [main]
+    paths: [".github/workflows/kr_flows.yml", "scripts/kr_flows.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kr-flows
+  cancel-in-progress: false
+jobs:
+  flows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        run: python3 -u scripts/kr_flows.py flows.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add flows.json
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "한국 수급 5거래일 합산 갱신"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 5; done
+          exit 1

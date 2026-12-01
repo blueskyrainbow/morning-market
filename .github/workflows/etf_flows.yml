@@ -1,0 +1,34 @@
+name: etf-flows
+# 미국 액티브 ETF 최근 5거래일 공통 매매(etf_flows.json, 보유 내역 기록 etf_snap/)
+# 한국시간 06:41·10:37(전날 미국 매매 공시 뒤), 16:29(오후 5시 갱신 전)
+on:
+  schedule:
+    - cron: "41 21 * * *"
+    - cron: "37 1 * * *"
+    - cron: "29 7 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/etf_flows.yml", "scripts/etf_flows.py", "scripts/xlsx_mini.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: etf-flows
+  cancel-in-progress: false
+jobs:
+  etf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        run: python3 -u scripts/etf_flows.py etf_flows.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add etf_flows.json etf_snap
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "액티브 ETF 공통 매매 갱신"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 5; done
+          exit 1

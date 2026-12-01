@@ -1,0 +1,295 @@
+"""미국 주요 운용사 액티브 ETF 최근 5거래일 공통 매매 → etf_flows.json
+
+- ARK 6개: arkfunds.io 가 모아 둔 ARK 일일 매매 공시(trades)와 보유 내역 가격
+- 캐피털그룹 5개: 매일 공개하는 보유 내역 파일을 etf_snap/ 에 쌓아 두고, 기간 첫날 직전 보유와 최신 보유를 비교
+  (설정·환매로 전 종목이 같은 비율로 늘거나 준 몫은 중앙값 비율로 빼서 실제 매매만 남김)
+- 블랙록(iShares) 3개: 보유 내역 파일을 받을 수 있으면 같은 방식, 막히면 건너뜀
+2개 이상 운용사가 같은 방향으로 거래한 종목을 공통 매수/매도, 양쪽이 섞이면 엇갈림으로 표시.
+"""
+import csv, io, json, os, statistics, sys, time, urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import xlsx_mini  # noqa: E402
+
+KST = timezone(timedelta(hours=9))
+NY = timezone(timedelta(hours=-5))
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "*/*"}
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SNAP = os.path.join(ROOT, "etf_snap")
+
+ARK = ["ARKK", "ARKW", "ARKQ", "ARKG", "ARKF", "ARKX"]
+CG = ["CGGR", "CGDV", "CGUS", "CGGO", "CGDG"]
+ISH = {"BAI": (339081, "ishares-a-i-innovation-and-tech-active-etf"),
+       "DYNF": (307283, "ishares-u-s-equity-factor-rotation-active-etf"),
+       "BLCV": (331795, "ishares-large-cap-value-active-etf")}
+MGR = {**{t: "ARK" for t in ARK}, **{t: "캐피털그룹" for t in CG}, **{t: "블랙록" for t in ISH}}
+KO = {"NVDA": "엔비디아", "MSFT": "마이크로소프트", "AAPL": "애플", "AMZN": "아마존", "GOOGL": "알파벳A", "GOOG": "알파벳C",
+      "META": "메타", "TSLA": "테슬라", "AVGO": "브로드컴", "AMD": "AMD", "TSM": "TSMC", "NFLX": "넷플릭스", "ANT": "앤트로픽",
+      "SPCX": "스페이스X", "PLTR": "팔란티어", "CRWV": "코어위브", "COIN": "코인베이스", "HOOD": "로빈후드", "SHOP": "쇼피파이",
+      "RBLX": "로블록스", "ROKU": "로쿠", "TEM": "템퍼스 AI", "CRSP": "크리스퍼", "BEAM": "빔 테라퓨틱스", "ILMN": "일루미나",
+      "LLY": "일라이 릴리", "V": "비자", "MA": "마스터카드", "NET": "클라우드플레어", "MU": "마이크론", "ORCL": "오라클",
+      "UBER": "우버", "APH": "암페놀", "TSCO": "트랙터 서플라이", "DHI": "D.R. 호튼", "JPM": "JP모건", "UNH": "유나이티드헬스",
+      "XOM": "엑슨모빌", "CVX": "셰브론", "COST": "코스트코", "WMT": "월마트", "HD": "홈디포", "GE": "GE 에어로스페이스",
+      "CAT": "캐터필러", "NOW": "서비스나우", "CRM": "세일즈포스", "ADBE": "어도비", "INTU": "인튜이트", "ISRG": "인튜이티브 서지컬",
+      "ASML": "ASML", "ARM": "ARM", "SNOW": "스노우플레이크", "DDOG": "데이터독", "CRWD": "크라우드스트라이크", "PANW": "팔로알토",
+      "ZS": "지스케일러", "SQ": "블록", "XYZ": "블록", "PYPL": "페이팔", "DKNG": "드래프트킹스", "BABA": "알리바바", "PDD": "PDD",
+      "CRCL": "서클", "BMNR": "비트마인", "TXN": "텍사스 인스트루먼트", "KLAC": "KLA", "LRCX": "램리서치", "AMAT": "어플라이드 머티리얼즈",
+      "GEV": "GE 버노바", "VST": "비스트라", "CEG": "컨스텔레이션", "BRK.B": "버크셔", "ABBV": "애브비", "PFE": "화이자",
+      "MRK": "머크", "GS": "골드만삭스", "BAC": "뱅크오브아메리카", "WFC": "웰스파고", "PG": "P&G", "KO": "코카콜라", "PEP": "펩시코"}
+
+
+def get(url, timeout=40):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+        return r.read()
+
+
+def us_days():
+    """최근 미국 거래일(장 마감이 끝난 날만)."""
+    j = json.loads(get("https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1mo&interval=1d"))
+    ts = j["chart"]["result"][0]["timestamp"]
+    now = datetime.now(NY)
+    out = []
+    for t in ts:
+        d = datetime.fromtimestamp(t, NY).date()
+        if d == now.date() and (now.hour, now.minute) < (17, 0):
+            continue
+        out.append(d.isoformat())
+    return sorted(set(out))
+
+
+def usd(v):
+    v = abs(v)
+    if v >= 1e8:
+        eok, man = int(v // 1e8), int(round((v % 1e8) / 1e4))
+        return "%d억%s$" % (eok, ("%s만" % format(man, ",")) if man else "")
+    if v >= 1e4:
+        return "%s만$" % format(int(round(v / 1e4)), ",")
+    return "%s$" % format(int(round(v)), ",")
+
+
+def md(d):
+    return "%d/%d" % (int(d[5:7]), int(d[8:10]))
+
+
+# ---------- ARK ----------
+def ark_trades(start, end):
+    ev = []
+    for f in ARK:
+        try:
+            tr = json.loads(get("https://arkfunds.io/api/v2/etf/trades?symbol=%s&date_from=%s&date_to=%s" % (f, start, end)))
+            hold = json.loads(get("https://arkfunds.io/api/v2/etf/holdings?symbol=%s&date_from=%s" % (f, start)))
+        except Exception as e:
+            print("ARK fail", f, e, flush=True)
+            continue
+        px = {}
+        for h in hold.get("holdings", []):
+            if h.get("ticker") and h.get("share_price"):
+                px[(h["ticker"], h["date"])] = h["share_price"]
+                px.setdefault(h["ticker"], h["share_price"])
+        n = 0
+        for t in tr.get("trades", []):
+            tk = (t.get("ticker") or "").strip()
+            if not tk or not (start <= t["date"] <= end):
+                continue
+            p = px.get((tk, t["date"])) or px.get(tk)
+            sgn = 1 if t["direction"].lower().startswith("b") else -1
+            ev.append({"fund": f, "tk": tk, "name": t.get("company") or tk, "dir": sgn,
+                       "usd": t["shares"] * p if p else None, "d": t["date"], "note": ""})
+            n += 1
+        print("ARK", f, n, flush=True)
+        time.sleep(0.3)
+    return ev
+
+
+# ---------- 보유 내역 스냅샷 ----------
+def load_snap(f):
+    try:
+        return json.load(open(os.path.join(SNAP, f + ".json"), encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_snap(f, snap):
+    os.makedirs(SNAP, exist_ok=True)
+    keep = dict(sorted(snap.items())[-12:])
+    json.dump(keep, open(os.path.join(SNAP, f + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+
+def cg_fetch(f):
+    b = get("https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/%s/download/daily-holdings?audience=advisor&redirect=true" % f.lower())
+    rows = xlsx_mini.rows(b, 1)
+    asof = None
+    for c in rows[0]:
+        if c and str(c).startswith("As Of"):
+            m, d, y = str(c).split()[-1].split("/")
+            asof = "%s-%02d-%02d" % (y, int(m), int(d))
+    hdr = rows[1]
+    i_t, i_s, i_v, i_n, i_a = (hdr.index("Ticker"), hdr.index("Shares or Principal Amount"), hdr.index("Market Value"),
+                               hdr.index("Security Name"), hdr.index("Asset Type"))
+    hold = {}
+    for r in rows[2:]:
+        if len(r) <= max(i_t, i_s, i_v) or not r[i_t] or (r[i_a] or "") != "Equity":
+            continue
+        try:
+            hold[str(r[i_t]).strip()] = [float(r[i_s]), float(r[i_v]), (r[i_n] or "").strip()]
+        except (TypeError, ValueError):
+            pass
+    return asof, hold
+
+
+def ish_fetch(f):
+    pid, slug = ISH[f]
+    for u in ("https://www.ishares.com/us/products/%d/%s/1467271812596.ajax?fileType=csv&fileName=%s_holdings&dataType=fund" % (pid, slug, f),
+              "https://www.ishares.com/us/products/%d/fund/1467271812596.ajax?fileType=csv&fileName=%s_holdings&dataType=fund" % (pid, f)):
+        t = get(u).decode("utf-8-sig", "replace")
+        if t.lstrip().startswith("<"):
+            continue
+        lines = t.splitlines()
+        asof = None
+        for ln in lines[:10]:
+            if ln.startswith("Fund Holdings as of"):
+                ds = ln.split(",", 1)[1].strip().strip('"')
+                asof = datetime.strptime(ds, "%b %d, %Y").date().isoformat()
+        start = next(i for i, ln in enumerate(lines) if ln.startswith("Ticker,"))
+        hold = {}
+        for r in csv.DictReader(lines[start:]):
+            if (r.get("Asset Class") or "") != "Equity" or not r.get("Ticker"):
+                continue
+            try:
+                hold[r["Ticker"].strip()] = [float(r["Quantity"].replace(",", "")), float(r["Market Value"].replace(",", "")), r["Name"].strip()]
+            except (KeyError, ValueError, AttributeError):
+                pass
+        if hold:
+            return asof, hold
+    raise RuntimeError("iShares 보유 내역 파일을 받지 못함(웹페이지로 돌아옴)")
+
+
+def snap_trades(f, snap, start, end):
+    """기간 첫날 전 마지막 보유 → 기간 안 마지막 보유 비교."""
+    ds = sorted(snap)
+    before = [d for d in ds if d < start]
+    inside = [d for d in ds if start <= d <= end]
+    if not inside:
+        return [], None
+    base = before[-1] if before else (inside[0] if len(inside) > 1 else None)
+    last = inside[-1]
+    if not base or base == last:
+        return [], None
+    a, b = snap[base], snap[last]
+    ratios = [b[t][0] / a[t][0] for t in a if t in b and a[t][0] > 0]
+    k = statistics.median(ratios) if ratios else 1.0
+    ev = []
+    for t in set(a) | set(b):
+        s0 = a.get(t, [0, 0, ""])[0] * k
+        s1 = b.get(t, [0, 0, ""])[0]
+        px = (b[t][1] / b[t][0]) if t in b and b[t][0] else ((a[t][1] / a[t][0]) if t in a and a[t][0] else None)
+        diff = s1 - s0
+        if px is None or abs(diff) * px < 3e5:
+            continue
+        if s0 > 0 and s1 > 0 and abs(s1 / s0 - 1) < 0.03:
+            continue
+        name = (b.get(t) or a.get(t))[2]
+        note = "신규" if s0 == 0 else ("전량 매도" if s1 == 0 else "")
+        ev.append({"fund": f, "tk": t, "name": name, "dir": 1 if diff > 0 else -1, "usd": diff * px, "d": last, "note": note})
+    return ev, (base, last, k)
+
+
+def short_name(tk, name):
+    if tk in KO:
+        return KO[tk]
+    w = [x for x in name.replace(",", " ").split() if x.upper() not in ("INC", "CORP", "CO", "LTD", "PLC", "CLASS", "CL", "A", "COMMON", "STOCK", "HOLDINGS", "GROUP", "SHS", "ADR")]
+    return " ".join(w[:2]).title() or tk
+
+
+def main():
+    out_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "etf_flows.json")
+    days = us_days()
+    win = days[-5:]
+    start, end = win[0], win[-1]
+    print("window", win, flush=True)
+    events, cover, errors = [], {}, []
+
+    ev = ark_trades(start, end)
+    events += ev
+    for f in ARK:
+        got = [e for e in ev if e["fund"] == f]
+        cover[f] = {"from": start, "to": end, "src": "ARK 일일 매매 공시", "n": len(got)}
+
+    for f, fetch in [(x, cg_fetch) for x in CG] + [(x, ish_fetch) for x in ISH]:
+        snap = load_snap(f)
+        try:
+            asof, hold = fetch(f)
+            if asof and hold:
+                snap[asof] = hold
+                save_snap(f, snap)
+        except Exception as e:
+            errors.append("%s: %s" % (f, e))
+            print("snap fail", f, e, flush=True)
+        ev, info = snap_trades(f, snap, start, end)
+        events += ev
+        if info:
+            cover[f] = {"from": info[0], "to": info[1], "src": "보유 내역 비교", "n": len(ev), "flow_ratio": round(info[2], 4)}
+        elif snap:
+            cover[f] = {"from": None, "to": max(snap), "src": "보유 내역 쌓는 중", "n": 0}
+        time.sleep(0.3)
+
+    by = {}
+    for e in events:
+        by.setdefault(e["tk"], []).append(e)
+    rows = []
+    for tk, es in by.items():
+        buy = [e for e in es if e["dir"] > 0]
+        sell = [e for e in es if e["dir"] < 0]
+        mb, ms = {MGR[e["fund"]] for e in buy}, {MGR[e["fund"]] for e in sell}
+        mall = mb | ms
+        fb, fs = {e["fund"] for e in buy}, {e["fund"] for e in sell}
+        if len(mall) >= 2:
+            if mb and not ms:
+                sig, s = "공통 매수", 1
+            elif ms and not mb:
+                sig, s = "공통 매도", -1
+            else:
+                vb = sum(e["usd"] or 0 for e in buy)
+                vs = sum(e["usd"] or 0 for e in sell)
+                sig, s = ("엇갈림(매수 우위)", 0) if vb > vs * 1.5 else (("엇갈림(매도 우위)", 0) if vs > vb * 1.5 else ("엇갈림", 0))
+            kind = 2
+        elif len(fb) >= 2 and not fs:
+            sig, s, kind = "ARK 계열 매수", 1, 1
+        elif len(fs) >= 2 and not fb:
+            sig, s, kind = "ARK 계열 매도", -1, 1
+        else:
+            continue
+
+        def txt(lst):
+            if not lst:
+                return "·"
+            per = {}
+            for e in lst:
+                per.setdefault(e["fund"], []).append(e)
+            parts = []
+            for f, xs in sorted(per.items(), key=lambda kv: -sum(abs(x["usd"] or 0) for x in kv[1])):
+                v = sum(abs(x["usd"] or 0) for x in xs)
+                ds = sorted({md(x["d"]) for x in xs})
+                note = next((x["note"] for x in xs if x["note"]), "")
+                parts.append("%s %s%s(%s)" % (f, (note + " ") if note else "", usd(v) if v else "", "·".join(ds)))
+            return ", ".join(parts)
+        tot = sum(abs(e["usd"] or 0) for e in es)
+        name = es[0]["name"]
+        rows.append({"k": kind, "tot": tot, "row": ["%s (%s)" % (short_name(tk, name), tk), txt(buy), txt(sell), sig, s]})
+    rows.sort(key=lambda r: (-r["k"], -r["tot"]))
+    main_rows = [r["row"] for r in rows if r["k"] == 2][:20]
+    ark_rows = [r["row"] for r in rows if r["k"] == 1][:max(0, 12 - len(main_rows))]
+    active = sorted(f for f, c in cover.items() if c.get("n"))
+    out = {
+        "updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
+        "window": win, "label": "%s~%s" % (md(start), md(end)),
+        "rows": main_rows + ark_rows, "n_common": len(main_rows), "n_ark": len(ark_rows),
+        "active": active, "cover": cover, "errors": errors[:10],
+    }
+    json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("saved", out["label"], "common", len(main_rows), "ark", len(ark_rows), "active", active, flush=True)
+
+
+if __name__ == "__main__":
+    main()
