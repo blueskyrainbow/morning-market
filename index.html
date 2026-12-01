@@ -52,7 +52,7 @@ h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;
 .row .p{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tape{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:28px}
 .tape div{padding:10px 12px 10px 0}
-.tape .k{font-size:13px;color:var(--sub)}.tape .v{font-size:22px;white-space:nowrap}.tape .c{font-size:14px;font-weight:600;white-space:nowrap}
+.tape .k{font-size:13px;color:var(--sub)}.tape button.tk{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dashed currentColor;padding:0;cursor:pointer;text-align:left}.tape button.tk:hover,.tape button.tk:focus-visible{color:var(--up);outline:none}.tape>div.on{background:var(--zone)}.tape>div.on button.tk{color:var(--up);border-bottom-style:solid}#tpFig{position:relative;height:300px}.tape .v{font-size:22px;white-space:nowrap}.tape .c{font-size:14px;font-weight:600;white-space:normal;line-height:1.35}
 .sec{border-top:6px solid var(--rule)}
 .sec h2{font-size:clamp(24px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
 .sec .say{color:var(--sub);margin:0 0 20px;max-width:72ch}
@@ -215,6 +215,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   </div>
  </div>
  <div class="wrap"><div class="tape" id="tape"></div>
+ <div class="chartbox" id="tpBox" hidden><div class="ph"><h3 id="tpTitle">추이</h3><span id="tpUnit"></span></div><div class="fig" id="tpFig"><svg id="tpSvg" role="img" aria-label="금리·환율·원자재 추이 그래프"></svg></div><p class="note" id="tpNote"></p></div>
  <p class="note">미국 지수는 11/30 뉴욕 마감(머니투데이·이투데이·모틀리풀·Vista Partners). 나스닥100 지수 종가는 찾지 못해 QQQ 등락률(+1.10%, StockTitan)만 표시했고, 필라델피아 반도체 수준은 27일 종가 9,186.71에 30일 등락률 +2.74%(머니투데이)를 적용한 근사치입니다. VIX 21.72는 Vista Partners 보도 종가(Cboe 공식 파일 기반 vix.json은 아직 11/27 23.81). 미국 10년물 4.92%(-1.3bp)는 Vista Partners 기준이고 모틀리풀은 4.94%로 표기했습니다. 2년물 30일 종가는 확인하지 못해 11/27 4.69%(Cestrian·currentlogic)를 유지합니다. 한국 국고채는 30일 장 마감 3년물 3.674%(-1.1bp)·10년물 3.841%(+0.9bp)(연합뉴스 최종호가). 환율은 서울 외환시장 30일 오후 3시 30분 기준 1,324.8원(-13.1원, 뉴스핌·시사저널e). 미국 하이일드 스프레드 11/27 3.68은 ICE 지수 사이트(indices.ice.com) OAS 값이고, FRED BAMLH0A0HYM2는 11/26(3.77)까지 게시돼 있어 30일 값은 아직 확인하지 못했습니다. 10년-2년 금리차는 FRED T10Y2Y가 11/25(0.24)까지만 있어 11/27 마감 10년물·2년물로 계산했고, 10년-3개월은 FRED T10Y3M 최신 11/25 값입니다. WTI는 11/30 종가 82.40달러(머니투데이, Vista Partners는 1월물 82.73달러), 금 3,660.2달러·비트코인 58,536.53달러는 Vista Partners 11/30 장 마감 무렵 값(모틀리풀은 금 3,651달러)입니다.</p>
 </section>
 
@@ -535,7 +536,7 @@ const tape=[
  ['한국 10년물','3.841%','+0.9bp (11/30)',1],['한국 3년물','3.674%','-1.1bp (11/30)',-1],['한국 기준금리','3.25%','11/26 +25bp 인상',1],
  ['원/달러','1,324.8원','-13.1원 (11/30, 15:30)',-1],['WTI','$82.40','-0.82% (11/30)',-1],['금','$3,660.2','-0.23% (11/30)',-1],['비트코인','약 $58,537','-1.50% (11/30)',-1]
 ];
-document.getElementById('tape').innerHTML=tape.map(t=>`<div><div class="k">${t[0]}</div><div class="v num">${t[1]}</div><div class="c ${t[3]>0?'up':t[3]<0?'dn':'fl'}">${t[2]}</div></div>`).join('');
+document.getElementById('tape').innerHTML=tape.map(t=>`<div data-n="${t[0]}"><div class="k"><button type="button" class="tk" aria-controls="tpBox">${t[0]}</button></div><div class="v num">${t[1]}</div><div class="c ${t[3]>0?'up':t[3]<0?'dn':'fl'}">${t[2]}</div></div>`).join('');
 const macro=[
  ['경기선행지수 순환변동치 (OECD CLI)','10월 100.96, 전월 대비 +0.03. 6월 이후 4개월 연속 상승','10월 101.98, 전월 대비 -0.24. 7월 102.53 정점 후 3개월 연속 하락','100 위는 장기 추세 상회. 미국은 완만한 확장, 한국은 정점 통과 후 둔화 국면'],
  ['경제성장률','3분기 4.3%(전기 대비 연율, 잠정치. 속보 3.4%, 예상 3.5%)','3분기 3.4%(전년 동기 대비, 속보). 2분기 3.7%. 한은 전망 올해 3.9%·내년 4.1%(11/26, 각 3.3%·2.9%에서 상향)','미국 성장률이 속보보다 0.9%p 상향. 강한 성장은 연준 인상 명분. 한국 잠정치는 12/9'],
@@ -644,6 +645,19 @@ const peShow=k=>{pcur=k;const cc=cols();document.getElementById('peLegend').inne
 document.getElementById('sentiment').addEventListener('click',e=>{const b=e.target.closest('.pe');if(!b)return;peShow(b.dataset.p);if(!b.closest('#peBox'))document.getElementById('peBox').scrollIntoView({behavior:'smooth',block:'nearest'})});
 new ResizeObserver(peDraw).observe(peFig);
 peShow('sp');
+const TPK={'미국 10년물':'us10','미국 2년물':'us2','미국 하이일드 스프레드':'hy','미국 기준금리':'ffr','미국 10년-2년 금리차':'s102','미국 10년-3개월 금리차':'s103','한국 10년물':'kr10','한국 3년물':'kr3','한국 기준금리':'krbase','원/달러':'krw','WTI':'wti','금':'gold','비트코인':'btc'};
+let TP=null,tpCur=null;const tpBox=document.getElementById('tpBox'),tpSvg=document.getElementById('tpSvg'),tpFig=document.getElementById('tpFig');
+const tpData=k=>{const it=TP&&TP.items&&TP.items[k];if(!it||!it.d||!it.d.length)return null;const n=it.d.length;const x=it.d.map((d,i)=>i===n-1&&k!=='krbase'?d.slice(5).replace('-','/'):d.slice(2,7).replace('-','.')),v=it.v.slice();if(k==='krbase'){const t=tape.find(r=>TPK[r[0]]==='krbase'),cv=t&&parseFloat(String(t[1]).replace(/[^0-9.]/g,''));if(cv&&cv!==v[v.length-1]){x.push('현재');v.push(cv)}}return{t:it.name,u:it.u,x,s:[[it.name,v]],ref:it.ref,n:it.n+(k==='krbase'?'. 한국은행 월별 통계가 아직 반영하지 않은 최근 결정은 위 띠의 값으로 마지막 \'현재\' 칸에 표시':'')}};
+const tpDraw=()=>{if(tpCur&&!tpBox.hidden)drawTo(tpData(tpCur),tpSvg,tpFig)};
+const tpShow=nm=>{const k=TPK[nm];document.querySelectorAll('#tape>div').forEach(x=>x.classList.toggle('on',x.dataset.n===nm&&tpCur!==k));if(tpCur===k){tpCur=null;tpBox.hidden=true;return}tpCur=k;tpBox.hidden=false;const d=tpData(k);
+ document.getElementById('tpTitle').textContent=nm+' 추이 (최근 2년, 주간)';document.getElementById('tpUnit').textContent=d?'단위: '+d.u:'';
+ const it=TP&&TP.items&&TP.items[k];document.getElementById('tpNote').textContent=d?`${d.n}. 주마다 마지막 값, 맨 끝은 최신 값(${it.d[it.d.length-1]}). 위 띠의 숫자는 갱신 작업이 확인한 최신 값이라 그래프 끝값과 다를 수 있습니다. 자동 수집 ${TP.updated.slice(5,16).replace('T',' ')}(한국시간).${it.stale?' 이번 수집에 실패해 이전 값을 보여 줍니다.':''}`:(TP?'이 지표의 추이 데이터를 아직 받지 못했습니다.':'추이 데이터(tape_hist.json)를 불러오는 중입니다.');
+ if(d)tpDraw();else tpSvg.innerHTML=''};
+document.getElementById('tape').addEventListener('click',e=>{const b=e.target.closest('.tk');if(!b)return;tpShow(b.textContent);tpBox.scrollIntoView({behavior:'smooth',block:'nearest'})});
+new ResizeObserver(tpDraw).observe(tpFig);
+(async()=>{const srcs=['tape_hist.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.unshift('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/tape_hist.json?t='+Date.now());
+ for(const u of srcs){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)continue;TP=await r.json();break}catch(e){}}
+ if(tpCur){const nm=Object.keys(TPK).find(x=>TPK[x]===tpCur);tpCur=null;tpShow(nm)}})();
 const sched=[
  ['12/1','화','한국·미국 지표','09:00 한국 11월 수출입동향(1~20일 수출 774억달러 +101.5%, 반도체 385억달러 +294.4%. 외국인 반도체 수급 방향 변수). 증안펀드 약정 증액 세부안 논의. 젠슨 황 미 하원 비공개 증언(아주경제). 12/2 00:00 미국 11월 ISM 제조업·10월 JOLTS. 앤트로픽 MSCI 지수 편입'],
  ['12/2','수 새벽','미국 실적','크라우드스트라이크·마벨 실적(12/1 장 마감 후). 마벨은 AI 맞춤형 칩 수요 확인 무대'],
