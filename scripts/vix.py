@@ -20,9 +20,39 @@ def closes(sym):
     return out
 
 
+def yahoo(sym):
+    """Cboe 파일이 하루 이상 늦게 올라올 때 쓰는 보조 원천(야후 일봉 종가). 장중인 오늘 봉은 뺀다."""
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/%s?range=1mo&interval=1d" % urllib.request.quote(sym)
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+    ny = timezone(timedelta(hours=-5))
+    now = datetime.now(ny)
+    out = {}
+    for ts, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
+        if c is None:
+            continue
+        d = datetime.fromtimestamp(ts, ny).date()
+        if d == now.date() and (now.hour, now.minute) < (16, 30):
+            continue
+        out[d.isoformat()] = float(c)
+    return out
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else "vix.json"
     v, v3 = closes("VIX"), closes("VIX3M")
+    src = "Cboe daily prices (VIX_History.csv, VIX3M_History.csv)"
+    try:
+        yv, y3 = yahoo("^VIX"), yahoo("^VIX3M")
+        last_c = max(set(v) & set(v3))
+        add = sorted(d for d in set(yv) & set(y3) if d > last_c)
+        for d in add:
+            v[d], v3[d] = yv[d], y3[d]
+        if add:
+            src += " + Yahoo ^VIX·^VIX3M (%s, Cboe 파일 게시 전)" % ", ".join(add)
+    except Exception as e:
+        print("Yahoo 보조 실패:", e)
     days = sorted(set(v) & set(v3))[-15:]
     hist = [{"date": d, "vix": round(v[d], 2), "vix3m": round(v3[d], 2), "ratio": round(v[d] / v3[d], 4)} for d in days]
     last = hist[-1]
@@ -33,7 +63,7 @@ def main():
         else:
             break
     data = {
-        "source": "Cboe daily prices (VIX_History.csv, VIX3M_History.csv)",
+        "source": src,
         "date": last["date"], "label": last["date"][5:].replace("-", "/"),
         "vix": last["vix"], "vix3m": last["vix3m"], "ratio": last["ratio"],
         "state": "백워데이션" if last["ratio"] >= 1 else "콘탱고", "streak_days": streak,
@@ -43,7 +73,7 @@ def main():
     }
     try:
         old = json.load(open(path, encoding="utf-8"))
-        if old.get("recent") == hist and "vix_history" in old:
+        if old.get("recent") == hist and "vix_history" in old and old.get("source") == src:
             print("변화 없음", last); return
     except Exception:
         pass
