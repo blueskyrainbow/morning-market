@@ -304,12 +304,16 @@ def main():
             else:
                 vb = sum(e["usd"] or 0 for e in buy)
                 vs = sum(e["usd"] or 0 for e in sell)
-                sig, s = ("엇갈림(매수 우위)", 0) if vb > vs * 1.5 else (("엇갈림(매도 우위)", 0) if vs > vb * 1.5 else ("엇갈림", 0))
+                unknown = any(e["usd"] is None for e in es)
+                if unknown:
+                    sig, s = "엇갈림", 0
+                else:
+                    sig, s = ("엇갈림(매수 우위)", 0) if vb > vs * 1.5 else (("엇갈림(매도 우위)", 0) if vs > vb * 1.5 else ("엇갈림", 0))
             kind = 2
         elif len(fb) >= 2 and not fs:
-            sig, s, kind = "ARK 계열 매수", 1, 1
+            sig, s, kind = "%s 계열 매수" % next(iter(mb)), 1, 1
         elif len(fs) >= 2 and not fb:
-            sig, s, kind = "ARK 계열 매도", -1, 1
+            sig, s, kind = "%s 계열 매도" % next(iter(ms)), -1, 1
         else:
             continue
 
