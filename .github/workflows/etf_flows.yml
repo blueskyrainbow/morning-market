@@ -8,7 +8,7 @@ on:
     - cron: "29 7 * * *"
   push:
     branches: [main]
-    paths: [".github/workflows/etf_flows.yml", "scripts/etf_flows.py", "scripts/xlsx_mini.py"]
+    paths: [".github/workflows/etf_flows.yml", "scripts/etf_flows.py", "scripts/xlsx_mini.py", "etf_manual.json"]
   workflow_dispatch:
 permissions:
   contents: write
