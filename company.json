@@ -1,0 +1,171 @@
+{
+ "updated": "2026-12-01T23:30:26+09:00",
+ "items": {
+  "GOOGL": {
+   "name": "알파벳(구글)",
+   "price": {
+    "date": "2026-11-30",
+    "close": 295.16,
+    "prev": 274.96,
+    "chg": 7.35
+   },
+   "news": [
+    {
+     "t": "구글 딥마인드 멀티버스, AI 에이전트 업무 위임 성공률 최고 70%",
+     "src": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JRWVVaU9BNDRERmhsNGpRbUtvS3F2bTZIMFBTc3RiazBUSnhtN2lLMDF1R3lNN1FfdnJYT3BDMVlKTnVBSEMzNVRQS1RUbk81a0wzMVZn?oc=5",
+     "d": "2026-12-01 20:07"
+    },
+    {
+     "t": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WaW9nOW9QeEdHMHBKS1h0dFNIOXprdXRVcnFKV1E5U25SYUVFbmd5YW5RWHJnT2h3bDEwMy1ZZFM3MS1DRHc1QzIyYlZnQTBmdXJVaXA0aXA1V0lObEFtTktHb3AwQ2NUZnc?oc=5",
+     "d": "2026-12-01 17:56"
+    },
+    {
+     "t": "아마존, AI 기반 오피스 소프트웨어 공개…MS·구글에 도전장",
+     "src": "헬로티",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fVFd6MGN3TTRQV1p0eDhDZm55c2lqTnFIN3dSM2xCSWZnVzZCejdCT2pwTUtVR1JjMU9CRnJsQ3lVQWN3RlBSNGRuX1Q1WlJGYkJEV0tmXzRrOXI1U2lB?oc=5",
+     "d": "2026-12-01 17:36"
+    },
+    {
+     "t": "구글, 검색 기록 유지하면서 AI 학습 거부 가능",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSFVURXp5SmZsR3IxTy0tVWx1VU0yRnVoT2psemN5aVJkd0V4UWZydWNPTVR1T0lic3l4RVBqb0xGM3UzSnZZRXphcXBUVzRFcExsNkRmMkFacUhTS0hqaTJNSFZPdE9aSUE?oc=5",
+     "d": "2026-12-01 17:25"
+    },
+    {
+     "t": "구글 AI로 만든 캐럴, 서울시향이 12일 초연",
+     "src": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ST2lFbzZLTk8xUm1ackZWWF9sZ0ZnMzNZUDNtNE1SUlZiSEF4WXNiRTFqbUhaWVpPX19FWGVyYUV2NVFNZFNNV29CUm9jaGVCd0dVZEwyUUhKTmpvWkxVamo2M0RLaV9VT2UtOEN6Y1l1TC1W0gF0QVVfeXFMTlJPaUVvNktOTzFSbVpyRlZYX2xnRmczM1lQM200TVJSVmJIQXhZc2JFMWptSFpZWk9fX0VYZXJhRXY1UU1kU01Xb0JSb2NoZUJ3R1VkTDJRSEpOam9aTFVqajYzREtpX1VPZS04Q3pjWXVMLVY?oc=5",
+     "d": "2026-12-01 17:23"
+    },
+    {
+     "t": "[서학개미 레이더] 애플(AAPL) M7 1위, 알파벳은 FCF 마이너스 91억 달러",
+     "src": "코인리더스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxRjJ1TnZ0dHJ6cWdIcXE2eFl6UHpDRWozazFhVWtZY2M3bVNkaEM2M2t1UVFVZG40ZTRIYnNKTzZaaFp4VUY4QWVn?oc=5",
+     "d": "2026-12-01 17:03"
+    },
+    {
+     "t": "서울시향-구글, AI 음악 창작 협력…12일 첫 공연",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14WFZRSWhDbmpfM2hmaVBKeTNDazlYN1oxeWFDek13cTd3V2R6eUJFV0l3X3VvT1lheXd4VTN5WXNuOGlsdFVtZlpaUlNuZDV1S1ZOMUFka09HTTg?oc=5",
+     "d": "2026-12-01 16:51"
+    },
+    {
+     "t": "구글 지도 공세에…네카오, AI 강화 맞불",
+     "src": "뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VlZnMFBIckNkTlo1WjdibUdIZ0FheVB3anNMcXUyQXQxek01VnlrN3BzT0tDT0p1V0VHdkZEeUI5Q1RLeklBSGxHVkI2U0ppbTJEUDV4aTU0RzRLUXVxbw?oc=5",
+     "d": "2026-12-01 16:40"
+    },
+    {
+     "t": "구글 AI와 서울시향이 함께 빚어낸 성탄의 선율…‘서울의 고요한 밤’ 세계 초연",
+     "src": "인공지능신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HcFo5bUNhRjdfTVpraEJscXhIX0NMaDg3U3lUMEswR3lNQ2NnX2c3dFlLV0ZJZGZXcmJ0TDJhN1BSNDVyWmFTWlR4Y3JJV1JpMjN5YkRRWWwwNTlLVnhtYW5ZOW5LLVU?oc=5",
+     "d": "2026-12-01 15:57"
+    },
+    {
+     "t": "서울시향, 구글 손잡고 AI 클래식 창작…12일 캐럴 공연",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10UldKWTViQzQyRUYzcTlDUFZsZnM2bEpORkVDeHQzWllianNHRHFtMldfMm5WVnhJOXRoZ2ZlbUZacEJkUkMzSU5PYzdsSi1sVXVzREVGakNBQTlYbVZ4WtIBeEFVX3lxTE96ZFBLZ0F2R2h4ZkJWbU0zMG55aW9HcnFJLW8za3JqU1pmdWxLVW1pSXJRa0JoMS1SRmtIMENINExBTDJ4X1NvMWFfbTZsbGh1aE9JR3JzaVBmeHFCY1NsT1J5bjJVUUVRN01zM3lPRlVMTVlCbmpkMw?oc=5",
+     "d": "2026-12-01 15:46"
+    },
+    {
+     "t": "구글, 서울시립교향악단과 AI 음악 창작 생태계 확장 위한 MOU 체결",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZazkyWlJBamJJWWgxeWZoQ21qd0F0ZDNSeXItSTg4R284dWJiYlVibFppSmNveC1MYlRaWUhzNlRYTUdNbnBma0lpMzZ5R3BKYVRSbmowRmh0LVN1OGVIZkhhSGVaeXM?oc=5",
+     "d": "2026-12-01 15:23"
+    },
+    {
+     "t": "구글 이어 아마존도 AI 반도체 외부 판매, 삼성전자 HBM과 파운드리 고객사 다변화 기회",
+     "src": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMXhlZkhyWkg1dHl1VHM0LXQ2R1hMRWVnYWZZTUNkZk9ERkp1cmZVV2dKQkNETTRhbXVlN080VzdoNzVYNm1fNHBQaWdmZkZnUDZ3UGVlRlRQTnRlQkVpNlZKdE5PQ2FfWHVNM2phMkxpM3M?oc=5",
+     "d": "2026-12-01 15:19"
+    }
+   ]
+  },
+  "MSFT": {
+   "name": "마이크로소프트",
+   "price": {
+    "date": "2026-11-30",
+    "close": 487.2,
+    "prev": 492.85,
+    "chg": -1.15
+   },
+   "news": [
+    {
+     "t": "아마존, AI 기반 오피스 소프트웨어 공개…MS·구글에 도전장",
+     "src": "헬로티",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fVFd6MGN3TTRQV1p0eDhDZm55c2lqTnFIN3dSM2xCSWZnVzZCejdCT2pwTUtVR1JjMU9CRnJsQ3lVQWN3RlBSNGRuX1Q1WlJGYkJEV0tmXzRrOXI1U2lB?oc=5",
+     "d": "2026-12-01 17:36"
+    },
+    {
+     "t": "삼성전자 계열 플랙트그룹, 마이크로소프트 공급업체상 첫 수상",
+     "src": "투데이e코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sdWxDd1lzXzVoWmRhVC1XVjM1bUJXVXNFcEZYNEw0OEFuTUtjUk0wc09PdDAtV1R4WS1oNHE1SnFoeWo5TUJDdC1fc1lwMGZtQnUxbHQxMjJhSWR3bmppRUxZLVNPU3M?oc=5",
+     "d": "2026-12-01 17:28"
+    },
+    {
+     "t": "MS 깃허브 저장소 접근 재개…악성 패키지 유포 후폭풍 남아",
+     "src": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50dFZWNTR5VVYzdFVhWnF3SExhdkdHODJMQnhFelhmbHNleHhJVTNrc3ZaeG5rdzZ0RWtiaUFGbnJtVzk2ZjJfWEdSM2h3TXJXMTc3c2tUYVFfY0J5MDFQaXU5QXFBUQ?oc=5",
+     "d": "2026-12-01 17:05"
+    },
+    {
+     "t": "EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HMVBQejNJV2ZueHFXUFlYVEozNnpvcWVrb2JkY01BelRvbEdUcE9PamJidWhEd1Bjdk1rbUVCTDRmLXhkTWc1TlktRzNCNV93VTgxazlhcHYzUHVaS3N3M2ZDZmxFdHdiNnc?oc=5",
+     "d": "2026-12-01 17:00"
+    },
+    {
+     "t": "인핸스, 온톨로지로 재고 분석 수주에서 하루로…MS 글로벌 사례 선정",
+     "src": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Z0tmX1ZlT1J0dmRrZVVLNW9ibUx2ZnR5MWlaUnBaeUJ6bjllSUdTVGZHNmhFcVBYSXVaaEszSTcyWGhkZDlHa1NSc2V2MElDdnNMVERUTEJJSmtLT0VLblljT0RldWZE?oc=5",
+     "d": "2026-12-01 16:11"
+    },
+    {
+     "t": "모닥불 섬 - Free download and play on Windows",
+     "src": "Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2hJd0lrVWdGNElkdG5PTlhic2ttTVZqTUNmYWVqRGlXbUFfb3gtT2FJYnNNSUZPNDBMNDJPeXEyTTYzTUs4RFFTRFZpQVRySmFpMVVSZTd1NzVhZUZJdGhlSkpKb3gybnZYZ1NETnU3a2NBQTJTaG9BQmlEUXpwWkd2VjY3R01oYk5SXw?oc=5",
+     "d": "2026-12-01 15:35"
+    },
+    {
+     "t": "인핸스, MS와 글로벌 AI 사업 확대...온톨로지 기반 에이전트OS 주목",
+     "src": "더에이아이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSWdTVXkwaUhpeFJkcG9qa3hxQ3ZiQkhqeDdKc3Z0V0xjbTcxZDZITHlmSGlFLVhJc0tBbHpjQVA0TzRnYm42NFlvTElzRzZtVDNVQk1Ka2NjRzdzZG0xQ0VlNEFpa0hpZGpz?oc=5",
+     "d": "2026-12-01 15:35"
+    },
+    {
+     "t": "삼성전자 플랙트그룹, MS 공급업체 프레스티지 어워드서 ‘트레일블레이저 어워드’ 수상",
+     "src": "기호일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DVUhtMzY0c2E5LWVQYWZlTjI1bFNSci13dDl0dFlFN1BPaDczTG1vQUdoNzVnUy12M2RDZmpxZVVkZ1hhbUNFU3ktcW1MX0FDNjdGZjNrNW1HYUZMSkhpTWdOeG41MlFMMXRPN2hTOA?oc=5",
+     "d": "2026-12-01 15:31"
+    },
+    {
+     "t": "인핸스 AgentOS, MS 글로벌 공식 사례로 소개하며 주목",
+     "src": "헬로티",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yQXFCVFVPSkl6YWY1NFVEOHdUN2hPM1pjdmcwZ3JPaXB3RkQ2M1g5ZlBWbFlDdktDMzBYSXFqaktXY0hSa0J0czloWHZodzFyTWZpMm1wLUxrTVZPUHpv?oc=5",
+     "d": "2026-12-01 15:22"
+    },
+    {
+     "t": "Microsoft, Entra ID에 자동화된 사기 방지용 CAPTCHA 검사 도입",
+     "src": "Mezha.net",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY3YxdC1mMU04cUh5bm5uREJ4WjQtUkVKRDkwNzBLMXl5VU5zMHRueUNaaXlYVlp4VWhQMndWY0dZT3JOdGkteVRlMERyOE0wNXl0RmhzUEx3dm1KZi1SVEd1RUo0N1ZiRC1vZGotU0JySDM4SmFrVnV0bVQ3ZkFzUmdnRk5JVzhuREdoQ21abmg0cFJISm9OeXFPSDY?oc=5",
+     "d": "2026-12-01 14:02"
+    },
+    {
+     "t": "EU, AWS·마이크로소프트 애저 '게이트키퍼' 지정 임박…추가 의무 부과",
+     "src": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTXUzQV91eGFJTkxxcmU3d3ZBc3NRMjB3Q0Q3MTJWNDNpZlJoSEo1TFRUMk9WQ2FZZXhqSGU2T1pnM0JHelptS3U5eVF0YWw4QnVCUUFFSmY2NGFVQUdndzNkNFhMbXhxZUY0SF9lZDFIOHM?oc=5",
+     "d": "2026-12-01 13:45"
+    },
+    {
+     "t": "이유식 식단표 - 초기 중기 후기 4주 식단 - Download e installazione gratuiti in Windows",
+     "src": "Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN0tNN3pKZ3lKajY5UVhQaTBHbXVOT0NmcDVtdjFVMEI5T2s1T1RrWWZhcTRtdXlvTUM1d1N2ZWJmcDhUZDI5UElUVFJCX1VwaE9vUDRrQ2gyclg3MlIxSHlTWVBUUHY3TVBwa2ZqTFhqQzY4V3lUSjFubXRBdE9LUlFtZjdmc1VDTm9wQkJvQmFES0F0RkpuTENLRGtXd3lsTkUzajdfa3A5RzJVU1JDbUtBYlZIQXFwUEEwOXYxajJtQ09nUTB2cTZiRlN6WVpkWGRLQWR6Sm1fY3o5T3ZVWFk1NGFMSnUxOVBaMkFJU1NTakk0OGNPZE9UN2dLbkJQdGtuY19wb1VYOW1lVlRvSV9XeUdYRVVl?oc=5",
+     "d": "2026-12-01 13:26"
+    }
+   ]
+  }
+ }
+}
