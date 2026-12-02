@@ -397,7 +397,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 
 <section class="band sec" id="corp">
  <div class="wrap">
-  <h2>산업동향 및 기업분석과 동향</h2>
+  <h2>산업동향 및 기업분석과 뉴스</h2>
   <h3 id="corpInd" style="margin:8px 0 8px">산업과 기술의 변화</h3>
   <p class="note" style="margin-top:0">AI·반도체·전력·로봇 등 8개 테마에서 최근 7일 기술·수요·투자·정책 변화를 다룬 국내 기사입니다. 개별 종목 주가 기사(특징주·마감 시황)는 빼고 모읍니다. 테마를 누르면 펼쳐집니다. <span id="corpIndUpd"></span></p>
   <div id="corpIndList" class="nlist"><p class="note">산업 뉴스를 불러오는 중입니다(다음 자동 수집부터 채워집니다).</p></div>
@@ -826,7 +826,7 @@ const IC={
  peak:'<svg viewBox="0 0 26 26"><path d="M2 22l8-12 4 5 3-4 7 11z" fill="#ffe3e8" stroke="#e4002b" stroke-width="2" stroke-linejoin="round"/><path d="M10 10V3M10 3l4 2-4 2" fill="#e4002b" stroke="#e4002b" stroke-width="1.6" stroke-linejoin="round"/></svg>',
  globe:'<svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="#e8f1fd" stroke="#1f5fd6" stroke-width="2"/><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20" fill="none" stroke="#1f5fd6" stroke-width="1.6"/></svg>'
 };
-const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥·고점','공포·탐욕, 밸류에이션, 바닥·고점 신호'],['corp','산업동향 및 기업분석과 동향','산업·기술 변화, 미국 주요 기업 적정주가, 주가 관련 기업뉴스'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
+const CATS=[['am','아침 시장 점검','오늘 시장의 큰 그림 — 시황·금리·환율·텔레그램'],['mood','심리·바닥·고점','공포·탐욕, 밸류에이션, 바닥·고점 신호'],['corp','산업동향 및 기업분석과 뉴스','산업·기술 변화, 미국 주요 기업 적정주가, 주가 관련 기업뉴스'],['flow','수급','외국인·기관, 미국 액티브 ETF'],['macro','지표·일정','경제지표 추이와 이벤트 달력'],['ext','외부 사이트','원본 데이터를 바로 확인']];
 const L=[
  ['am','chat','미래에셋 텔레그램 시황','#tg','미래에셋증권 시황 채널(김석환·김주연) 최신 글을 시각순으로 모아 보기','아침 브리핑·장중 시황을 빠르게 훑을 때',['글로벌마켓브리핑','마켓클로징','장중시황'],'06~24시 15분 간격'],
  ['am','line','전일 시황 정리','#market','미국·한국 증시 마감 정리와 주요 종목 등락률','출근 직후 지난밤과 오늘 시장을 한 번에 볼 때',['미국증시','한국증시','종목등락'],'매일 07:30 · 17:00'],

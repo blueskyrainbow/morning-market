@@ -57,12 +57,16 @@ def stock_news(c):
     """종목 뉴스: '주가'·'실적'을 붙인 검색과 기본 검색을 합쳐 주가 관련 제목만 남김."""
     skip = tuple(c.get("skip_src", [])); got, seen = [], set()
     first = c["q"].split(" OR ")
+    # 제목에 그 기업 이름이 있어야 함(다른 기업 기사 섞임 방지)
+    names = {w.strip('"').split(" ")[0] for w in first} | {re.sub(r"\(.*?\)", "", c["name"]), c["tk"]} | set(re.findall(r"\((.*?)\)", c["name"]))
+    must = "(?i)" + "|".join(re.escape(n) for n in names if len(n) >= 3)
     qs = [" OR ".join(f"{w} 주가" for w in first[:2]), " OR ".join(f"{w} 실적" for w in first[:2]), c["q"]]
     for q in qs:
         try: rs = news(q, n=40, skip=skip, want=STOCK)
         except Exception as e:
             print("news fail", c["tk"], q, e, flush=True); continue
         for r in rs:
+            if not re.search(must, r["t"]): continue
             k = re.sub(r"\W", "", r["t"])[:40]
             if k in seen: continue
             seen.add(k); r["tag"] = tag(r["t"]); got.append(r)
