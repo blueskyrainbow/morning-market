@@ -1,5 +1,5 @@
-"""기업분석·기업뉴스 수집: 종목 종가(야후 차트)와 최근 뉴스(구글 뉴스 RSS, 한국어)를 company.json 으로.
-종목 목록은 저장소 루트 companies.json 의 list([{tk, name, q}])."""
+"""산업동향·기업분석·기업뉴스 수집: 종목 종가(야후 차트), 주가 관련 기업뉴스, 산업·기술 변화 뉴스(구글 뉴스 RSS, 한국어)를 company.json 으로.
+종목 목록은 companies.json 의 list([{tk, name, q}]), 산업 테마는 industry([{id, name, q}])."""
 import json, sys, time, urllib.request, urllib.parse, email.utils, html, re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -23,7 +23,7 @@ def price(tk):
         except Exception as e:
             print("price fail", tk, host, e, flush=True)
     return None
-def news(q, n=12, skip=()):
+def news(q, n=12, skip=(), want=None, drop=None, n_raw=60):
     u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:7d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
     root = ET.fromstring(get(u))
     out, seen = [], set()
@@ -33,26 +33,67 @@ def news(q, n=12, skip=()):
         if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
         key = re.sub(r"\W", "", t)[:40]
         if not t or key in seen or src in skip or re.search(r"(?i)free download|download e|설치 무료", t): continue
+        if want and not re.search(want, t): continue
+        if drop and re.search(drop, t): continue
         seen.add(key)
         try: dt = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
         except Exception: dt = None
         out.append({"t": t, "src": src, "url": it.findtext("link"), "d": dt.strftime("%Y-%m-%d %H:%M") if dt else ""})
     out.sort(key=lambda x: x["d"], reverse=True)
     return out[:n]
+# 주가와 관련된 기업뉴스만: 실적·가이던스, 목표주가·투자의견, 급등락·신고가, 수주·계약, M&A·지분, 규제·소송, 자사주·배당 등
+STOCK = (r"(?i)주가|주식|목표가|목표주가|투자의견|매수|매도|급등|급락|폭등|폭락|강세|약세|상승|하락|반등|신고가|신저가|시총|시가총액|"
+         r"실적|매출|영업이익|순이익|이익|어닝|EPS|가이던스|전망치|컨센서스|분기|월가|증권가|애널리스트|상향|하향|"
+         r"수주|계약|공급|인수|합병|M&A|지분|투자 유치|자사주|배당|분할|상장|IPO|공매도|규제|제재|소송|반독점|수출 통제|관세|청문회|"
+         r"\d+(\.\d+)?%|\$\d|달러")
+CAT = [("실적", r"(?i)실적|매출|영업이익|순이익|어닝|EPS|가이던스|분기"), ("목표가", r"목표가|목표주가|투자의견|상향|하향|월가|증권가|애널리스트"),
+       ("급등락", r"급등|급락|폭등|폭락|신고가|신저가|강세|약세|\d+(\.\d+)?%"), ("M&A·지분", r"(?i)인수|합병|M&A|지분|투자 유치|상장|IPO"),
+       ("수주·계약", r"수주|계약|공급|파트너십|협력"), ("규제·소송", r"규제|제재|소송|반독점|수출 통제|관세|청문회"), ("주주환원", r"자사주|배당|분할")]
+def tag(t):
+    for k, rx in CAT:
+        if re.search(rx, t): return k
+    return "주가"
+def stock_news(c):
+    """종목 뉴스: '주가'·'실적'을 붙인 검색과 기본 검색을 합쳐 주가 관련 제목만 남김."""
+    skip = tuple(c.get("skip_src", [])); got, seen = [], set()
+    first = c["q"].split(" OR ")
+    qs = [" OR ".join(f"{w} 주가" for w in first[:2]), " OR ".join(f"{w} 실적" for w in first[:2]), c["q"]]
+    for q in qs:
+        try: rs = news(q, n=40, skip=skip, want=STOCK)
+        except Exception as e:
+            print("news fail", c["tk"], q, e, flush=True); continue
+        for r in rs:
+            k = re.sub(r"\W", "", r["t"])[:40]
+            if k in seen: continue
+            seen.add(k); r["tag"] = tag(r["t"]); got.append(r)
+        time.sleep(0.5)
+    got.sort(key=lambda x: x["d"], reverse=True)
+    return got[:12]
+# 산업 뉴스는 개별 주가 기사(특징주 등)를 빼고 기술·수요·투자·정책 변화 위주로
+IND_DROP = r"특징주|주가|급등|급락|목표가|목표주가|\[마감\]|마감시황|코스피|코스닥|증시"
+def industry(cfg, old):
+    out = []
+    for c in cfg:
+        o = next((x for x in old if x.get("id") == c["id"]), {})
+        try: nw = news(c["q"], n=10, drop=IND_DROP) or o.get("news", [])
+        except Exception as e:
+            print("industry fail", c["id"], e, flush=True); nw = o.get("news", [])
+        out.append({"id": c["id"], "name": c["name"], "desc": c.get("desc", ""), "news": nw})
+        print("ind", c["id"], len(nw), flush=True); time.sleep(1)
+    return out
 def main(path):
-    cfg = json.load(open("companies.json", encoding="utf-8"))["list"]
+    full = json.load(open("companies.json", encoding="utf-8")); cfg = full["list"]
     try: old = json.load(open(path, encoding="utf-8"))
     except Exception: old = {"items": {}}
     items = {}
     for c in cfg:
         tk = c["tk"]; o = old.get("items", {}).get(tk, {})
         p = price(tk) or o.get("price")
-        try: nw = news(c["q"], skip=tuple(c.get("skip_src", []))) or o.get("news", [])
-        except Exception as e:
-            print("news fail", tk, e, flush=True); nw = o.get("news", [])
+        nw = stock_news(c) or o.get("news", [])
         items[tk] = {"name": c["name"], "price": p, "news": nw}
         print(tk, p, len(nw), flush=True); time.sleep(1)
-    json.dump({"updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00"), "items": items},
+    ind = industry(full.get("industry", []), old.get("industry", []))
+    json.dump({"updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00"), "items": items, "industry": ind},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 if __name__ == "__main__":
     main(sys.argv[1] if len(sys.argv) > 1 else "company.json")
