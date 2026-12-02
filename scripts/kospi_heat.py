@@ -130,6 +130,99 @@ def credit_series(days):
     return out, pts[-1]
 
 
+def kosdaq_close():
+    rows = daum_pages("https://finance.daum.net/api/market_index/days?page=%d&perPage=200&market=KOSDAQ&pagination=true", NDAYS)
+    return {r["date"][:10]: float(r["tradePrice"]) for r in rows}
+
+
+def _num(x):
+    try:
+        return float(re.sub(r"[^0-9.\-]", "", str(x)))
+    except Exception:
+        return None
+
+
+def naver_total_cap(market):
+    """네이버 시가총액 순위 목록을 끝까지 합산(원). 항목 marketValue 단위는 첫 항목으로 확인해 diag 에 남김."""
+    tot, page, first = 0.0, 1, None
+    while page <= 40:
+        j = json.loads(get("https://m.stock.naver.com/api/stocks/marketValue/%s?page=%d&pageSize=100" % (market, page)))
+        st = j.get("stocks") or []
+        if not st:
+            break
+        for s in st:
+            v = _num(s.get("marketValue"))
+            if first is None:
+                first = {k: s.get(k) for k in ("itemCode", "stockName", "marketValue", "marketValueHangeul")}
+            if v:
+                tot += v
+        if len(st) < 100:
+            break
+        page += 1
+        time.sleep(0.2)
+    diag["cap_" + market] = {"first": first, "pages": page, "sum_raw": tot}
+    return tot * 1e8   # 억원 → 원
+
+
+def naver_pbr(codes):
+    """상위 종목 PBR 을 시가총액 가중 합산: Σ시총 / Σ(시총/PBR)."""
+    num = den = 0.0; used = 0
+    for c in codes:
+        try:
+            j = json.loads(get("https://m.stock.naver.com/api/stock/%s/integration" % c))
+            info = {t.get("code"): t.get("value") for t in j.get("totalInfos", [])}
+            cap_txt = info.get("marketValue") or ""
+            jo = re.search(r"([\d,]+)조", cap_txt); ek = re.search(r"([\d,]+)억", cap_txt)
+            cap = (_num(jo.group(1)) * 1e12 if jo else 0) + (_num(ek.group(1)) * 1e8 if ek else 0)
+            pbr = _num(info.get("pbr"))
+            if cap > 0 and pbr and pbr > 0:
+                num += cap; den += cap / pbr; used += 1
+        except Exception:
+            pass
+        time.sleep(0.1)
+    diag["pbr_stocks"] = used
+    return num / den if den > 0 and used >= 100 else None
+
+
+def valuation_series(days, close, key, hold_days):
+    """보도 값 PER/PBR 을 (지수 ÷ 배수)로 바꿔 날짜 보간 → 날짜별 배수 = 지수 ÷ 보간값."""
+    try:
+        v = json.load(open("kospi_valuation.json", encoding="utf-8"))
+    except Exception as e:
+        diag["valuation"] = repr(e); return [None] * len(days), None, {}
+    idx = {d: c for d, c in zip(days, close)}
+    pts = []
+    for p in v.get(key, []):
+        d = p["date"]
+        k = idx.get(d)
+        if k is None:   # 휴장일이면 직전 거래일 종가
+            prev = [x for x in days if x <= d]
+            k = idx[prev[-1]] if prev else None
+        if k and p.get("value"):
+            pts.append((datetime.strptime(d, "%Y-%m-%d").date(), k / float(p["value"])))
+    pts.sort()
+    base = [None] * len(days)
+    for i, d in enumerate(days):
+        dd = datetime.strptime(d, "%Y-%m-%d").date()
+        for (a, va), (b, vb) in zip(pts, pts[1:]):
+            if a <= dd <= b:
+                base[i] = va + (vb - va) * (dd - a).days / max(1, (b - a).days); break
+        if base[i] is None and pts and dd > pts[-1][0] and (dd - pts[-1][0]).days <= hold_days:
+            base[i] = pts[-1][1]
+    mult = [close[i] / base[i] if base[i] else None for i in range(len(days))]
+    last = v.get(key, [])[-1] if v.get(key) else None
+    return mult, last, v.get("ref", {})
+
+
+def norm_score(x, ref):
+    """참고 범위(lo~hi 를 5~95% 구간으로 보는 정규분포 근사)에서 몇 백분위인지."""
+    if x is None or not ref:
+        return None
+    sd = (ref["hi"] - ref["lo"]) / 3.29
+    z = (x - ref["mean"]) / sd
+    return round(50 * (1 + math.erf(z / math.sqrt(2))), 1)
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else "kospi_heat.json"
     K = kospi_daily()
@@ -152,7 +245,7 @@ def main():
         etf_ok = False; diag["etf"] = repr(e)[:200]
 
     # 시장 폭: 시가총액 상위 200종목의 20일 수익률 중앙값
-    med20 = [None] * n
+    med20 = [None] * n; series = []; top_list = []
     try:
         codes = top_codes(200)
         series = []
@@ -163,6 +256,7 @@ def main():
                 pass
             time.sleep(0.15)
         diag["breadth_stocks"] = len(series)
+        top_list = codes
         for i in range(20, n):
             d0, d1 = days[i - 20], days[i]
             rs = sorted(s[d1] / s[d0] - 1 for s in series if d0 in s and d1 in s and s[d0] > 0)
@@ -173,6 +267,37 @@ def main():
         diag["breadth"] = repr(e)[:200]
 
     credit, credit_last = credit_series(days)
+    try:
+        KQ = kosdaq_close()
+    except Exception as e:
+        KQ = {}; diag["kosdaq"] = repr(e)[:200]
+    kq = [KQ.get(d) for d in days]
+    for i in range(1, n):
+        if kq[i] is None:
+            kq[i] = kq[i - 1]
+    # 실제 시가총액(오늘, 네이버 전 종목 합산) → 과거는 지수 비율로 되돌려 계산
+    cap_ks = cap_kq = None
+    try:
+        cap_ks = naver_total_cap("KOSPI"); cap_kq = naver_total_cap("KOSDAQ")
+    except Exception as e:
+        diag["cap"] = repr(e)[:200]
+    capK = [cap_ks * close[i] / close[-1] if cap_ks else None for i in range(n)]
+    capQ = [cap_kq * kq[i] / kq[-1] if (cap_kq and kq[i] and kq[-1]) else None for i in range(n)]
+
+    # 밸류에이션: 네이버 상위 200종목 합산 PBR 을 오늘 값으로 기록에 덧붙임
+    try:
+        pbr_now = naver_pbr(top_list[:200]) if top_list else None
+        if pbr_now:
+            v = json.load(open("kospi_valuation.json", encoding="utf-8"))
+            lst = [p for p in v["pbr"] if p["date"] != days[-1]]
+            lst.append({"date": days[-1], "value": round(pbr_now, 3), "src": "네이버 시총 상위 200종목 합산(자동)"})
+            v["pbr"] = sorted(lst, key=lambda p: p["date"])
+            json.dump(v, open("kospi_valuation.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            diag["pbr_now"] = round(pbr_now, 3)
+    except Exception as e:
+        diag["pbr"] = repr(e)[:200]
+    per, per_last, ref = valuation_series(days, close, "per", 45)
+    pbr, pbr_last, _ = valuation_series(days, close, "pbr", 200)
 
     # 파생 지표
     def ret(k, i):
@@ -186,46 +311,73 @@ def main():
     for i in range(21, n):
         w = dr[i - 19:i + 1]; mu = sum(w) / 20
         vol20[i] = math.sqrt(sum((x - mu) ** 2 for x in w) / 19) * math.sqrt(252)
-    # 시가총액은 지수에 비례한다고 보고(상장·증자 효과 무시) 지수로 나눠 규모 변화를 지움
-    turn20 = [sum(value[i - 19:i + 1]) / 20 / close[i] if i >= 19 else None for i in range(n)]
+    turn20 = [sum(value[i - 19:i + 1]) / 20 / capK[i] if i >= 19 and capK[i] else None for i in range(n)]
     ind20 = [None] * n
     for i in range(19, n):
         w = ind[i - 19:i + 1]
-        if all(x is not None for x in w):
-            ind20[i] = sum(w) / close[i]
+        if all(x is not None for x in w) and capK[i]:
+            ind20[i] = sum(w) / capK[i]
     levsh = [None] * n
     if etf_ok:
         for i in range(4, n):
-            a, b = sum(lev[i - 4:i + 1]), sum(inv[i - 4:i + 1])
-            levsh[i] = a / (a + b) if a + b > 0 else None
+            a2, b2 = sum(lev[i - 4:i + 1]), sum(inv[i - 4:i + 1])
+            levsh[i] = a2 / (a2 + b2) if a2 + b2 > 0 else None
     gapb = [r20[i] - med20[i] if (r20[i] is not None and med20[i] is not None) else None for i in range(n)]
-    # 신용융자 약 3개월(60거래일) 증가율 → 점수: 0% = 50, +20% 이상 = 100, -20% 이하 = 0
+    # 시장 폭 악화: 상위 200종목 중 60일선 위 종목 비율의 20거래일 감소폭(지수 20일 수익률이 플러스일 때만)
+    above60 = [None] * n
+    if series:
+        for i in range(60, n):
+            win = days[i - 59:i + 1]; cnt = tot = 0
+            for sd in series:
+                vals = [sd.get(d) for d in win]
+                if all(vals):
+                    tot += 1; cnt += vals[-1] > sum(vals) / 60
+            above60[i] = cnt / tot if tot >= 50 else None
+    bdet = [above60[i - 20] - above60[i] if i >= 80 and above60[i] is not None and above60[i - 20] is not None else None for i in range(n)]
+    # 신용융자
     cr60 = [credit[i] / credit[i - 60] - 1 if i >= 60 and credit[i] and credit[i - 60] else None for i in range(n)]
     cr_score = [None if v is None else round(max(0, min(100, 50 + v * 250)), 1) for v in cr60]
+    cratio = [credit[i] * 1e12 / (capK[i] + capQ[i]) if credit[i] and capK[i] and capQ[i] else None for i in range(n)]
+    # 기업이익 괴리: 60일 주가 수익률 − 60일 선행 EPS 변화율(EPS = 지수 ÷ 선행 PER)
+    eps = [close[i] / per[i] if per[i] else None for i in range(n)]
+    egap = [r60[i] - (eps[i] / eps[i - 60] - 1) if i >= 60 and r60[i] is not None and eps[i] and eps[i - 60] else None for i in range(n)]
 
-    p_gap200, p_r60, p_vol = pct_series(gap200), pct_series(r60), pct_series(vol20)
-    s_vol = [None if p_vol[i] is None or r60[i] is None else (p_vol[i] if r60[i] >= 0.10 else 0.0) for i in range(n)]
+    def clip_score(v, slope):
+        return None if v is None else round(max(0, min(100, 50 + v * slope)), 1)
+
+    p_vol = pct_series(vol20)
+    s_vol = [None if p_vol[i] is None or r60[i] is None else round(p_vol[i] * max(0.0, min(1.0, r60[i] / 0.15)), 1) for i in range(n)]
     p_ind = pct_series(ind20)
     s_ind = [None if p_ind[i] is None or r60[i] is None else (p_ind[i] if r60[i] > 0 else 0.0) for i in range(n)]
+    p_bdet = pct_series(bdet)
+    s_bdet = [None if p_bdet[i] is None or r20[i] is None else (p_bdet[i] if r20[i] > 0 else 0.0) for i in range(n)]
+    rf = ref or {}
 
+    # (키, 영역, 이름, 설명, 배점, 원값, 점수 0~100, 표시 형식)
     comps = [
-        ("gap200", "장기 추세 이격", "KOSPI가 200일 이동평균에서 위로 벗어난 정도(5년 백분위).", 0.5, gap200, p_gap200, "pct"),
-        ("r60", "상승 속도", "KOSPI 60일 수익률(5년 백분위). 석 달 안에 얼마나 빨리 올랐는지.", 0.5, r60, p_r60, "pct"),
-        ("vol", "상승장 변동성", "60일 수익률 +10% 이상일 때만 20일 변동성 백분위, 아니면 0. 오르면서 흔들림이 커지면 막판 과열.", 1, vol20, s_vol, "pct1"),
-        ("credit", "신용융자 증가율", "신용거래융자 잔고(코스피+코스닥) 약 3개월 증가율. 0% = 50점, +20% 이상 = 100점, -20% 이하 = 0점.", 1, cr60, cr_score, "pct"),
-        ("lev", "레버리지 선호", "레버리지 ETF 거래대금 ÷ (레버리지+인버스) 5일 합(KODEX·TIGER 레버리지, KODEX 인버스·200선물인버스2X, 5년 백분위).", 1, levsh, pct_series(levsh), "pct1"),
-        ("ind", "개인 순매수", "KOSPI 개인 순매수 20일 누적(시총 대비, 5년 백분위). 60일 수익률이 플러스일 때만 반영, 하락장 물타기는 0.", 1, ind20, s_ind, "ind"),
-        ("breadth", "지수-종목 괴리", "KOSPI 20일 수익률 − 시가총액 상위 200종목 20일 수익률 중앙값(5년 백분위). 소수 대형주만 오르는 좁은 상승일수록 과열.", 1, gapb, pct_series(gapb), "pp"),
-        ("turn", "회전율", "거래대금 20일 평균 ÷ 시가총액(지수로 대신, 5년 백분위). 시장 규모가 커진 효과를 뺀 거래 열기.", 1, turn20, pct_series(turn20), "turn"),
+        ("gap200", "가격", "장기 추세 이격", "200일선 대비 이격률(5년 백분위).", 10, gap200, pct_series(gap200), "pct"),
+        ("r60", "가격", "상승 속도", "60일 수익률(5년 백분위).", 10, r60, pct_series(r60), "pct"),
+        ("vol", "가격", "상승장 변동성", "20일 변동성 백분위 × 상승률 가중(60일 수익률 0% → 0배, +15% 이상 → 1배).", 5, vol20, s_vol, "pct1"),
+        ("credit", "투기", "신용융자 증가율", "신용거래융자 잔고 60거래일 증가율. 0% = 50점, +20% 이상 = 100점, -20% 이하 = 0점.", 10, cr60, cr_score, "pct"),
+        ("cratio", "투기", "신용융자 잔고 비율", "신용거래융자 잔고 ÷ 코스피·코스닥 시가총액. 2020~2025년 평균 0.77%를 50점으로 한 정규분포 근사(0.57~0.97%를 5~95%).", 10, cratio, [norm_score(v, rf.get("credit_ratio")) for v in cratio], "pct2"),
+        ("lev", "투기", "레버리지 선호", "레버리지 ETF 거래대금 ÷ (레버리지+인버스) 5일 합(5년 백분위).", 5, levsh, pct_series(levsh), "pct1"),
+        ("per", "가치", "12개월 선행 PER", "FnGuide 기준 보도 값(사이 날짜는 선행 EPS 보간). 10년 평균 10.25배·분포 8.6~12.2배 기준 정규분포 근사 백분위.", 10, per, [norm_score(v, rf.get("per")) for v in per], "x"),
+        ("pbr", "가치", "PBR", "후행 PBR(한국거래소 보도 값 + 네이버 상위 200종목 합산). 1.0배·0.8~1.2배 기준 정규분포 근사 백분위.", 5, pbr, [norm_score(v, rf.get("pbr")) for v in pbr], "x"),
+        ("egap", "가치", "기업이익 괴리", "60일 주가 수익률 − 60일 선행 EPS 변화율. 0%p = 50점, +20%p 이상 = 100점(주가가 이익보다 빨리 오름).", 5, egap, [clip_score(v, 250) for v in egap], "pp"),
+        ("breadth", "시장 구조", "지수·종목 괴리", "KOSPI 20일 수익률 − 시가총액 상위 200종목 20일 수익률 중앙값(5년 백분위).", 10, gapb, pct_series(gapb), "pp"),
+        ("bdet", "시장 구조", "시장 폭 악화", "상위 200종목 중 60일선 위 종목 비율의 20거래일 감소폭(5년 백분위). 지수 20일 수익률이 플러스일 때만 반영.", 5, bdet, s_bdet, "pp"),
+        ("turn", "투자 심리", "거래 회전율", "거래대금 20일 평균 ÷ 코스피 시가총액(5년 백분위).", 10, turn20, pct_series(turn20), "pct2"),
+        ("ind", "투자 심리", "개인 추격매수", "상승장(60일 수익률 플러스) 개인 순매수 20일 누적 ÷ 시가총액(5년 백분위). 하락장 물타기는 0점.", 5, ind20, s_ind, "ind"),
     ]
+    TOTW = sum(c[4] for c in comps)
     comp_score = [None] * n
     for i in range(n):
         num = den = 0.0
         for c in comps:
-            s = c[5][i]
-            if s is not None:
-                num += s * c[3]; den += c[3]
-        if den >= 4:
+            sc = c[6][i]
+            if sc is not None:
+                num += sc * c[4]; den += c[4]
+        if den >= 60:
             comp_score[i] = round(num / den, 1)
 
     last = max(i for i in range(n) if comp_score[i] is not None)
@@ -241,19 +393,22 @@ def main():
             return "%+.2f%%" % (v * 100)
         if kind == "pct1":
             return "%.1f%%" % (v * 100)
+        if kind == "pct2":
+            return "%.2f%%" % (v * 100)
+        if kind == "x":
+            return "%.2f배" % v
         if kind == "pp":
             return "%+.2f%%p" % (v * 100)
         if kind == "ind":
-            return "{:+,.0f}억원".format(v * close[i] / 1e8)
-        if kind == "turn":
-            return "%.1f조원" % (v * close[i] / 1e12)
+            return "{:+,.0f}억원".format(v * capK[i] / 1e8)
         return str(v)
 
     out_comps = []
-    for key, nm, desc, w, raw, sc, kind in comps:
+    for key, area, nm, desc, w, raw, sc, kind in comps:
         cur = sc[last]
-        o = {"key": key, "name": nm, "desc": desc, "weight": w, "value": fmt(kind, raw[last], last),
-             "score": None if cur is None else round(cur), "d1": back(sc, 1), "w1": back(sc, 5), "m1": back(sc, 21),
+        o = {"key": key, "area": area, "name": nm, "desc": desc, "weight": w, "value": fmt(kind, raw[last], last),
+             "score": None if cur is None else round(cur), "points": None if cur is None else round(cur * w / 100, 1),
+             "d1": back(sc, 1), "w1": back(sc, 5), "m1": back(sc, 21),
              "spark": [None if v is None else round(v) for v in sc[max(0, last - 249):last + 1]]}
         for k in ("d1", "w1", "m1"):
             o[k] = None if o[k] is None else round(o[k])
@@ -290,7 +445,9 @@ def main():
         "history": hist,
         "events": events[-8:],
         "credit_last": None if not credit_last else {"date": credit_last[0].isoformat(), "value": credit_last[1]},
-        "notes": "점수는 각 지표의 최근 5년(1,250거래일) 백분위(신용융자는 증가율 구간 점수). 종합 점수는 가중 평균(①② 0.5, 나머지 1). 시장 폭은 현재 시가총액 상위 200종목 기준(생존 편향 있음), 회전율·개인 순매수는 시가총액을 지수 수준으로 대신했다. 신용융자는 보도 값을 보간해 쓴다.",
+        "per_last": per_last, "pbr_last": pbr_last, "total_weight": TOTW,
+        "caps": {"kospi": cap_ks, "kosdaq": cap_kq},
+        "notes": "13개 지표·100점 배점(가격 25, 투기 25, 가치 20, 시장 구조 15, 투자 심리 15). 각 지표를 0~100점으로 매긴 뒤 배점만큼 반영한다. 백분위는 최근 5년(1,250거래일) 기준이고, PER·PBR·신용 비율은 과거 일별 자료가 없어 장기 평균·범위 기준 정규분포 근사, 신용 증가율·기업이익 괴리는 구간 점수다. 시가총액은 오늘 네이버 전 종목 합산 값을 지수 비율로 과거에 되돌려 쓰고(상장·증자 효과 제외), 시장 폭은 현재 시가총액 상위 200종목 기준(생존 편향). 신용융자·PER·PBR 보도 값은 사이 날짜를 보간한다.",
         "diag": diag,
     }
     for k in ("d1", "w1", "m1"):
