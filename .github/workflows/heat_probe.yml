@@ -1,0 +1,24 @@
+name: kospi-heat-probe
+# 한국 과열도 지수 데이터 소스 점검(일회성)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/heat_probe.yml", "scripts/heat_probe.py"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/heat_probe.py
+        env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add heat_probe.json
+          git commit -m "과열도 데이터 소스 점검 결과" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 5; done
