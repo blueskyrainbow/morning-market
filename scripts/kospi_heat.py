@@ -27,11 +27,11 @@ INV = ["114800", "252670"]      # KODEX 인버스, KODEX 200선물인버스2X
 diag = {}
 
 
-def get(url, headers=None, tries=3):
+def get(url, headers=None, tries=3, timeout=40):
     h = {"User-Agent": UA}; h.update(headers or {})
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=40) as f:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as f:
                 b = f.read()
             try:
                 return b.decode("utf-8")
@@ -146,7 +146,7 @@ def naver_total_cap(market):
     """네이버 시가총액 순위 목록을 끝까지 합산(원). 항목 marketValue 단위는 첫 항목으로 확인해 diag 에 남김."""
     tot, page, first = 0.0, 1, None
     while page <= 40:
-        j = json.loads(get("https://m.stock.naver.com/api/stocks/marketValue/%s?page=%d&pageSize=100" % (market, page)))
+        j = json.loads(get("https://m.stock.naver.com/api/stocks/marketValue/%s?page=%d&pageSize=100" % (market, page), tries=2, timeout=15))
         st = j.get("stocks") or []
         if not st:
             break
@@ -166,10 +166,12 @@ def naver_total_cap(market):
 
 def naver_pbr(codes):
     """상위 종목 PBR 을 시가총액 가중 합산: Σ시총 / Σ(시총/PBR)."""
-    num = den = 0.0; used = 0
+    num = den = 0.0; used = 0; t0 = time.time()
     for c in codes:
+        if time.time() - t0 > 240:
+            diag["pbr_budget"] = "4분 초과로 중단"; break
         try:
-            j = json.loads(get("https://m.stock.naver.com/api/stock/%s/integration" % c))
+            j = json.loads(get("https://m.stock.naver.com/api/stock/%s/integration" % c, tries=1, timeout=10))
             info = {t.get("code"): t.get("value") for t in j.get("totalInfos", [])}
             cap_txt = info.get("marketValue") or ""
             jo = re.search(r"([\d,]+)조", cap_txt); ek = re.search(r"([\d,]+)억", cap_txt)
@@ -223,6 +225,18 @@ def norm_score(x, ref):
     return round(50 * (1 + math.erf(z / math.sqrt(2))), 1)
 
 
+T0 = time.time()
+
+
+def stage(name):
+    diag.setdefault("t", {})[name] = round(time.time() - T0)
+    print("stage", name, round(time.time() - T0), flush=True)
+    try:   # 도중에 시간 제한으로 끊기면 어디까지 했는지 남도록(성공하면 지워짐)
+        json.dump({"progress": name, "diag": diag}, open("kospi_heat_err.json", "w", encoding="utf-8"), ensure_ascii=False, default=str)
+    except Exception:
+        pass
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else "kospi_heat.json"
     K = kospi_daily()
@@ -231,7 +245,7 @@ def main():
     close = [K[d]["close"] for d in days]
     value = [K[d]["value"] for d in days]
     ind = [K[d]["ind"] for d in days]
-    diag["kospi"] = [days[0], days[-1], n]
+    diag["kospi"] = [days[0], days[-1], n]; stage("kospi")
 
     # 레버리지·인버스 ETF 거래대금
     lev = [0.0] * n; inv = [0.0] * n; etf_ok = True
@@ -266,6 +280,7 @@ def main():
     except Exception as e:
         diag["breadth"] = repr(e)[:200]
 
+    stage("breadth")
     credit, credit_last = credit_series(days)
     try:
         KQ = kosdaq_close()
@@ -296,6 +311,7 @@ def main():
             diag["pbr_now"] = round(pbr_now, 3)
     except Exception as e:
         diag["pbr"] = repr(e)[:200]
+    stage("caps_pbr")
     per, per_last, ref = valuation_series(days, close, "per", 45)
     pbr, pbr_last, _ = valuation_series(days, close, "pbr", 200)
 
@@ -369,6 +385,7 @@ def main():
         ("turn", "투자 심리", "거래 회전율", "거래대금 20일 평균 ÷ 코스피 시가총액(5년 백분위).", 10, turn20, pct_series(turn20), "pct2"),
         ("ind", "투자 심리", "개인 추격매수", "상승장(60일 수익률 플러스) 개인 순매수 20일 누적 ÷ 시가총액(5년 백분위). 하락장 물타기는 0점.", 5, ind20, s_ind, "ind"),
     ]
+    stage("scores")
     TOTW = sum(c[4] for c in comps)
     comp_score = [None] * n
     for i in range(n):
