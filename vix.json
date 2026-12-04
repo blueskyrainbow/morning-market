@@ -1,5 +1,5 @@
 {
- "source": "Cboe daily prices (VIX_History.csv, VIX3M_History.csv) + Yahoo ^VIX·^VIX3M (2026-12-03, Cboe 파일 게시 전)",
+ "source": "Cboe daily prices (VIX_History.csv, VIX3M_History.csv)",
  "date": "2026-12-03",
  "label": "12/03",
  "vix": 18.46,
@@ -1141,5 +1141,5 @@
    "value": 18.46
   }
  ],
- "fetched": "2026-12-04T07:45+09:00"
+ "fetched": "2026-12-04T11:36+09:00"
 }
