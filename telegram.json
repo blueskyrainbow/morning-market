@@ -1,8 +1,26 @@
 {
  "channel": "globalmktinsight",
  "channel_url": "https://t.me/globalmktinsight",
- "updated": "2026-12-06T19:45+09:00",
+ "updated": "2026-12-07T07:27+09:00",
  "posts": [
+  {
+   "id": 8061,
+   "time": "2026-12-07T07:22+09:00",
+   "label": "12/07 07:22",
+   "title": "글로벌 마켓 브리핑(12월 7일)",
+   "excerpt": "오픈AI에 엔비디아까지..겹악재에 나스닥 2.4%↓ *Key Indices 1. 미국증시 주요지수 -다우존스 산업평균: 50,760.79./ -0.77% - S&P500: 7,29…",
+   "fwd": null,
+   "url": "https://t.me/globalmktinsight/8061"
+  },
+  {
+   "id": 8060,
+   "time": "2026-12-07T07:22+09:00",
+   "label": "12/07 07:22",
+   "title": "(12/7) Global Market Snapshot",
+   "excerpt": "◆ 미국 증시 - DOW: 50,760.79p (-396.08p, -0.77%) - S&P500: 7,297.07p (-108.91p, -1.47%) - NASDAQ: 24,186…",
+   "fwd": null,
+   "url": "https://t.me/globalmktinsight/8060"
+  },
   {
    "id": 8059,
    "time": "2026-12-04T16:58+09:00",
@@ -72,7 +90,7 @@
    "label": "12/03 16:55",
    "title": "한국&중국 마켓 클로징(12월 3일)",
    "excerpt": "코스피, 저점대비 +20% # 국내 마감 ▶️ Summary · 코스피 5,518.27(+3.17%), 코스닥 756.13(+3.27%) · 외국인과 기관 동반 순매수에 양 시장 …",
-   "fwd": null,
+   "fwd": "[미래에셋박수진] 중국/홍콩 증시를 봅니다",
    "url": "https://t.me/globalmktinsight/8050"
   },
   {
@@ -92,24 +110,6 @@
    "excerpt": "스노우플레이크 매출 +45%에도 제품 마진 하락…마이크로소프트와 수십억달러 규모 인프라 약정 확대 스노우플레이크의 FY2027 3분기 제품 매출은 16.8억달러(+45% YoY)로…",
    "fwd": null,
    "url": "https://t.me/globalmktinsight/8048"
-  },
-  {
-   "id": 8047,
-   "time": "2026-12-03T07:39+09:00",
-   "label": "12/03 07:39",
-   "title": "글로벌 마켓 브리핑(12월 3일)",
-   "excerpt": "AI 기술주 약세..다우는 7거래일 연속↑ *Key Indices 1. 미국증시 주요지수 - 다우존스 산업평균: 51,257.32/ +0.63% - S&P500: 7,401.26/…",
-   "fwd": null,
-   "url": "https://t.me/globalmktinsight/8047"
-  },
-  {
-   "id": 8046,
-   "time": "2026-12-03T07:39+09:00",
-   "label": "12/03 07:39",
-   "title": "(12/3) Global Market Snapshot",
-   "excerpt": "◆ 미국 증시 - DOW: 51,257.32p (+321.99p, +0.63%) - S&P500: 7,401.41p (-2.79p, -0.04%) - NASDAQ: 24,689.0…",
-   "fwd": null,
-   "url": "https://t.me/globalmktinsight/8046"
   }
  ]
 }
