@@ -1,8 +1,17 @@
 {
  "channel": "globalmktinsight",
  "channel_url": "https://t.me/globalmktinsight",
- "updated": "2026-12-07T08:57+09:00",
+ "updated": "2026-12-07T09:53+09:00",
  "posts": [
+  {
+   "id": 8063,
+   "time": "2026-12-07T09:37+09:00",
+   "label": "12/07 09:37",
+   "title": "월스파 뉴스(12/7)",
+   "excerpt": "B300·GB300 임대계약 가격 첫 월간 하락(-10%)…GPU 임대시장 내 가격 차별화 반도체 전문 조사기관 SemiAnalysis에 따르면 엔비디아 B300·GB300의 11…",
+   "fwd": null,
+   "url": "https://t.me/globalmktinsight/8063"
+  },
   {
    "id": 8062,
    "time": "2026-12-07T08:30+09:00",
@@ -101,15 +110,6 @@
    "excerpt": "코스피, 저점대비 +20% # 국내 마감 ▶️ Summary · 코스피 5,518.27(+3.17%), 코스닥 756.13(+3.27%) · 외국인과 기관 동반 순매수에 양 시장 …",
    "fwd": null,
    "url": "https://t.me/globalmktinsight/8050"
-  },
-  {
-   "id": 8049,
-   "time": "2026-12-03T10:14+09:00",
-   "label": "12/03 10:14",
-   "title": "마켓 뷰 (12월 3일)",
-   "excerpt": "Summary: 오늘은 반도체보다 전력 -코스피 5,398.07(+49.21p, +0.92%), 코스닥 746.22(+14.02p, +1.91%) -코스피 6거래일째 상승..뚜렷한…",
-   "fwd": null,
-   "url": "https://t.me/globalmktinsight/8049"
   }
  ]
 }
