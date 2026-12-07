@@ -4,12 +4,12 @@
  "value": 40,
  "rating": "fear",
  "rating_ko": "공포",
- "updated": "2026-12-05T08:59+09:00",
- "updated_label": "12/05 08:59",
- "previous_close": 47.11,
- "previous_1_week": 29.46,
- "previous_1_month": 34.17,
- "previous_1_year": 36.03,
+ "updated": "2026-12-07T17:48+09:00",
+ "updated_label": "12/07 17:48",
+ "previous_close": 39.83,
+ "previous_1_week": 30.03,
+ "previous_1_month": 24.35,
+ "previous_1_year": 38.14,
  "parts": [
   {
    "key": "market_momentum_sp500",
@@ -92,7 +92,7 @@
    "value": 39.83
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "value": 39.83
   }
  ],
@@ -1098,9 +1098,9 @@
    "value": 39.8
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "value": 39.8
   }
  ],
- "fetched": "2026-12-06T17:29+09:00"
+ "fetched": "2026-12-07T18:06+09:00"
 }
