@@ -598,6 +598,17 @@ def main():
     if hd:
         diag["hy_last"] = [hd[-1], hv[-1], hs.get(hd[-1])]
     NA = [None] * n
+    # 외국인 선물 순매수(억원): 기록 파일(kospi_futures.json) 기반, 5거래일 연속 값이 있을 때만 5일 누적
+    fut5 = [None] * n
+    try:
+        fh = {x["date"]: float(x["foreign"]) for x in json.load(open("kospi_futures.json", encoding="utf-8"))["history"]}
+        for i in range(4, n):
+            w = [fh.get(days[k]) for k in range(i - 4, i + 1)]
+            if all(v is not None for v in w):
+                fut5[i] = sum(w)
+        diag["fut_days"] = len(fh)
+    except Exception as e:
+        diag["futures"] = repr(e)[:120]
 
     heat = [
         ("gap200", "가격", "장기 추세 이격", "200일선 대비 이격률(5년 백분위).", 10, gap200, P5(gap200), "pct"),
@@ -629,7 +640,7 @@ def main():
     risk = [
         ("rbd", "", "시장 폭 약화", "지수 상승에도 상승 종목 감소: 시총 상위 200종목 중 60일선 위 종목 비율의 20거래일 감소폭(5년 백분위). 지수 20일 수익률이 플러스일 때만 반영.", 20, bdet, s_bdet, "pp"),
         ("rfo", "", "외국인 현물 수급", "지속적 순매도: 외국인 순매수 20일 누적 ÷ 시가총액을 5년 백분위로 보고, 순매도가 클수록 높게.", 15, fo20, inv_(P5(fo20)), "ind"),
-        ("rft", "", "외국인 선물 수급", "외국인 선물 투자자별 일별 자료를 GitHub 서버에서 받을 수 없어 반영하지 못합니다(이 지표를 뺀 나머지 배점으로 환산).", 10, NA, NA, "na"),
+        ("rft", "", "외국인 선물 수급", "외국인 코스피200 선물 5거래일 누적 순매수(KRX 확인 값을 kospi_futures.json 에 기록, 5일 연속 값이 있을 때만 계산). -20,000억원 이하 = 100점, +20,000억원 이상 = 0점.", 10, fut5, [None if v is None else clip(50 - v / 400) for v in fut5], "fut"),
         ("reps", "", "12개월 선행 EPS 변화", "이익 전망 하락: 선행 EPS(지수÷선행 PER)의 60거래일 변화율. +12.5% 이상 = 0점, -12.5% 이하 = 100점.", 15, eps60, [None if v is None else clip(50 - v * 400) for v in eps60], "pct"),
         ("rtr", "", "코스피 추세 이탈", "종가가 20·60·120·200일선 아래에 있는 선의 수 × 25점.", 15, below, [None if v is None else v * 25 for v in below], "cnt"),
         ("rvk", "", "변동성 변화", "KOSPI 20일 실현변동성의 10거래일 변화율(5년 백분위). VKOSPI 일별 자료가 부족해 실현변동성으로 대신합니다.", 10, vch10, P5(vch10), "pct"),
@@ -680,6 +691,8 @@ def main():
             return "%.2f%%p · %s" % (v, hy_stg[i] if hy_stg[i] else "·")
         if kind == "ind":
             return "{:+,.0f}억원".format(v * capK[i] / 1e8)
+        if kind == "fut":
+            return "{:+,.0f}억원(5일)".format(v)
         return str(v)
 
     def pack(cs, sc):
@@ -689,7 +702,7 @@ def main():
         for key, area, nm, desc, w, raw, s_, kind in cs:
             cur = s_[last]
             o = {"key": key, "area": area, "name": nm, "desc": desc, "weight": round(w, 1), "na": kind == "na" or cur is None,
-                 "value": "데이터 없음" if kind == "na" else fmt(kind, raw[last], last),
+                 "value": "데이터 없음" if (kind == "na" or (kind == "fut" and raw[last] is None)) else fmt(kind, raw[last], last),
                  "score": None if cur is None else round(cur),
                  "points": None if cur is None else round(cur * w / den, 1),
                  "d1": back(s_, 1), "w1": back(s_, 5), "m1": back(s_, 21),
@@ -786,7 +799,7 @@ def main():
                "notes": "7개 지표를 각각 최근 1년(250거래일) 안에서 몇 백분위인지 0~100점으로 바꿔 같은 비중으로 평균(25 미만 극단적 공포, 25~45 공포, 45~55 중립, 55~75 탐욕, 75 이상 극단적 탐욕). 유니버스는 현재 시가총액 상위 코스피 200+코스닥 150종목이라 생존 편향이 있다."},
         "risk": {"score": None if sc_r[last] is None else round(sc_r[last]), "state": rks, "signal": rksig,
                  "d1": back(sc_r, 1), "w1": back(sc_r, 5), "m1": back(sc_r, 21), "components": comps_r, "history": hist_of(sc_r),
-                 "notes": "8개 지표·100점 배점(시장 폭 20, 외국인 현물 15, 외국인 선물 10, 선행 EPS 15, 추세 이탈 15, 변동성 10, 환율 5, 하이일드 10). 점수가 높을수록 고점 위험이 큼(30 미만 낮음, 30~50 보통, 50~70 경계, 70 이상 높음). 자료를 받을 수 없는 외국인 선물 수급은 빼고 나머지 배점으로 환산한다."},
+                 "notes": "8개 지표·100점 배점(시장 폭 20, 외국인 현물 15, 외국인 선물 10, 선행 EPS 15, 추세 이탈 15, 변동성 10, 환율 5, 하이일드 10). 점수가 높을수록 고점 위험이 큼(30 미만 낮음, 30~50 보통, 50~70 경계, 70 이상 높음). 외국인 선물 수급은 KRX 로그인 자료라 기록 파일에 5거래일 연속 값이 있을 때만 반영하고, 없으면 빼고 나머지 배점으로 환산한다."},
         "matrix": {"x": None if X is None else round(X), "y": None if Y is None else round(Y), "zone": zone, "action": act, "detail": det, "trail": trail},
         "diag": diag,
     }

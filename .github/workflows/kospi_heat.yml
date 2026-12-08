@@ -9,7 +9,7 @@ on:
     - cron: "10 22 * * 0-4"
   push:
     branches: [main]
-    paths: [".github/workflows/kospi_heat.yml", "scripts/kospi_heat.py", "kospi_credit.json", "kospi_valuation.json", "hy_manual.json"]
+    paths: [".github/workflows/kospi_heat.yml", "scripts/kospi_heat.py", "kospi_credit.json", "kospi_valuation.json", "hy_manual.json", "kospi_futures.json"]
   workflow_dispatch:
 permissions:
   contents: write
