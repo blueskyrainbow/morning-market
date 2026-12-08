@@ -1,11 +1,11 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 30.4,
- "value": 30,
+ "score": 30.6,
+ "value": 31,
  "rating": "fear",
  "rating_ko": "공포",
- "updated": "2026-12-09T05:07+09:00",
- "updated_label": "12/09 05:07",
+ "updated": "2026-12-09T05:57+09:00",
+ "updated_label": "12/09 05:57",
  "previous_close": 31.97,
  "previous_1_week": 32.46,
  "previous_1_month": 24.35,
@@ -20,7 +20,7 @@
   {
    "key": "stock_price_strength",
    "name": "주가 강도",
-   "score": 31.0,
+   "score": 30.8,
    "rating_ko": "공포"
   },
   {
@@ -32,7 +32,7 @@
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 27.8,
+   "score": 27.4,
    "rating_ko": "공포"
   },
   {
@@ -44,7 +44,7 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 15.2,
+   "score": 17.2,
    "rating_ko": "극단적 공포"
   },
   {
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-08",
-   "value": 30.4
+   "value": 30.6
   },
   {
    "date": "2026-12-09",
-   "value": 30.4
+   "value": 30.6
   }
  ],
  "history": [
@@ -1103,12 +1103,12 @@
   },
   {
    "date": "2026-12-08",
-   "value": 30.4
+   "value": 30.6
   },
   {
    "date": "2026-12-09",
-   "value": 30.4
+   "value": 30.6
   }
  ],
- "fetched": "2026-12-09T05:08+09:00"
+ "fetched": "2026-12-09T05:58+09:00"
 }
