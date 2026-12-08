@@ -1,6 +1,10 @@
-"""한국 주식시장(코스피) 과열도 지수 → kospi_heat.json
+"""한국 주식시장(코스피) 지수 3종 → kospi_heat.json
+  ① 코스피 과열도(15개 지표, 데이터가 없는 2개는 제외하고 남은 배점으로 환산)
+  ② 한국 공포·탐욕 지수(7개 지표 동일 가중, 최근 1년 백분위)
+  ③ 한국 고점 위험도(8개 지표, 데이터가 없는 1개는 제외)
+  ④ ①×③ 매매 매트릭스 위치
 
-8개 지표를 각각 0(냉각)~100(과열) 점수로 바꾸고 가중 평균한다.
+(아래는 초기 과열도 설명) 8개 지표를 각각 0(냉각)~100(과열) 점수로 바꾸고 가중 평균한다.
 점수는 대부분 '최근 5년(1,250거래일) 안에서 지금 값이 몇 번째로 높은가'(백분위)다.
 
  가격      ① 200일 이격(가중 0.5) ② 60일 수익률(가중 0.5) ③ 상승장 변동성
@@ -64,7 +68,7 @@ def kospi_daily():
     for r in rows:
         d = r["date"][:10]
         out[d] = {"close": float(r["tradePrice"]), "value": float(r.get("accTradePrice") or 0) * 1e6,
-                  "ind": r.get("individualStraightPurchasePrice")}
+                  "ind": r.get("individualStraightPurchasePrice"), "frn": r.get("foreignStraightPurchasePrice")}
     return out
 
 
@@ -95,18 +99,18 @@ def fchart(code, count=NDAYS):
     return out
 
 
-def pct_series(x, valid=None):
+def pct_series(x, win=None, minwin=None):
     """각 시점 t의 값이 직전 WIN 거래일(자신 포함) 안에서 몇 백분위인지. 표본이 MINWIN 미만이면 None."""
     out = [None] * len(x)
     for t, v in enumerate(x):
         if v is None:
             continue
-        lo = max(0, t - WIN + 1)
-        win = [w for w in x[lo:t + 1] if w is not None]
-        if len(win) < MINWIN:
+        lo = max(0, t - (win or WIN) + 1)
+        wv = [w for w in x[lo:t + 1] if w is not None]
+        if len(wv) < (minwin or MINWIN):
             continue
-        less = sum(1 for w in win if w < v); eq = sum(1 for w in win if w == v)
-        out[t] = round(100.0 * (less + 0.5 * eq) / len(win), 1)
+        less = sum(1 for w in wv if w < v); eq = sum(1 for w in wv if w == v)
+        out[t] = round(100.0 * (less + 0.5 * eq) / len(wv), 1)
     return out
 
 
@@ -225,6 +229,139 @@ def norm_score(x, ref):
     return round(50 * (1 + math.erf(z / math.sqrt(2))), 1)
 
 
+def top_codes_mkt(market, n):
+    codes = []
+    for p in range(1, 6):
+        j = json.loads(get("https://m.stock.naver.com/api/stocks/marketValue/%s?page=%d&pageSize=100" % (market, p)))
+        for s in j.get("stocks", []):
+            if s.get("stockEndType") == "stock":
+                codes.append(s["itemCode"])
+        if len(codes) >= n:
+            break
+    return codes[:n]
+
+
+def fred_daily(sid):
+    import csv, io
+    url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=%s" % (sid, (date.today() - timedelta(days=1200)).isoformat())
+    try:
+        t = get(url, tries=1, timeout=90)
+    except Exception:
+        req = urllib.request.Request(url, headers={"User-Agent": "curl/8.5.0", "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            t = r.read().decode("utf-8", "replace")
+    out = {}
+    for row in csv.reader(io.StringIO(t)):
+        if len(row) >= 2 and row[0][:1].isdigit():
+            try:
+                out[row[0]] = float(row[1])
+            except ValueError:
+                pass
+    if not out:
+        raise RuntimeError("FRED %s empty" % sid)
+    return out
+
+
+def yahoo_daily(sym, rng="7y"):
+    t = get("https://query1.finance.yahoo.com/v8/finance/chart/%s?range=%s&interval=1d" % (urllib.request.quote(sym), rng))
+    r = json.loads(t)["chart"]["result"][0]
+    out = {}
+    for ts, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
+        if c is not None:
+            out[datetime.fromtimestamp(ts, timezone(timedelta(hours=9))).date().isoformat()] = float(c)
+    return out
+
+
+def ffill_to(days, m):
+    """날짜→값 딕셔너리를 거래일에 맞춰 앞의 값으로 채움(첫 관측 이전은 None)."""
+    ks = sorted(m); out = []; j = 0; cur = None
+    for d in days:
+        while j < len(ks) and ks[j] <= d:
+            cur = m[ks[j]]; j += 1
+        out.append(cur)
+    return out
+
+
+def rsi_series(close, n=14):
+    out = [None] * len(close)
+    if len(close) <= n:
+        return out
+    g = [max(close[i] - close[i - 1], 0) for i in range(1, len(close))]
+    l = [max(close[i - 1] - close[i], 0) for i in range(1, len(close))]
+    ag = sum(g[:n]) / n; al = sum(l[:n]) / n
+    out[n] = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    for i in range(n + 1, len(close)):
+        ag = (ag * (n - 1) + g[i - 1]) / n; al = (al * (n - 1) + l[i - 1]) / n
+        out[i] = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    return out
+
+
+def stock_stats(series_list, days, w=252):
+    """종목 전체의 52주 신고가·신저가 종목 수, 상승·하락 종목 수, 대상 종목 수(날짜별)."""
+    from collections import deque
+    n = len(days)
+    hi = [0] * n; lo = [0] * n; tot = [0] * n; adv = [0] * n; dec = [0] * n; tr = [0] * n
+    for s in series_list:
+        a = []; last = None
+        for d in days:
+            v = s.get(d)
+            if v is not None:
+                last = v
+            a.append(last)
+        dh = deque(); dl = deque(); cnt = 0
+        for i, v in enumerate(a):
+            if v is None:
+                continue
+            cnt += 1
+            while dh and dh[0][0] <= i - w:
+                dh.popleft()
+            while dl and dl[0][0] <= i - w:
+                dl.popleft()
+            while dh and dh[-1][1] <= v:
+                dh.pop()
+            while dl and dl[-1][1] >= v:
+                dl.pop()
+            dh.append((i, v)); dl.append((i, v))
+            if cnt >= 200:
+                tot[i] += 1
+                if v >= dh[0][1]:
+                    hi[i] += 1
+                if v <= dl[0][1]:
+                    lo[i] += 1
+            if i >= 1:
+                c0 = s.get(days[i]); p0 = s.get(days[i - 1])
+                if c0 is not None and p0 is not None:
+                    tr[i] += 1
+                    if c0 > p0:
+                        adv[i] += 1
+                    elif c0 < p0:
+                        dec[i] += 1
+    return hi, lo, tot, adv, dec, tr
+
+
+def hy_stage(h_dates, h_vals):
+    """고점 신호 ⑤와 같은 3단계: 30일선 위(1차) → 60일선 위 2거래일(2차) → 3개월 저점 +40bp·30일선 위(3차)."""
+    res = {}
+    for k in range(len(h_vals)):
+        v = h_vals[k]
+        if k < 62:
+            continue
+        m30 = sum(h_vals[k - 29:k + 1]) / 30; m60 = sum(h_vals[k - 59:k + 1]) / 60
+        m60p = sum(h_vals[k - 60:k]) / 60
+        low63 = min(h_vals[k - 62:k + 1])
+        two = v > m60 and h_vals[k - 1] > m60p
+        if v > m30 and v - low63 >= 0.40:
+            sc, st = 100, "3차"
+        elif v > m30 and two:
+            sc, st = 67, "2차"
+        elif v > m30:
+            sc, st = 34, "1차"
+        else:
+            sc, st = 0, "해제"
+        res[h_dates[k]] = (sc, st, round(m30, 2), round(low63, 2))
+    return res
+
+
 T0 = time.time()
 
 
@@ -245,6 +382,7 @@ def main():
     close = [K[d]["close"] for d in days]
     value = [K[d]["value"] for d in days]
     ind = [K[d]["ind"] for d in days]
+    frn = [K[d].get("frn") for d in days]
     diag["kospi"] = [days[0], days[-1], n]; stage("kospi")
 
     # 레버리지·인버스 ETF 거래대금
@@ -281,6 +419,41 @@ def main():
         diag["breadth"] = repr(e)[:200]
 
     stage("breadth")
+    # 공포·탐욕 지수용 유니버스: 코스피 상위 200 + 코스닥 상위 150(코스피200·코스닥150 대용 350종목)
+    series_all = list(series)
+    try:
+        for c in top_codes_mkt("KOSDAQ", 150):
+            try:
+                series_all.append(fchart(c))
+            except Exception:
+                pass
+            time.sleep(0.15)
+    except Exception as e:
+        diag["kosdaq_stocks"] = repr(e)[:200]
+    diag["universe"] = len(series_all)
+    try:
+        bond_px = fchart("114260")      # KODEX 국고채3년
+    except Exception as e:
+        bond_px = {}; diag["bond"] = repr(e)[:200]
+    try:
+        fx = yahoo_daily("KRW=X")
+    except Exception as e:
+        fx = {}; diag["fx"] = repr(e)[:200]
+    try:
+        hy_raw = fred_daily("BAMLH0A0HYM2")
+    except Exception as e:
+        hy_raw = {}; diag["hy"] = repr(e)[:200]
+    try:
+        man = json.load(open("hy_manual.json", encoding="utf-8")).get("values", {})
+        for k, v in man.items():
+            hy_raw[k] = float(v)
+    except Exception as e:
+        diag["hy_manual"] = repr(e)[:120]
+    try:
+        kr10 = json.load(open("tape_hist.json", encoding="utf-8"))["_ecos"]["010210000"]
+    except Exception as e:
+        kr10 = {}; diag["kr10"] = repr(e)[:200]
+    stage("extra")
     credit, credit_last = credit_series(days)
     try:
         KQ = kosdaq_close()
@@ -368,40 +541,121 @@ def main():
     p_bdet = pct_series(bdet)
     s_bdet = [None if p_bdet[i] is None or r20[i] is None else (p_bdet[i] if r20[i] > 0 else 0.0) for i in range(n)]
     rf = ref or {}
+    P1 = lambda x: pct_series(x, 250, 120)
+    P5 = pct_series
+    inv_ = lambda a: [None if v is None else round(100 - v, 1) for v in a]
 
-    # (키, 영역, 이름, 설명, 배점, 원값, 점수 0~100, 표시 형식)
-    comps = [
-        ("gap200", "가격", "장기 추세 이격", "200일선 대비 이격률(5년 백분위).", 10, gap200, pct_series(gap200), "pct"),
-        ("r60", "가격", "상승 속도", "60일 수익률(5년 백분위).", 10, r60, pct_series(r60), "pct"),
-        ("vol", "가격", "상승장 변동성", "20일 변동성 백분위 × 상승률 가중(60일 수익률 0% → 0배, +15% 이상 → 1배).", 5, vol20, s_vol, "pct1"),
-        ("credit", "투기", "신용융자 증가율", "신용거래융자 잔고 60거래일 증가율. 0% = 50점, +20% 이상 = 100점, -20% 이하 = 0점.", 10, cr60, cr_score, "pct"),
-        ("cratio", "투기", "신용융자 잔고 비율", "신용거래융자 잔고 ÷ 코스피·코스닥 시가총액. 2020~2025년 평균 0.77%를 50점으로 한 정규분포 근사(0.57~0.97%를 5~95%).", 10, cratio, [norm_score(v, rf.get("credit_ratio")) for v in cratio], "pct2"),
-        ("lev", "투기", "레버리지 선호", "레버리지 ETF 거래대금 ÷ (레버리지+인버스) 5일 합(5년 백분위).", 5, levsh, pct_series(levsh), "pct1"),
-        ("per", "가치", "12개월 선행 PER", "FnGuide 기준 보도 값(사이 날짜는 선행 EPS 보간). 10년 평균 10.25배·분포 8.6~12.2배 기준 정규분포 근사 백분위.", 10, per, [norm_score(v, rf.get("per")) for v in per], "x"),
-        ("pbr", "가치", "PBR", "후행 PBR(한국거래소 보도 값 + 네이버 상위 200종목 합산). 1.0배·0.8~1.2배 기준 정규분포 근사 백분위.", 5, pbr, [norm_score(v, rf.get("pbr")) for v in pbr], "x"),
-        ("egap", "가치", "기업이익 괴리", "60일 주가 수익률 − 60일 선행 EPS 변화율. 0%p = 50점, +20%p 이상 = 100점(주가가 이익보다 빨리 오름).", 5, egap, [clip_score(v, 250) for v in egap], "pp"),
-        ("breadth", "시장 구조", "지수·종목 괴리", "KOSPI 20일 수익률 − 시가총액 상위 200종목 20일 수익률 중앙값(5년 백분위).", 10, gapb, pct_series(gapb), "pp"),
-        ("bdet", "시장 구조", "시장 폭 악화", "상위 200종목 중 60일선 위 종목 비율의 20거래일 감소폭(5년 백분위). 지수 20일 수익률이 플러스일 때만 반영.", 5, bdet, s_bdet, "pp"),
-        ("turn", "투자 심리", "거래 회전율", "거래대금 20일 평균 ÷ 코스피 시가총액(5년 백분위).", 10, turn20, pct_series(turn20), "pct2"),
-        ("ind", "투자 심리", "개인 추격매수", "상승장(60일 수익률 플러스) 개인 순매수 20일 누적 ÷ 시가총액(5년 백분위). 하락장 물타기는 0점.", 5, ind20, s_ind, "ind"),
+    def clip(v):
+        return None if v is None else round(max(0.0, min(100.0, v)), 1)
+
+    def avg_k(arr, k):
+        out = [None] * n
+        for i in range(k - 1, n):
+            w = arr[i - k + 1:i + 1]
+            if all(x is not None for x in w):
+                out[i] = sum(w) / k
+        return out
+
+    # ---- 추가 파생 지표 ----
+    rsi = rsi_series(close)
+    hi_c, lo_c, tot_c, adv_c, dec_c, tr_c = stock_stats(series_all, days)
+    hi_ratio = [hi_c[i] / tot_c[i] if tot_c[i] >= 100 else None for i in range(n)]
+    lo_ratio = [lo_c[i] / tot_c[i] if tot_c[i] >= 100 else None for i in range(n)]
+    str_raw = [hi_ratio[i] - lo_ratio[i] if hi_ratio[i] is not None else None for i in range(n)]
+    str5 = avg_k(str_raw, 5)
+    bd_raw = [(adv_c[i] - dec_c[i]) / tr_c[i] if tr_c[i] >= 100 else None for i in range(n)]
+    bd10 = avg_k(bd_raw, 10)
+
+    def sma(k):
+        return [sum(close[i - k + 1:i + 1]) / k if i >= k - 1 else None for i in range(n)]
+    ma20, ma60, ma120, ma125 = sma(20), sma(60), sma(120), sma(125)
+    mom = [close[i] / ma125[i] - 1 if ma125[i] else None for i in range(n)]
+    bondr = ffill_to(days, bond_px) if bond_px else [None] * n
+    bond20 = [bondr[i] / bondr[i - 20] - 1 if i >= 20 and bondr[i] and bondr[i - 20] else None for i in range(n)]
+    safe = [r20[i] - bond20[i] if r20[i] is not None and bond20[i] is not None else None for i in range(n)]
+    fo20 = [None] * n
+    for i in range(19, n):
+        w = frn[i - 19:i + 1]
+        if all(x is not None for x in w) and capK[i]:
+            fo20[i] = sum(w) / capK[i]
+    fxv = ffill_to(days, fx) if fx else [None] * n
+    fx20 = [fxv[i] / fxv[i - 20] - 1 if i >= 20 and fxv[i] and fxv[i - 20] else None for i in range(n)]
+    k10 = ffill_to(days, kr10) if kr10 else [None] * n
+    erp = [(100.0 / per[i] - k10[i]) if per[i] and k10[i] is not None else None for i in range(n)]
+    roe_pbr = [0.09 * per[i] if per[i] else None for i in range(n)]   # = PBR ÷ (ROE ÷ 9%), ROE = PBR ÷ 선행 PER
+    eps60 = [eps[i] / eps[i - 60] - 1 if i >= 60 and eps[i] and eps[i - 60] else None for i in range(n)]
+    vch10 = [vol20[i] / vol20[i - 10] - 1 if i >= 31 and vol20[i] and vol20[i - 10] else None for i in range(n)]
+    below = [None] * n
+    for i in range(n):
+        if ma20[i] and ma60[i] and ma120[i] and ma200[i]:
+            below[i] = sum(1 for m in (ma20[i], ma60[i], ma120[i], ma200[i]) if close[i] < m)
+    hd = sorted(hy_raw); hv = [hy_raw[d] for d in hd]
+    hs = hy_stage(hd, hv) if len(hv) > 70 else {}
+    hy_al = ffill_to(days, hs) if hs else [None] * n
+    hy_val = ffill_to(days, hy_raw) if hy_raw else [None] * n
+    hy_sc = [None if t is None else t[0] for t in hy_al]
+    hy_stg = [None if t is None else t[1] for t in hy_al]
+    if hd:
+        diag["hy_last"] = [hd[-1], hv[-1], hs.get(hd[-1])]
+    NA = [None] * n
+
+    heat = [
+        ("gap200", "가격", "장기 추세 이격", "200일선 대비 이격률(5년 백분위).", 10, gap200, P5(gap200), "pct"),
+        ("r60", "가격", "상승 속도", "60일 수익률(5년 백분위).", 10, r60, P5(r60), "pct"),
+        ("rsi", "가격", "RSI(14일)", "코스피 RSI 14일(5년 백분위). 70 이상이면 단기 과열로 봅니다.", 5, rsi, P5(rsi), "rsi"),
+        ("credit", "투기", "신용융자 잔고 증가율", "신용거래융자 잔고 60거래일 증가율. 0% = 50점, +20% 이상 = 100점, -20% 이하 = 0점.", 7.5, cr60, cr_score, "pct"),
+        ("cratio", "투기", "신용융자/시가총액", "신용거래융자 잔고 ÷ 코스피·코스닥 시가총액. 2020~2025년 평균 0.77%를 50점으로 한 정규분포 근사(0.57~0.97%를 5~95%).", 7.5, cratio, [norm_score(v, rf.get("credit_ratio")) for v in cratio], "pct2"),
+        ("lev", "투기", "레버리지 ETF 선호도", "레버리지 ETF 거래대금 ÷ (레버리지+인버스) 5일 합(5년 백분위).", 5, levsh, P5(levsh), "pct1"),
+        ("cdep", "투기", "신용융자/고객예탁금", "고객예탁금 일별 자료를 GitHub 서버에서 받을 수 없어 반영하지 못합니다(이 지표를 뺀 나머지 배점으로 환산).", 5, NA, NA, "na"),
+        ("per", "가치", "12개월 선행 PER", "FnGuide 기준 보도 값(사이 날짜는 선행 EPS 보간). 10년 평균 10.25배·분포 8.6~12.2배 기준 정규분포 근사 백분위.", 8, per, [norm_score(v, rf.get("per")) for v in per], "x"),
+        ("pbrroe", "가치", "ROE 고려 PBR", "PBR ÷ (ROE ÷ 요구수익률 9%). ROE를 PBR ÷ 선행 PER로 역산해 선행 PER과 같은 방향으로 움직입니다. 1배 근처가 보통(0.77~1.10배를 5~95%로 본 정규분포 근사).", 5, roe_pbr, [norm_score(v, {"mean": 0.92, "lo": 0.77, "hi": 1.10}) for v in roe_pbr], "x"),
+        ("erp", "가치", "주식 위험 프리미엄(ERP)", "선행 이익수익률(100÷선행 PER) − 국고채 10년 금리. 낮을수록 과열(한국은행 일별 금리가 있는 약 2년 안에서의 백분위, 낮을수록 높은 점수).", 7, erp, inv_(P5(erp)), "pp2"),
+        ("egap", "가치", "주가 상승률과 EPS 증가율 괴리", "60일 주가 수익률 − 60일 선행 EPS 변화율. 0%p = 50점, +20%p 이상 = 100점(주가가 이익보다 빨리 오름).", 5, egap, [clip_score(v, 250) for v in egap], "pp"),
+        ("above60", "시장 참여도", "60일선 상회 종목 비율", "시가총액 상위 200종목 중 종가가 60일선 위인 비율(5년 백분위).", 10, above60, P5(above60), "pct1"),
+        ("hi52", "시장 참여도", "52주 신고가 종목 비율", "코스피 상위 200 + 코스닥 상위 150종목 중 52주 신고가 종목 비율(5년 백분위).", 5, hi_ratio, P5(hi_ratio), "pct1"),
+        ("turn", "투자 심리", "거래 회전율", "거래대금 20일 평균 ÷ 코스피 시가총액(5년 백분위).", 5, turn20, P5(turn20), "pct2"),
+        ("ind", "투자 심리", "개인 추격매수 강도", "상승장(60일 수익률 플러스) 개인 순매수 20일 누적 ÷ 시가총액(5년 백분위). 하락장 물타기는 0점.", 5, ind20, s_ind, "ind"),
+    ]
+    W7 = 100.0 / 7
+    fg = [
+        ("mom", "", "시장 모멘텀", "KOSPI 종가가 125일 이동평균에서 벗어난 정도. 평균을 크게 웃돌면 탐욕, 밑돌면 공포.", W7, mom, P1(mom), "pct"),
+        ("str", "", "주가 강도", "유니버스(KOSPI 상위 200+KOSDAQ 상위 150, 350종목 대용) 중 52주 신고가 종목 비율에서 신저가 비율을 뺀 값의 5일 평균.", W7, str5, P1(str5), "pp"),
+        ("brd", "", "시장 폭", "유니버스 상승 종목 비율에서 하락 종목 비율을 뺀 값의 10일 평균. 소수 대형주만 오르는 장은 낮게 나옵니다.", W7, bd10, P1(bd10), "pp"),
+        ("vol", "", "변동성 (실현변동성 대용)", "KOSPI 20일 실현변동성(연율). 높을수록 공포. VKOSPI 일별 자료가 아직 200일치가 안 돼 실현변동성으로 대신합니다.", W7, vol20, inv_(P1(vol20)), "pct1"),
+        ("safe", "", "안전자산 수요", "KOSPI 20일 수익률에서 국고채 3년 ETF(KODEX 국고채3년) 20일 수익률을 뺀 값. 채권이 주식을 이기면 공포.", W7, safe, P1(safe), "pp"),
+        ("frn", "", "외국인 수급", "KOSPI 외국인 순매수 20일 누적 금액. 1년 범위에서 순매수가 두터울수록 탐욕.", W7, fo20, P1(fo20), "ind"),
+        ("lev", "", "레버리지 선호", "레버리지 ETF 거래대금 ÷ (레버리지+인버스 ETF 거래대금), 5일 합산. 개인의 방향성 베팅 강도.", W7, levsh, P1(levsh), "pct1"),
+    ]
+    risk = [
+        ("rbd", "", "시장 폭 약화", "지수 상승에도 상승 종목 감소: 시총 상위 200종목 중 60일선 위 종목 비율의 20거래일 감소폭(5년 백분위). 지수 20일 수익률이 플러스일 때만 반영.", 20, bdet, s_bdet, "pp"),
+        ("rfo", "", "외국인 현물 수급", "지속적 순매도: 외국인 순매수 20일 누적 ÷ 시가총액을 5년 백분위로 보고, 순매도가 클수록 높게.", 15, fo20, inv_(P5(fo20)), "ind"),
+        ("rft", "", "외국인 선물 수급", "외국인 선물 투자자별 일별 자료를 GitHub 서버에서 받을 수 없어 반영하지 못합니다(이 지표를 뺀 나머지 배점으로 환산).", 10, NA, NA, "na"),
+        ("reps", "", "12개월 선행 EPS 변화", "이익 전망 하락: 선행 EPS(지수÷선행 PER)의 60거래일 변화율. +12.5% 이상 = 0점, -12.5% 이하 = 100점.", 15, eps60, [None if v is None else clip(50 - v * 400) for v in eps60], "pct"),
+        ("rtr", "", "코스피 추세 이탈", "종가가 20·60·120·200일선 아래에 있는 선의 수 × 25점.", 15, below, [None if v is None else v * 25 for v in below], "cnt"),
+        ("rvk", "", "변동성 변화", "KOSPI 20일 실현변동성의 10거래일 변화율(5년 백분위). VKOSPI 일별 자료가 부족해 실현변동성으로 대신합니다.", 10, vch10, P5(vch10), "pct"),
+        ("rfx", "", "원·달러 환율 변화", "원/달러 20거래일 변화율(5년 백분위). 원화 약세일수록 높게.", 5, fx20, P5(fx20), "pct"),
+        ("rhy", "", "미국 하이일드 스프레드", "신용 위험 확대: 하이일드 OAS 3단계(30일선 위 1차 34점 → 60일선 위 2거래일 2차 67점 → 3개월 저점 +40bp 3차 100점, 30일선 아래 0점). FRED 일별 값에 사용자가 알려 준 ICE 값을 덧붙임.", 10, hy_val, hy_sc, "hy"),
     ]
     stage("scores")
-    TOTW = sum(c[4] for c in comps)
-    comp_score = [None] * n
-    for i in range(n):
-        num = den = 0.0
-        for c in comps:
-            sc = c[6][i]
-            if sc is not None:
-                num += sc * c[4]; den += c[4]
-        if den >= 60:
-            comp_score[i] = round(num / den, 1)
 
-    last = max(i for i in range(n) if comp_score[i] is not None)
+    def agg(cs, mind):
+        sc = [None] * n
+        for i in range(n):
+            num = den = 0.0
+            for c in cs:
+                v = c[6][i]
+                if v is not None:
+                    num += v * c[4]; den += c[4]
+            if den >= mind:
+                sc[i] = round(num / den, 1)
+        return sc
+    sc_h = agg(heat, 60); sc_f = agg(fg, 5 * W7 - 1); sc_r = agg(risk, 60)
+    last = max(i for i in range(n) if sc_h[i] is not None)
 
     def back(arr, k):
         j = last - k
-        return arr[j] if j >= 0 else None
+        v = arr[j] if j >= 0 else None
+        return None if v is None else round(v)
 
     def fmt(kind, v, i):
         if v is None:
@@ -416,23 +670,40 @@ def main():
             return "%.2f배" % v
         if kind == "pp":
             return "%+.2f%%p" % (v * 100)
+        if kind == "pp2":
+            return "%.2f%%p" % v
+        if kind == "rsi":
+            return "%.1f" % v
+        if kind == "cnt":
+            return "%d/4개선 아래" % v
+        if kind == "hy":
+            return "%.2f%%p · %s" % (v, hy_stg[i] if hy_stg[i] else "·")
         if kind == "ind":
             return "{:+,.0f}억원".format(v * capK[i] / 1e8)
         return str(v)
 
-    out_comps = []
-    for key, area, nm, desc, w, raw, sc, kind in comps:
-        cur = sc[last]
-        o = {"key": key, "area": area, "name": nm, "desc": desc, "weight": w, "value": fmt(kind, raw[last], last),
-             "score": None if cur is None else round(cur), "points": None if cur is None else round(cur * w / 100, 1),
-             "d1": back(sc, 1), "w1": back(sc, 5), "m1": back(sc, 21),
-             "spark": [None if v is None else round(v) for v in sc[max(0, last - 249):last + 1]]}
-        for k in ("d1", "w1", "m1"):
-            o[k] = None if o[k] is None else round(o[k])
-        out_comps.append(o)
-    cs = comp_score[last]
-    peak20 = max(v for v in comp_score[max(0, last - 20):last + 1] if v is not None)
-    max20 = max(v for v in comp_score[max(0, last - 20):last + 1] if v is not None)
+    def pack(cs, sc):
+        present = [c for c in cs if c[6][last] is not None]
+        den = sum(c[4] for c in present) or 1.0
+        outs = []
+        for key, area, nm, desc, w, raw, s_, kind in cs:
+            cur = s_[last]
+            o = {"key": key, "area": area, "name": nm, "desc": desc, "weight": round(w, 1), "na": kind == "na" or cur is None,
+                 "value": "데이터 없음" if kind == "na" else fmt(kind, raw[last], last),
+                 "score": None if cur is None else round(cur),
+                 "points": None if cur is None else round(cur * w / den, 1),
+                 "d1": back(s_, 1), "w1": back(s_, 5), "m1": back(s_, 21),
+                 "spark": [None if v is None else round(v) for v in s_[max(0, last - 249):last + 1]]}
+            outs.append(o)
+        return outs, den
+
+    comps_h, den_h = pack(heat, sc_h)
+    comps_f, den_f = pack(fg, sc_f)
+    comps_r, den_r = pack(risk, sc_r)
+    TOTW = sum(c[4] for c in heat)
+    cs = sc_h[last]
+    peak20 = max(v for v in sc_h[max(0, last - 20):last + 1] if v is not None)
+    max20 = peak20
     if cs >= 75 and max20 >= 85 and cs <= max20 - 12:
         state, sig = "과열 꺾임 경고", "과열권 안에서 20거래일 고점(%d) 대비 %d점 하락: 비중 축소 준비, 60일선 이탈이 겹치면 매도 관점" % (round(max20), round(max20 - cs))
     elif cs >= 75:
@@ -445,7 +716,52 @@ def main():
         state, sig = "낮음", "25~50: 과열과 거리가 있음"
     else:
         state, sig = "냉각", "25 미만: 과열 신호 없음, 바닥 신호와 함께 분할 매수 검토"
-    hist = [{"d": days[i], "s": comp_score[i], "k": close[i]} for i in range(max(0, last - 1249), last + 1) if comp_score[i] is not None]
+
+    def fg_state(v):
+        if v is None:
+            return "·", ""
+        if v < 25:
+            return "극단적 공포", "25 미만: 투매 구간. 바닥 신호와 함께 확인되면 분할 매수 검토"
+        if v < 45:
+            return "공포", "25~45: 불안한 장. 서두르지 말고 바닥 신호를 기다림"
+        if v < 55:
+            return "중립", "45~55: 한쪽으로 기울지 않음"
+        if v < 75:
+            return "탐욕", "55~75: 낙관 우세. 추격 매수는 신중"
+        return "극단적 탐욕", "75 이상: 과열 심리. 신규 매수 자제, 이익 실현 준비"
+
+    def rk_state(v):
+        if v is None:
+            return "·", ""
+        if v >= 70:
+            return "높음", "70 이상: 고점 위험 높음. 비중 축소 우선"
+        if v >= 50:
+            return "경계", "50~70: 위험이 쌓이는 중. 신규 매수 보류, 비중 점검"
+        if v >= 30:
+            return "보통", "30~50: 뚜렷한 고점 신호 없음"
+        return "낮음", "30 미만: 고점 위험 낮음"
+
+    def hist_of(sc, k=250):
+        return [{"d": days[i], "s": sc[i]} for i in range(max(0, last - k + 1), last + 1) if sc[i] is not None]
+    fgs, fgsig = fg_state(sc_f[last]); rks, rksig = rk_state(sc_r[last])
+
+    X = sc_h[last]; Y = sc_r[last]
+    zone = act = det = None
+    if Y is not None:
+        if Y >= 70 and X >= 70:
+            zone, act, det = "매도 구간", "적극적 비중 축소", "과열과 고점 위험이 함께 높음. 주식 비중을 크게 줄이고(매도 관점) 반등마다 정리."
+        elif Y >= 70:
+            zone, act, det = "방어적 대응", "비중 축소·방어적 운용", "과열은 아니지만 고점 위험이 높음. 신규 매수 중단, 약한 종목부터 정리하고 현금 확보."
+        elif X >= 70 and Y < 50:
+            zone, act, det = "추세 유지", "보유·트레일링 스탑", "뜨겁지만 위험 신호는 약함. 보유하되 추격 매수는 금지, 손절선을 올림."
+        elif X < 25 and Y < 50:
+            zone, act, det = "매수 검토", "분할 매수 검토", "과열이 식었고 고점 위험도 낮음. 바닥 신호와 함께 확인되면 3~4회로 나눠 매수."
+        elif Y >= 50:
+            zone, act, det = "경계", "신규 매수 보류·비중 점검", "고점 위험이 50~70. 비중을 점검하고 약한 종목 위주로 줄일 준비."
+        else:
+            zone, act, det = "중립", "관망·기존 비중 유지", "뚜렷한 신호 없음. 기존 비중을 유지하고 신호를 기다림."
+    trail = [{"d": days[i], "x": sc_h[i], "y": sc_r[i]} for i in range(max(0, last - 19), last + 1) if sc_h[i] is not None and sc_r[i] is not None]
+    hist = [{"d": days[i], "s": sc_h[i], "k": close[i]} for i in range(max(0, last - 1249), last + 1) if sc_h[i] is not None]
     events, prev = [], None
     for p in hist:
         a = p["s"] >= 75
@@ -456,24 +772,30 @@ def main():
         "updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
         "asof": days[last], "label": days[last][5:].replace("-", "/"),
         "score": round(cs), "state": state, "signal": sig,
-        "d1": back(comp_score, 1), "w1": back(comp_score, 5), "m1": back(comp_score, 21),
+        "d1": back(sc_h, 1), "w1": back(sc_h, 5), "m1": back(sc_h, 21),
         "kospi": close[last],
-        "components": out_comps,
+        "components": comps_h,
         "history": hist,
         "events": events[-8:],
         "credit_last": None if not credit_last else {"date": credit_last[0].isoformat(), "value": credit_last[1]},
         "per_last": per_last, "pbr_last": pbr_last, "total_weight": TOTW,
         "caps": {"kospi": cap_ks, "kosdaq": cap_kq},
-        "notes": "13개 지표·100점 배점(가격 25, 투기 25, 가치 20, 시장 구조 15, 투자 심리 15). 각 지표를 0~100점으로 매긴 뒤 배점만큼 반영한다. 백분위는 최근 5년(1,250거래일) 기준이고, PER·PBR·신용 비율은 과거 일별 자료가 없어 장기 평균·범위 기준 정규분포 근사, 신용 증가율·기업이익 괴리는 구간 점수다. 시가총액은 오늘 네이버 전 종목 합산 값을 지수 비율로 과거에 되돌려 쓰고(상장·증자 효과 제외), 시장 폭은 현재 시가총액 상위 200종목 기준(생존 편향). 신용융자·PER·PBR 보도 값은 사이 날짜를 보간한다.",
+        "notes": "15개 지표·100점 배점(가격 25, 투기 25, 가치 25, 시장 참여도 15, 투자 심리 10). 각 지표를 0~100점으로 매긴 뒤 배점만큼 반영하며, 자료를 받을 수 없는 지표(신용융자/고객예탁금)는 빼고 나머지 배점으로 환산한다. 백분위는 최근 5년(1,250거래일) 기준이고, PER·PBR·신용 비율은 과거 일별 자료가 없어 장기 평균·범위 기준 정규분포 근사, 신용 증가율·기업이익 괴리는 구간 점수다. 시가총액은 오늘 네이버 전 종목 합산 값을 지수 비율로 과거에 되돌려 쓰고(상장·증자 효과 제외), 시장 폭·신고가 비율은 현재 시가총액 상위 종목 기준(생존 편향). 신용융자·PER·PBR 보도 값은 사이 날짜를 보간한다.",
+        "fg": {"score": None if sc_f[last] is None else round(sc_f[last]), "state": fgs, "signal": fgsig,
+               "d1": back(sc_f, 1), "w1": back(sc_f, 5), "m1": back(sc_f, 21), "components": comps_f, "history": hist_of(sc_f),
+               "notes": "7개 지표를 각각 최근 1년(250거래일) 안에서 몇 백분위인지 0~100점으로 바꿔 같은 비중으로 평균(25 미만 극단적 공포, 25~45 공포, 45~55 중립, 55~75 탐욕, 75 이상 극단적 탐욕). 유니버스는 현재 시가총액 상위 코스피 200+코스닥 150종목이라 생존 편향이 있다."},
+        "risk": {"score": None if sc_r[last] is None else round(sc_r[last]), "state": rks, "signal": rksig,
+                 "d1": back(sc_r, 1), "w1": back(sc_r, 5), "m1": back(sc_r, 21), "components": comps_r, "history": hist_of(sc_r),
+                 "notes": "8개 지표·100점 배점(시장 폭 20, 외국인 현물 15, 외국인 선물 10, 선행 EPS 15, 추세 이탈 15, 변동성 10, 환율 5, 하이일드 10). 점수가 높을수록 고점 위험이 큼(30 미만 낮음, 30~50 보통, 50~70 경계, 70 이상 높음). 자료를 받을 수 없는 외국인 선물 수급은 빼고 나머지 배점으로 환산한다."},
+        "matrix": {"x": None if X is None else round(X), "y": None if Y is None else round(Y), "zone": zone, "action": act, "detail": det, "trail": trail},
         "diag": diag,
     }
-    for k in ("d1", "w1", "m1"):
-        data[k] = None if data[k] is None else round(data[k])
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     import os
     if os.path.exists("kospi_heat_err.json"):
         os.remove("kospi_heat_err.json")
-    print(data["asof"], data["score"], data["state"], [(c["key"], c["score"]) for c in out_comps], diag)
+    print(data["asof"], "heat", data["score"], "fg", data["fg"]["score"], "risk", data["risk"]["score"], zone,
+          [(c["key"], c["score"]) for c in comps_h + comps_f + comps_r], diag)
 
 
 if __name__ == "__main__":
