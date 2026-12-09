@@ -306,7 +306,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    </div>
   </div>
   <div style="margin-top:28px" id="kfg">
-   <div class="ph"><h3>한국 공포·탐욕 지수 (코스피)</h3><span>0 공포 — 100 탐욕 · 변동성처럼 높을수록 공포인 지표는 방향을 뒤집어 점수화 · 7개 지표 동일 가중, 최근 1년 백분위 · 평일 07:30 · 14:00 자동 갱신(장 마감 뒤 확정)</span></div>
+   <div class="ph"><h3>한국 공포·탐욕 지수 (코스피)</h3><span>0 공포 — 100 탐욕 · 변동성처럼 높을수록 공포인 지표는 방향을 뒤집어 점수화 · 7개 지표 동일 가중, 최근 1년 백분위 · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="kfBig">·</div><div><div style="font-size:20px;font-weight:800" id="kfState">불러오는 중</div><div id="kfSig"></div><div class="note" id="kfPrev"></div></div></div>
    <div class="chartbox"><div class="ph"><h3>공포·탐욕 1년 추이</h3><span>25 미만 극단적 공포 · 75 이상 극단적 탐욕</span></div><div class="fig ixfig" id="kfFig"><svg id="kfSvg" role="img" aria-label="한국 공포·탐욕 지수 1년 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix">
@@ -316,7 +316,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <p class="note" id="kfNote"></p>
   </div>
   <div style="margin-top:28px" id="kheat">
-   <div class="ph"><h3 id="kheatTitle">한국 코스피 과열도 지수</h3><span>0 냉각 — 100 과열 · 15개 지표 100점 배점(가격 25·투기 25·가치 25·시장 참여도 15·투자 심리 10) · 평일 07:30 · 14:00 자동 갱신(장 마감 뒤 확정)</span></div>
+   <div class="ph"><h3 id="kheatTitle">한국 코스피 과열도 지수</h3><span>0 냉각 — 100 과열 · 15개 지표 100점 배점(가격 25·투기 25·가치 25·시장 참여도 15·투자 심리 10) · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="khBig">·</div><div><div style="font-size:20px;font-weight:800" id="khState">불러오는 중</div><div id="khSig"></div><div class="note" id="khPrev"></div></div></div>
    
    <div class="chartbox">
@@ -332,7 +332,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <p class="note" id="khNote">읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(2025.11~2026.6처럼 과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다.</p>
   </div>
   <div style="margin-top:28px" id="krisk">
-   <div class="ph"><h3>한국 고점 위험도 지수 (코스피)</h3><span>0 낮음 — 100 높음 · 8개 지표 100점 배점(시장 폭 20·외국인 현물 15·외국인 선물 10·선행 EPS 15·추세 이탈 15·변동성 10·환율 5·미국 하이일드 10) · 평일 07:30 · 14:00 자동 갱신(장 마감 뒤 확정)</span></div>
+   <div class="ph"><h3>한국 고점 위험도 지수 (코스피)</h3><span>0 낮음 — 100 높음 · 8개 지표 100점 배점(시장 폭 20·외국인 현물 15·외국인 선물 10·선행 EPS 15·추세 이탈 15·변동성 10·환율 5·미국 하이일드 10) · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="rkBig">·</div><div><div style="font-size:20px;font-weight:800" id="rkState">불러오는 중</div><div id="rkSig"></div><div class="note" id="rkPrev"></div></div></div>
    <div class="chartbox"><div class="ph"><h3>고점 위험도 1년 추이</h3><span>50 이상 경계 · 70 이상 높음</span></div><div class="fig ixfig" id="rkFig"><svg id="rkSvg" role="img" aria-label="한국 고점 위험도 지수 1년 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix">
@@ -896,9 +896,9 @@ const L=[
  ['am','bars','금리·환율·원자재 띠','#tape','미·한 국채금리, 기준금리, 하이일드 스프레드, 원/달러, WTI, 금, 비트코인','금리·환율이 크게 움직인 날 원인을 찾을 때',['금리','환율','유가','하이일드'],'매일 07:30 · 17:00'],
  ['mood','gauge','공포와 탐욕지수와 VIX, 과열도','#sentiment','CNN 공포·탐욕, VIX, 한국 공포·탐욕, 코스피 과열도·고점 위험도','급등락 다음 날 시장이 과열인지 공포인지 확인할 때',['CNN공포탐욕','VIX','VKOSPI'],'매일 07:30 · 17:00'],
  ['mood','target','바닥 신호 점검','#bottom','미국(NASDAQ 100·S&P 500) 7개·한국(코스피) 3개 바닥 신호의 충족·근접 판정','분할 매수 타이밍을 잴 때',['바닥신호','분할매수','VIX기간구조'],'매일 07:30 · 17:00'],
- ['mood','gauge','한국 코스피 과열도 지수','#kheat','코스피 15개 지표(가격·투기·가치·시장 참여도·투자 심리) 100점 배점 과열도와 1년 추이','한국 시장이 얼마나 뜨거운지, 과열권을 벗어났는지 볼 때',['과열도','코스피','신용융자'],'평일 07:30 · 14:00 자동 갱신'],
- ['mood','peak','한국 고점 위험도 지수','#krisk','코스피 8개 지표(시장 폭·외국인 수급·선행 EPS·추세 이탈·변동성·환율·미국 하이일드) 고점 위험도와 1년 추이','고점이 가까운지 점검할 때',['고점위험','외국인','EPS'],'평일 07:30 · 14:00 자동 갱신'],
- ['mood','target','실전 매매전략','#kmatrix','과열도×고점 위험도 매트릭스로 보는 매수 검토·추세 유지·방어적 대응·매도 구간과 비중 가이드','오늘 비중을 늘릴지 줄일지 정할 때',['매매전략','비중','매트릭스'],'평일 07:30 · 14:00 자동 갱신'],
+ ['mood','gauge','한국 코스피 과열도 지수','#kheat','코스피 15개 지표(가격·투기·가치·시장 참여도·투자 심리) 100점 배점 과열도와 1년 추이','한국 시장이 얼마나 뜨거운지, 과열권을 벗어났는지 볼 때',['과열도','코스피','신용융자'],'평일 07:30 · 17:00 자동 갱신'],
+ ['mood','peak','한국 고점 위험도 지수','#krisk','코스피 8개 지표(시장 폭·외국인 수급·선행 EPS·추세 이탈·변동성·환율·미국 하이일드) 고점 위험도와 1년 추이','고점이 가까운지 점검할 때',['고점위험','외국인','EPS'],'평일 07:30 · 17:00 자동 갱신'],
+ ['mood','target','실전 매매전략','#kmatrix','과열도×고점 위험도 매트릭스로 보는 매수 검토·추세 유지·방어적 대응·매도 구간과 비중 가이드','오늘 비중을 늘릴지 줄일지 정할 때',['매매전략','비중','매트릭스'],'평일 07:30 · 17:00 자동 갱신'],
  ['mood','peak','고점 신호 점검','#topUs','미국(NASDAQ 100·S&P 500) 6개·한국(코스피) 6개 고점 신호의 충족·근접 판정','비중을 줄이거나 매도 관점으로 돌아설 때를 잴 때',['고점신호','매도관점','과열'],'매일 07:30 · 17:00'],
  ['mood','line','Forward P/E 15년 추이','#peBox','S&P500·NASDAQ 100·코스피 12개월 선행 P/E와 Forward EPS','지금 밸류에이션이 역사적으로 어디쯤인지 볼 때',['ForwardPE','EPS','밸류에이션'],'매일 07:30'],
  ['corp','globe','산업과 기술의 변화','#corpInd','AI·반도체·전력·로봇·우주·바이오·에너지·양자 8개 테마 최근 7일 기술·수요·투자 변화 뉴스','어느 산업으로 돈과 기술이 몰리는지 볼 때',['산업동향','AI','반도체'],'하루 5번 자동'],
