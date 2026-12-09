@@ -371,6 +371,106 @@
    "d": "2026-12-02",
    "note": "",
    "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "GTLB",
+   "name": "GitLab",
+   "dir": 1,
+   "usd": 18900000.0,
+   "d": "2026-12-07",
+   "note": "신규",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "GOOGL",
+   "name": "Alphabet",
+   "dir": 1,
+   "usd": 12400000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "AVGO",
+   "name": "Broadcom",
+   "dir": 1,
+   "usd": 9700000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "CRDO",
+   "name": "Credo Technology",
+   "dir": 1,
+   "usd": 7300000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "AMZN",
+   "name": "Amazon",
+   "dir": 1,
+   "usd": 5900000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "TWLO",
+   "name": "Twilio",
+   "dir": -1,
+   "usd": 31000000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "LRCX",
+   "name": "Lam Research",
+   "dir": -1,
+   "usd": 17800000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "INTC",
+   "name": "Intel",
+   "dir": -1,
+   "usd": 13800000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "AMD",
+   "name": "Advanced Micro Devices",
+   "dir": -1,
+   "usd": 12900000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
+  },
+  {
+   "fund": "BAI",
+   "tk": "MU",
+   "name": "Micron Technology",
+   "dir": -1,
+   "usd": 10300000.0,
+   "d": "2026-12-07",
+   "note": "",
+   "src": "GuruFocus 일일 보유 변동 보도"
   }
  ]
 }
