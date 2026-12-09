@@ -1,12 +1,15 @@
 name: kospi-heat
 # 한국 코스피 과열도(15개 지표)·공포·탐욕 지수(7개)·고점 위험도(8개)·매매 매트릭스(kospi_heat.json) 계산. 네이버 합산 PBR 을 kospi_valuation.json 에 덧붙임
-# 한국시간 평일 15:47·16:13·16:37(장 마감 뒤, 오후 5시 갱신 전 — GitHub 예약 지연에 대비해 세 번)·07:10(아침 갱신 전), 신용융자 기록이 바뀌면 바로
+# 한국시간 평일 07:10·07:20(아침 07:30 갱신 전)·13:30·13:45(14:00 갱신 전)·15:47·16:13·16:37(장 마감 뒤 확정) — GitHub 예약 지연에 대비해 여러 번, 신용융자 기록이 바뀌면 바로
 on:
   schedule:
     - cron: "47 6 * * 1-5"
     - cron: "13 7 * * 1-5"
     - cron: "37 7 * * 1-5"
     - cron: "10 22 * * 0-4"
+    - cron: "20 22 * * 0-4"
+    - cron: "30 4 * * 1-5"
+    - cron: "45 4 * * 1-5"
   push:
     branches: [main]
     paths: [".github/workflows/kospi_heat.yml", "scripts/kospi_heat.py", "kospi_credit.json", "kospi_valuation.json", "hy_manual.json", "kospi_futures.json"]
