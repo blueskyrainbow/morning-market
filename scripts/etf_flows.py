@@ -391,7 +391,7 @@ def main():
             cats["multi"].append((tot(buy) + 0.0, [label, txt(buy), txt(sell), sig, 1, "multi"]))
         if s_dec and tot(s_dec) >= 1e6:
             cats["dec"].append((tot(s_dec), [label, txt(buy), txt(s_dec), "보유 감소", -1, "dec"]))
-        if s_exit:
+        if s_exit and (tot(s_exit) >= 5e5 or (tot(s_exit) == 0 and not buy)):
             cats["exit"].append((tot(s_exit), [label, txt(buy), txt(s_exit), "완전 편출", -1, "exit"]))
     LIM = {"new": 12, "inc": 12, "multi": 15, "dec": 12, "exit": 12}
     rows, counts = [], {}

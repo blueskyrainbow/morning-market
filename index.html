@@ -176,6 +176,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 @media(max-width:600px){.tgwide ol{grid-template-columns:minmax(0,1fr)}}
 .spark{position:relative;height:170px;margin-top:14px}.spark>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .sparkcap{margin:4px 0 0;font-size:12px;color:var(--sub)}
+.stack tr.grp td{background:var(--bg2,#f3f5f9);padding:10px 8px 8px;border-top:2px solid var(--ln,#d9dee7)}.stack tr.grp td .fl{font-weight:400;font-size:12.5px}
 </style>
 </head>
 <body>
@@ -487,13 +488,13 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <div class="scroll"><table><thead><tr><th>순매수</th><th class="r">금액</th><th>순매도</th><th class="r">금액</th></tr></thead><tbody id="insBody"></tbody></table></div>
    </div>
    <div class="card">
-    <h3>미국 주요 운용사 주식형 액티브 ETF 30개 (감시 대상)</h3>
-    <p style="margin:6px 0 10px;font-size:15px" id="etfCardNote">블랙록·JP모건·캐피털그룹·피델리티·T로우 프라이스·ARK·알저의 대표 주식형 액티브 ETF입니다. 굵게 표시한 ETF는 최근(11/30~12/4) 일일 매매 내역이 공개되어 아래 공통 매매 집계에 들어갔습니다.</p>
+    <h3>미국 주요 운용사 주식형 액티브 ETF 34개 (감시 대상)</h3>
+    <p style="margin:6px 0 10px;font-size:15px" id="etfCardNote">블랙록·JP모건·캐피털그룹·피델리티·T로우 프라이스·ARK·알저·펀드스트랫(GRNY)·아반티스(AVUS·AVLV·AVUV)의 주식형 액티브 ETF 34개입니다. 굵게 표시한 ETF는 최근 10거래일 일일 매매 내역이 공개되어 아래 집계에 들어갔습니다.</p>
     <div id="etfList" style="font-size:14px;line-height:1.9"></div>
     <p class="note" id="etfCardNote2">피델리티(FBCG·FMAG·FGRO)와 T로우 프라이스 블루칩·성장 계열(TCHP·TGRW·TSPA 등)은 보유 종목을 매일 공개하지 않는 반투명 구조라 집계에서 빠집니다.</p>
    </div>
   </div>
-  <h3 style="margin:28px 0 8px" id="etfCommon">액티브 ETF 공통 매매 종목 (최근 5거래일 12/2~12/8, 미국 거래일)</h3>
+  <h3 style="margin:28px 0 8px" id="etfCommon">액티브 ETF 공통 매매 종목 (최근 10거래일 11/24~12/8, 미국 거래일)</h3>
   <div class="scroll"><table class="stack">
    <thead><tr><th>종목</th><th>매수한 ETF</th><th>매도한 ETF</th><th>신호</th></tr></thead>
    <tbody id="etfBody"></tbody>
@@ -712,10 +713,12 @@ document.getElementById('macroBody').innerHTML=macro.map(m=>{const k=keyOf[m[0]]
 const flows=[["코스피 외국인", -9776], ["코스피 기관", 1599], ["코스피 개인", -37655], ["코스닥 외국인", 3148], ["코스닥 기관", -4797], ["코스닥 개인", 1562]];
 const fm=80000;
 document.getElementById('flowBars').innerHTML=flows.map(([n,v])=>`<div class="row"><span class="n">${n}</span><span class="l"><i style="width:${v<0?Math.abs(v)/fm*100:0}%"></i></span><span class="rr"><i style="width:${v>0?v/fm*100:0}%"></i></span><span class="p ${v>0?'up':'dn'}">${v>0?'+':''}${v.toLocaleString('ko-KR')}</span></div>`).join('');
-const etfs=[['블랙록',['BAI*','DYNF','BLCV']],['JP모건',['JGRO*','JAVA*','JEPI','JEPQ*','JPEF']],['캐피털그룹',['CGGR*','CGDV*','CGUS*','CGGO','CGDG']],['피델리티',['FBCG','FMAG','FGRO']],['T로우 프라이스',['TCHP','TCAF','TGRW','TSPA','TEQI','TDVG']],['ARK',['ARKK*','ARKW*','ARKQ*','ARKG*','ARKF*','ARKX*']],['알저',['ATFV','CNEQ']]];
+const etfs=[['블랙록',['BAI*','DYNF','BLCV']],['JP모건',['JGRO*','JAVA*','JEPI','JEPQ*','JPEF']],['캐피털그룹',['CGGR*','CGDV*','CGUS*','CGGO','CGDG']],['피델리티',['FBCG','FMAG','FGRO']],['T로우 프라이스',['TCHP','TCAF','TGRW','TSPA','TEQI','TDVG']],['ARK',['ARKK*','ARKW*','ARKQ*','ARKG*','ARKF*','ARKX*']],['알저',['ATFV','CNEQ']],['펀드스트랫',['GRNY*']],['아반티스',['AVUS*','AVLV*','AVUV*']]];
 document.getElementById('etfList').innerHTML=etfs.map(([m,l])=>`<div><b>${m}</b> · ${l.map(t=>t.endsWith('*')?`<b class="up">${t.slice(0,-1)}</b>`:t).join(' ')}</div>`).join('');
+const ETFC=[['new','신규 편입 종목','기간 시작 때 없던 종목을 새로 담은 경우'],['inc','보유 주식 수 증가 종목','이미 들고 있던 종목의 주식 수를 늘린 경우(100만$ 이상)'],['multi','복수 운용사 동시 매수 종목','서로 다른 운용사 2곳 이상이 같은 기간 매수(ARK 계열은 한 운용사로 계산)'],['dec','보유 주식 수 감소 종목','주식 수를 줄였지만 일부는 남긴 경우(100만$ 이상)'],['exit','완전 편출 종목','보유 종목에서 빼 전량 매도한 경우']];
+const etfRender=(rows,cnt)=>ETFC.map(([k,t,d])=>{const rs=rows.filter(r=>r[5]===k),n=cnt&&cnt[k]!=null?cnt[k]:rs.length;return `<tr class="grp"><td colspan="4"><b>${t}</b> <span class="fl">· ${rs.length?(n>rs.length?`금액 상위 ${rs.length}개 / 전체 ${n}개`:`${n}개`):'없음'} · ${d}</span></td></tr>`+(rs.length?rs.map(r=>`<tr><td><b>${r[0]}</b></td><td data-l="매수한 ETF">${r[1]}</td><td data-l="매도한 ETF">${r[2]}</td><td class="sig ${r[4]>0?'up':r[4]<0?'dn':'fl'}"><b>${r[3]}</b></td></tr>`).join(''):'<tr><td colspan="4" class="fl">해당 종목이 없습니다.</td></tr>')}).join('');
 const etfT=[["엔비디아 (NVDA)", "JEPI 4,362만$(12/8)", "CGUS 5,353만$(12/7), CGGR 4,010만$(12/7), JPEF 1,074만$(12/8), ARKQ 380만$(12/8), ARKF 273만$(12/2·12/8)", "엇갈림(매수 우위)", 0], ["Union Pacific (UNP)", "·", "CGUS 5,789만$(12/7), JEPI 1,916만$(12/8)", "공통 매도", -1], ["AMD (AMD)", "JEPI 2,812만$(12/8), ARKK 1,366만$(12/7·12/8), ARKQ 386만$(12/8), ARKX 184만$(12/8)", "·", "공통 매수", 1], ["Corning Usd.5 (GLW)", "CGGO 1,532만$(12/7)", "JEPI 전량 매도 2,871만$(12/8)", "엇갈림(매수 우위)", 0], ["팔란티어 (PLTR)", "·", "JEPI 2,012만$(12/8), ARKF 738만$(12/2·12/3·12/7·12/8), ARKK 694만$(12/3·12/4)", "공통 매도", -1], ["테슬라 (TSLA)", "JPEF 신규 1,006만$(12/8), ARKW 309만$(12/8)", "JEPI 1,703만$(12/8)", "엇갈림(매수 우위)", 0], ["메타 (META)", "CGGO 1,826만$(12/7)", "ARKK 1,058만$(12/7·12/8)", "엇갈림(매수 우위)", 0], ["아마존 (AMZN)", "JPEF 1,382만$(12/8)", "ARKK 398만$(12/4)", "엇갈림(매수 우위)", 0], ["스페이스X (SPCX)", "ARKK 806만$(12/7), CGUS 151만$(12/7)", "JPEF 전량 매도 419만$(12/8)", "엇갈림(매수 우위)", 0], ["Ds Smith (SMDS)", "CGDV 신규 5,750만$(12/7), CGUS 신규 560만$(12/7)", "·", "캐피털그룹 계열 매수", 1], ["앤트로픽 (ANT)", "CGGO 2,463만$(12/7), CGUS 1,246만$(12/7)", "·", "캐피털그룹 계열 매수", 1], ["클라우드플레어 (NET)", "·", "ARKK 2,157만$(12/3·12/4·12/8), ARKF 301만$(12/3·12/7·12/8), ARKW 290만$(12/3)", "ARK 계열 매도", -1]];
-document.getElementById('etfBody').innerHTML=etfT.map(r=>`<tr><td><b>${r[0]}</b></td><td data-l="매수한 ETF">${r[1]}</td><td data-l="매도한 ETF">${r[2]}</td><td class="sig ${r[4]>0?'up':r[4]<0?'dn':'fl'}"><b>${r[3]}</b></td></tr>`).join('');
+document.getElementById('etfBody').innerHTML=etfRender(etfT);
 const fb=[["삼성전자우", 1544.5], ["셀트리온", 1149.6], ["삼성SDI", 666.8], ["HMM", 527.8], ["NAVER", 512.1], ["기아", 440.4], ["삼성바이오로직스", 429.2], ["삼성전기", 383.4], ["코스맥스", 369.3], ["DB손해보험", 344.5]];
 const fs=[["SK하이닉스", 13774.4], ["SK", 905.4], ["SK스퀘어", 861.6], ["삼성전자", 784.9], ["HD현대", 761.9], ["삼성물산", 715.0], ["두산에너빌리티", 621.9], ["대한전선", 530.4], ["삼성생명", 504.9], ["LG", 504.4]];
 const ib=[["삼성전자", 5933.6], ["삼성에스디에스", 1429.6], ["SK", 1077.6], ["LG씨엔에스", 1013.2], ["HD현대", 820.6], ["SK스퀘어", 818.0], ["GS", 710.5], ["LIG디펜스앤에어로스페이스", 663.6], ["삼성물산", 644.0], ["LG", 638.2]];
@@ -741,12 +744,12 @@ document.getElementById('insBody').innerHTML=pair(ib,is);
   $('insNote').textContent=`종목 금액은 일별 순매매 수량×그날 종가로 추정해 5거래일을 더한 값입니다(코스피 시가총액 상위 ${F.universe}종목 대상, 네이버 증권 일별 투자자별 매매).`}
  const E=await gj('etf_flows.json');
  if(E&&E.rows){const act=new Set(E.active||[]);
-  $('etfBody').innerHTML=E.rows.length?E.rows.map(r=>`<tr><td><b>${r[0]}</b></td><td data-l="매수한 ETF">${r[1]}</td><td data-l="매도한 ETF">${r[2]}</td><td class="sig ${r[4]>0?'up':r[4]<0?'dn':'fl'}"><b>${r[3]}</b></td></tr>`).join(''):'<tr><td colspan="4" class="fl">이번 기간에 2개 이상 운용사가 같은 방향으로 거래한 종목이 없습니다.</td></tr>';
-  $('etfCommon').textContent=`액티브 ETF 공통 매매 종목 (최근 5거래일 ${E.label}, 미국 거래일)`;
+  $('etfBody').innerHTML=etfRender(E.rows,E.counts);
+  $('etfCommon').textContent=`액티브 ETF 공통 매매 종목 (최근 ${E.ndays||10}거래일 ${E.label}, 미국 거래일)`;
   $('etfList').innerHTML=etfs.map(([m,l])=>`<div><b>${m}</b> · ${l.map(t=>{t=t.replace('*','');return act.has(t)?`<b class="up">${t}</b>`:t}).join(' ')}</div>`).join('');
-  $('etfCardNote').textContent=`블랙록·JP모건·캐피털그룹·피델리티·T로우 프라이스·ARK·알저의 대표 주식형 액티브 ETF입니다. 굵게 표시한 ETF는 최근 5거래일(${E.label}) 매매가 자동 집계에 들어간 것입니다.`;
+  $('etfCardNote').textContent=`블랙록·JP모건·캐피털그룹·피델리티·T로우 프라이스·ARK·알저·펀드스트랫(GRNY)·아반티스(AVUS·AVLV·AVUV)의 주식형 액티브 ETF 34개입니다. 굵게 표시한 ETF는 최근 10거래일(${E.label}) 매매가 자동 집계에 들어간 것입니다.`;
   const cv=E.cover||{},cg=['CGGR','CGDV','CGUS','CGGO','CGDG'].map(f=>cv[f]).filter(Boolean),cgf=cg.map(c=>c.from).filter(Boolean).sort()[0];
-  $('etfNote').textContent=`자동 집계(매일 06:41·10:37·16:29). 2개 이상 운용사가 같은 방향으로 거래한 종목을 위에, 한 운용사 펀드끼리만 겹친 종목은 아래에 'OO 계열'로 표시합니다(운용사 간 신호가 아님). ARK 6개는 자체 일일 매매 공시(arkfunds.io 집계), 캐피털그룹 5개와 JP모건 5개는 매일 공개하는 보유 내역을 전날과 비교해 설정·환매에 따른 일괄 증감을 빼고 3% 이상·30만달러 이상 바뀐 종목만 매매로 봤습니다(11/30 보유부터 쌓기 시작). 그 이전 날짜와 블랙록(iShares, 보유 내역 파일 자동 다운로드가 막힘)은 GuruFocus 일일 보유 변동 보도로 채웠고, 환매에 따른 일괄 매도로 보이는 날(BAI 11/25, CGGR 11/24 매도분)은 신호에서 뺐습니다. 금액이 비어 있는 것은 보도에 매매 사실만 있고 금액이 없는 경우입니다. 알저·T로우 투명형은 공개 파일 경로를 확보하지 못했고, 피델리티와 T로우 블루칩·성장 계열은 보유 종목을 매일 공개하지 않습니다. 수집 ${E.updated.slice(5,16).replace('T',' ')}(한국시간).`}
+  $('etfNote').textContent=`자동 집계(매일 06:41·10:37·16:29). 최근 10거래일을 신규 편입·보유 증가·복수 운용사 동시 매수·보유 감소·완전 편출 5개로 나눴고, 한 종목이 여러 분류에 걸리면 각각 나옵니다(예: 한 곳은 늘리고 다른 곳은 줄인 종목). 복수 운용사 동시 매수는 서로 다른 운용사 2곳 이상이 샀을 때만 넣었고 ARK 6개는 한 운용사로 셉니다. 각 분류는 금액 상위만 보여 줍니다. ARK 6개는 자체 일일 매매 공시(arkfunds.io 집계), 캐피털그룹 5개와 JP모건 5개는 매일 공개하는 보유 내역을 전날과 비교해 설정·환매에 따른 일괄 증감을 빼고 3% 이상·30만달러 이상 바뀐 종목만 매매로 봤습니다(11/30 보유부터 쌓기 시작). GRNY(펀드스트랫 홈페이지 보유 표)와 아반티스 3개(AVUS·AVLV·AVUV, 아반티스 공식 페이지)는 12/8 보유부터 쌓기 시작해, 이틀째부터 보유 주식 수 변화로 신규·증가·감소·편출이 잡히고 10거래일치가 차는 12/19 무렵까지는 비교 기간이 짧습니다. 그 이전 날짜와 블랙록(iShares, 보유 내역 파일 자동 다운로드가 막힘)은 GuruFocus 일일 보유 변동 보도로 채웠고, 환매에 따른 일괄 매도로 보이는 날(BAI 11/25, CGGR 11/24 매도분)은 신호에서 뺐습니다. 금액이 비어 있는 것은 보도에 매매 사실만 있고 금액이 없는 경우입니다. 알저·T로우 투명형은 공개 파일 경로를 확보하지 못했고, 피델리티와 T로우 블루칩·성장 계열은 보유 종목을 매일 공개하지 않습니다. 수집 ${E.updated.slice(5,16).replace('T',' ')}(한국시간).`}
 })();
 
 const C={
@@ -905,7 +908,7 @@ const L=[
  ['corp','target','기업분석','#corpVal','미국 대형주 14종목 적정 PER·적정주가·상승여력(성장률×섹터 PEG, ROE 보정)','미국 대형주 비중을 늘리거나 줄일 때',['적정주가','PEG','GOOGL','MSFT'],'주가 매일 자동'],
  ['corp','chat','기업뉴스','#corpNews','14종목 최근 7일 주가 관련 뉴스(실적·목표가·급등락·수주·M&A·규제), 기업명을 누르면 펼침','종목 매매 전 주가를 움직인 재료를 확인할 때',['기업뉴스','실적','목표가'],'하루 5번 자동'],
  ['flow','flow','투자자별 순매수','#flows','코스피·코스닥 외국인·기관·개인 순매수와 상위 종목','외국인이 무엇을 사고파는지 확인할 때',['외국인','기관','순매수'],'매일 07:30 · 17:00'],
- ['flow','bars','액티브 ETF 공통 매매','#etfCommon','블랙록·JP모건·캐피털그룹 등 주식형 액티브 ETF 30개가 함께 사고판 종목','미국 종목 아이디어를 찾을 때',['액티브ETF','미국종목'],'매일 07:30'],
+ ['flow','bars','액티브 ETF 공통 매매','#etfCommon','블랙록·JP모건·캐피털그룹·GRNY·아반티스 등 주식형 액티브 ETF 34개의 최근 10거래일 신규·증가·동시 매수·감소·편출 종목','미국 종목 아이디어를 찾을 때',['액티브ETF','미국종목'],'매일 07:30'],
  ['macro','line','경제지표 추이','#macro','경기선행지수, 성장률, CPI·PCE, 금리, 고용, 하이일드 스프레드 2년 그래프','지표 발표 전후 흐름을 확인할 때',['CPI','고용','장단기금리차'],'발표 시 반영'],
  ['macro','bars','한국 실물경제: 수출·산업활동','#krReal','산업통상부 월간 수출입동향(반도체·일평균 수출·메모리 가격)과 국가데이터처 산업활동동향(생산·소비·투자·경기 순환변동치)','매월 1일 수출, 월말 산업활동 발표 뒤 수출주·내수주 비중을 정할 때',['수출입동향','반도체수출','산업활동','경기선행'],'매월 1일·월말 발표 시 반영'],
  ['macro','cal','일정','#calendar','한·미 실적, FOMC, 금통위, 지수 변경, 휴장','이번 주 이벤트 매매를 준비할 때',['FOMC','금통위','실적발표'],'매일 07:30 · 17:00'],
