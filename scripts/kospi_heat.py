@@ -597,6 +597,8 @@ def main():
     hy_stg = [None if t is None else t[1] for t in hy_al]
     if hd:
         diag["hy_last"] = [hd[-1], hv[-1], hs.get(hd[-1])]
+        if len(hv) >= 63:
+            print("HY", hd[-1], hv[-1], "m30", round(sum(hv[-30:]) / 30, 3), "m60", round(sum(hv[-60:]) / 60, 3), "low63", min(hv[-63:]), "last6", list(zip(hd[-6:], hv[-6:])), flush=True)
     NA = [None] * n
     # 외국인 선물 순매수(억원): 기록 파일(kospi_futures.json) 기반, 5거래일 연속 값이 있을 때만 5일 누적
     fut5 = [None] * n
