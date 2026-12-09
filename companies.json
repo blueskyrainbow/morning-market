@@ -1,6 +1,18 @@
 {
  "list": [
   {
+   "tk": "AAPL",
+   "name": "애플",
+   "q": "애플 아이폰 OR 애플 주가 OR Apple",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
    "tk": "GOOGL",
    "name": "알파벳(구글)",
    "q": "구글 OR 알파벳 OR Alphabet",
@@ -25,9 +37,9 @@
    ]
   },
   {
-   "tk": "AAPL",
-   "name": "애플",
-   "q": "애플 아이폰 OR 애플 주가 OR Apple",
+   "tk": "NVDA",
+   "name": "엔비디아",
+   "q": "엔비디아 OR Nvidia",
    "skip_src": [
     "Microsoft",
     "Google Play",
@@ -49,6 +61,30 @@
    ]
   },
   {
+   "tk": "SPCX",
+   "name": "스페이스X",
+   "q": "스페이스X OR SpaceX OR 스타링크",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "TSM",
+   "name": "TSMC",
+   "q": "TSMC OR 대만 TSMC OR 대만반도체",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
    "tk": "META",
    "name": "메타",
    "q": "메타 플랫폼스 OR 메타 저커버그 OR Meta Platforms",
@@ -61,9 +97,9 @@
    ]
   },
   {
-   "tk": "SPCX",
-   "name": "스페이스X",
-   "q": "스페이스X OR SpaceX OR 스타링크",
+   "tk": "ANT",
+   "name": "앤트로픽",
+   "q": "앤트로픽 OR Anthropic",
    "skip_src": [
     "Microsoft",
     "Google Play",
@@ -85,9 +121,9 @@
    ]
   },
   {
-   "tk": "CRWD",
-   "name": "크라우드스트라이크",
-   "q": "크라우드스트라이크 OR CrowdStrike",
+   "tk": "TSLA",
+   "name": "테슬라",
+   "q": "테슬라 OR Tesla",
    "skip_src": [
     "Microsoft",
     "Google Play",
@@ -97,33 +133,9 @@
    ]
   },
   {
-   "tk": "PLTR",
-   "name": "팔란티어",
-   "q": "팔란티어 OR Palantir",
-   "skip_src": [
-    "Microsoft",
-    "Google Play",
-    "Google",
-    "Apple",
-    "App Store"
-   ]
-  },
-  {
-   "tk": "NVDA",
-   "name": "엔비디아",
-   "q": "엔비디아 OR Nvidia",
-   "skip_src": [
-    "Microsoft",
-    "Google Play",
-    "Google",
-    "Apple",
-    "App Store"
-   ]
-  },
-  {
-   "tk": "BE",
-   "name": "블룸에너지",
-   "q": "블룸에너지 OR \"Bloom Energy\"",
+   "tk": "000660.KS",
+   "name": "SK하이닉스",
+   "q": "SK하이닉스 OR 하이닉스",
    "skip_src": [
     "Microsoft",
     "Google Play",
@@ -157,9 +169,33 @@
    ]
   },
   {
-   "tk": "VRT",
-   "name": "버티브",
-   "q": "버티브 OR Vertiv",
+   "tk": "PLTR",
+   "name": "팔란티어",
+   "q": "팔란티어 OR Palantir",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "PANW",
+   "name": "팔로알토",
+   "q": "팔로알토 OR Palo Alto Networks",
+   "skip_src": [
+    "Microsoft",
+    "Google Play",
+    "Google",
+    "Apple",
+    "App Store"
+   ]
+  },
+  {
+   "tk": "CRWD",
+   "name": "크라우드스트라이크",
+   "q": "크라우드스트라이크 OR CrowdStrike",
    "skip_src": [
     "Microsoft",
     "Google Play",
