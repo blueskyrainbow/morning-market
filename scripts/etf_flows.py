@@ -1,4 +1,4 @@
-"""미국 주요 운용사 액티브 ETF 최근 5거래일 공통 매매 → etf_flows.json
+"""미국 주요 운용사 액티브 ETF 최근 10거래일 신규·증가·복수 동시 매수·감소·완전 편출 → etf_flows.json
 
 - ARK 6개: arkfunds.io 가 모아 둔 ARK 일일 매매 공시(trades)와 보유 내역 가격
 - 캐피털그룹 5개: 매일 공개하는 보유 내역 파일을 etf_snap/ 에 쌓아 두고, 기간 첫날 직전 보유와 최신 보유를 비교
@@ -6,7 +6,7 @@
 - 블랙록(iShares) 3개: 보유 내역 파일을 받을 수 있으면 같은 방식, 막히면 건너뜀
 2개 이상 운용사가 같은 방향으로 거래한 종목을 공통 매수/매도, 양쪽이 섞이면 엇갈림으로 표시.
 """
-import csv, io, json, os, statistics, sys, time, urllib.request
+import csv, io, json, os, re, statistics, sys, time, urllib.request
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +24,10 @@ JPM = {"JGRO": "46654Q609", "JAVA": "46641Q167", "JEPI": "46641Q332", "JEPQ": "4
 ISH = {"BAI": (339081, "ishares-a-i-innovation-and-tech-active-etf"),
        "DYNF": (307283, "ishares-u-s-equity-factor-rotation-active-etf"),
        "BLCV": (331795, "ishares-large-cap-value-active-etf")}
-MGR = {**{t: "ARK" for t in ARK}, **{t: "캐피털그룹" for t in CG}, **{t: "블랙록" for t in ISH}, **{t: "JP모건" for t in JPM},
+AVANTIS = {"AVUS": "avantis-us-equity-etf", "AVLV": "avantis-us-large-cap-value-etf", "AVUV": "avantis-us-small-cap-value-etf"}
+GRNY_URL = "https://grannyshots.com/fundstrat-granny-shots-us-large-cap-etf/grny-holdings/"
+NDAYS = 10
+MGR = {**{t: "ARK" for t in ARK}, "GRNY": "펀드스트랫", **{t: "아반티스" for t in AVANTIS}, **{t: "캐피털그룹" for t in CG}, **{t: "블랙록" for t in ISH}, **{t: "JP모건" for t in JPM},
        **{t: "피델리티" for t in ("FBCG", "FMAG", "FGRO")}, **{t: "T로우" for t in ("TCHP", "TCAF", "TGRW", "TSPA", "TEQI", "TDVG")}, **{t: "알저" for t in ("ATFV", "CNEQ")}}
 KO = {"NVDA": "엔비디아", "MSFT": "마이크로소프트", "AAPL": "애플", "AMZN": "아마존", "GOOGL": "알파벳A", "GOOG": "알파벳C",
       "META": "메타", "TSLA": "테슬라", "AVGO": "브로드컴", "AMD": "AMD", "TSM": "TSMC", "NFLX": "넷플릭스", "ANT": "앤트로픽",
@@ -80,18 +83,26 @@ def md(d):
 # ---------- ARK ----------
 def ark_trades(start, end):
     ev = []
+    pre = (date.fromisoformat(start) - timedelta(days=10)).isoformat()
     for f in ARK:
         try:
             tr = json.loads(get("https://arkfunds.io/api/v2/etf/trades?symbol=%s&date_from=%s&date_to=%s" % (f, start, end)))
-            hold = json.loads(get("https://arkfunds.io/api/v2/etf/holdings?symbol=%s&date_from=%s" % (f, start)))
+            hold = json.loads(get("https://arkfunds.io/api/v2/etf/holdings?symbol=%s&date_from=%s" % (f, pre)))
         except Exception as e:
             print("ARK fail", f, e, flush=True)
             continue
         px = {}
+        byd = {}
         for h in hold.get("holdings", []):
             if h.get("ticker") and h.get("share_price"):
                 px[(h["ticker"], h["date"])] = h["share_price"]
                 px.setdefault(h["ticker"], h["share_price"])
+            if h.get("ticker"):
+                byd.setdefault(h["date"], set()).add(h["ticker"])
+        dates = sorted(byd)
+        before = [d for d in dates if d < start]
+        prev = byd[before[-1]] if before else None
+        last = byd[dates[-1]] if dates else None
         n = 0
         for t in tr.get("trades", []):
             tk = (t.get("ticker") or "").strip()
@@ -99,8 +110,13 @@ def ark_trades(start, end):
                 continue
             p = px.get((tk, t["date"])) or px.get(tk)
             sgn = 1 if t["direction"].lower().startswith("b") else -1
+            note = ""
+            if sgn > 0 and prev is not None and last is not None and tk not in prev and tk in last:
+                note = "신규"
+            elif sgn < 0 and last is not None and tk not in last:
+                note = "전량 매도"
             ev.append({"fund": f, "tk": tk, "name": t.get("company") or tk, "dir": sgn,
-                       "usd": t["shares"] * p if p else None, "d": t["date"], "note": ""})
+                       "usd": t["shares"] * p if p else None, "d": t["date"], "note": note})
             n += 1
         print("ARK", f, n, flush=True)
         time.sleep(0.3)
@@ -117,7 +133,7 @@ def load_snap(f):
 
 def save_snap(f, snap):
     os.makedirs(SNAP, exist_ok=True)
-    keep = dict(sorted(snap.items())[-12:])
+    keep = dict(sorted(snap.items())[-40:])
     json.dump(keep, open(os.path.join(SNAP, f + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 
@@ -193,6 +209,51 @@ def ish_fetch(f):
     raise RuntimeError("iShares 보유 내역 파일을 받지 못함(웹페이지로 돌아옴)")
 
 
+def avantis_fetch(f):
+    t = get("https://www.avantisinvestors.com/avantis-investments/%s/" % AVANTIS[f], timeout=90).decode("utf-8", "replace")
+    m = re.search(r'etfHoldingsAsOfDate:"(\d\d)/(\d\d)/(\d{4})"', t)
+    asof = "%s-%s-%s" % (m.group(3), m.group(1), m.group(2)) if m else None
+    i = t.find("etfHoldings:[{")
+    if i < 0:
+        raise RuntimeError("아반티스 보유 내역을 찾지 못함")
+    j = t.find("],", i)
+    seg = t[i:j if j > 0 else None]
+    hold = {}
+    for mm in re.finditer(r'\{name:"((?:[^"\\]|\\.)*)",ticker:"([^"]*)",securityType:"([^"]*)".*?shareQuantity:"([^"]*)".*?baseMarketValue:"([^"]*)"', seg):
+        name, tk, ty, sh, mv = mm.groups()
+        if not tk or "STOCK" not in ty.upper():
+            continue
+        try:
+            hold[tk.strip()] = [float(sh), float(mv), name.strip()]
+        except ValueError:
+            pass
+    if len(hold) < 20:
+        raise RuntimeError("아반티스 보유 종목 수가 너무 적음(%d)" % len(hold))
+    return asof, hold
+
+
+def grny_fetch(f):
+    t = get(GRNY_URL, timeout=60).decode("utf-8", "replace")
+    m = re.search(r'[Aa]s of\s*<time[^>]*datetime="(\d{4}-\d{2}-\d{2})"', t) or re.search(r'datetime="(\d{4}-\d{2}-\d{2})"', t)
+    asof = m.group(1) if m else None
+    i = t.find('<table id="holding-tables"')
+    if i < 0:
+        raise RuntimeError("GRNY 보유 내역 표를 찾지 못함")
+    tb = t[i:t.find("</table>", i)]
+    hold = {}
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tb, re.S):
+        tds = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<!--.*?-->", "", x, flags=re.S))).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if len(tds) < 7:
+            continue
+        try:
+            hold[tds[0]] = [float(tds[5].replace(",", "")), float(tds[6].replace("$", "").replace(",", "")), tds[2]]
+        except ValueError:
+            pass
+    if len(hold) < 10:
+        raise RuntimeError("GRNY 보유 종목 수가 너무 적음(%d)" % len(hold))
+    return asof, hold
+
+
 def snap_trades(f, snap, start, end):
     """기간 첫날 전 마지막 보유 → 기간 안 마지막 보유 비교."""
     ds = sorted(snap)
@@ -233,7 +294,7 @@ def short_name(tk, name):
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "etf_flows.json")
     days = us_days()
-    win = days[-5:]
+    win = days[-NDAYS:]
     start, end = win[0], win[-1]
     print("window", win, flush=True)
     events, cover, errors = [], {}, []
@@ -245,10 +306,12 @@ def main():
         cover[f] = {"from": start, "to": end, "src": "ARK 일일 매매 공시", "n": len(got)}
 
     first_snap = {}
-    for f, fetch in [(x, cg_fetch) for x in CG] + [(x, jpm_fetch) for x in JPM] + [(x, ish_fetch) for x in ISH]:
+    for f, fetch in [(x, cg_fetch) for x in CG] + [(x, jpm_fetch) for x in JPM] + [(x, ish_fetch) for x in ISH] + [("GRNY", grny_fetch)] + [(x, avantis_fetch) for x in AVANTIS]:
         snap = load_snap(f)
         try:
             asof, hold = fetch(f)
+            if not asof:
+                asof = win[-1]
             if asof and hold:
                 snap[asof] = hold
                 save_snap(f, snap)
@@ -286,61 +349,63 @@ def main():
         nman += 1
     print("manual merged", nman, flush=True)
 
+    def txt(lst):
+        if not lst:
+            return "·"
+        per = {}
+        for e in lst:
+            per.setdefault(e["fund"], []).append(e)
+        parts = []
+        for f, xs in sorted(per.items(), key=lambda kv: -sum(abs(x["usd"] or 0) for x in kv[1])):
+            v = sum(abs(x["usd"] or 0) for x in xs)
+            ds = sorted({md(x["d"]) for x in xs})
+            note = next((x["note"] for x in xs if x["note"]), "")
+            parts.append("%s %s%s(%s)" % (f, (note + " ") if note else "", usd(v) if v else "", "·".join(ds)))
+        return ", ".join(parts)
+
+    def tot(lst):
+        return sum(abs(e["usd"] or 0) for e in lst)
+
     by = {}
     for e in events:
         by.setdefault(e["tk"], []).append(e)
-    rows = []
+    cats = {"new": [], "inc": [], "multi": [], "dec": [], "exit": []}
     for tk, es in by.items():
+        name = es[0]["name"]
+        label = "%s (%s)" % (short_name(tk, name), tk)
         buy = [e for e in es if e["dir"] > 0]
         sell = [e for e in es if e["dir"] < 0]
-        mb, ms = {MGR[e["fund"]] for e in buy}, {MGR[e["fund"]] for e in sell}
-        mall = mb | ms
-        fb, fs = {e["fund"] for e in buy}, {e["fund"] for e in sell}
-        if len(mall) >= 2:
-            if mb and not ms:
-                sig, s = "공통 매수", 1
-            elif ms and not mb:
-                sig, s = "공통 매도", -1
-            else:
-                vb = sum(e["usd"] or 0 for e in buy)
-                vs = sum(e["usd"] or 0 for e in sell)
-                unknown = any(e["usd"] is None for e in es)
-                if unknown:
-                    sig, s = "엇갈림", 0
-                else:
-                    sig, s = ("엇갈림(매수 우위)", 0) if vb > vs * 1.5 else (("엇갈림(매도 우위)", 0) if vs > vb * 1.5 else ("엇갈림", 0))
-            kind = 2
-        elif len(fb) >= 2 and not fs:
-            sig, s, kind = "%s 계열 매수" % next(iter(mb)), 1, 1
-        elif len(fs) >= 2 and not fb:
-            sig, s, kind = "%s 계열 매도" % next(iter(ms)), -1, 1
-        else:
-            continue
-
-        def txt(lst):
-            if not lst:
-                return "·"
-            per = {}
-            for e in lst:
-                per.setdefault(e["fund"], []).append(e)
-            parts = []
-            for f, xs in sorted(per.items(), key=lambda kv: -sum(abs(x["usd"] or 0) for x in kv[1])):
-                v = sum(abs(x["usd"] or 0) for x in xs)
-                ds = sorted({md(x["d"]) for x in xs})
-                note = next((x["note"] for x in xs if x["note"]), "")
-                parts.append("%s %s%s(%s)" % (f, (note + " ") if note else "", usd(v) if v else "", "·".join(ds)))
-            return ", ".join(parts)
-        tot = sum(abs(e["usd"] or 0) for e in es)
-        name = es[0]["name"]
-        rows.append({"k": kind, "tot": tot, "row": ["%s (%s)" % (short_name(tk, name), tk), txt(buy), txt(sell), sig, s]})
-    rows.sort(key=lambda r: (-r["k"], -r["tot"]))
-    main_rows = [r["row"] for r in rows if r["k"] == 2][:20]
-    ark_rows = [r["row"] for r in rows if r["k"] == 1][:max(0, 12 - len(main_rows))]
+        b_new = [e for e in buy if e["note"] == "신규"]
+        b_inc = [e for e in buy if e["note"] != "신규"]
+        s_exit = [e for e in sell if e["note"] == "전량 매도"]
+        s_dec = [e for e in sell if e["note"] != "전량 매도"]
+        if b_new:
+            cats["new"].append((tot(b_new), [label, txt(b_new), txt(sell), "신규 편입", 1, "new"]))
+        if b_inc and tot(b_inc) >= 1e6:
+            cats["inc"].append((tot(b_inc), [label, txt(b_inc), txt(sell), "보유 증가", 1, "inc"]))
+        mb = {MGR[e["fund"]] for e in buy}
+        if len(mb) >= 2:
+            sig = "%d개 운용사 동시 매수" % len(mb)
+            if sell:
+                sig += "(매도 병존)"
+            cats["multi"].append((tot(buy) + 0.0, [label, txt(buy), txt(sell), sig, 1, "multi"]))
+        if s_dec and tot(s_dec) >= 1e6:
+            cats["dec"].append((tot(s_dec), [label, txt(buy), txt(s_dec), "보유 감소", -1, "dec"]))
+        if s_exit:
+            cats["exit"].append((tot(s_exit), [label, txt(buy), txt(s_exit), "완전 편출", -1, "exit"]))
+    LIM = {"new": 12, "inc": 12, "multi": 15, "dec": 12, "exit": 12}
+    rows, counts = [], {}
+    for c in ("new", "inc", "multi", "dec", "exit"):
+        lst = sorted(cats[c], key=lambda x: -x[0])
+        counts[c] = len(lst)
+        rows += [r for _, r in lst[:LIM[c]]]
+    main_rows, ark_rows = [r for r in rows if r[5] == "multi"], []
+    out_rows = rows
     active = sorted(f for f, c in cover.items() if c.get("n"))
     out = {
         "updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
         "window": win, "label": "%s~%s" % (md(start), md(end)),
-        "rows": main_rows + ark_rows, "n_common": len(main_rows), "n_ark": len(ark_rows),
+        "rows": out_rows, "counts": counts, "n_common": len(main_rows), "n_ark": 0, "ndays": NDAYS,
         "active": active, "cover": cover, "errors": errors[:10], "manual": nman,
     }
     json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
