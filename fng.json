@@ -1,11 +1,11 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 24.26,
+ "score": 24.11,
  "value": 24,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-11T06:01+09:00",
- "updated_label": "12/11 06:01",
+ "updated": "2026-12-11T07:56+09:00",
+ "updated_label": "12/11 07:56",
  "previous_close": 28.83,
  "previous_1_week": 41.94,
  "previous_1_month": 37.37,
@@ -32,7 +32,7 @@
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 19.0,
+   "score": 18.8,
    "rating_ko": "극단적 공포"
   },
   {
@@ -44,7 +44,7 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 6.4,
+   "score": 5.6,
    "rating_ko": "극단적 공포"
   },
   {
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-10",
-   "value": 24.26
+   "value": 24.11
   },
   {
    "date": "2026-12-11",
-   "value": 24.26
+   "value": 24.11
   }
  ],
  "history": [
@@ -1103,12 +1103,12 @@
   },
   {
    "date": "2026-12-10",
-   "value": 24.3
+   "value": 24.1
   },
   {
    "date": "2026-12-11",
-   "value": 24.3
+   "value": 24.1
   }
  ],
- "fetched": "2026-12-11T06:16+09:00"
+ "fetched": "2026-12-11T08:17+09:00"
 }
