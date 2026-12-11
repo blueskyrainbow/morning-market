@@ -4,16 +4,14 @@ def get(u):
     try:
         r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40); return r.status,r.read().decode('utf-8','replace')
     except Exception as e: return str(e),''
-seen=[]
-for u in ["https://www.trendforce.com/price/dram/dram_spot","https://www.trendforce.com/price/flash/flash_spot","https://www.trendforce.com/price/flash/flash_contract"]:
-    st,h=get(u)
-    ls=sorted(set(re.findall(r'https?://www\.trendforce\.com/pricedetail/[^"\'<> ]+',h)))
-    print("=====",u,st,len(ls),flush=True)
-    for l in ls: print("PD",l)
-    seen+=ls
-u=[l for l in seen if 'dram_spot' in l or 'ddr5' in l.lower()]
-print("TRY",u[:3])
-for l in (u[:1] or seen[:1]):
-    st,h=get(l); print("=====DETAIL",l,st,len(h))
-    for m in re.finditer(r'(?i)(chart|series|data\s*[:=]|dataset|json|ajax|api/)[^\n]{0,200}',h): print("D",m.group(0)[:260])
-    i=h.find('<table'); print(h[i:i+1500].replace('\n',' '))
+for l in ["https://www.trendforce.com/pricedetail/dram/dram_spot","https://www.trendforce.com/pricedetail/dram/dram_contract","https://www.trendforce.com/pricedetail/flash/flash_spot"]:
+    st,h=get(l); print("=====DETAIL",l,st,len(h),flush=True)
+    for kw in ("DDR5 16Gb","Highcharts","echarts","Chart(","chart","categories","history","dayRange","2026-1","2025-1"):
+        ix=[m.start() for m in re.finditer(re.escape(kw),h)]
+        print("KW",kw,len(ix),flush=True)
+        for i in ix[:2]: print("   ..",h[max(0,i-150):i+350].replace('\n',' ').replace('\t',' ')[:500])
+    scr=[s for s in re.findall(r'<script[^>]*>(.*?)</script>',h,re.S) if len(s)>400 and ('series' in s or 'chart' in s.lower())]
+    print("SCRIPTS",len(scr))
+    for s in scr[:3]: print("S>>",s[:1200].replace('\n',' '))
+    for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(?:(?!</a>).){0,80}(?:History|history|trend)',h): print("HLINK",m.group(1)[:200])
+    for m in list(re.finditer(r'href="([^"]*(?:item|id)=[^"]*)"',h))[:10]: print("ILINK",m.group(1)[:200])
