@@ -932,7 +932,7 @@ const q=document.getElementById('q'),out=document.getElementById('dirOut'),chips
 chips.innerHTML=[['all','전체']].concat(CATS.map(c=>[c[0],c[1]])).map(([k,n])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="${k==='all'}">${n}</button>`).join('');
 document.getElementById('stLinks').textContent=L.length;document.getElementById('stCats').textContent=CATS.length;
 const row=r=>{const ext=r[3].startsWith('http');const path=ext?r[3].replace(/^https?:\/\//,'').replace(/\/$/,''):'/'+r[3].slice(1);
- return `<a class="drow" href="${esc(r[3])}"${ext?' target="_blank" rel="noopener"':''}><div class="dn1">${IC[r[1]]}<span>${esc(r[2])}${ext?' ↗':''}</span></div><div class="dupd"><b>갱신</b>${esc(r[7])}</div><div class="dpath">${esc(path)}</div><p class="ddesc">${esc(r[4])}</p><p class="dwhen"><b>언제 쓰나</b> ${esc(r[5])}</p><p class="dtags">${r[6].map(t=>'#'+esc(t)).join(' ')}</p></a>`};
+ return `<a class="drow" href="${esc(r[3])}"${ext?' target="_blank" rel="noopener"':''}><div class="dn1">${IC[r[1]]}<span>${esc(r[2])}${ext?' ↗':''}</span></div><div class="dupd"><b>갱신</b>${esc(r[7])}</div><div class="dpath">${esc(path)}</div><p class="ddesc">${esc(r[4])}</p><p class="dtags">${r[6].map(t=>'#'+esc(t)).join(' ')}</p></a>`};
 const render=()=>{const w=q.value.trim().toLowerCase();
  const hit=r=>(cat==='all'||r[0]===cat)&&(!w||(r[2]+' '+r[4]+' '+r[5]+' '+r[6].join(' ')).toLowerCase().includes(w));
  const html=CATS.map(([k,n,d])=>{const rs=L.filter(r=>r[0]===k&&hit(r));return rs.length?`<div class="dgrp"><h2>${n}<small>${d}</small></h2><div class="drows">${rs.map(row).join('')}</div></div>`:''}).join('');
