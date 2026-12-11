@@ -40,7 +40,7 @@ h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;
 .cell .c{font-size:15px;font-weight:600;white-space:nowrap}
 .panel{border-top:3px solid var(--rule)}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0 6px}
-.ph h3{margin:0;font-size:18px}.phl{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap}.ph .updt{font-size:16px;font-weight:700;color:var(--ink)}.ph span{font-size:13px;color:var(--sub)}
+.ph h3{margin:0;font-size:18px}.ph:has(.phl){flex-wrap:wrap}.ph:has(.phl)>span{flex:1 1 260px}.phl{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;flex:none;max-width:100%}.ph .updt{font-size:16px;font-weight:700;color:var(--ink);white-space:nowrap}.ph span{font-size:13px;color:var(--sub)}
 .movers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .mv h4{margin:6px 0 4px;font-size:14px;color:var(--sub)}
 .row{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.2em;align-items:center;gap:8px;font-size:14px;min-height:26px}
@@ -1041,7 +1041,7 @@ const ixAll=d=>{IX.upd=d.updated;kfcFill(d);ixApply('kf',d.fg);ixApply('rk',d.ri
 const khLoad=async()=>{const srcs=['kospi_heat.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/kospi_heat.json?t='+Date.now());
  const rs=await Promise.allSettled(srcs.map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status))));
  const ok=rs.filter(r=>r.status==='fulfilled'&&r.value&&r.value.components).map(r=>r.value).sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));
- if(ok.length){khApply(ok[0]);const u=String(ok[0].updated||''),a=String(ok[0].asof||''),t=u?u.slice(0,10)+' '+u.slice(11,16):'·',intra=u.slice(0,10)===a&&u.slice(11,16)<'15:40',md=a?a.slice(5).replace('-','/'):'·',txt='갱신일 '+t+' · '+md+(intra?' 장중 잠정':' 종가 기준');['kfUpd','rkUpd','kmUpd'].forEach(id=>{const e=document.getElementById(id);if(e){e.textContent=txt;e.title='한국시간 · 지수 기준일 '+(a||'·')+(intra?' 장중 잠정(15:30 마감 뒤 확정)':' 종가')+' · 매 영업일 07:30·17:00 자동 갱신'}})}};
+ if(ok.length){khApply(ok[0]);const u=String(ok[0].updated||''),a=String(ok[0].asof||''),t=u?u.slice(0,10)+' '+u.slice(11,16):'·',intra=u.slice(0,10)===a&&u.slice(11,16)<'15:40',md=a?a.slice(5).replace('-','/'):'·',txt='갱신일 '+t+(intra?' (장중 잠정)':' ('+md+' 종가)');['kfUpd','rkUpd','kmUpd'].forEach(id=>{const e=document.getElementById(id);if(e){e.textContent=txt;e.title='한국시간 · 지수 기준일 '+(a||'·')+(intra?' 장중 잠정(15:30 마감 뒤 확정)':' 종가')+' · 매 영업일 07:30·17:00 자동 갱신'}})}};
 document.getElementById('khRange').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;khN=+b.dataset.n;document.querySelectorAll('#khRange button').forEach(x=>x.classList.toggle('on',x===b));khDraw()});
 new ResizeObserver(khDraw).observe(document.getElementById('khFig'));
 khLoad();setInterval(khLoad,30*60*1000);
