@@ -133,6 +133,7 @@ SPEC = [
     ("s103", "미국 10년-3개월 금리차", "%p", 2, [("fred", "T10Y3M")], 0, "FRED T10Y3M. 0 아래는 장단기 금리 역전"),
     ("kr10", "한국 10년물", "%", 3, [("ecos", "010210000")], None, "한국은행 ECOS 국고채(10년) 일별 최종호가"),
     ("kr3", "한국 3년물", "%", 3, [("ecos", "010200000")], None, "한국은행 ECOS 국고채(3년) 일별 최종호가"),
+    ("kr103", "한국 10년-3년 금리차", "%p", 3, [("ecosdiff", "010210000-010200000")], 0, "한국은행 ECOS 국고채 10년물 최종호가에서 3년물을 뺀 값(같은 날짜만). 0 아래는 장단기 금리 역전"),
     ("krbase", "한국 기준금리", "%", 2, [("ecosbase", "")], None, "한국은행 ECOS 기준금리(월별, 그 달에 바뀌면 월말 값)"),
     ("krw", "원/달러", "원", 1, [("yahoo", "KRW=X"), ("fred", "DEXKOUS")], None, "Yahoo Finance KRW=X(뉴욕 기준 종가, 서울 외환시장 15:30 값과 다를 수 있음). 실패 시 FRED DEXKOUS"),
     ("wti", "WTI", "달러/배럴", 2, [("yahoo", "CL=F"), ("fred", "DCOILWTICO")], None, "Yahoo Finance CL=F(근월물 선물 종가). 실패 시 FRED DCOILWTICO"),
@@ -166,6 +167,10 @@ def main():
                 elif kind == "ecosbase":
                     base = base or ecos_base_rate()
                     ser = base
+                elif kind == "ecosdiff":
+                    a, b = sid.split("-")
+                    sa, sb = out["_ecos"].get(a) or {}, out["_ecos"].get(b) or {}
+                    ser = {d: sa[d] - sb[d] for d in sa if d in sb}
                 if ser:
                     used = sid
                     break
