@@ -7,7 +7,7 @@ def get(u,t=90):
 def text(h):
     h=re.sub(r'(?s)<(script|style).*?</\1>','',h); h=re.sub(r'<br\s*/?>',' ',h); h=re.sub(r'</t[dh]>',' | ',h); h=re.sub(r'</tr>','\n',h); h=re.sub(r'<[^>]+>',' ',h); h=html.unescape(h)
     return re.sub(r'[ \t]+',' ',re.sub(r'\n\s*\n+','\n',h))
-for ts in ["20250630","20251201","20261210"]:
+for ts in ["20251201"]:
     st,t=get("http://web.archive.org/web/%s000000id_/https://www.dramexchange.com/"%ts)
     print("=====",ts,st,len(t),flush=True)
-    tx=text(t); i=tx.find('DRAM Spot Price'); print(tx[i:i+3800])
+    tx=text(t); i=tx.find('Last Update'); tx=re.sub(r'\s*\n\s*',' ¶ ',tx[i-200:]); tx=re.sub(r'(¶ ?)+','¶ ',tx); print(tx[:9000])
