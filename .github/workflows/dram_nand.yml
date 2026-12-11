@@ -1,0 +1,36 @@
+name: dram-nand
+# D램·NAND 현물·계약가격 이력(dram_nand.json): 한국시간 07:20(아침 갱신 전)·16:50(오후 갱신 전). 수동 실행 때 backfill 을 켜면 2024-12 이후 저장본 전부 읽음
+on:
+  schedule:
+    - cron: "20 22 * * *"
+    - cron: "50 7 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/dram_nand.yml", "scripts/dram_nand.py"]
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "2024-12 이후 저장본 전부 읽기"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: dram-nand
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch prices
+        run: python3 -u scripts/dram_nand.py ${{ inputs.backfill && '--backfill' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add dram_nand.json
+          git diff --cached --quiet && exit 0
+          git commit -m "D램·NAND 가격 이력 갱신"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
