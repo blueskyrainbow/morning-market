@@ -1,11 +1,11 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 23.37,
- "value": 23,
+ "score": 23.94,
+ "value": 24,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-11T18:07+09:00",
- "updated_label": "12/11 18:07",
+ "updated": "2026-12-12T00:32+09:00",
+ "updated_label": "12/12 00:32",
  "previous_close": 24.11,
  "previous_1_week": 33.66,
  "previous_1_month": 35.94,
@@ -14,51 +14,47 @@
   {
    "key": "market_momentum_sp500",
    "name": "시장 모멘텀",
-   "score": 1.6,
+   "score": 2.4,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "stock_price_strength",
    "name": "주가 강도",
-   "score": 30.8,
+   "score": 33.0,
    "rating_ko": "공포"
   },
   {
    "key": "stock_price_breadth",
    "name": "주가 폭",
-   "score": 57.4,
-   "rating_ko": "탐욕"
+   "score": 54.6,
+   "rating_ko": "중립"
   },
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 18.8,
+   "score": 16.8,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "market_volatility_vix",
    "name": "시장 변동성(VIX)",
-   "score": 45.0,
-   "rating_ko": "공포"
+   "score": 50.0,
+   "rating_ko": "중립"
   },
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 5.4,
+   "score": 5.0,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "safe_haven_demand",
    "name": "안전자산 수요",
-   "score": 4.6,
+   "score": 5.6,
    "rating_ko": "극단적 공포"
   }
  ],
  "recent": [
-  {
-   "date": "2026-11-30",
-   "value": 30.03
-  },
   {
    "date": "2026-12-01",
    "value": 32.46
@@ -89,11 +85,15 @@
   },
   {
    "date": "2026-12-10",
-   "value": 23.37
+   "value": 24.49
   },
   {
    "date": "2026-12-11",
-   "value": 23.37
+   "value": 23.94
+  },
+  {
+   "date": "2026-12-12",
+   "value": 23.94
   }
  ],
  "history": [
@@ -1099,12 +1099,16 @@
   },
   {
    "date": "2026-12-10",
-   "value": 23.4
+   "value": 24.5
   },
   {
    "date": "2026-12-11",
-   "value": 23.4
+   "value": 23.9
+  },
+  {
+   "date": "2026-12-12",
+   "value": 23.9
   }
  ],
- "fetched": "2026-12-11T18:27+09:00"
+ "fetched": "2026-12-12T00:37+09:00"
 }
