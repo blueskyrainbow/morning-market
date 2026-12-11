@@ -40,7 +40,7 @@ h2.find{font-size:clamp(26px,3.4vw,42px);line-height:1.08;letter-spacing:-.02em;
 .cell .c{font-size:15px;font-weight:600;white-space:nowrap}
 .panel{border-top:3px solid var(--rule)}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0 6px}
-.ph h3{margin:0;font-size:18px}.ph span{font-size:13px;color:var(--sub)}
+.ph h3{margin:0;font-size:18px}.phl{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap}.ph .updt{font-size:16px;font-weight:700;color:var(--ink)}.ph span{font-size:13px;color:var(--sub)}
 .movers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .mv h4{margin:6px 0 4px;font-size:14px;color:var(--sub)}
 .row{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.2em;align-items:center;gap:8px;font-size:14px;min-height:26px}
@@ -221,7 +221,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   </div>
  </div>
  <div class="wrap"><div class="tape" id="tape"></div>
- <div class="chartbox" id="tpBox" hidden><div class="ph"><h3 id="tpTitle">추이</h3><span id="tpUnit"></span></div><div class="fig" id="tpFig"><svg id="tpSvg" role="img" aria-label="금리·환율·원자재 추이 그래프"></svg></div><p class="note" id="tpNote"></p></div>
+ <div class="chartbox" id="tpBox" hidden><div class="ph"><h3 id="tpTitle">추이</h3><span id="tpUnit"></span></div><div class="fig" id="tpFig"><svg id="tpSvg" role="img" aria-label="금리·환율·원자재 추이 그래프"></svg></div><div class="legend" id="tpLegend" hidden></div><p class="note" id="tpNote"></p></div>
  <p class="note">미국 지수·종목은 12/10 뉴욕 마감 보도(서울신문 서울데이터랩·머니투데이·이투데이·Vista Partners/야후 파이낸스)입니다. VIX 12/10은 야후 종가 26.23(서울신문 집계 25.68)이고, vix.json은 Cboe 파일 게시 전이라 12/9 20.73까지입니다(파일이 갱신되면 카드·표가 자동으로 바뀝니다). 미국 10년물은 4.929%(야후, 이투데이 4.92%), 2년물 12/10 마감값은 확인하지 못해 12/9 4.773%(Mr.Market 집계), 10년-2년은 FRED T10Y2Y 12/9, 10년-3개월은 FRED T10Y3M 12/7. 한국 국고채는 12/10 금융투자협회 최종호가(이투데이·재경일보·스페셜타임스, 3년·10년은 지표물 교체 효과로 하락 표시). 미국 하이일드 스프레드 3.76%p는 12/10 값으로 사용자가 확인해 알려 준 ICE 값이고 12/9 3.65%p는 FRED 값입니다. 금은 2월물, 비트코인은 뉴욕 마감 무렵 값. 한국 수급은 네이버 증권 확정치(flows.json 12/10 19:57 수집).</p>
 </section>
 
@@ -306,8 +306,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    </div>
   </div>
   <div style="margin-top:28px" id="kfg">
-   <div class="ph"><h3>한국 공포·탐욕 지수 (코스피)</h3><span>0 공포 — 100 탐욕 · 변동성처럼 높을수록 공포인 지표는 방향을 뒤집어 점수화 · 7개 지표 동일 가중, 최근 1년 백분위 · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
-   <p class="note upd" id="kfUpd" style="margin:2px 0 8px;font-weight:700">갱신일: 불러오는 중</p>
+   <div class="ph"><div class="phl"><h3>한국 공포·탐욕 지수 (코스피)</h3><b class="updt" id="kfUpd">갱신일 불러오는 중</b></div><span>0 공포 — 100 탐욕 · 변동성처럼 높을수록 공포인 지표는 방향을 뒤집어 점수화 · 7개 지표 동일 가중, 최근 1년 백분위 · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="kfBig">·</div><div><div style="font-size:20px;font-weight:800" id="kfState">불러오는 중</div><div id="kfSig"></div><div class="note" id="kfPrev"></div></div></div>
    <div class="chartbox"><div class="ph"><h3>공포·탐욕 1년 추이</h3><span>25 미만 극단적 공포 · 75 이상 극단적 탐욕</span></div><div class="fig ixfig" id="kfFig"><svg id="kfSvg" role="img" aria-label="한국 공포·탐욕 지수 1년 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix">
@@ -333,8 +332,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <p class="note" id="khNote">읽는 법: 75 이상이 과열권. 과열도가 높다는 이유만으로 팔면 상승을 놓치기 쉽고(2025.11~2026.6처럼 과열권이 몇 달 이어질 수 있음), 실제 매도 신호는 75 이상에서 75 아래로 내려오는 순간입니다. 25 미만은 과열 신호가 없는 냉각 구간으로, 바닥 신호와 함께 분할 매수를 검토합니다.</p>
   </div>
   <div style="margin-top:28px" id="krisk">
-   <div class="ph"><h3>한국 고점 위험도 지수 (코스피)</h3><span>0 낮음 — 100 높음 · 8개 지표 100점 배점(시장 폭 20·외국인 현물 15·외국인 선물 10·선행 EPS 15·추세 이탈 15·변동성 10·환율 5·미국 하이일드 10) · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
-   <p class="note upd" id="rkUpd" style="margin:2px 0 8px;font-weight:700">갱신일: 불러오는 중</p>
+   <div class="ph"><div class="phl"><h3>한국 고점 위험도 지수 (코스피)</h3><b class="updt" id="rkUpd">갱신일 불러오는 중</b></div><span>0 낮음 — 100 높음 · 8개 지표 100점 배점(시장 폭 20·외국인 현물 15·외국인 선물 10·선행 EPS 15·추세 이탈 15·변동성 10·환율 5·미국 하이일드 10) · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="rkBig">·</div><div><div style="font-size:20px;font-weight:800" id="rkState">불러오는 중</div><div id="rkSig"></div><div class="note" id="rkPrev"></div></div></div>
    <div class="chartbox"><div class="ph"><h3>고점 위험도 1년 추이</h3><span>50 이상 경계 · 70 이상 높음</span></div><div class="fig ixfig" id="rkFig"><svg id="rkSvg" role="img" aria-label="한국 고점 위험도 지수 1년 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix">
@@ -344,8 +342,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <p class="note" id="rkNote"></p>
   </div>
   <div style="margin-top:28px" id="kmatrix">
-   <div class="ph"><h3>실전 매매전략 · 과열도 × 고점 위험도</h3><span>가로 코스피 과열도, 세로 고점 위험도 · 점은 오늘 위치, 점선은 최근 20거래일 경로</span></div>
-   <p class="note upd" id="kmUpd" style="margin:2px 0 8px;font-weight:700">갱신일: 불러오는 중</p>
+   <div class="ph"><div class="phl"><h3>실전 매매전략 · 과열도 × 고점 위험도</h3><b class="updt" id="kmUpd">갱신일 불러오는 중</b></div><span>가로 코스피 과열도, 세로 고점 위험도 · 점은 오늘 위치, 점선은 최근 20거래일 경로</span></div>
    <div class="mxwrap">
     <div><svg id="kmSvg" viewBox="0 0 470 440" role="img" aria-label="코스피 과열도와 고점 위험도로 본 매매 구간" style="width:100%;max-width:520px;height:auto;color:var(--ink)"></svg></div>
     <div>
@@ -859,11 +856,12 @@ peShow('sp');
  const ch=(L.value/P.value-1)*100;cell.querySelector('.v').textContent=L.value.toFixed(2);cell.querySelector('.c').innerHTML=fmt(+ch.toFixed(2))+` <small class="fl">${L.date.slice(5).replace('-','/')}</small>`})();
 const TPK={'미국 10년물':'us10','미국 2년물':'us2','미국 하이일드 스프레드':'hy','미국 기준금리':'ffr','미국 10년-2년 금리차':'s102','미국 10년-3개월 금리차':'s103','한국 10년물':'kr10','한국 3년물':'kr3','한국 10년-3년 금리차':'kr103','한국 기준금리':'krbase','원/달러':'krw','WTI':'wti','금':'gold','비트코인':'btc'};
 let TP=null,tpCur=null;const tpBox=document.getElementById('tpBox'),tpSvg=document.getElementById('tpSvg'),tpFig=document.getElementById('tpFig');
-const tpData=k=>{const it=TP&&TP.items&&TP.items[k];if(!it||!it.d||!it.d.length)return null;const n=it.d.length;const x=it.d.map((d,i)=>i===n-1&&k!=='krbase'?d.slice(5).replace('-','/'):d.slice(2,7).replace('-','.')),v=it.v.slice();if(k==='krbase'){const t=tape.find(r=>TPK[r[0]]==='krbase'),cv=t&&parseFloat(String(t[1]).replace(/[^0-9.]/g,''));if(cv&&cv!==v[v.length-1]){x.push('현재');v.push(cv)}}if(k==='hy'){const t=tape.find(r=>TPK[r[0]]==='hy'),m=t&&String(t[2]).match(/(\d{1,2})\/(\d{1,2})/),cv=t&&parseFloat(String(t[1]));const ld=it.d[n-1];if(m&&cv){const td=ld.slice(0,4)+'-'+m[1].padStart(2,'0')+'-'+m[2].padStart(2,'0');if(td>ld){x.push(m[1]+'/'+m[2]);v.push(cv)}}}return{t:it.name,u:it.u,x,s:[[it.name,v]],ref:it.ref,n:it.n+(k==='hy'?'. 맨 끝 점이 FRED보다 새로우면 위 띠의 ICE 값(갱신 작업이 확인한 값)':'')+(k==='krbase'?'. 한국은행 월별 통계가 아직 반영하지 않은 최근 결정은 위 띠의 값으로 마지막 \'현재\' 칸에 표시':'')}};
+const tpData=k=>{const it=TP&&TP.items&&TP.items[k];if(!it||!it.d||!it.d.length)return null;const n=it.d.length;const x=it.d.map((d,i)=>i===n-1&&k!=='krbase'?d.slice(5).replace('-','/'):d.slice(2,7).replace('-','.')),v=it.v.slice();if(k==='krbase'){const t=tape.find(r=>TPK[r[0]]==='krbase'),cv=t&&parseFloat(String(t[1]).replace(/[^0-9.]/g,''));if(cv&&cv!==v[v.length-1]){x.push('현재');v.push(cv)}}if(k==='hy'){const t=tape.find(r=>TPK[r[0]]==='hy'),m=t&&String(t[2]).match(/(\d{1,2})\/(\d{1,2})/),cv=t&&parseFloat(String(t[1]));const ld=it.d[n-1];if(m&&cv){const td=ld.slice(0,4)+'-'+m[1].padStart(2,'0')+'-'+m[2].padStart(2,'0');if(td>ld){x.push(m[1]+'/'+m[2]);v.push(cv)}}}const ss=[[it.name,v]];if(k==='hy'&&it.ma&&it.ma['30']&&it.ma['60']){const e=v.length-it.ma['30'].length;ss.push(['30일 이동평균',it.ma['30'].concat(Array(Math.max(0,e)).fill(null))],['60일 이동평균',it.ma['60'].concat(Array(Math.max(0,e)).fill(null))])}return{t:it.name,u:it.u,x,s:ss,thin:ss.length>1?[1,2]:undefined,sc:ss.length>1?[0,2,3]:undefined,ref:it.ref,n:it.n+(k==='hy'?'. 30·60일 이동평균은 일별 값(FRED에 사용자가 확인해 알려 준 ICE 최신 값을 덧붙임)의 30·60영업일 단순평균. 맨 끝 점이 FRED보다 새로우면 위 띠의 ICE 값(갱신 작업이 확인한 값)':'')+(k==='krbase'?'. 한국은행 월별 통계가 아직 반영하지 않은 최근 결정은 위 띠의 값으로 마지막 \'현재\' 칸에 표시':'')}};
 const tpDraw=()=>{if(tpCur&&!tpBox.hidden)drawTo(tpData(tpCur),tpSvg,tpFig)};
 const tpShow=nm=>{const k=TPK[nm];document.querySelectorAll('#tape>div').forEach(x=>x.classList.toggle('on',x.dataset.n===nm&&tpCur!==k));if(tpCur===k){tpCur=null;tpBox.hidden=true;return}tpCur=k;tpBox.hidden=false;const d=tpData(k);
  document.getElementById('tpTitle').textContent=nm+' 추이 (최근 2년, 주간)';document.getElementById('tpUnit').textContent=d?'단위: '+d.u:'';
  const it=TP&&TP.items&&TP.items[k];document.getElementById('tpNote').textContent=d?`${d.n}. 주마다 마지막 값, 맨 끝은 최신 값(${it.d[it.d.length-1]}). 위 띠의 숫자는 갱신 작업이 확인한 최신 값이라 그래프 끝값과 다를 수 있습니다. 자동 수집 ${TP.updated.slice(5,16).replace('T',' ')}(한국시간).${it.stale?' 이번 수집에 실패해 이전 값을 보여 줍니다.':''}`:(TP?'이 지표의 추이 데이터를 아직 받지 못했습니다.':'추이 데이터(tape_hist.json)를 불러오는 중입니다.');
+ const lg=document.getElementById('tpLegend');if(d&&d.s.length>1){const c=cols();lg.innerHTML=d.s.map(([nm],j)=>`<span><i style="background:${scol(d,j,c)}"></i>${nm}</span>`).join('');lg.hidden=false}else{lg.innerHTML='';lg.hidden=true}
  if(d)tpDraw();else tpSvg.innerHTML=''};
 document.getElementById('tape').addEventListener('click',e=>{const b=e.target.closest('.tk');if(!b)return;tpShow(b.textContent);tpBox.scrollIntoView({behavior:'smooth',block:'nearest'})});
 new ResizeObserver(tpDraw).observe(tpFig);
@@ -1043,7 +1041,7 @@ const ixAll=d=>{IX.upd=d.updated;kfcFill(d);ixApply('kf',d.fg);ixApply('rk',d.ri
 const khLoad=async()=>{const srcs=['kospi_heat.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/kospi_heat.json?t='+Date.now());
  const rs=await Promise.allSettled(srcs.map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status))));
  const ok=rs.filter(r=>r.status==='fulfilled'&&r.value&&r.value.components).map(r=>r.value).sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));
- if(ok.length){khApply(ok[0]);const u=String(ok[0].updated||''),a=String(ok[0].asof||''),t=u?u.slice(0,10)+' '+u.slice(11,16):'·',intra=u.slice(0,10)===a&&u.slice(11,16)<'15:40',txt='갱신일: '+t+'(한국시간) · 지수 기준일 '+(a||'·')+(intra?' 장중 잠정(15:30 마감 뒤 확정)':' 종가')+' · 매 영업일 07:30·17:00 자동 갱신';['kfUpd','rkUpd','kmUpd'].forEach(id=>{const e=document.getElementById(id);if(e)e.textContent=txt})}};
+ if(ok.length){khApply(ok[0]);const u=String(ok[0].updated||''),a=String(ok[0].asof||''),t=u?u.slice(0,10)+' '+u.slice(11,16):'·',intra=u.slice(0,10)===a&&u.slice(11,16)<'15:40',md=a?a.slice(5).replace('-','/'):'·',txt='갱신일 '+t+' · '+md+(intra?' 장중 잠정':' 종가 기준');['kfUpd','rkUpd','kmUpd'].forEach(id=>{const e=document.getElementById(id);if(e){e.textContent=txt;e.title='한국시간 · 지수 기준일 '+(a||'·')+(intra?' 장중 잠정(15:30 마감 뒤 확정)':' 종가')+' · 매 영업일 07:30·17:00 자동 갱신'}})}};
 document.getElementById('khRange').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;khN=+b.dataset.n;document.querySelectorAll('#khRange button').forEach(x=>x.classList.toggle('on',x===b));khDraw()});
 new ResizeObserver(khDraw).observe(document.getElementById('khFig'));
 khLoad();setInterval(khLoad,30*60*1000);

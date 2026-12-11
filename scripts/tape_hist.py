@@ -184,12 +184,31 @@ def main():
             if kind == "ecos" and sid in cache:
                 out["_ecos"][sid] = cache[sid]
             continue
+        ma = None
+        if key == "hy":
+            # 사용자가 알려 준 최신 ICE 값(hy_manual.json)을 FRED 일별 값 뒤에 덧붙이고(같은 날짜면 이 값 우선), 30·60영업일 이동평균을 같이 계산
+            try:
+                man = json.load(open("hy_manual.json", encoding="utf-8")).get("values", {})
+                ser = dict(ser)
+                ser.update({k: float(v) for k, v in man.items()})
+            except Exception as e:
+                errors.append("hy_manual: %s" % e)
+            days = sorted(ser)
+            ma = {}
+            for w in (30, 60):
+                m = {}
+                for i, d in enumerate(days):
+                    if i >= w - 1:
+                        m[d] = sum(ser[x] for x in days[i - w + 1:i + 1]) / w
+                ma[str(w)] = m
         if kind == "ecosbase":
             ds = sorted(ser)
             vs = [round(ser[d], dg) for d in ds]
         else:
             ds, vs = weekly(ser, dg)
         item = {"name": name, "u": unit, "d": ds, "v": vs, "n": note, "src": used}
+        if ma:
+            item["ma"] = {w: [round(m[d], 3) if d in m else None for d in ds] for w, m in ma.items()}
         if ref is not None:
             item["ref"] = ref
         out["items"][key] = item
