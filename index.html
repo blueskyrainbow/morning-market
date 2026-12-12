@@ -463,7 +463,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   <p class="note" style="margin-top:0">주가에 영향을 주는 뉴스만 골랐습니다: 실적·가이던스, 목표주가·투자의견, 급등락·신고가, 수주·계약, 인수합병·지분, 규제·소송, 자사주·배당. 제목 앞 꼬리표가 뉴스 종류입니다. 기업명을 누르면 최근 7일 뉴스가 펼쳐지고, 구글 뉴스(한국어)에서 하루 5번 자동으로 모읍니다. 제목을 누르면 원문으로 갑니다. <span id="corpNewsUpd"></span></p>
   <div id="corpNewsList" class="nlist"></div>
   <h3 id="corpMem" style="margin:30px 0 8px">D램·NAND 가격 추이</h3>
-  <p class="note" style="margin-top:0" id="memNote">DDR5·DDR4 D램과 NAND의 현물가격(일별 세션 평균)과 계약가격(반월·월별 평균)을 2년 그래프와 일자별 가격표로 봅니다. 불러오는 중입니다.</p>
+  <p class="note" style="margin-top:0" id="memNote">DDR5·DDR4 D램과 NAND의 현물가격(일별 세션 평균)과 계약가격(반월·월별 평균)을 2년 그래프와 최근 1년 일자별 가격표로 봅니다. 불러오는 중입니다.</p>
   <div id="memTabs" style="display:flex;gap:18px;margin:8px 0 4px"><button type="button" class="ind on" data-g="ddr5">DDR5</button><button type="button" class="ind" data-g="ddr4">DDR4</button><button type="button" class="ind" data-g="nand">NAND</button></div>
   <div class="legend" id="memLegend"></div>
   <div class="fig ixfig" id="memFig" style="height:300px"><svg id="memSvg" role="img" aria-label="D램·NAND 현물·계약가격 2년 추이"></svg></div>
@@ -846,12 +846,12 @@ const draw=()=>{const b=build();if(!b){svg.innerHTML='';return}const {ss,ds}=b;
  const R=[];ss.forEach((x,j)=>{if(DB.series[x[0]].u==='달러/모듈')R.push(j)});
  drawTo({x:ds.map(d=>d.slice(2,7).replace('-','.')),s:ser,sc:ss.map(x=>x[2]),r:R,join:1,thin:ser.map((_,j)=>j).filter(j=>ss[j][0][0]==='c'),u:''},svg,fig)};
 const table=()=>{const b=build(),hd=document.getElementById('memHead'),bd=document.getElementById('memBody'),mb=document.getElementById('memMore');if(!b){hd.innerHTML='';bd.innerHTML='<tr><td class="note">이 품목의 가격 이력을 아직 받지 못했습니다.</td></tr>';mb.hidden=true;return}
- const {ss,ds}=b;hd.innerHTML='<tr><th>일자</th>'+ss.map(x=>`<th class="r">${x[1].replace('(오른쪽 축)','')}<br><small>${DB.series[x[0]].u}</small></th>`).join('')+'</tr>';
+ const ss=b.ss,cut=new Date(Date.now()-366*864e5).toISOString().slice(0,10),ds=b.ds.filter(d=>d>=cut);hd.innerHTML='<tr><th>일자</th>'+ss.map(x=>`<th class="r">${x[1].replace('(오른쪽 축)','')}<br><small>${DB.series[x[0]].u}</small></th>`).join('')+'</tr>';
  const last={},prev={};const rows=[];ds.forEach(d=>{const cells=ss.map(x=>{const k=x[0],p=DB.series[k].p[d],sp=k[0]==='s';
    if(p){const pv=last[k];last[k]=p[0];const ch=pv?(p[0]/pv-1)*100:null;return `<td class="r ${sp?'':'mn'}">${f2(p[0])}${sp?`<small>${f2(p[2])} ~ ${f2(p[1])}</small>`:''}${ch!=null&&Math.abs(ch)>=0.005?`<small class="${ch>=0?'up':'dn'}">${ch>=0?'+':''}${ch.toFixed(2)}%</small>`:''}</td>`}
    return sp?'<td class="r mc">·</td>':(last[k]!=null?`<td class="r mc">${f2(last[k])}<small>직전 계약가</small></td>`:'<td class="r mc">·</td>')});
   rows.push(`<tr><td><b>${d.slice(2).replace(/-/g,'.')}</b></td>${cells.join('')}</tr>`)});
- const rev=rows.reverse();bd.innerHTML=(all?rev:rev.slice(0,45)).join('');mb.hidden=all||rev.length<=45;mb.textContent=`이전 일자 모두 보기 (${rev.length}일)`};
+ const rev=rows.reverse();bd.innerHTML=(all?rev:rev.slice(0,45)).join('');mb.hidden=all||rev.length<=45;mb.textContent=`1년치 전체 보기 (${rev.length}일)`};
 const meta=()=>{const b=build();document.getElementById('memLegend').innerHTML=b?b.ss.map(x=>`<span><i style="background:${cols()[x[2]]}"></i>${x[1]}</span>`).join(''):'';
  document.getElementById('memCap').textContent=b?`${G[cur].t} · ${b.ds[0].slice(2).replace(/-/g,'.')} ~ ${b.ds[b.ds.length-1].slice(2).replace(/-/g,'.')} · 가격 기록 ${b.ds.length}일(값이 있는 날만 표시, 선은 빠진 날을 이어서 그림)`:''};
 const show=()=>{meta();draw();table()};
