@@ -4,12 +4,12 @@
  "value": 24,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-12T08:59+09:00",
- "updated_label": "12/12 08:59",
- "previous_close": 24.11,
- "previous_1_week": 33.66,
- "previous_1_month": 35.94,
- "previous_1_year": 43.74,
+ "updated": "2026-12-14T18:39+09:00",
+ "updated_label": "12/14 18:39",
+ "previous_close": 24.46,
+ "previous_1_week": 31.29,
+ "previous_1_month": 37.37,
+ "previous_1_year": 39.29,
  "parts": [
   {
    "key": "market_momentum_sp500",
@@ -92,7 +92,7 @@
    "value": 24.46
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "value": 24.46
   }
  ],
@@ -1098,9 +1098,9 @@
    "value": 24.5
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "value": 24.5
   }
  ],
- "fetched": "2026-12-13T18:32+09:00"
+ "fetched": "2026-12-14T18:56+09:00"
 }
