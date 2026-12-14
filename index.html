@@ -309,14 +309,14 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   <div style="margin-top:28px" id="nsiBox">
    <div class="ph"><div class="phl"><h3>한국은행 뉴스심리지수 (주간)</h3><b class="updt" id="nsiUpd">갱신일 불러오는 중</b></div><span>한국은행 경제통계시스템(ECOS) 뉴스심리지수(실험적 통계) · 경제 뉴스 문장의 긍정·부정 차이를 지수화 · 100 위는 평균보다 긍정, 아래는 부정 · 일별 값의 월~일 평균 · 매주 월요일 공표</span></div>
    <div class="khtop"><div class="big num" id="nsiBig">·</div><div><div style="font-size:20px;font-weight:800" id="nsiState">불러오는 중</div><div id="nsiSig"></div><div class="note" id="nsiPrev"></div></div></div>
-   <div class="chartbox"><div class="ph"><h3>뉴스심리지수 2년 추이 (주간 평균)</h3><span>점선은 100 기준선 · 초록선은 최근 52주 평균</span></div><div class="fig ixfig" id="nsiFig"><svg id="nsiSvg" role="img" aria-label="한국은행 뉴스심리지수 2년 주간 추이"></svg></div></div>
+   <div class="chartbox"><div class="ph"><h3>뉴스심리지수 2년 추이 (주간 평균)</h3><span>점선은 100 기준선 · 초록선은 최근 52주 평균 · ◇는 전 고점·전 저점</span></div><div class="fig ixfig" id="nsiFig"><svg id="nsiSvg" role="img" aria-label="한국은행 뉴스심리지수 2년 주간 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix"><thead><tr><th>주(월~일)</th><th class="r">주간 평균</th><th class="r">전주 대비</th><th class="r">일별 최저 ~ 최고</th></tr></thead><tbody id="nsiBody"><tr><td colspan="4" class="note">nsi.json 을 불러오는 중입니다.</td></tr></tbody></table></div>
    <p class="note" id="nsiNote"></p>
   </div>
   <div style="margin-top:28px" id="kfg">
    <div class="ph"><div class="phl"><h3>한국 공포·탐욕 지수 (코스피)</h3><b class="updt" id="kfUpd">갱신일 불러오는 중</b></div><span>0 공포 — 100 탐욕 · 변동성처럼 높을수록 공포인 지표는 방향을 뒤집어 점수화 · 7개 지표 동일 가중, 최근 1년 백분위 · 평일 07:30 · 17:00 자동 갱신(장 마감 뒤 확정)</span></div>
    <div class="khtop"><div class="big num" id="kfBig">·</div><div><div style="font-size:20px;font-weight:800" id="kfState">불러오는 중</div><div id="kfSig"></div><div class="note" id="kfPrev"></div></div></div>
-   <div class="chartbox"><div class="ph"><h3>공포·탐욕 1년 추이</h3><span>25 미만 극단적 공포 · 75 이상 극단적 탐욕</span></div><div class="fig ixfig" id="kfFig"><svg id="kfSvg" role="img" aria-label="한국 공포·탐욕 지수 1년 추이"></svg></div></div>
+   <div class="chartbox"><div class="ph"><h3>공포·탐욕 1년 추이</h3><span>25 미만 극단적 공포 · 75 이상 극단적 탐욕 · ◇는 전 고점·전 저점</span></div><div class="fig ixfig" id="kfFig"><svg id="kfSvg" role="img" aria-label="한국 공포·탐욕 지수 1년 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix">
     <thead><tr><th>지표</th><th class="r">현재값</th><th>점수</th><th class="r">전일 / 1주 전 / 1개월 전</th><th>점수 추이 1년</th></tr></thead>
     <tbody id="kfBody"><tr><td colspan="5" class="note">kospi_heat.json 을 불러오는 중입니다.</td></tr></tbody>
@@ -763,6 +763,21 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 <script>
 /* 고점·저점 표시: P=[[x,y,v,라벨],...] */
 var hlFmt=v=>{const a=Math.abs(v);return a>=1000?Math.round(v).toLocaleString('ko-KR'):(+v.toFixed(a>=100?1:2)).toLocaleString('ko-KR',{maximumFractionDigits:2})};
+/* 전 고점·전 저점: 최근 확정된 스윙 고점·저점(전체 고·저 제외). 반전 폭이 (최대-최소)의 20% 이상이면 확정 */
+var pvMark=(P,col,W,top,bot,fs,U,xr)=>{U=U||[];P=P.filter(p=>p[2]!=null&&isFinite(p[2]));if(P.length<8)return '';fs=fs||12;const v=P.map(p=>p[2]);let gh=0,gl=0;v.forEach((a,i)=>{if(a>v[gh])gh=i;if(a<v[gl])gl=i});const thr=(v[gh]-v[gl])*0.2;if(!(thr>0))return '';
+ const piv=[];let hi=0,lo=0,dir=0;
+ for(let i=1;i<v.length;i++){
+  if(dir===0){if(v[i]>v[hi])hi=i;if(v[i]<v[lo])lo=i;if(v[i]-v[lo]>=thr){piv.push([lo,0]);dir=1;hi=i}else if(v[hi]-v[i]>=thr){piv.push([hi,1]);dir=-1;lo=i}}
+  else if(dir===1){if(v[i]>v[hi])hi=i;else if(v[hi]-v[i]>=thr){piv.push([hi,1]);dir=-1;lo=i}}
+  else{if(v[i]<v[lo])lo=i;else if(v[i]-v[lo]>=thr){piv.push([lo,0]);dir=1;hi=i}}}
+ let ph=null,pl=null;for(let k=piv.length-1;k>=0;k--){const i=piv[k][0],h=piv[k][1];if(h&&ph==null&&i!==gh)ph=i;if(!h&&pl==null&&i!==gl)pl=i}
+ const x1=xr||W-2;let o='';
+ [[ph,1],[pl,0]].forEach(([i,up])=>{if(i==null)return;const p=P[i],c=up?'#c0392b':'#2b6cb0';const tx=`전${up?'고':'저'} ${hlFmt(p[2])}${p[3]?` (${p[3]})`:''}`;const est=tx.length*fs*0.58,x0=Math.max(2,x1-3-est),dy=fs+3;
+  const base=up?Math.max(top+fs,p[1]-5):Math.min(bot-2,p[1]+fs+3);const hit=y=>U.some(b=>x0<b[1]&&x1>b[0]&&y-fs<b[3]&&y>b[2]);let y=base;
+  for(const k of up?[0,-1,1,-2,2]:[0,1,-1,2,-2]){const yy=Math.min(bot+fs,Math.max(top+fs-6,base+k*dy));if(!hit(yy)){y=yy;break}}
+  U.push([x0,x1,y-fs,y]);
+  o+=`<line x1="${p[0]}" x2="${x1}" y1="${p[1]}" y2="${p[1]}" stroke="${c}" stroke-width="1.4" stroke-dasharray="3 3" opacity=".6"/><path d="M${p[0]},${p[1]-5}L${p[0]+5},${p[1]}L${p[0]},${p[1]+5}L${p[0]-5},${p[1]}Z" fill="var(--bg)" stroke="${c}" stroke-width="1.8"/><text x="${x1-3}" y="${y}" text-anchor="end" font-size="${fs}" font-weight="700" fill="${c}" stroke="var(--bg)" stroke-width="3" paint-order="stroke">${tx}</text>`});
+ return o};
 var hlMark=(P,col,W,top,bot,fs,U)=>{U=U||[];P=P.filter(p=>p[2]!=null&&isFinite(p[2]));if(P.length<2)return '';fs=fs||12;let hi=P[0],lo=P[0];P.forEach(p=>{if(p[2]>hi[2])hi=p;if(p[2]<lo[2])lo=p});if(hi[2]===lo[2])return '';
  const t=(p,up)=>{const tx=`${up?'고':'저'} ${hlFmt(p[2])}${p[3]?` (${p[3]})`:''}`;const est=tx.length*fs*0.58;let x=p[0],an='middle';if(x-est/2<2){an='start';x=Math.max(2,x-4)}else if(x+est/2>W-2){an='end';x=Math.min(W-2,x+4)}
   const x0=an==='start'?x:an==='end'?x-est:x-est/2,x1=x0+est,base=up?Math.max(top+fs,p[1]-7):Math.min(bot-2,p[1]+fs+5),dy=fs+3;
@@ -895,7 +910,7 @@ const drawTo=(d,svg,fig)=>{if(!d)return;const W=fig.clientWidth,H=fig.clientHeig
  const used=[],HU=[];let HM='';d.s.forEach(([nm,a],j)=>{const col=scol(d,j,c);const th=(d.thin||[]).includes(j);Y=R.includes(j)?Y2:R2.includes(j)?Y3:Y1;
   if(d.bar){const bw=Math.max(3,iw/n/(d.s.length+1));a.forEach((v,i)=>{if(v==null)return;const x=X(i)-bw*d.s.length/2+j*bw,y0=Y(0),y=Y(v);o+=`<rect x="${x}" y="${Math.min(y,y0)}" width="${bw-1}" height="${Math.abs(y0-y)}" fill="${col}"/>`})}
   else{let path='',pen=false;a.forEach((v,i)=>{if(v==null){if(!d.join)pen=false;return}path+=(pen?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1);pen=true});o+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="${th?1.8:2.5}"/>`;a.forEach((v,i)=>{if(v!=null&&!(th||n>60))o+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${n>14?2:3}" fill="${col}"><title>${nm} ${d.x[i]}: ${v}</title></circle>`})}
-  if(!(d.nohl||[]).includes(j)){const bw=d.bar?Math.max(3,iw/n/(d.s.length+1)):0;HM+=hlMark(a.map((v,i)=>[d.bar?X(i)-bw*d.s.length/2+j*bw+bw/2-0.5:X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU)}
+  if(!(d.nohl||[]).includes(j)){const bw=d.bar?Math.max(3,iw/n/(d.s.length+1)):0;HM+=hlMark(a.map((v,i)=>[d.bar?X(i)-bw*d.s.length/2+j*bw+bw/2-0.5:X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU);if(d.pv===j)HM+=pvMark(a.map((v,i)=>[X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU,W-pr)}
   let li=-1;a.forEach((v,i)=>{if(v!=null)li=i});let ly=li>=0?Y(a[li])+4+(d.s.length>2?j*13-4:(j?12:-4)):0;while(used.some(u=>Math.abs(u-ly)<14))ly+=14;used.push(ly);if(li>=0)o+=`<text x="${X(li)+6}" y="${ly}" font-size="13" font-weight="700" fill="${col}">${a[li]}</text>`});
  o+=HM;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 /* 경기선행지수 그래프에 금리·주가 겹쳐 보기(켜고 끌 수 있음). 월말 값은 tape_hist.json 의 monthly */
@@ -1008,7 +1023,7 @@ calc()})();
 const md=d=>d.slice(5).replace('-','/');const addd=(d,n)=>{const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const f2=v=>v.toFixed(1),ch=v=>(v>=0?'+':'')+v.toFixed(1);
 const draw=()=>{if(!N||!fig.clientWidth)return;const w=N.weekly,m52=w.slice(-52).reduce((t,x)=>t+x[1],0)/Math.min(52,w.length);
- drawTo({x:w.map(r=>r[0].slice(2,7).replace('-','.')+(r[0].slice(8)>'15'?'.하':'.상')),s:[['주간 평균',w.map(r=>r[1])],['최근 52주 평균',w.map(()=>+m52.toFixed(2))]],sc:[0,3],thin:[1],ref:100,u:'',t:''},svg,fig)};
+ drawTo({x:w.map(r=>r[0].slice(2,7).replace('-','.')+(r[0].slice(8)>'15'?'.하':'.상')),s:[['주간 평균',w.map(r=>r[1])],['최근 52주 평균',w.map(()=>+m52.toFixed(2))]],sc:[0,3],thin:[1],ref:100,pv:0,u:'',t:''},svg,fig)};
 const show=()=>{const w=N.weekly.filter(r=>r[2]>=7||r===N.weekly[N.weekly.length-1]);if(!w.length)return;const L=w[w.length-1],P=w[w.length-2],a4=w.slice(-4).reduce((t,x)=>t+x[1],0)/Math.min(4,w.length),y=w.slice(-52).map(x=>x[1]),m52=y.reduce((t,x)=>t+x,0)/y.length,pct=Math.round(y.filter(v=>v<=L[1]).length/y.length*100);
  document.getElementById('nsiBig').textContent=f2(L[1]);
  const st=L[1]>=105?'긍정 우세':L[1]>=100?'평균 이상(낙관)':L[1]>=95?'평균 아래(소폭 비관)':L[1]>=90?'비관 우세':'뚜렷한 비관';
@@ -1281,7 +1296,7 @@ const ixDraw=p=>{const d=IX[p].d,fig=$$(p+'Fig'),svg=$$(p+'Svg');if(!d||!fig||!s
  [0,25,50,75,100].forEach(v=>{o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" stroke-opacity="${v===50?.4:.13}" ${v===25||v===75?'stroke-dasharray="4 4"':''}/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v}</text>`});
  const step=Math.ceil(n/(W<520?4:7));h.forEach((q,i)=>{if(i%step===0&&i<n-step/2)o+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${q.d.slice(2,7).replace('-','.')}</text>`});
  const L=h[n-1];o+=`<path d="${h.map((q,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(q.s).toFixed(1)).join('')}" fill="none" stroke="currentColor" stroke-opacity=".75" stroke-width="2"/>`;
- const KU=[[X(n-1)-4,X(n-1)+26,Y(L.s)-10,Y(L.s)+8]];o+=hlMark(h.map((q,i)=>[X(i),Y(q.s),q.s,q.d.slice(2,10).replace(/-/g,'.')]),'currentColor',W,pt,pt+ih,11,KU);
+ const KU=[[X(n-1)-4,X(n-1)+26,Y(L.s)-10,Y(L.s)+8]];o+=hlMark(h.map((q,i)=>[X(i),Y(q.s),q.s,q.d.slice(2,10).replace(/-/g,'.')]),'currentColor',W,pt,pt+ih,11,KU);if(p==='kf')o+=pvMark(h.map((q,i)=>[X(i),Y(q.s),q.s,q.d.slice(2,10).replace(/-/g,'.')]),'currentColor',W,pt,pt+ih,11,KU,W-pr);
  o+=`<rect x="${X(n-1)+4}" y="${Y(L.s)-9}" width="26" height="18" fill="${IX[p].c(L.s)}"/><text x="${X(n-1)+17}" y="${Y(L.s)+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${Math.round(L.s)}</text>`;
  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 const ixApply=(p,d)=>{if(!d||!d.components)return;IX[p].d=d;const c=IX[p].c,l=IX[p].l;
