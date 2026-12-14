@@ -1,0 +1,36 @@
+name: nsi
+# 한국은행 뉴스심리지수(ECOS 523Y001) 갱신: 한국시간 09:10(월요일 주간 공표 뒤)·17:20
+on:
+  schedule:
+    - cron: "10 0 * * *"
+    - cron: "20 8 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/nsi.yml", "scripts/nsi.py"]
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "2년치 전부 다시 읽기"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: nsi
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch NSI
+        run: python3 -u scripts/nsi.py ${{ inputs.backfill && '--backfill' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add nsi.json
+          git diff --cached --quiet && exit 0
+          git commit -m "뉴스심리지수 갱신"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done
