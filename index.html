@@ -289,7 +289,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     <div class="big num dn" id="fngBig">24</div>
     <div id="fngDesc">극단적 공포 (0~25) · 24.46, CNN 최신 갱신 12/12 08:59(한국시간, 12/11 마감) · 전일 24 · 1주 전 34 · 1개월 전 36 · 1년 전 44 · <a href="https://edition.cnn.com/markets/fear-and-greed" target="_blank" rel="noopener">CNN 원문 ↗</a></div>
     <div class="meter"><div class="scale"><span class="pin" id="fngPin" style="left:calc(24.46% - 2px)"></span></div><div class="ticks"><span>0 공포</span><span>50</span><span>탐욕 100</span></div></div>
-    <div class="spark" id="fngChart" role="img" aria-label="CNN 공포·탐욕 1년 추이 그래프"><svg></svg></div><p class="sparkcap" id="fngCap">최근 1년 · CNN</p>
+    <div class="spark" id="fngChart" role="img" aria-label="CNN 공포·탐욕 1년 추이 그래프"><svg></svg></div><p class="sparkcap" id="fngCap">최근 1년 · CNN · ◇는 전 고점·전 저점</p>
    </div>
    <div class="card">
     <h3>VIX (미국 변동성)</h3>
@@ -1342,14 +1342,14 @@ const spark=(id,pts,o)=>{const box=document.getElementById(id);if(!box||!pts||pt
  let dpath='',prev=null;pts.forEach(p=>{const gap=prev&&(Date.parse(p.date)-Date.parse(prev.date))>(o.gapDays||12)*864e5;dpath+=(dpath&&!gap?'L':'M')+X(p.date).toFixed(1)+' '+Y(p.value).toFixed(1);prev=p});
  const last=pts[pts.length-1];
  g+=`<path d="${dpath}" fill="none" stroke="#0d6fb0" stroke-width="2" stroke-linejoin="round"/><circle cx="${X(last.date)}" cy="${Y(last.value)}" r="3.5" fill="#0d6fb0"/>`;
- g+=hlMark(pts.map(p=>[X(p.date),Y(p.value),p.value,p.date.slice(5,10).replace('-','/')]),'#0d6fb0',W,pt,pt+ih,11);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
+ g+=hlMark(pts.map(p=>[X(p.date),Y(p.value),p.value,p.date.slice(5,10).replace('-','/')]),'#0d6fb0',W,pt,pt+ih,11);if(o.pv)g+=pvMark(pts.map(p=>[X(p.date),Y(p.value),p.value,p.date.slice(5,10).replace('-','/')]),'#0d6fb0',W,pt,pt+ih,11,[],W-pr);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
 const sparkRO=new ResizeObserver(es=>es.forEach(e=>{const k=e.target.id;if(SPK[k])spark(k,...SPK[k])}));
 ['fngChart','vixChart','kfcChart'].forEach(id=>{const el=document.getElementById(id);if(el)sparkRO.observe(el)});
 const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/'+f+'?t='+Date.now());
  const rs=await Promise.allSettled(srcs.map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status))));
  const ok=rs.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value);ok.sort((a,b)=>String(b.fetched||b.date||'').localeCompare(String(a.fetched||a.date||'')));return ok[0]};
 const chartsLoad=async()=>{
- const f=await getJ('fng.json');if(f&&f.history){const seen={};const h=f.history.filter(p=>!seen[p.date]&&(seen[p.date]=1));spark('fngChart',h,{min:0,max:100,step:25,refs:[{v:75,label:'극단적 탐욕'},{v:25,label:'극단적 공포',below:true}]});}
+ const f=await getJ('fng.json');if(f&&f.history){const seen={};const h=f.history.filter(p=>!seen[p.date]&&(seen[p.date]=1));spark('fngChart',h,{pv:1,min:0,max:100,step:25,refs:[{v:75,label:'극단적 탐욕'},{v:25,label:'극단적 공포',below:true}]});}
  const v=await getJ('vix.json');if(v&&v.vix_history){spark('vixChart',v.vix_history,{refs:[{v:35,label:'바닥 기준선 35'},{v:20}]});
   const r=x=>x.toFixed(2),$=id=>document.getElementById(id),hv=v.vix_history,n=hv.length;
   if($('vixBig')&&n>1){$('vixBig').textContent=r(hv[n-1].value);const ch=(hv[n-1].value/hv[n-2].value-1)*100;$('vixDesc').textContent=`${ch>=0?'+':''}${ch.toFixed(2)}% (${hv[n-1].date.slice(5).replace('-','/')}, 전일 ${r(hv[n-2].value)})`;$('vixDesc').className=ch>=0?'up':'dn';$('vixDesc').style.fontWeight=600;$('vixBig').className='big num '+(ch>=0?'up':'dn');$('vixPin').style.left=`calc(${Math.max(0,Math.min(100,(hv[n-1].value-10)/40*100)).toFixed(1)}% - 2px)`}}
