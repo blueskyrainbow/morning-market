@@ -1,0 +1,35 @@
+name: theme
+# 테마 초기 신호(theme.json): 한국시간 07:05(미국 마감 반영)·16:20(한국 마감 반영), 스크립트가 바뀌면 바로
+on:
+  schedule:
+    - cron: "5 22 * * *"
+    - cron: "20 7 * * 1-5"
+  push:
+    branches: [main]
+    paths: [".github/workflows/theme.yml", "scripts/theme.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: theme
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build theme signals
+        run: python3 -u scripts/theme.py theme.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add theme.json
+          if git diff --staged --quiet; then echo "no change"; exit 0; fi
+          git commit -m "테마 초기 신호 갱신"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin main && exit 0
+            sleep 5
+          done
+          exit 1
