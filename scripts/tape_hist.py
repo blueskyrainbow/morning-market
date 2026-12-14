@@ -123,6 +123,17 @@ def weekly(series, digits):
     return ds, [round(series[d], digits) for d in ds]
 
 
+MAW = {"hy": (30, 60), "us10": (20, 60), "kr10": (20, 60)}
+
+
+def month_end(series):
+    """월별 마지막 관측값(진행 중인 달은 최신 값). {'YYYY-MM': 값}"""
+    out = {}
+    for k in sorted(series):
+        out[k[:7]] = round(series[k], 3)
+    return out
+
+
 SPEC = [
     # key, 띠 이름, 단위, 소수, 원천 목록, 기준선, 설명
     ("us10", "미국 10년물", "%", 3, [("fred", "DGS10"), ("yahoo", "^TNX")], None, "FRED DGS10(미 재무부 10년 만기 국채 수익률, 일별). FRED 접속 실패 시 Yahoo ^TNX"),
@@ -152,6 +163,7 @@ def main():
     out = {"updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"), "items": {}, "_ecos": {}}
     errors = []
     base = None
+    monthly = {}
     for key, name, unit, dg, srcs, ref, note in SPEC:
         ser, used = None, None
         print("fetch", key, flush=True)
@@ -193,14 +205,17 @@ def main():
                 ser.update({k: float(v) for k, v in man.items()})
             except Exception as e:
                 errors.append("hy_manual: %s" % e)
+        if key in MAW:
             days = sorted(ser)
             ma = {}
-            for w in (30, 60):
+            for w in MAW[key]:
                 m = {}
                 for i, d in enumerate(days):
                     if i >= w - 1:
                         m[d] = sum(ser[x] for x in days[i - w + 1:i + 1]) / w
                 ma[str(w)] = m
+        if key in ("us10", "kr10"):
+            monthly[key] = month_end(ser)
         if kind == "ecosbase":
             ds = sorted(ser)
             vs = [round(ser[d], dg) for d in ds]
@@ -212,6 +227,17 @@ def main():
         if ref is not None:
             item["ref"] = ref
         out["items"][key] = item
+    for key, sym in (("kospi", "^KS11"), ("ndx", "^NDX")):
+        try:
+            monthly[key] = month_end(yahoo(sym))
+        except Exception as e:
+            errors.append("monthly %s: %s" % (key, e))
+            if key in old.get("monthly", {}):
+                monthly[key] = old["monthly"][key]
+    for key in ("us10", "kr10"):
+        if key not in monthly and key in old.get("monthly", {}):
+            monthly[key] = old["monthly"][key]
+    out["monthly"] = monthly
     if errors:
         out["errors"] = errors[:20]
     if not out["items"]:
