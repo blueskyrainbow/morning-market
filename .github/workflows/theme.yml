@@ -1,9 +1,8 @@
 name: theme
-# 테마 초기 신호(theme.json): 한국시간 07:05(미국 마감 반영)·16:20(한국 마감 반영), 스크립트가 바뀌면 바로
+# 테마 초기 신호(theme.json): 매시 17분(한국시간 기준 매시간), 스크립트가 바뀌면 바로
 on:
   schedule:
-    - cron: "5 22 * * *"
-    - cron: "20 7 * * 1-5"
+    - cron: "17 * * * *"
   push:
     branches: [main]
     paths: [".github/workflows/theme.yml", "scripts/theme.py"]
