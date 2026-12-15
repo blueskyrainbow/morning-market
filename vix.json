@@ -1,19 +1,13 @@
 {
- "source": "Cboe daily prices (VIX_History.csv, VIX3M_History.csv)",
- "date": "2026-12-11",
- "label": "12/11",
- "vix": 23.25,
- "vix3m": 24.22,
- "ratio": 0.96,
+ "source": "Cboe daily prices (VIX_History.csv, VIX3M_History.csv) + Yahoo ^VIX·^VIX3M (2026-12-14, Cboe 파일 게시 전)",
+ "date": "2026-12-14",
+ "label": "12/14",
+ "vix": 24.61,
+ "vix3m": 25.06,
+ "ratio": 0.982,
  "state": "콘탱고",
- "streak_days": 1,
+ "streak_days": 2,
  "recent": [
-  {
-   "date": "2026-11-20",
-   "vix": 35.89,
-   "vix3m": 30.94,
-   "ratio": 1.16
-  },
   {
    "date": "2026-11-23",
    "vix": 26.62,
@@ -97,13 +91,15 @@
    "vix": 23.25,
    "vix3m": 24.22,
    "ratio": 0.96
+  },
+  {
+   "date": "2026-12-14",
+   "vix": 24.61,
+   "vix3m": 25.06,
+   "ratio": 0.982
   }
  ],
  "vix_history": [
-  {
-   "date": "2025-12-10",
-   "value": 15.77
-  },
   {
    "date": "2025-12-11",
    "value": 14.85
@@ -1145,5 +1141,5 @@
    "value": 24.61
   }
  ],
- "fetched": "2026-12-12T17:09+09:00"
+ "fetched": "2026-12-15T10:26+09:00"
 }
