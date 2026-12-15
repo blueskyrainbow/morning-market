@@ -5,21 +5,21 @@ from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
 SER = {"kr": "KORLOLITOAASTSAM", "us": "USALOLITOAASTSAM"}
-UA = {"User-Agent": "Mozilla/5.0 (compatible; ih-market-compass)"}
+UAS = [{"User-Agent": "curl/8.5.0", "Accept": "*/*"}, {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}]
 
 
 def fred(sid):
     url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=2024-01-01" % sid
-    req = urllib.request.Request(url, headers=UA)
     text = None
-    for i in range(5):  # FRED가 가끔 느려 재시도
+    for i in range(6):  # FRED가 가끔 느려 재시도(헤더를 번갈아)
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            req = urllib.request.Request(url, headers=UAS[i % 2])
+            with urllib.request.urlopen(req, timeout=45) as r:
                 text = r.read().decode("utf-8")
             break
         except Exception as e:
             print("재시도", sid, i + 1, repr(e)[:80])
-            time.sleep(5 * (i + 1))
+            time.sleep(3)
     if text is None:
         raise RuntimeError("FRED 응답 없음: " + sid)
     out = {}
