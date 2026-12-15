@@ -1112,6 +1112,7 @@ const show=k=>{cur=k;const d=k==='cli'?cliD():C[k];const c=cols();document.getEl
  document.getElementById('chLegend').innerHTML=d.s.map(([nm],j)=>`<span><i style="background:${scol(d,j,c)}"></i>${nm}</span>`).join('')+(d.rec&&d.rec.length?'<span><i style="background:#8a8a8a;opacity:.5"></i>미국 경기침체(NBER)</span>':'');
  const rg=document.getElementById('chRange');const isS=k==='spread'||k==='spreadL';rg.hidden=!isS;if(isS)rg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));document.getElementById('chNote').textContent=d.n;ovBtns();
  document.querySelectorAll('#macroBody tr').forEach(r=>r.classList.toggle('on',r.dataset.row===(k==='spreadL'?'spread':k)));draw()};
+window.addEventListener('cli-data',()=>{try{const n=window.CLI_NEW;if(n){C.cli.x=n.x;C.cli.s=n.s;if(cur==='cli')show('cli')}}catch(e){}});
 document.getElementById('macroBody').addEventListener('click',e=>{const b=e.target.closest('.ind');if(!b)return;show(b.dataset.k);document.getElementById('chartBox').scrollIntoView({behavior:'smooth',block:'nearest'})});
 document.getElementById('chRange').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
 const ro=new ResizeObserver(draw);ro.observe(fig);
@@ -1355,7 +1356,7 @@ const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(locat
  const ser=a=>a.map(v=>v==null?null:+v);const kr=ser(d.kr),us=ser(d.us);
  const lab=m=>m.slice(2,4)+'.'+m.slice(5,7);
  const from=Math.max(0,n-24);
- C.cli.x=M.slice(from).map(lab);C.cli.s=[['한국',kr.slice(from)],['미국',us.slice(from)]];
+ window.CLI_NEW={x:M.slice(from).map(lab),s:[['한국',kr.slice(from)],['미국',us.slice(from)]]};window.dispatchEvent(new Event('cli-data'));
  const yr=M[n-1].slice(0,4),idx=M.map((m,i)=>m.slice(0,4)===yr?i:-1).filter(i=>i>=0);
  const hd=document.getElementById('cliHead');if(hd)hd.innerHTML='<tr><th>국가</th>'+idx.map(i=>`<th class="r">${+M[i].slice(5,7)}월</th>`).join('')+'</tr>';
  const row=(nm,a)=>`<tr><td><b>${nm}</b></td>${idx.map(i=>{const v=a[i];if(v==null)return '<td class="r fl">·</td>';const p=i>0?a[i-1]:null;const c=p==null?'':v>p?'up':v<p?'dn':'';return `<td class="r ${c}">${f2(v)}</td>`}).join('')}</tr>`;
@@ -1367,7 +1368,6 @@ const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(locat
  const tr=document.querySelector('#macroBody tr[data-row="cli"]');
  if(tr){const u=tr.querySelector('td[data-l="미국"]'),k=tr.querySelector('td[data-l="한국"]');if(u)u.textContent=txt(us,false);if(k)k.textContent=txt(kr,true)}
  const nt=document.getElementById('cliNote');if(nt)nt.textContent=`${yr}년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED(한국 KORLOLITOAASTSAM, 미국 USALOLITOAASTSAM)에서 가져왔습니다. 최신은 한국 ${d.latest_kr}·미국 ${d.latest_us}이고, OECD가 새 값을 내는 매월 12일에 자동으로 갱신합니다(확인 ${String(d.fetched||'').slice(0,10)}). 빨간색은 전월 대비 상승, 파란색은 하락입니다.`;
- try{if(typeof cur!=='undefined'&&cur==='cli')show('cli')}catch(e){}
 }catch(e){}})();
 const chartsLoad=async()=>{
  const f=await getJ('fng.json');if(f&&f.history){const seen={};const h=f.history.filter(p=>!seen[p.date]&&(seen[p.date]=1));spark('fngChart',h,{pv:1,min:0,max:100,step:25,refs:[{v:75,label:'극단적 탐욕'},{v:25,label:'극단적 공포',below:true}]});}
