@@ -1,6 +1,6 @@
 """OECD 경기선행지수 순환변동치(CLI, 진폭조정)를 FRED(KORLOLITOAASTSAM·USALOLITOAASTSAM)에서 받아 cli.json으로 저장.
 OECD가 매월 10일 안팎에 새 달 값을 내므로 매월 12일(과 13일 재시도)에 GitHub Actions로 실행. 표준 라이브러리만 사용."""
-import csv, io, json, sys, urllib.request
+import csv, io, json, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
@@ -11,8 +11,17 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; ih-market-compass)"}
 def fred(sid):
     url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&cosd=2024-01-01" % sid
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        text = r.read().decode("utf-8")
+    text = None
+    for i in range(5):  # FRED가 가끔 느려 재시도
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                text = r.read().decode("utf-8")
+            break
+        except Exception as e:
+            print("재시도", sid, i + 1, repr(e)[:80])
+            time.sleep(5 * (i + 1))
+    if text is None:
+        raise RuntimeError("FRED 응답 없음: " + sid)
     out = {}
     for row in csv.reader(io.StringIO(text)):
         if len(row) < 2 or not row[0][:2] == "20":
