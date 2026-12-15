@@ -567,10 +567,10 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   </div>
   <h3 style="margin:28px 0 8px">OECD 경기선행지수 순환변동치 (CLI, 진폭조정, 장기평균 = 100)</h3>
   <div class="scroll"><table>
-   <thead><tr><th>국가</th><th class="r">1월</th><th class="r">2월</th><th class="r">3월</th><th class="r">4월</th><th class="r">5월</th><th class="r">6월</th><th class="r">7월</th><th class="r">8월</th><th class="r">9월</th><th class="r">10월</th></tr></thead>
+   <thead id="cliHead"><tr><th>국가</th><th class="r">1월</th><th class="r">2월</th><th class="r">3월</th><th class="r">4월</th><th class="r">5월</th><th class="r">6월</th><th class="r">7월</th><th class="r">8월</th><th class="r">9월</th><th class="r">10월</th></tr></thead>
    <tbody id="cliBody"></tbody>
   </table></div>
-  <p class="note">2026년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED에서 가져왔습니다(한국 KORLOLITOAASTSAM 11/16 갱신, 미국 USALOLITOAASTSAM). 미국 1~5월은 이번 조회에서 확인하지 못해 비웠습니다. 빨간색은 전월 대비 상승, 파란색은 하락입니다.</p>
+  <p class="note" id="cliNote">2026년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED에서 가져왔습니다(한국 KORLOLITOAASTSAM 11/16 갱신, 미국 USALOLITOAASTSAM). 미국 1~5월은 이번 조회에서 확인하지 못해 비웠습니다. 빨간색은 전월 대비 상승, 파란색은 하락입니다.</p>
  </div>
 </section>
 
@@ -1349,6 +1349,26 @@ const sparkRO=new ResizeObserver(es=>es.forEach(e=>{const k=e.target.id;if(SPK[k
 const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.push('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/'+f+'?t='+Date.now());
  const rs=await Promise.allSettled(srcs.map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status))));
  const ok=rs.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value);ok.sort((a,b)=>String(b.fetched||b.date||'').localeCompare(String(a.fetched||a.date||'')));return ok[0]};
+/* OECD CLI: cli.json(GitHub Actions가 매월 12일 FRED에서 받아 옴)으로 그래프·월별 표·경제지표 칸을 맞춤 */
+(async()=>{try{const d=await getJ('cli.json');if(!d||!d.months||!d.kr||!d.us)return;
+ const M=d.months,n=M.length,f2=v=>v.toFixed(2),sg=v=>(v>=0?'+':'')+v.toFixed(2);
+ const ser=a=>a.map(v=>v==null?null:+v);const kr=ser(d.kr),us=ser(d.us);
+ const lab=m=>m.slice(2,4)+'.'+m.slice(5,7);
+ const from=Math.max(0,n-24);
+ C.cli.x=M.slice(from).map(lab);C.cli.s=[['한국',kr.slice(from)],['미국',us.slice(from)]];
+ const yr=M[n-1].slice(0,4),idx=M.map((m,i)=>m.slice(0,4)===yr?i:-1).filter(i=>i>=0);
+ const hd=document.getElementById('cliHead');if(hd)hd.innerHTML='<tr><th>국가</th>'+idx.map(i=>`<th class="r">${+M[i].slice(5,7)}월</th>`).join('')+'</tr>';
+ const row=(nm,a)=>`<tr><td><b>${nm}</b></td>${idx.map(i=>{const v=a[i];if(v==null)return '<td class="r fl">·</td>';const p=i>0?a[i-1]:null;const c=p==null?'':v>p?'up':v<p?'dn':'';return `<td class="r ${c}">${f2(v)}</td>`}).join('')}</tr>`;
+ const cb=document.getElementById('cliBody');if(cb)cb.innerHTML=row('한국',kr)+row('미국',us);
+ const txt=(a,withPeak)=>{let l=a.length-1;while(l>=0&&a[l]==null)l--;if(l<1)return '·';const m=+M[l].slice(5,7),v=a[l],dv=v-a[l-1];const up=dv>=0;let k=0;for(let i=l;i>0&&a[i]!=null&&a[i-1]!=null&&((a[i]-a[i-1]>=0)===up);i--)k++;
+  let t=`${m}월 ${f2(v)}, 전월 대비 ${sg(dv)}.`;
+  if(withPeak&&!up){let pk=from;for(let i=from;i<=l;i++)if(a[i]!=null&&a[i]>=a[pk])pk=i;if(pk<l)t+=` ${+M[pk].slice(5,7)}월 ${f2(a[pk])} 정점 후 ${k}개월 연속 하락`;else t+=` ${k}개월 연속 하락`}
+  else t+=` ${k}개월 연속 ${up?'상승':'하락'}`;return t};
+ const tr=document.querySelector('#macroBody tr[data-row="cli"]');
+ if(tr){const u=tr.querySelector('td[data-l="미국"]'),k=tr.querySelector('td[data-l="한국"]');if(u)u.textContent=txt(us,false);if(k)k.textContent=txt(kr,true)}
+ const nt=document.getElementById('cliNote');if(nt)nt.textContent=`${yr}년 월별 수치, OECD Data Explorer(DF_CLI, 진폭조정)와 같은 시리즈를 FRED(한국 KORLOLITOAASTSAM, 미국 USALOLITOAASTSAM)에서 가져왔습니다. 최신은 한국 ${d.latest_kr}·미국 ${d.latest_us}이고, OECD가 새 값을 내는 매월 12일에 자동으로 갱신합니다(확인 ${String(d.fetched||'').slice(0,10)}). 빨간색은 전월 대비 상승, 파란색은 하락입니다.`;
+ try{if(typeof cur!=='undefined'&&cur==='cli')show('cli')}catch(e){}
+}catch(e){}})();
 const chartsLoad=async()=>{
  const f=await getJ('fng.json');if(f&&f.history){const seen={};const h=f.history.filter(p=>!seen[p.date]&&(seen[p.date]=1));spark('fngChart',h,{pv:1,min:0,max:100,step:25,refs:[{v:75,label:'극단적 탐욕'},{v:25,label:'극단적 공포',below:true}]});}
  const v=await getJ('vix.json');if(v&&v.vix_history){spark('vixChart',v.vix_history,{refs:[{v:35,label:'바닥 기준선 35'},{v:20}]});
