@@ -1,6 +1,6 @@
 """OECD 경기선행지수 순환변동치(CLI, 진폭조정)를 FRED(KORLOLITOAASTSAM·USALOLITOAASTSAM)에서 받아 cli.json으로 저장.
 OECD가 매월 10일 안팎에 새 달 값을 내므로 매월 12일(과 13일 재시도)에 GitHub Actions로 실행. 표준 라이브러리만 사용."""
-import csv, io, json, sys, time, urllib.request
+import os, csv, io, json, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 KST = timezone(timedelta(hours=9))
@@ -38,6 +38,14 @@ def main():
     data = {k: fred(s) for k, s in SER.items()}
     if not data["kr"] or not data["us"]:
         print("FRED 값 없음"); sys.exit(1)
+    try:  # 사용자가 알려 준 값(cli_manual.json)은 FRED 값보다 우선
+        man = json.load(open(os.path.join(os.path.dirname(os.path.abspath(path)), "cli_manual.json"), encoding="utf-8"))
+        for m, v in man.items():
+            for k in ("kr", "us"):
+                if v.get(k) is not None:
+                    data[k][m] = round(float(v[k]), 3)
+    except FileNotFoundError:
+        pass
     last = max(set(data["kr"]) | set(data["us"]))
     months = sorted(set(data["kr"]) | set(data["us"]))[-26:]
     out = {

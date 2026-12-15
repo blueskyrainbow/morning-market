@@ -6,7 +6,7 @@ on:
     - cron: "10 0,8 13 * *"
   push:
     branches: [main]
-    paths: [".github/workflows/cli.yml", "scripts/cli.py"]
+    paths: [".github/workflows/cli.yml", "scripts/cli.py", "cli_manual.json"]
   workflow_dispatch:
 permissions:
   contents: write
