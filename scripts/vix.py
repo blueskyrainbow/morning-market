@@ -53,6 +53,12 @@ def main():
             src += " + Yahoo ^VIX·^VIX3M (%s, Cboe 파일 게시 전)" % ", ".join(add)
     except Exception as e:
         print("Yahoo 보조 실패:", e)
+    # 사용자가 알려 준 VIX 종가(us_manual.json): VIX 추이에만 덧씌움(VIX3M이 없으면 기간구조는 그 이전 날짜 기준 유지)
+    try:
+        for d, x in json.load(open("us_manual.json", encoding="utf-8")).get("vix", {}).items():
+            v[d] = float(x)
+    except Exception:
+        pass
     days = sorted(set(v) & set(v3))[-15:]
     hist = [{"date": d, "vix": round(v[d], 2), "vix3m": round(v3[d], 2), "ratio": round(v[d] / v3[d], 4)} for d in days]
     last = hist[-1]
@@ -73,7 +79,7 @@ def main():
     }
     try:
         old = json.load(open(path, encoding="utf-8"))
-        if old.get("recent") == hist and "vix_history" in old and old.get("source") == src:
+        if old.get("recent") == hist and old.get("vix_history") == data["vix_history"] and old.get("source") == src:
             print("변화 없음", last); return
     except Exception:
         pass

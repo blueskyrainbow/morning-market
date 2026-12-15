@@ -37,6 +37,20 @@ def main():
     for p in hist:
         d = kst(p["x"]).strftime("%Y-%m-%d")
         days[d] = round(float(p["y"]), 2)
+    # 사용자가 알려 준 값(us_manual.json)은 같은 날짜의 CNN 값보다 우선. 가장 최근 날짜면 현재 점수·등급도 덮어씀
+    try:
+        man = json.load(open("us_manual.json", encoding="utf-8")).get("fng", {})
+    except Exception:
+        man = {}
+    last_day = max(days) if days else None
+    manual_day = None
+    for d, v in man.items():
+        days[d] = round(float(v), 2)
+    if man and last_day and last_day in man:
+        mv = float(man[last_day])
+        f["score"] = mv
+        manual_day = last_day
+        f["rating"] = ("extreme fear" if mv <= 25 else "fear" if mv <= 45 else "neutral" if mv <= 55 else "greed" if mv <= 75 else "extreme greed")
     data = {
         "source": "https://edition.cnn.com/markets/fear-and-greed",
         "score": round(float(f["score"]), 2),
@@ -53,6 +67,7 @@ def main():
                   for k, n in PARTS if k in raw and raw[k].get("score") is not None],
         "recent": [{"date": d, "value": v} for d, v in sorted(days.items())[-10:]],
         "history": [{"date": d, "value": round(v, 1)} for d, v in sorted(days.items())[-300:]],
+        "manual": manual_day,
         "fetched": datetime.now(KST).strftime("%Y-%m-%dT%H:%M+09:00"),
     }
     try:

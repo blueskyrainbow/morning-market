@@ -1,9 +1,9 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 27.89,
- "value": 28,
- "rating": "fear",
- "rating_ko": "공포",
+ "score": 24.0,
+ "value": 24,
+ "rating": "extreme fear",
+ "rating_ko": "극단적 공포",
  "updated": "2026-12-14T22:55+09:00",
  "updated_label": "12/14 22:55",
  "previous_close": 24.46,
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-11",
-   "value": 27.89
+   "value": 24.46
   },
   {
    "date": "2026-12-14",
-   "value": 27.89
+   "value": 24.0
   }
  ],
  "history": [
@@ -1095,12 +1095,13 @@
   },
   {
    "date": "2026-12-11",
-   "value": 27.9
+   "value": 24.5
   },
   {
    "date": "2026-12-14",
-   "value": 27.9
+   "value": 24.0
   }
  ],
- "fetched": "2026-12-14T23:14+09:00"
+ "fetched": "2026-12-14T23:14+09:00",
+ "manual": "2026-12-14"
 }

@@ -10,7 +10,7 @@ on:
     - cron: "10 14-21 * * 1-5"
   push:
     branches: [main]
-    paths: [".github/workflows/fng.yml", "scripts/fng.py", "scripts/vix.py", "scripts/vkospi.py"]
+    paths: [".github/workflows/fng.yml", "us_manual.json", "scripts/fng.py", "scripts/vix.py", "scripts/vkospi.py"]
   workflow_dispatch:
 permissions:
   contents: write
