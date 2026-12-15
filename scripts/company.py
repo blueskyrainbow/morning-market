@@ -85,26 +85,6 @@ EN_NAME = {"AAPL": "Apple|iPhone", "GOOGL": "Google|Alphabet|Gemini|Waymo", "MSF
            "AMD": "AMD|Lisa Su", "PLTR": "Palantir", "PANW": "Palo Alto", "CRWD": "CrowdStrike"}
 EN_Q = {"SKHY": "SK Hynix", "SPCX": "SpaceX OR Starlink", "TSM": "TSMC", "ANT": "Anthropic", "GOOGL": "Alphabet OR Google",
         "META": "Meta Platforms", "AMD": "AMD", "PANW": "Palo Alto Networks"}
-def ko(text):
-    """영어 제목 한국어 번역(구글 번역 공개 엔드포인트). 실패하면 None."""
-    for _ in range(2):
-        try:
-            u = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": text})
-            j = json.loads(get(u, 20))
-            r = "".join(x[0] for x in j[0] if x and x[0]).strip()
-            if r: return r
-        except Exception as e:
-            print("translate fail", str(e)[:60], flush=True); time.sleep(1)
-    return None
-def translate(new, old):
-    """새 해외 기사에 tk(한국어 제목)를 붙임. 이미 번역한 같은 URL·제목은 재사용."""
-    cache = {}
-    for n in old or []:
-        if n.get("tk"): cache[n.get("url")] = n["tk"]; cache[n.get("t")] = n["tk"]
-    for n in new or []:
-        k = cache.get(n.get("url")) or cache.get(n.get("t")) or ko(n["t"])
-        if k: n["tk"] = k
-    return new
 def global_stock(c):
     tk = c["tk"]; q = EN_Q.get(tk) or {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "AVGO": "Broadcom", "TSLA": "Tesla", "MU": "Micron", "PLTR": "Palantir", "CRWD": "CrowdStrike"}.get(tk, c["tk"])
     must = "(?i)" + EN_NAME.get(tk, re.escape(tk))
@@ -128,7 +108,7 @@ def industry(cfg, old):
         except Exception as e:
             print("industry fail", c["id"], e, flush=True); nw = o.get("news", [])
         g = global_industry(c); time.sleep(1)
-        g = translate(g, o.get("gnews")) if g is not None else o.get("gnews", [])
+        if g is None: g = o.get("gnews", [])
         out.append({"id": c["id"], "name": c["name"], "desc": c.get("desc", ""), "news": nw, "gnews": g})
         print("ind", c["id"], len(nw), flush=True); time.sleep(1)
     return out
@@ -142,7 +122,7 @@ def main(path):
         p = price(tk) or o.get("price")
         nw = stock_news(c) or o.get("news", [])
         g = global_stock(c)
-        g = translate(g, o.get("gnews")) if g is not None else o.get("gnews", [])
+        if g is None: g = o.get("gnews", [])
         items[tk] = {"name": c["name"], "price": p, "news": nw, "gnews": g}
         print(tk, p, len(nw), flush=True); time.sleep(1)
     ind = industry(full.get("industry", []), old.get("industry", []))
