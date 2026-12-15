@@ -1,11 +1,11 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 22.8,
+ "score": 23.03,
  "value": 23,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-16T00:55+09:00",
- "updated_label": "12/16 00:55",
+ "updated": "2026-12-16T04:29+09:00",
+ "updated_label": "12/16 04:29",
  "previous_close": 23.94,
  "previous_1_week": 29.29,
  "previous_1_month": 37.37,
@@ -14,25 +14,25 @@
   {
    "key": "market_momentum_sp500",
    "name": "시장 모멘텀",
-   "score": 1.6,
+   "score": 1.4,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "stock_price_strength",
    "name": "주가 강도",
-   "score": 35.4,
+   "score": 35.0,
    "rating_ko": "공포"
   },
   {
    "key": "stock_price_breadth",
    "name": "주가 폭",
-   "score": 45.2,
-   "rating_ko": "중립"
+   "score": 45.0,
+   "rating_ko": "공포"
   },
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 10.0,
+   "score": 14.8,
    "rating_ko": "극단적 공포"
   },
   {
@@ -44,13 +44,13 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 6.4,
+   "score": 4.4,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "safe_haven_demand",
    "name": "안전자산 수요",
-   "score": 11.0,
+   "score": 10.8,
    "rating_ko": "극단적 공포"
   }
  ],
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-15",
-   "value": 22.8
+   "value": 23.03
   },
   {
    "date": "2026-12-16",
-   "value": 22.8
+   "value": 23.03
   }
  ],
  "history": [
@@ -1103,13 +1103,13 @@
   },
   {
    "date": "2026-12-15",
-   "value": 22.8
+   "value": 23.0
   },
   {
    "date": "2026-12-16",
-   "value": 22.8
+   "value": 23.0
   }
  ],
  "manual": null,
- "fetched": "2026-12-16T00:58+09:00"
+ "fetched": "2026-12-16T04:35+09:00"
 }
