@@ -1,4 +1,4 @@
-"""산업동향·기업분석·기업뉴스 수집: 종목 종가(야후 차트), 주가 관련 기업뉴스, 산업·기술 변화 뉴스(구글 뉴스 RSS, 한국어)를 company.json 으로.
+"""산업동향·기업분석·기업뉴스 수집: 종목 종가(야후 차트), 주가 관련 기업뉴스, 산업·기술 변화 뉴스(구글 뉴스 RSS, 한국어 + 해외 영문 gnews)를 company.json 으로.
 종목 목록은 companies.json 의 list([{tk, name, q}]), 산업 테마는 industry([{id, name, q}])."""
 import json, sys, time, urllib.request, urllib.parse, email.utils, html, re
 import xml.etree.ElementTree as ET
@@ -23,8 +23,9 @@ def price(tk):
         except Exception as e:
             print("price fail", tk, host, e, flush=True)
     return None
-def news(q, n=12, skip=(), want=None, drop=None, n_raw=60):
-    u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:7d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
+def news(q, n=12, skip=(), want=None, drop=None, n_raw=60, en=False):
+    loc = {"hl": "en-US", "gl": "US", "ceid": "US:en"} if en else {"hl": "ko", "gl": "KR", "ceid": "KR:ko"}
+    u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:7d", **loc})
     root = ET.fromstring(get(u))
     out, seen = [], set()
     for it in root.iter("item"):
@@ -75,6 +76,30 @@ def stock_news(c):
     return got[:12]
 # 산업 뉴스는 개별 주가 기사(특징주 등)를 빼고 기술·수요·투자·정책 변화 위주로
 IND_DROP = r"특징주|주가|급등|급락|목표가|목표주가|\[마감\]|마감시황|코스피|코스닥|증시"
+# 해외(영문) 뉴스: 구글 뉴스 영어판. 제목은 영어 원문 그대로 보여 줌
+EN_STOCK = (r"(?i)stock|shares|price target|upgrade|downgrade|earnings|revenue|guidance|profit|forecast|analyst|deal|acquir|merger|stake|"
+            r"lawsuit|antitrust|probe|export|tariff|ban|surge|plunge|soar|slump|rally|record|IPO|buyback|dividend|\d+(\.\d+)?%|\$\d")
+EN_NAME = {"AAPL": "Apple|iPhone", "GOOGL": "Google|Alphabet|Gemini|Waymo", "MSFT": "Microsoft|Azure|Copilot", "NVDA": "Nvidia",
+           "AMZN": "Amazon|AWS", "SPCX": "SpaceX|Starlink", "TSM": "TSMC|Taiwan Semiconductor", "META": "Meta|Zuckerberg",
+           "ANT": "Anthropic|Claude", "AVGO": "Broadcom", "TSLA": "Tesla|Musk", "SKHY": "SK Hynix|Hynix", "MU": "Micron",
+           "AMD": "AMD|Lisa Su", "PLTR": "Palantir", "PANW": "Palo Alto", "CRWD": "CrowdStrike"}
+EN_Q = {"SKHY": "SK Hynix", "SPCX": "SpaceX OR Starlink", "TSM": "TSMC", "ANT": "Anthropic", "GOOGL": "Alphabet OR Google",
+        "META": "Meta Platforms", "AMD": "AMD", "PANW": "Palo Alto Networks"}
+def global_stock(c):
+    tk = c["tk"]; q = EN_Q.get(tk) or {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "AVGO": "Broadcom", "TSLA": "Tesla", "MU": "Micron", "PLTR": "Palantir", "CRWD": "CrowdStrike"}.get(tk, c["tk"])
+    must = "(?i)" + EN_NAME.get(tk, re.escape(tk))
+    try: rs = news(q + " stock", n=40, want=EN_STOCK, en=True)
+    except Exception as e:
+        print("gnews fail", tk, e, flush=True); return None
+    out = [r for r in rs if re.search(must, r["t"])]
+    for r in out: r["tag"] = ""
+    return out[:6]
+EN_DROP = r"(?i)stock|shares|price target|nasdaq|dow jones|s&p 500|top picks|to buy|etf|premarket|how to|download"
+def global_industry(c):
+    if not c.get("qe"): return None
+    try: return news(c["qe"], n=6, drop=EN_DROP, en=True)
+    except Exception as e:
+        print("gind fail", c["id"], e, flush=True); return None
 def industry(cfg, old):
     out = []
     for c in cfg:
@@ -82,7 +107,9 @@ def industry(cfg, old):
         try: nw = news(c["q"], n=10, drop=IND_DROP) or o.get("news", [])
         except Exception as e:
             print("industry fail", c["id"], e, flush=True); nw = o.get("news", [])
-        out.append({"id": c["id"], "name": c["name"], "desc": c.get("desc", ""), "news": nw})
+        g = global_industry(c); time.sleep(1)
+        if g is None: g = o.get("gnews", [])
+        out.append({"id": c["id"], "name": c["name"], "desc": c.get("desc", ""), "news": nw, "gnews": g})
         print("ind", c["id"], len(nw), flush=True); time.sleep(1)
     return out
 def main(path):
@@ -94,7 +121,9 @@ def main(path):
         tk = c["tk"]; o = old.get("items", {}).get(tk, {})
         p = price(tk) or o.get("price")
         nw = stock_news(c) or o.get("news", [])
-        items[tk] = {"name": c["name"], "price": p, "news": nw}
+        g = global_stock(c)
+        if g is None: g = o.get("gnews", [])
+        items[tk] = {"name": c["name"], "price": p, "news": nw, "gnews": g}
         print(tk, p, len(nw), flush=True); time.sleep(1)
     ind = industry(full.get("industry", []), old.get("industry", []))
     json.dump({"updated": datetime.now(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00"), "items": items, "industry": ind},
