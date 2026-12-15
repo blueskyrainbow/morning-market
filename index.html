@@ -815,7 +815,7 @@ const tape=[
   if(isFinite(sp))tape.splice(i3+1,0,['한국 10년-3년 금리차',sp.toFixed(2)+'%p',(ch==null?'':(ch>=0?'+':'')+ch.toFixed(1)+'bp ')+'('+(dt(c)||dt(a))+' 마감, 10년물 − 3년물'+(/교체/.test(a[2]+c[2])?', 지표물 교체 효과 포함':'')+')',ch==null||ch===0?0:ch>0?1:-1])}}
 document.getElementById('tape').innerHTML=tape.map(t=>`<div data-n="${t[0]}"><div class="k"><button type="button" class="tk" aria-controls="tpBox">${t[0]}</button></div><div class="v num">${t[1]}</div><div class="c ${t[3]>0?'up':t[3]<0?'dn':'fl'}">${t[2]}</div></div>`).join('');
 const macro=[
- ['경기선행지수 순환변동치 (OECD CLI)','10월 100.96, 전월 대비 +0.03. 6월 이후 4개월 연속 상승','10월 101.98, 전월 대비 -0.24. 7월 102.53 정점 후 3개월 연속 하락','100 위는 장기 추세 상회. 미국은 완만한 확장, 한국은 정점 통과 후 둔화 국면'],
+ ['경기선행지수 순환변동치 (OECD CLI)','100.94 (26.11), 전월 대비 -0.02. 1개월 연속 하락','101.28 (26.11), 전월 대비 -0.70. 7월 102.53 정점 후 4개월 연속 하락','100 위는 장기 추세 상회. 미국은 완만한 확장, 한국은 정점 통과 후 둔화 국면'],
  ['경제성장률','3분기 4.3%(전기 대비 연율, 잠정치. 속보 3.4%, 예상 3.5%)','3분기 3.5%(전년 동기 대비, 12/9 잠정. 속보 3.4%), 전기 대비 +1.1%(속보 1.0%). 명목 +29.7%(1979년 이후 최고), 실질 GNI 전기 대비 +3.8%. 민간소비 -0.2%. 한은 전망 올해 3.9%·내년 4.1%(11/26)','양국 모두 3분기 성장률이 속보보다 상향. 한국은 반도체 기여 0.6%p로 성장의 절반 이상, 소비는 뒷걸음. 강한 성장은 양국 중앙은행 인상 명분'],
  ['CPI','11월 3.7%(전년 대비, 12/10 발표, 예상 부합). 전월 대비 -0.1%(에너지 -4.6%·휘발유 -8.6%, 식품 +0.5%, 주거비 +0.4%). 10월 +0.4%(전월 대비)','11월 2.7%(전년 동월 대비, 12/2 발표, 3개월 연속 둔화). 10월 2.8%','미국은 휘발유 급락에도 전년 3.7%로 목표의 두 배 가까이라 연준 1월 추가 인상 기대(약 80%)가 유지됐습니다. 한국 헤드라인은 둔화했지만 근원은 반등'],
  ['근원 CPI','11월 2.9%(전년 대비, 예상 부합), 전월 +0.2%. 10월 +0.3%(전월 대비)','11월 2.9%(식료품·에너지 제외, 12/2 발표, +0.1%p). 10월 2.8%','양국 근원물가가 모두 2.9%로 목표 2%를 0.9%p 웃돕니다. 주거비(미국 +0.4%)가 끈적해 근원이 빨리 내려오기 어렵습니다'],
@@ -1362,7 +1362,7 @@ const getJ=async f=>{const srcs=[f+'?t='+Date.now()];if(/github\.io$/.test(locat
  const row=(nm,a)=>`<tr><td><b>${nm}</b></td>${idx.map(i=>{const v=a[i];if(v==null)return '<td class="r fl">·</td>';const p=i>0?a[i-1]:null;const c=p==null?'':v>p?'up':v<p?'dn':'';return `<td class="r ${c}">${f2(v)}</td>`}).join('')}</tr>`;
  const cb=document.getElementById('cliBody');if(cb)cb.innerHTML=row('한국',kr)+row('미국',us);
  const txt=(a,withPeak)=>{let l=a.length-1;while(l>=0&&a[l]==null)l--;if(l<1)return '·';const m=+M[l].slice(5,7),v=a[l],dv=v-a[l-1];const up=dv>=0;let k=0;for(let i=l;i>0&&a[i]!=null&&a[i-1]!=null&&((a[i]-a[i-1]>=0)===up);i--)k++;
-  let t=`${m}월 ${f2(v)}, 전월 대비 ${sg(dv)}.`;
+  let t=`${f2(v)} (${M[l].slice(2,4)}.${M[l].slice(5,7)}), 전월 대비 ${sg(dv)}.`;
   if(withPeak&&!up){let pk=from;for(let i=from;i<=l;i++)if(a[i]!=null&&a[i]>=a[pk])pk=i;if(pk<l)t+=` ${+M[pk].slice(5,7)}월 ${f2(a[pk])} 정점 후 ${k}개월 연속 하락`;else t+=` ${k}개월 연속 하락`}
   else t+=` ${k}개월 연속 ${up?'상승':'하락'}`;return t};
  const tr=document.querySelector('#macroBody tr[data-row="cli"]');
