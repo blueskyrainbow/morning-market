@@ -4,12 +4,12 @@
  "value": 22,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-16T08:59+09:00",
- "updated_label": "12/16 08:59",
- "previous_close": 23.94,
- "previous_1_week": 29.29,
- "previous_1_month": 37.37,
- "previous_1_year": 49.31,
+ "updated": "2026-12-16T10:00+09:00",
+ "updated_label": "12/16 10:00",
+ "previous_close": 22.09,
+ "previous_1_week": 27.91,
+ "previous_1_month": 31.07,
+ "previous_1_year": 46.4,
  "parts": [
   {
    "key": "market_momentum_sp500",
@@ -44,7 +44,7 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 4.6,
+   "score": 4.4,
    "rating_ko": "극단적 공포"
   },
   {
@@ -89,7 +89,7 @@
   },
   {
    "date": "2026-12-15",
-   "value": 22.09
+   "value": 22.06
   },
   {
    "date": "2026-12-16",
@@ -1107,5 +1107,5 @@
   }
  ],
  "manual": "2026-12-16",
- "fetched": "2026-12-16T10:21+09:00"
+ "fetched": "2026-12-16T15:56+09:00"
 }
