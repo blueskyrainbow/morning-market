@@ -112,7 +112,7 @@ tr.on td{background:var(--hl)}
 .khbar{position:relative;height:14px;background:var(--zone);min-width:110px;margin-top:2px}.khbar i{position:absolute;left:0;top:0;bottom:0}.khbar s{position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--sub);text-decoration:none}
 .khsc{display:flex;align-items:center;gap:8px;font-weight:800;font-variant-numeric:tabular-nums}.khsc small{font-weight:600}
 #kfg .khtop,#krisk .khtop{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}#kfg .khtop .big,#krisk .khtop .big{min-width:1.6em}
-.ixtip{position:absolute;z-index:3;pointer-events:none;background:var(--card,#fff);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:6px 9px;font-size:12.5px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}.ixfig{position:relative;height:260px;touch-action:pan-y;cursor:crosshair}.ixfig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
+.calc{margin:10px 0 0;padding:10px 12px;border:1px solid var(--rule);border-radius:10px}.calc .crow{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}.calc label{font-size:13px;font-weight:700}.calc td,.calc th{white-space:nowrap;font-size:13px}.calc input,.calc select{display:block;margin-top:4px;padding:6px 8px;font:inherit;font-weight:600;width:150px;border:1px solid var(--rule);border-radius:6px;background:transparent;color:inherit}.ixtip{position:absolute;z-index:3;pointer-events:none;background:var(--card,#fff);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:6px 9px;font-size:12.5px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}.ixfig{position:relative;height:260px;touch-action:pan-y;cursor:crosshair}.ixfig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
 .kh td.kn{min-width:15em}.kix tr.na{opacity:.55}
 .mxwrap{display:grid;grid-template-columns:minmax(280px,520px) 1fr;gap:24px;align-items:start;margin-top:8px}@media(max-width:820px){.mxwrap{grid-template-columns:1fr}}
 .mxt tr.cur td{background:var(--zone);font-weight:600}.mxt td{vertical-align:top}
@@ -727,43 +727,83 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
 <section class="band sec" id="pHealth">
  <div class="wrap">
   <h2>연금과 세금 ① 건강보험료</h2>
-  <p class="say"><b>점검 순서</b> — 가입 유형(직장·지역)부터 확인합니다. 직장가입자는 보수에 보험료율을 곱해 회사와 나누어 내고, 보수 밖 소득(이자·배당·사업·연금 등)이 일정 금액을 넘으면 소득월액보험료를 따로 냅니다. 지역가입자는 소득과 재산(주택·토지·전월세·자동차)을 함께 봅니다.</p>
-  <ul class="say" style="margin:8px 0 0 18px;line-height:1.7">
-   <li><b>금융소득</b>: 이자·배당 수령 시기와 금액이 보험료 기준선을 넘는지 연 단위로 봅니다. 한 해에 몰아 받기보다 나누어 받는 쪽이 유리한지 따져 봅니다.</li>
-   <li><b>연금소득</b>: 국민연금·퇴직연금·연금저축 수령액이 건강보험료에 어떻게 잡히는지 확인하고, 수령 시기와 금액을 조절합니다.</li>
-   <li><b>피부양자</b>: 은퇴 뒤 자녀 직장 건강보험의 피부양자로 남을 수 있는지(소득·재산 요건)를 봅니다. 요건을 넘기면 지역가입자로 바뀌어 보험료가 크게 늘 수 있습니다.</li>
-   <li><b>퇴직 직후</b>: 직장 건강보험을 임의계속 가입으로 이어갈 수 있는 기간과 조건을 확인합니다.</li>
+  <p class="say"><b>핵심 숫자(12/16 확인)</b> — 2026년 건강보험료율은 7.19%(직장가입자 본인 3.595%)이고 2027년도에도 7.19%로 동결됐습니다. 장기요양보험료는 건강보험료의 13.14%(소득 대비 0.9448%)입니다. 직장가입자는 월급 밖 소득(이자·배당·사업·근로·연금·기타)이 연 2,000만원을 넘으면 <b>넘는 부분에만</b> 소득월액보험료가 붙고, 전액 본인 부담입니다. 계산식은 (연간 보수 외 소득 − 2,000만원) ÷ 12 × 소득평가율 × 7.19%이며, 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%만 반영합니다.</p>
+  <div class="calc" id="hiCalc">
+   <div class="crow"><label>이자·배당·사업·기타소득 (연, 만원) <input type="number" id="hiA" value="3000" min="0" step="100"></label><label>근로·연금소득금액 (연, 만원) <input type="number" id="hiB" value="0" min="0" step="100"></label></div>
+   <div class="scroll"><table class="kh kix"><thead><tr><th>기준</th><th class="r">공제 금액</th><th class="r">월 건강보험료</th><th class="r">월 장기요양</th><th class="r">월 합계</th><th class="r">연 합계</th></tr></thead><tbody id="hiBody"></tbody></table></div>
+   <p class="note" id="hiNote"></p>
+  </div>
+  <ul class="say" style="margin:10px 0 0 18px;line-height:1.7">
+   <li><b>개편안(확정 아님)</b>: 보건복지부가 7/23 건정심 소위에 보고한 안은 이 공제 금액을 2,000만원에서 1,000만원으로 낮추는 것입니다(부담이 늘 직장가입자 178만명, 연 7,070억원). 시행 시기는 아직 확인되지 않아 위 표에 두 기준을 나란히 놓았습니다.</li>
+   <li><b>금융소득 문턱</b>: 이자·배당이 1,000만원을 넘으면 그 전체가 소득으로 잡혀 2,000만원 선에 훨씬 빨리 닿습니다. 배당주 비중이 큰 고객은 연 수령액을 나누는 방법을 봅니다.</li>
+   <li><b>피부양자 유지</b>: 연 합산 소득 2,000만원 이하여야 하고 1원만 넘어도 탈락합니다(절벽형). 재산세 과세표준 5.4억원 초과~9억원 이하면 소득 기준이 1,000만원 이하로 더 엄격하고, 9억원을 넘으면 자격이 없습니다.</li>
+   <li><b>정산 시점</b>: 보수 외 소득월액은 매년 11월에 전년 소득으로 다시 정해져 다음 해 1월부터 적용됩니다. 직장인 보수월액은 4월에 전년 보수 기준으로 정산합니다.</li>
   </ul>
-  <p class="note">기준 금액·보험료율·재산 점수표는 해마다 바뀝니다. 이 구역은 점검 순서만 정리한 것이고, 숫자는 국민건강보험공단(nhis.or.kr) 공지로 확인한 뒤 채웁니다. 개별 고객의 보험료 계산이 아닙니다.</p>
+  <p class="note">출처: 국민건강보험공단 「2026년 달라지는 제도」(7.19%·장기요양 0.9448%), 보건복지부 건정심 2027년 보험료율 결정(9/8), 국민건강보험법 시행령 제41조, SBS Biz 7/27 개편안 보도, 공단 소득월액 안내. 소득월액보험료 상한(월 459만원대)과 경감은 반영하지 않은 어림값이며 개별 보험료는 공단 고지로 확인하세요. 세무·보험 자문이 아닙니다.</p>
  </div>
 </section>
 
 <section class="band sec" id="pNps">
  <div class="wrap">
   <h2>연금과 세금 ② 국민연금 최적화</h2>
-  <ul class="say" style="margin:8px 0 0 18px;line-height:1.7">
-   <li><b>가입기간 늘리기</b>: 납부 예외·미납 기간은 추후 납부(추납), 가입 공백은 임의가입, 출산·군복무는 크레딧 인정 여부를 확인합니다. 가입기간이 길수록 연금액이 늘어납니다.</li>
-   <li><b>수령 시기</b>: 정해진 시기보다 앞당기면 연금이 줄고(조기노령연금), 미루면 늘어납니다(연기연금). 건강 상태·다른 소득·기대수명을 놓고 손익분기 나이를 계산해 선택합니다.</li>
-   <li><b>수령 중 소득</b>: 조기 수령 중 일정 금액 이상 근로·사업소득이 있으면 연금이 깎일 수 있습니다. 연금소득세와 건강보험료 영향도 함께 봅니다.</li>
-   <li><b>다른 연금과 순서</b>: 국민연금·퇴직연금·개인연금(연금저축·IRP) 가운데 어느 것을 먼저 받을지에 따라 세금과 건강보험료가 달라집니다.</li>
+  <p class="say"><b>핵심 숫자(12/16 확인)</b> — 정해진 개시연령보다 앞당겨 받으면(조기노령연금) 1년에 6%(월 0.5%)씩 최대 5년 30%가 평생 깎이고, 미루면(연기연금) 1년에 7.2%(월 0.6%)씩 최대 5년 36%가 평생 늘어납니다. 연기는 연금액의 일부(50~100%)만 해도 됩니다. 아래 표는 두 선택을 정상 수령과 비교한 것입니다.</p>
+  <div class="calc" id="npCalc">
+   <div class="crow"><label>정상 월 연금액 (만원) <input type="number" id="npM" value="100" min="10" step="10"></label><label>정상 개시연령 (세) <select id="npS"><option>60</option><option>61</option><option>62</option><option selected>63</option><option>64</option><option>65</option></select></label></div>
+   <div class="scroll"><table class="kh kix"><thead><tr><th>선택</th><th class="r">시작 나이</th><th class="r">월 연금</th><th class="r">정상 대비</th><th class="r">75세까지 누적</th><th class="r">80세까지</th><th class="r">85세까지</th><th class="r">90세까지</th><th class="r">정상과 누적이 같아지는 나이</th></tr></thead><tbody id="npBody"></tbody></table></div>
+   <p class="note" id="npNote">물가 상승(연금은 매년 물가 반영)과 할인율은 넣지 않은 단순 비교입니다. 세금·건강보험료·기초연금은 반영하지 않았습니다.</p>
+  </div>
+  <ul class="say" style="margin:10px 0 0 18px;line-height:1.7">
+   <li><b>조기수령은 70대 중후반에 뒤집힙니다</b>: 위 표 기준으로 1년 앞당기면 약 79세, 5년 앞당기면 약 75세 이후부터 정상 수령이 누적액에서 앞섭니다. 소득이 끊겨 당장 생활비가 필요하거나 건강 때문에 기대수명이 짧을 때만 유리합니다.</li>
+   <li><b>연기수령은 80대 초반에 앞섭니다</b>: 5년 미루면 약 82세부터 정상 수령보다 누적이 많아집니다. 일을 계속해 소득이 있거나 가족력상 장수가 예상되면 유리합니다.</li>
+   <li><b>일하면서 받을 때(재직자 감액 완화)</b>: 2026년 6월 17일 시행된 개정법으로, 근로·사업소득을 합한 월평균소득금액이 약 519만원(2026년 A값 319만3,511원+200만원) 이하면 노령연금이 깎이지 않습니다. 공단은 2026년 1월 1일 이후 소득부터 이미 적용 중이고, 감액은 개시연령부터 최대 5년간입니다. 이 기준이면 소득 때문에 연기를 택할 이유가 줄었습니다.</li>
+   <li><b>가입기간</b>: 납부 예외·미납 기간 추후 납부(추납), 가입 공백 임의가입, 출산·군복무 크레딧을 확인합니다. 연금액은 가입기간에 비례해 늘어납니다.</li>
+   <li><b>건강보험료와 이어 보기</b>: 연금소득은 건강보험 소득에 50%만 반영되지만, 피부양자 자격(연 소득 2,000만원)과 소득월액보험료 문턱에는 합산됩니다. 수령액을 정하기 전에 위 ① 표로 함께 점검하세요.</li>
   </ul>
-  <p class="note">조기·연기 증감률과 소득 기준 금액은 제도 개정이 잦아 국민연금공단(nps.or.kr) 공지로 확인한 뒤 숫자를 채웁니다. 이 구역은 점검 틀이며 개별 상담 결과가 아닙니다.</p>
+  <p class="note">출처: 국민연금공단 안내(조기 6%·연기 7.2%), 세계일보 5/23(재직자 감액 완화·519만원), 국민연금법 개정(2026.6.17 시행). 정상 개시연령은 출생연도에 따라 다르므로 공단 「내 연금 알아보기」로 본인 값을 확인하세요. 개별 상담 결과가 아니며 세무·연금 자문이 아닙니다.</p>
  </div>
 </section>
 
 <section class="band sec" id="reTax">
  <div class="wrap">
   <h2>부동산투자와 세금</h2>
-  <ul class="say" style="margin:8px 0 0 18px;line-height:1.7">
-   <li><b>취득 단계</b>: 취득세는 주택 수·조정대상지역 여부·가격에 따라 세율이 갈립니다. 증여·상속 취득과 법인 명의는 따로 계산합니다.</li>
-   <li><b>보유 단계</b>: 재산세(매년 6월 1일 기준)와 종합부동산세(공시가격 합계 기준)를 봅니다. 공시가격·공정시장가액비율·세 부담 상한이 해마다 달라집니다.</li>
-   <li><b>양도 단계</b>: 1세대 1주택 비과세 요건(보유·거주 기간, 양도가 한도), 장기보유특별공제, 다주택 중과 여부와 유예 시한이 핵심입니다. 팔 시점에 따라 세금이 크게 달라질 수 있습니다.</li>
-   <li><b>순서 정하기</b>: 여러 채라면 어느 집을 먼저 팔지, 보유 기간을 얼마나 더 채울지, 증여나 임대등록이 유리한지를 시나리오별로 비교합니다.</li>
+  <p class="say"><b>핵심 흐름(12/16 확인)</b> — 정부의 2026년 세제개편안(8/3)은 부동산 세금의 기준을 “가진 집”에서 “사는 집”으로 옮겼습니다. 이 중 <b>종합부동산세는 12/2 국회 본회의를 통과</b>했습니다. 양도세 장기보유특별공제 개편 등은 정부안이며 국회 처리 결과는 확인하지 못했습니다. 아래 구분을 꼭 보세요.</p>
+  <div class="scroll"><table class="kh kix"><thead><tr><th>세목</th><th>내용</th><th>상태</th></tr></thead><tbody>
+   <tr><td><b>종부세 기본공제</b></td><td>실거주 1주택 공시가격 12억→14억원, 비거주 1주택 12억원 유지. 거주 여부와 관계없이 공시가격 14억원 이하 1주택은 종부세가 없음</td><td>국회 통과(12/2)</td></tr>
+   <tr><td><b>공정시장가액비율</b></td><td>법정 하한 60%→70%. 세부담 상한 150% 유지. 정부안은 3주택 이상·조정지역 2주택에 2027년 70%, 2028년 80%</td><td>하한 70% 통과 · 단계는 정부안</td></tr>
+   <tr><td><b>종부세 세율</b></td><td>과세표준 6억원 초과분 세율 인상(정부안: 2주택 이하 6억~12억 구간 1.0%→1.3%), 3주택 이상 중과를 주택가액 기준으로 단계적 일원화</td><td>방향은 통과 · 세부 세율은 확인 필요</td></tr>
+   <tr><td><b>1세대 1주택 양도세 비과세</b></td><td>2년 보유(취득 당시 조정대상지역이면 2년 거주), 양도가액 12억원 이하 전액 비과세, 12억원 초과분 양도차익은 과세, 양도 후 2개월 안 신고</td><td>현행</td></tr>
+   <tr><td><b>다주택 양도세 중과</b></td><td>유예가 2026년 5월 종료되어 조정대상지역 2주택 +20%p, 3주택 이상 +30%p 중과(장기보유특별공제 배제). 정부안은 2027~2028년 한시 완화</td><td>현행 중과 · 완화는 정부안</td></tr>
+   <tr><td><b>장기보유특별공제</b></td><td>보유 중심에서 거주 중심으로 개편. 정부안: 2028.1.1 양도분부터 장기거주공제로 이원화, 한도 2028년 20억·2029년 이후 10억원, 다주택자는 2029년부터 2년 이상 거주해야 거주공제</td><td>정부안(확정 확인 못 함)</td></tr>
+  </tbody></table></div>
+  <div class="calc" id="reCalc" style="margin-top:12px">
+   <div class="crow"><label>1세대 1주택 공시가격 (억원) <input type="number" id="reP" value="20" min="1" step="1"></label></div>
+   <div class="scroll"><table class="kh kix"><thead><tr><th>구분</th><th class="r">기본공제</th><th class="r">공정시장가액비율</th><th class="r">과세표준(세율 적용 전)</th></tr></thead><tbody id="reBody"></tbody></table></div>
+   <p class="note">세율·고령자/장기보유 세액공제(정부안은 한도 800만원→600만원)는 넣지 않은, 과세표준까지만 보는 계산입니다. 비율은 현행 60%, 개정 70%로 가정했고 실제 비율은 시행령 확정을 확인해야 합니다.</p>
+  </div>
+  <ul class="say" style="margin:10px 0 0 18px;line-height:1.7">
+   <li><b>팔 시점</b>: 다주택자는 중과가 2027~2028년에 한시 완화되는 안이 있어 처분 시점에 따라 세금이 크게 달라질 수 있습니다. 확정 전에는 완화를 전제로 계획하지 않습니다.</li>
+   <li><b>실거주 여부</b>: 같은 공시가격이라도 실거주면 기본공제 14억원, 비거주면 12억원입니다. 임대 중이거나 직장 때문에 따로 사는 경우를 먼저 구분합니다.</li>
+   <li><b>이번에 확인하지 못한 것</b>: 취득세율, 재산세, 임대사업자 혜택은 이번 확인 범위에 넣지 않았습니다. 필요하면 다음에 채웁니다.</li>
   </ul>
-  <p class="note">부동산 세제는 정책에 따라 자주 바뀌므로 세율·한도는 국세청·지방세 안내와 세무사 확인 뒤에 채웁니다. 이 구역은 점검 틀이며 세무 자문이 아닙니다.</p>
+  <p class="note">출처: MTN 12/2 종부세 개편 본회의 가결 보도, 재정경제부 2026년 세제개편안(8/3)·KB 세무 칼럼(정부안), 뉴시스 8/3, 국세청 1세대 1주택 비과세 요건 정리 자료. 정부안은 국회·시행령 확정 과정에서 바뀔 수 있습니다. 세무 자문이 아니니 거래 전 세무사에게 확인하세요.</p>
  </div>
 </section>
 
+<script>
+/* 연금·세금 계산기: 건강보험료(소득월액), 국민연금 수령 시기, 종부세 과세표준 */
+(()=>{const $=id=>document.getElementById(id),fm=n=>Math.round(n).toLocaleString('ko-KR'),man=n=>n>=10000?(Math.floor(n/10000)+'억 '+(Math.round(n%10000)?fm(n%10000)+'만':'')).trim():fm(n)+'만';
+ const hi=()=>{const A=Math.max(0,+$('hiA').value||0)*1e4,B=Math.max(0,+$('hiB').value||0)*1e4,T=A+B,r=.0719,l=.1314;
+  const row=(nm,x)=>{const ex=Math.max(0,T-x),eff=T?ex*(A+.5*B)/T:0,m=eff/12*r,ltc=m*l;return `<tr><td><b>${nm}</b></td><td class="r">${fm(x/1e4)}만</td><td class="r">${fm(m)}원</td><td class="r">${fm(ltc)}원</td><td class="r"><b>${fm(m+ltc)}원</b></td><td class="r">${fm((m+ltc)*12)}원</td></tr>`};
+  $('hiBody').innerHTML=row('현행(2,000만원 공제)',2e7)+row('개편안(1,000만원 공제, 확정 아님)',1e7);
+  $('hiNote').textContent=T<=1e7?'보수 외 소득이 1,000만원 이하라 두 기준 모두 소득월액보험료가 없습니다.':T<=2e7?'현행 기준으로는 보험료가 없고, 개편안이 시행되면 새로 부과됩니다.':'소득 합계 '+fm(T/1e4)+'만원. 근로·연금소득은 50%만 반영하는 어림값이며, 두 소득이 섞이면 초과분을 비례로 나눠 계산했습니다.'};
+ const np=()=>{const m=Math.max(1,+$('npM').value||0),s=+$('npS').value,ages=[75,80,85,90],rows=[];
+  for(let k=5;k>=-5;k--){const f=k>0?1-.06*k:1+.072*(-k),st=s-k,mm=m*f;rows.push({k,f,st,mm})}
+  const cum=(r,a)=>a<=r.st?0:r.mm*12*(a-r.st),be=r=>r.k===0?'—':r.k>0?(s+(1-.06*r.k)/.06).toFixed(1)+'세':(s+(1+.072*(-r.k))/.072).toFixed(1)+'세';
+  $('npBody').innerHTML=rows.map(r=>{const nm=r.k>0?`조기 ${r.k}년`:r.k<0?`연기 ${-r.k}년`:'정상 수령',pc=Math.round((r.f-1)*1000)/10;return `<tr${r.k===0?' style="font-weight:800"':''}><td>${nm}</td><td class="r">${r.st}세</td><td class="r">${(Math.round(r.mm*10)/10).toLocaleString('ko-KR')}만</td><td class="r"><span class="${pc<0?'dn':pc>0?'up':''}">${pc>0?'+':''}${pc}%</span></td>${ages.map(a=>`<td class="r">${man(cum(r,a))}</td>`).join('')}<td class="r">${be(r)}</td></tr>`}).join('')};
+ const re=()=>{const P=Math.max(0,+$('reP').value||0),row=(nm,d,b,ex)=>{const tb=P<=14&&ex?0:Math.max(0,P-d)*b;return `<tr><td><b>${nm}</b></td><td class="r">${d}억</td><td class="r">${Math.round(b*100)}%</td><td class="r">${P<=14&&ex?'과세 없음(14억 이하)':(Math.round(tb*100)/100)+'억원'}</td></tr>`};
+  $('reBody').innerHTML=row('현행(거주 무관)',12,.6,false)+row('개정 · 실거주 1주택',14,.7,true)+row('개정 · 비거주 1주택',12,.7,true)};
+ ['hiA','hiB'].forEach(i=>$(i).addEventListener('input',hi));['npM','npS'].forEach(i=>$(i).addEventListener('input',np));$('reP').addEventListener('input',re);hi();np();re()})();
+</script>
 <footer class="band sec" id="sources">
  <div class="wrap">
   <h2 style="font-size:24px">출처</h2>
