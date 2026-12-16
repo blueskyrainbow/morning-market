@@ -373,29 +373,6 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    </table></div>
    <p class="note">함께 보는 보조 규칙: 한국 공포·탐욕 지수가 25 미만(극단적 공포)이면 '매수 검토' 구간의 첫 매수를 시작하고, 75 이상(극단적 탐욕)이면 '추세 유지' 구간에서도 이익 실현을 시작합니다. 비중 가이드는 과거 데이터로 검증하기 전의 가설적 기준이며, 종목·계좌 사정에 맞춰 조정해야 합니다.</p>
   </div>
-  <div style="margin-top:28px">
-   <div>
-    <h3 style="margin:0 0 8px">미국·한국 밸류에이션</h3>
-    <div class="scroll"><table>
-     <thead><tr><th>지표</th><th class="r">미국</th><th class="r">한국</th><th>판단</th></tr></thead>
-     <tbody>
-      <tr><td>공포·탐욕(심리)</td><td class="r" id="fngTbl">22</td><td class="r" id="vkTbl">VKOSPI 48.71<br><small>(12/04)</small></td><td>양국 모두 공포</td></tr>
-      <tr><td>주가수익비율 Forward P/E</td><td class="r"><button type="button" class="ind pe" data-p="sp" aria-controls="peBox">S&amp;P500</button> 17.4배<br><small>(12/03)</small><br><button type="button" class="ind pe" data-p="ndx" aria-controls="peBox">NASDAQ 100</button> 18.0배<br><small>(12/04)</small><br><small>MSCI USA 18.7배(10/30)</small></td><td class="r"><button type="button" class="ind pe" data-p="ks" aria-controls="peBox">코스피</button> 3.73배<br><small>(EBN 12/6 보도, 코스피200 대체)</small><br><small>MSCI Korea 4.0배(10/30)</small></td><td>미국은 10년 평균(19.1배) 아래(FactSet 12/4 17.5배). 한국은 사상 최저권(이익 정점 우려 반영)</td></tr>
-      <tr><td>주가장부비율(P/B)</td><td class="r">S&amp;P500 5.0배<br>NASDAQ 100 9.2배</td><td class="r">코스피200 1.30배</td><td>미국은 자산 대비 고평가 유지, 한국은 1배 근처</td></tr>
-      <tr><td>시가총액/GDP</td><td class="r">221.7%</td><td class="r">147%</td><td>미국 상당한 고평가(GuruFocus), 한국 고평가 구간</td></tr>
-      <tr><td>시가총액/M2</td><td class="r">약 3.1배</td><td class="r">약 0.9배</td><td>미국은 유동성 대비 고평가</td></tr>
-     </tbody>
-    </table></div>
-    <p class="note">Forward P/E(12개월 선행): S&amp;P500은 History of Market 일별 값 17.4배(12/3 기준일), NASDAQ 100은 같은 곳 18.0배(12/4, 급락 반영). 다만 두 페이지의 요약표에는 8/5 기준의 오래된 값(20.1배·22.4배)이 남아 있어 일별 선 값을 썼습니다. FactSet Earnings Insight 12/4 보고서는 17.5배(5년 평균 19.7·10년 평균 19.1, forward 12M EPS는 9/30 이후 +4.8%). MSCI USA·MSCI Korea는 MSCI 지수 팩트시트(10/30). 코스피는 대신증권 집계 12개월 선행 PER 3.73배(EBN 12/6 보도, 선행 EPS 11/30 1,479.43으로 상향)로, 에프앤가이드 기준을 명시한 최신 값은 찾지 못했습니다(이전 11/23 3.24배·11/13 3.75배). 코스피200 선행 P/E는 공식 수치를 찾지 못해 코스피 전체 값으로 대신했습니다. P/B: S&amp;P500은 ChartRow(11/12), NASDAQ 100은 iShares NASDAQ 100 ETF 기준(11/15), 코스피200은 한국거래소(11/23, 이후 미갱신. 코스피 시총 상위 200종목 합산 PBR은 12/4 1.39배, kospi_heat.json). 미국 시총/GDP는 GuruFocus 버핏지수(11/18 값 유지, 이후 페이지 갱신 확인 못 함), 한국은 코스피 시총 기준 11/23(이후 코스피가 비슷한 수준이라 유지). 시총/M2는 같은 수치로 직접 계산.</p>
-    <div class="chartbox" id="peBox">
-     <div class="ph"><h3 id="peTitle">Forward P/E 15년 추이</h3><span id="peUnit">단위: 배</span></div>
-     <div class="petabs" role="group" aria-label="지수 선택"><button type="button" class="ind pe" data-p="sp">S&amp;P500</button><button type="button" class="ind pe" data-p="ndx">NASDAQ 100</button><button type="button" class="ind pe" data-p="ks">코스피</button></div>
-     <div class="legend" id="peLegend"></div>
-     <div class="fig" id="peFig"><svg id="peSvg" role="img" aria-label="Forward P/E 15년 추이 그래프"></svg></div>
-     <p class="note" id="peNote"></p>
-    </div>
-   </div>
-  </div>
   <div class="two" style="margin-top:28px">
    <div>
     <h3 style="margin:0 0 8px" id="bottom">바닥 신호 점검 (NASDAQ 100·S&amp;P 500 기준)</h3>
@@ -447,6 +424,29 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
     </ul>
     <p class="note">판정 기준: ⑦ 사상 최대 경신이면서 1개월 +5% 이상 충족·사상 최대의 95% 이상 근접 ⑧ 세 조건 모두 충족(고점권 조건이 빠지면 하락 추세의 매도로 보고 미충족) ⑨ DRAMeXchange·TrendForce 기준 현물가 1개월 -5% 이상 또는 월간 계약가 상승률 2회 연속 둔화 충족·하나만 근접 ⑩ 삼성전자·SK하이닉스·코스피가 모두 60일선 아래 5거래일 이상 충족·일부만 근접 ⑪ FnGuide 컨센서스 3개월 변화율이 직전 고점의 절반 이하 충족·상향이 이어지지만 속도가 느려졌으면 근접 ⑫ 관세청 10일·20일·월간 일평균 수출 증가율 2회 연속 둔화 충족·1회 근접.
     한국은 선행 3개 중 1개 충족(⑨), 확인 1개 충족(⑩), 후행 2개 중 1개 충족(⑫)·1개 근접(⑪)으로 6개 중 3개 충족·1개 근접이 그대로입니다. 지수가 고점 대비 약 -46%(장중 고점 기준, 종가 고점 9,114.55 대비 -44.7%)인 지금 이 신호들은 새로 고점을 알리는 것이 아니라 '반도체 이익 사이클의 정점 통과'를 차례로 확인해 주는 신호여서, 반도체는 반등 때 비중을 줄이는 기준(매도 관점)으로 쓰고 지수 전체 매도 신호로 쓰지는 않습니다. ⑩ 코스피는 12/16 5,039.69(+0.59%)로 반등했지만 60일선(kospi_heat.json 종가에 이어 계산한 약 5,730)보다 약 -12% 아래이고, 삼성전자(+1.34%)·SK하이닉스(+1.82%)의 반등도 전날 낙폭을 다 메우지 못해 회복 실패가 이어집니다(두 종목 60일선 값은 이번에도 확인하지 못함). ⑧은 외국인이 9거래일째 팔고(12/16 -9,418억원) 원/달러도 1,350.0원으로 올라 세 조건 중 두 개가 맞지만, 지수가 고점권(고점 -10% 이내)이 아니어서 하락 추세의 매도로 보고 '미충족'입니다. ⑫는 12월 1~10일 일평균 수출 증가율이 11/1~10 +97.7% → 11월 +95.9% → +83.4%로 두 번 연속 낮아져 '충족'이고, 12/21 무렵 1~20일 잠정치로 다시 봅니다. ⑨ D램 현물가는 DDR4 16Gb가 12/4 73.5달러에서 12/11 70.63달러, DDR5 16Gb가 57.83달러에서 54.83달러로 내려 하락이 이어졌습니다(dram_nand.json). ⑪ 이익은 아직 늘고 있습니다(대신증권 집계 12개월 선행 EPS 11/30 1,479.43, 6월 고점 대비 +34.9%). ⑦ 신용융자는 12/10 24조9,821억원(이투데이 12/14)으로 사상 최대의 65%라 '미충족'입니다. 출처: 관세청 12월 1~10일 수출(데일리안·아시아경제·뉴데일리 12/11), 금융투자협회(이투데이 12/14), DRAMeXchange(dram_nand.json), 대신증권(EBN 12/6), 파이낸셜뉴스·헤럴드경제·글로벌이코노믹(12/16 마감), flows.json(12/16 13:24).</p>
+   </div>
+  </div>
+  <div style="margin-top:28px">
+   <div>
+    <h3 style="margin:0 0 8px">미국·한국 밸류에이션</h3>
+    <div class="scroll"><table>
+     <thead><tr><th>지표</th><th class="r">미국</th><th class="r">한국</th><th>판단</th></tr></thead>
+     <tbody>
+      <tr><td>공포·탐욕(심리)</td><td class="r" id="fngTbl">22</td><td class="r" id="vkTbl">VKOSPI 48.71<br><small>(12/04)</small></td><td>양국 모두 공포</td></tr>
+      <tr><td>주가수익비율 Forward P/E</td><td class="r"><button type="button" class="ind pe" data-p="sp" aria-controls="peBox">S&amp;P500</button> 17.4배<br><small>(12/03)</small><br><button type="button" class="ind pe" data-p="ndx" aria-controls="peBox">NASDAQ 100</button> 18.0배<br><small>(12/04)</small><br><small>MSCI USA 18.7배(10/30)</small></td><td class="r"><button type="button" class="ind pe" data-p="ks" aria-controls="peBox">코스피</button> 3.73배<br><small>(EBN 12/6 보도, 코스피200 대체)</small><br><small>MSCI Korea 4.0배(10/30)</small></td><td>미국은 10년 평균(19.1배) 아래(FactSet 12/4 17.5배). 한국은 사상 최저권(이익 정점 우려 반영)</td></tr>
+      <tr><td>주가장부비율(P/B)</td><td class="r">S&amp;P500 5.0배<br>NASDAQ 100 9.2배</td><td class="r">코스피200 1.30배</td><td>미국은 자산 대비 고평가 유지, 한국은 1배 근처</td></tr>
+      <tr><td>시가총액/GDP</td><td class="r">221.7%</td><td class="r">147%</td><td>미국 상당한 고평가(GuruFocus), 한국 고평가 구간</td></tr>
+      <tr><td>시가총액/M2</td><td class="r">약 3.1배</td><td class="r">약 0.9배</td><td>미국은 유동성 대비 고평가</td></tr>
+     </tbody>
+    </table></div>
+    <p class="note">Forward P/E(12개월 선행): S&amp;P500은 History of Market 일별 값 17.4배(12/3 기준일), NASDAQ 100은 같은 곳 18.0배(12/4, 급락 반영). 다만 두 페이지의 요약표에는 8/5 기준의 오래된 값(20.1배·22.4배)이 남아 있어 일별 선 값을 썼습니다. FactSet Earnings Insight 12/4 보고서는 17.5배(5년 평균 19.7·10년 평균 19.1, forward 12M EPS는 9/30 이후 +4.8%). MSCI USA·MSCI Korea는 MSCI 지수 팩트시트(10/30). 코스피는 대신증권 집계 12개월 선행 PER 3.73배(EBN 12/6 보도, 선행 EPS 11/30 1,479.43으로 상향)로, 에프앤가이드 기준을 명시한 최신 값은 찾지 못했습니다(이전 11/23 3.24배·11/13 3.75배). 코스피200 선행 P/E는 공식 수치를 찾지 못해 코스피 전체 값으로 대신했습니다. P/B: S&amp;P500은 ChartRow(11/12), NASDAQ 100은 iShares NASDAQ 100 ETF 기준(11/15), 코스피200은 한국거래소(11/23, 이후 미갱신. 코스피 시총 상위 200종목 합산 PBR은 12/4 1.39배, kospi_heat.json). 미국 시총/GDP는 GuruFocus 버핏지수(11/18 값 유지, 이후 페이지 갱신 확인 못 함), 한국은 코스피 시총 기준 11/23(이후 코스피가 비슷한 수준이라 유지). 시총/M2는 같은 수치로 직접 계산.</p>
+    <div class="chartbox" id="peBox">
+     <div class="ph"><h3 id="peTitle">Forward P/E 15년 추이</h3><span id="peUnit">단위: 배</span></div>
+     <div class="petabs" role="group" aria-label="지수 선택"><button type="button" class="ind pe" data-p="sp">S&amp;P500</button><button type="button" class="ind pe" data-p="ndx">NASDAQ 100</button><button type="button" class="ind pe" data-p="ks">코스피</button></div>
+     <div class="legend" id="peLegend"></div>
+     <div class="fig" id="peFig"><svg id="peSvg" role="img" aria-label="Forward P/E 15년 추이 그래프"></svg></div>
+     <p class="note" id="peNote"></p>
+    </div>
    </div>
   </div>
  </div>
