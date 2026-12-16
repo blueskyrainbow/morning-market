@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T07:56:47+09:00",
+ "updated": "2026-12-16T12:12:10+09:00",
  "items": {
   "AAPL": {
    "name": "애플",
    "price": {
-    "date": "2026-12-15",
-    "close": 327.68,
-    "prev": 332.67,
-    "chg": -1.5
+    "date": "2026-12-14",
+    "close": 332.67,
+    "prev": 338.65,
+    "chg": -1.77
    },
    "news": [
     {
@@ -76,10 +76,31 @@
    ],
    "gnews": [
     {
+     "t": "Apple Stock Is Up 22% in 2026 Despite the AI Selloff: What's Next for AAPL?",
+     "src": "Coinpaper",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlV3dGppQlE4Z0tfYmZiNFlVOGZWWXJEclpsWUlSN3FGS3lMNFd5aDFkRjdLdk5TNFhGakNnTTFZR1BRNjg0Skk3UGxmTFF1dy1Za195UFpFTlRNQzMwWV9QeTl6ekVYMzhWTUR1TEZQY0d0YU8tSElQdHV0Vm1yUHAzMFhXX2RxX29OYUxydThGaGp0RTZlNWlPMWc4aVBnd1E?oc=5",
+     "d": "2026-12-16 10:36",
+     "tag": ""
+    },
+    {
      "t": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
      "src": "Barchart.com",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWo0a2JkNGRIeVFOeVVLN25DYzB0eHNyME5rcmFrekVhTG8zZTVrejhHMUlCd3MyVFA2cjZxRFhITWxQR1NyVnFVQ3BWbE5feGFlaTZvcFMxR2UyNE5xT2JZMjlGZi1pdXlyOEhiS0FLOHZUM0lFSkYtdW5GY2FRTlJaSkh1Qmd4VDJReUFvLXJxSWlQb2ZQMXRXS290QQ?oc=5",
      "d": "2026-12-16 07:05",
+     "tag": ""
+    },
+    {
+     "t": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTk9TbnpVa1lzMVhwem5LZUh2NkluQUI0YUVKaWhLTWZjV3B5TU83b2lvc1dwOE9zZUVqY2ZwMXJ6ZGRGMl9MVUhGcGgtbXBHc2NSMUlrQ2tOaEwzZUJKdWVuNjBXdWo1WktTblRPZW5uZnFhSUVTZlVwUXR0WkdWYlpXVE42aUFoQ0VoV3Rlb1VYUHZRRmI0UUZGcUhyY3NXZHlvbg?oc=5",
+     "d": "2026-12-16 05:53",
+     "tag": ""
+    },
+    {
+     "t": "Apple Shares Holiday Shipping Deadlines",
+     "src": "MacRumors",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeEs1SUl5YlZzT0ZObVlCb2J4c3R2LXRXQTlRYUJueGYzZzFHTy15cXFlLTJwem83TjRnU1JDbWlaNkM2QXl2WUFYNFJLckxFTU1yQmRLc2xxYmk4NHB4OHBGZkg5eGhFOUZ2eWRzZnhHc3piTWwyOGtFVi1xQ0ZVY1IyYw?oc=5",
+     "d": "2026-12-16 05:44",
      "tag": ""
     },
     {
@@ -95,37 +116,16 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2ZFelNKazk1SlBDRWctTVVKSWs5TU81RHF5b0xRQ2RpRnVPN1pJSmlCMTRVM2RPRUFvX1JSM05hVVJEVXNaa3YwRFU0aW5YTUpSdzluZXRIWFNHTkZFcU91YlpxendSN3VLb05Kek1BaWpJTHVjaHQ1VDd6VDh3QmVlWTJ3SnJ5VVR1VmxlWWlfRlVTQlE5RjNiLUk5cXYyNXBDWHVSTXNNS0thUG1VekJXa3AyaW54WHhUcFA4QzBLM2FOSEE?oc=5",
      "d": "2026-12-16 01:52",
      "tag": ""
-    },
-    {
-     "t": "Apple’s (AAPL Stock) First Offshore Wind Deal Targets Emissions From Device Use",
-     "src": "CarbonCredits.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWZmT0FBUkRzT0h6b1M1TzdJSUJRU0FrSUdZeWhUOTJpX3ZDSEhyYmNONzVLNzdsRGpuYWc2RTU2SkJuV2wwNWRQMmkxb21uQV9YZEZpQ2Nad2JIS3RMaDZpTDB6TFBVenlBdHFpU2tlb3RtbTlCcXNmR1JFZ3NYeTVnU1JXQms0RGc?oc=5",
-     "d": "2026-12-16 01:30",
-     "tag": ""
-    },
-    {
-     "t": "Apple Stock (AAPL) Falls Despite ‘New Chapter’ in $600B U.S. Manufacturing Push",
-     "src": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnFwaFBKREcxRkRmYkxrZDgzNERKMHB0RlpHVTEyR3pWS0VTc3FLbGlsSFBZU1lMOEVHWE9Rc1ZtMGVMSkx0THV3QkdZbGRnaFlBUFhra1ZSTDlZcDJkYmJrREttcnlUSVFQUWRabUp4Rm42TjNRbk9Ld0FDYXNBa0xrWE83b3hvNHg5QXZ6cE5Va25LU095bXE2NDg4clFjOFV4WHN3?oc=5",
-     "d": "2026-12-16 00:14",
-     "tag": ""
-    },
-    {
-     "t": "Apple Has $137 Billion It Doesn’t Need",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXc3dVZMRTQwUFpDTkMzc3lZMGFGdGlObEwzQkpHa2M1RkFJdm1BckZhY09SLXhja1o2dURNaERlR3BkaXJSbGNQODA3V2hxcTVzM3NYTkwwODFkLU8zdDBmUnlSWHN4QTg4S1RXcHFrWl9zSFFpR0wwZS1yMEhUS0FYX3paajAtYmdDaXJXVWxrOUIw?oc=5",
-     "d": "2026-12-15 23:58",
-     "tag": ""
     }
    ]
   },
   "GOOGL": {
    "name": "알파벳(구글)",
    "price": {
-    "date": "2026-12-15",
-    "close": 262.57,
-    "prev": 266.59,
-    "chg": -1.51
+    "date": "2026-12-14",
+    "close": 266.59,
+    "prev": 268.85,
+    "chg": -0.84
    },
    "news": [
     {
@@ -150,6 +150,13 @@
      "tag": "주가"
     },
     {
+     "t": "알파벳 GOOG 주가 263달러: 5연속 하락, 2025년 10월 이후 최저 종가",
+     "src": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVC15V1JySUNyclByWTZ2cUhwRkZqc19KYmpoLVFuUGVRVlJvVF8xTUc4MmZXM1BYOHpDdU16bkVXUnhFSExkN3lMTERxREU2YjRFLWJPbnFJYURzeWtWTnV3cnhTS0JoTnFFcW9xN1JHU0s0WkM2a2liS2dvLVVnQ1Jn?oc=5",
+     "d": "2026-12-14 17:00",
+     "tag": "주가"
+    },
+    {
      "t": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
      "src": "TIKR.com",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGo1dDhUcEFzVUxlOEpGbmdfaFdOdjZKdnZyMHEzUHlacGV1RkpTYk1IQXBSX0hPbTFIU3o0MVhSQkR6VU9KczM4VVpIR3BlTENmelRmRTl5bGtzb0FHUEhKb0xRVFgxaGRvNVpEd0o1NHNWYnFrSkk3LTdERm1nbzhOMzFHVnVMa1NOdmlJbjd6QThncERSZzJROUU?oc=5",
@@ -171,26 +178,19 @@
      "tag": "주가"
     },
     {
-     "t": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS3N4a3RkVDV0ZFhralozREtjeVZjNHBVZGpOZ0JZQ3ZtX0tad3VqYmYwaUJZWGJnQkFoN2Uta1M3UmlUaUtXc05nMHVCNkZnVkFYRkkwblNQbkRrTnVXWXlQZE5xelEwNUJHTi1yZjBYVXhRUmxtTDliR3oxajhrbm14QVlPRHdTcVZlaEdzYVN6ZUpSOENZbkxja3hiQlhYdFdJT3VFVjRGUQ?oc=5",
-     "d": "2026-12-11 00:42",
+     "t": "GOOG 주가: 알파벳 Fed 결정 앞 6% 하락",
+     "src": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zVlVvbGpTclp1dUJvSWpZOE5KUlUwa1FZR0ZtZUMzWE1LcTZkUTEwQXREbkp4bHlEa3c3bTdTQ1hiaS1sU1JwTlJER19icm54bHBnMF9zak45a0NqM2Nrc3k4YzV6cmI4WFVJd0Z6YWxGUXUtWnVIaU9nTQ?oc=5",
+     "d": "2026-12-11 17:00",
      "tag": "급등락"
-    },
-    {
-     "t": "알파벳 주간 주가 전망: 배당락일을 지나며 주가는 확실한 박스권 움직임",
-     "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0M2b0FzMk9HVEs5aXB3SXpWMF9yazZhWUIyN3dMbG01bm1WNjNwWHh0SzFtSmhYMElFWUh5Q29oZ0tmbTJZNVdRMWZSMWlkQmJXTEVCRVp3bk5CekdJRHk1UFhQWDFtVVVzNXpybnlPOU1lQ1hDSEtjNnB6OXM5VVJDYXpIbnFVVy1ZWGxvd21zc1poeEE?oc=5",
-     "d": "2026-12-10 23:20",
-     "tag": "주주환원"
     }
    ],
    "gnews": [
     {
-     "t": "Alphabet Inc. (ABE1.F) Stock Price, News, Quote & History",
-     "src": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZTd3d2FmWVRtcXUyUjRfR0lPNUdlQWU0THgxdHVIS0ExODVRNmZMMEQxS0pBUWY4NjVsXy1xLVRjZUI2RTFzcTR0dFk2a1JfX1BVeHdNUUk5OVB5REVNTlpuSQ?oc=5",
-     "d": "2026-12-16 03:39",
+     "t": "Alphabet Inc. Cl C stock underperforms Tuesday when compared to competitors",
+     "src": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTFJYR0luRU5wYnZYNy1NX3lCRmNDaXNGeXlnMHRUNXV4X2IzZzcxVDVkSTVDcF9tWm9hcG9ab0gyUmUtMUdRczdBangya3BQbXo0V2ZPMXVKRkhldXg0UHRkbkszOUVTYTZFN3hCS3g5RjEtZTNBQzY4b2VtenBxUjY4Q2xJdVFWLW90RjhxdTRraDhEdE4zYm1YUUlwSmNvZnVheTVyY0xjMDFHS0UwN1AwQmI3RWFQcDBsVk05aVFYdS1ZcFh5bEhxb2dOck4xS01wdWtfWjBPMFVjX3A1RUQ2R2x1QlU?oc=5",
+     "d": "2026-12-16 06:31",
      "tag": ""
     },
     {
@@ -233,12 +233,33 @@
   "MSFT": {
    "name": "마이크로소프트",
    "price": {
-    "date": "2026-12-15",
-    "close": 422.28,
-    "prev": 428.19,
-    "chg": -1.38
+    "date": "2026-12-14",
+    "close": 428.19,
+    "prev": 439.91,
+    "chg": -2.66
    },
    "news": [
+    {
+     "t": "마이크로소프트, 주가 1.4% 하락…코파일럿 성장에도 AI 투자 부담에 약세",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rSFRnOXZmbmhsbmJUUlZYWjExbDJDWlM4Q0Y3M3NmQ2hZemw0aUk5c3B0WGdEOU1pdlFGaWUtZlNJdlZBeFNsRFdsUGJxaTRYUFpXdXVULVBTNnljS3h5NDE0ZHpWZHM?oc=5",
+     "d": "2026-12-16 08:32",
+     "tag": "급등락"
+    },
+    {
+     "t": "마이크로소프트, 뉴멕시코 양자컴퓨터 소프트웨어 공급사로 선정",
+     "src": "디지털포커스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOF92ei03WjFnRnlkYzZBdTgxcTd4UFZSZXhLVkdsR29rMGRpandOMkhsd090bkF1a3FCN1ROWHJnaEc2cmJCTEZGTGQtRHF5QlRmaXRjbno2Q0JPNXRZMk9WcmhjV25pOVRCRlV0eDA?oc=5",
+     "d": "2026-12-16 08:09",
+     "tag": "수주·계약"
+    },
+    {
+     "t": "마이크로소프트 421달러 터치, 1차 구간 이틀째… 근원 물가가 뜨거워도 계획을 바꾸지 않는 이유",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2cyQ21oelk5UVQ0OTJjNjl3TkU2aUIzMWwyemJHSzVmdTF3VS1PVkZnT0NaZGdFT2NVVW9PVEl2N195bGFFdnBlSDN2R0d4REtlUWZlREpVdjVaN1lBM2N6R2FUQk1tTEJhTGVQY0o5V1FKbVp6Zjh1ejAzSGJISURwVkN0VUplMVVwVUFOV3FpSGho?oc=5",
+     "d": "2026-12-16 07:46",
+     "tag": "주가"
+    },
     {
      "t": "마이크로소프트 24% 급락…2027 강세장 가능성, JP모건 AI 우려 과도하다",
      "src": "BeInCrypto",
@@ -275,7 +296,7 @@
      "tag": "목표가"
     },
     {
-     "t": "JP모건, 마이크로소프트 집중 종목에 추가…최근 주가 하락은 매수 기회 By Investing.com",
+     "t": "JP모건, 마이크로소프트 집중 종목에 추가…최근 주가 하락은 매수 기회",
      "src": "Investing.com 한국어",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Da2ktVEIyN0ViTGZjVy1Cb09hZFR5a1hwbWE0YVlWc1dPUlRVbDN1VHVZRTlCRXl5akRBOE9DSnJmendRSmJ4TzZXa1VvR0JsR3NJS05HZ3dWZDNJbVVkakdKb0ZicUl4NkpPNlN4ck8?oc=5",
      "d": "2026-12-15 20:59",
@@ -287,13 +308,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnZaejZ0YlFrLVpvcmpRT0ZJSjUwYU1lM0VVSjk4dVU5R0VDQnBCVWhDd0swcXRSeWdoN0RMNXVHQ0lCNnRxLURfTHl5VEJzdlhtekk5TGx1eUZjY1VoTVJBVURhU3A5Nnhlejh5blJxQ3RjQ2xrM21sQk5qZy1rSHp6M3R1SHdkeEVBbmIxZmV1cXRv?oc=5",
      "d": "2026-12-15 09:21",
      "tag": "주주환원"
-    },
-    {
-     "t": "엔비디아·애플·마이크로소프트 동반 하락…홀로 상승 흐름 탄 '이곳'",
-     "src": "위키트리",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtOTNjVGhEMEkwZkpNeGlIa3YwbnVMNHRSdXk1alk2ZnVORDQ1UHhIMjFvb2NfaTE4Ung0amFRNE5Md1pycm9hWVNWQXI4SEpJOF94Wnhn?oc=5",
-     "d": "2026-12-15 08:27",
-     "tag": "주가"
     },
     {
      "t": "[美특징주]메타·마이크로소프트, 서비스 장애 소식에 동반 약세",
@@ -308,23 +322,16 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeGlJMHIxYWE3bjgwYi1lTnFFbXpOOE90VXc4eUF4RXZZdG5nUVFrZVo0bWZ2UDBsQVg2Q2g2TjdMczRLbkpOZ2kwZ3AtUWJnQ3VqY3NlSmxsTzVRd2lGV0RCNDlQS2x5NDJhRmlINFIzN1pHMWtWdU9tbWtKMEM1TEhlTEdtMGF4ZExoMVF3?oc=5",
      "d": "2026-12-15 01:49",
      "tag": "주가"
-    },
-    {
-     "t": "오라클 실적 앞두고 마이크로소프트 주가 441달러 밑으로 하락",
-     "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3djcWtrVkxjdG5mUkowYnUzb3pFNDRkSjJYdXprX1RhLU1iYnpqWXhSVEF1S1ZXVjMwSEU5aVMtTnloV3NzWEhlOEppUEpWblpVY1daSkwweU1vTHNFSjh1V1JDNUxNSUthY3k5R1FxZGlJWmJJQWxwaDdYQVRFeW5FS0s0elVpYlcyZGF1M1NrLW5Y?oc=5",
-     "d": "2026-12-14 23:49",
-     "tag": "실적"
-    },
-    {
-     "t": "매도세 우위로 상승 여력이 제한되며 횡보하는 마이크로소프트 주가",
-     "src": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVBGUVNweEhvaEtrdmE4Y2xCS2I0dG5CdWg0SlRyR2wtUFB6YUkyWmMtR1MzT1dqcEpMbUhEY0R0ckl2Sk93bEdDZnpyMU90T1BMRkVNNUVKQzFVUEZteUpwOXJLbFpSX2ZZbm84OVZ6djVtSmhrY3BqbUFENjN4alNmVWFZcEJ6UFdIaDdEemtsWVpTTTdOM1FB?oc=5",
-     "d": "2026-12-14 23:42",
-     "tag": "주가"
     }
    ],
    "gnews": [
+    {
+     "t": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONV94WGlBaGZJNS1zOHc2QVd0enVjb2hybDBXakhVN0lVQjRkUXRTZ1J3UXEweWVwRlYwdGpvV3pOUVNkRERzNXlENzlGSm9fOWhrbUM3UGtua2VreWwzTWNidEJMX3B3dXVTOWNJVTdUenZkQkZHX3hSeThBSDNFaXFHbmhsQ0RDd1dXVjhsbW8tMVNCamN5R2hzaE0?oc=5",
+     "d": "2026-12-16 07:30",
+     "tag": ""
+    },
     {
      "t": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
      "src": "Yahoo Finance",
@@ -333,10 +340,10 @@
      "tag": ""
     },
     {
-     "t": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-     "src": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FR0NDb2FRa3AxRjF2N2d5ZTFOYTIyTlhWSnVSX2JtcEhMRXRKcy10dG5KNWZCNFBWcV9BQVd2amlIbU1RbE5HQTlIUFNQcjVHajZaNjIyaTlGc2NLX19CNjdvRlVVR0t5cHpIRnJvTi1rUQ?oc=5",
-     "d": "2026-12-16 06:30",
+     "t": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHFVaS02ZWlyZWt1dTdldzdXSl9oeW1EY283NTVPWWlyMXgtdXM5MFpyclAzcjZkRlNUY0RfeFBKdTgtNS1TcFI4blpYSU5kMDNReE5yY0Myak9vVWVjQ1FGN3RCRTFqcjlKaWtJUE94TXNDZnE1LUozQjJPRGg5WF91cXdoaHpWQUtvTUVpMktZMHZpaHU4cg?oc=5",
+     "d": "2026-12-16 06:45",
      "tag": ""
     },
     {
@@ -347,24 +354,17 @@
      "tag": ""
     },
     {
+     "t": "JPMorgan has added Microsoft stock to its list of top picks. It expects the stock to rise 48%.",
+     "src": "Oninvest",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3NHVGxUNnVnVXJWcWc5X3I1YmdXVVpDRjluMGNfS0lXY0tfMVNDZE8zVDlOVGNtbEQ0VDNDS19SaE9iVXZQSlFEQzdrbERXajA0cjBWSTVUdjY2RmJ1M3FqS2h1TTRRRGl5VnVsalBwalB1d25xNGJZYlZ0VmRMOWt3TVAycFBfLW9vdUsyOW0xUG5teE1vSFBDZ2xvd1NCVlVGVVNNVDBmOE5fZnBwUVM1T1MtNEZmMUVmVnJad28?oc=5",
+     "d": "2026-12-16 06:09",
+     "tag": ""
+    },
+    {
      "t": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock.",
      "src": "Barchart.com",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakdKUUhyMUVoLUMwWm1EaWVSSkozNGNXX0tEV1pKd1ZnZUVtRHNOOXMyc0tRQ0otTlRTQko2Z2tZSm5oNHN4VXQ2MTJmNTV1T3BWMlhiTUJUdXNucWdUbXdrcDZ4TUNQUERtWUZjb2ZuWVR6QzdGOUdteW5raXVadTFoblVuaHVnTFloMGxrNWdJNEVpTWR3TEROTXJvSHdlM2IxaXVyMXBzc25rSC1CLXRlOUZfLVVIQk9GSEc5Nkp6VHJvUjVqRzdOOVp4dlRBRkpGSXlQNFlkTXVMMnN3NlhWck03VVJGbDI4?oc=5",
      "d": "2026-12-16 04:55",
-     "tag": ""
-    },
-    {
-     "t": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGZ4X1VYTDdYVUhmbGlHeDE3SkpmeER2X3BEYU5TTVk3WkJYWF8xYm13MlB3NVA2VHUtekUtWV9SbnNFZzN2QVc5WU9YYV9vUXliTDYxUU55Wl9LWUs2UmJpX2FyY01fSjFONlJmZzZLaENJRWFXand0cGN1TmxhbE9fVHZoM2Rnd2daQUxDNlYtM3dKczczSzJXR0lzZw?oc=5",
-     "d": "2026-12-16 04:13",
-     "tag": ""
-    },
-    {
-     "t": "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap",
-     "src": "Coinpaper",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWtyUDRYaXZzU2ZyaG9aNlN5emMzWUZPVjBaQW1ZWjFINnNRZ1ptQnZ0VHFwV25EbDM2OW5PSlJRVFVSNENmXzJScXU1U1BkamVBRm5EVC1Hem1Rbmh1MHlMQzVtSkdpZmFFM0VKb19CODY0UzBwMWNnZzVDM2swUUdfaEdlYXZYREtYeUxFTGJpeTVCWTdKNXlCSU1RQnpsampXa1dFU0RHRVhuOUE?oc=5",
-     "d": "2026-12-16 03:36",
      "tag": ""
     }
    ]
@@ -372,95 +372,95 @@
   "NVDA": {
    "name": "엔비디아",
    "price": {
-    "date": "2026-12-15",
-    "close": 119.22,
-    "prev": 123.62,
-    "chg": -3.56
+    "date": "2026-12-14",
+    "close": 123.62,
+    "prev": 127.53,
+    "chg": -3.07
    },
    "news": [
     {
-     "t": "[시황발자국] 12월 16일(수) 전일 글로벌시황 : 근원 PPI 쇼크·엔비디아 52주 신저가! 마이크론 실적 앞둔 국내 전략",
-     "src": "네이버 프리미엄콘텐츠",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEFKQjVxM2tMRW5hVTgtOEp1V3V1Zmw5QzVKREhvcFA3eUxSMTRfSXdXcklhQ2c4cWpVQ2xJNUEwcXdIOGsySEhJQ1d2cUM3WWZKQmhTWHp5OUloVlY0ajFLdGZkMUF2aUl2R3JrbHdpRkVGdkJBN0FncGRpVHB3ODFUNTlUZW5f?oc=5",
-     "d": "2026-12-16 07:41",
-     "tag": "실적"
-    },
-    {
-     "t": "엔비디아 연대기 4화: 사상 최대 실적과 구조적 균열",
-     "src": "네이버 프리미엄콘텐츠",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUk90TEZIdE9iS2JLVDk4aENMQmcwaFhPTFlGZUZlbHlweE9jN2dYZVQyaFl0Q1FOZnZaOTh3b2RvUmdCNktVcnFlZ1VHdXlldms3SDVoNVlGZjdPMlg4UkVFWjVOZ0JWcmtVbURyN2dkOEwwbkE2akFmekFZOFlyY0ppRUEyT01YdXc?oc=5",
-     "d": "2026-12-16 07:40",
-     "tag": "실적"
-    },
-    {
-     "t": "엔비디아 주가 두 달 만에 반토막…코스피 5000선 지킬 수 있을까",
-     "src": "이슈밸리",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83S1hBXy02b09yOW5lM0NMZVRIOXhYQUpQeUxhQm54OVV6NUlOSmxxQkI2bHpubkJNR2pKWGZoaTllREVFcGM0dXBhdGptQm5OQjZOWlNJb2l5M2luc19DOTQ2SXg3cDJzR1pDdw?oc=5",
-     "d": "2026-12-16 07:29",
+     "t": "엔비디아 주가, 시간외 거래에서 하락한 이유는?",
+     "src": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tdVBjYm5BZUJIWkl1S0gwVGUwNzFEdVc1ZDl1T21DTjBOQ2hERGZJVng4bktxZVFpTkNaM0dNSWloMWhjYUd1a29WUWRPMVJCN0RJeGQzLW5DNzhvMEJ5TFhuRWdvYWZuSWZfSV9BVkRRZ0JEM09r?oc=5",
+     "d": "2026-12-16 11:58",
      "tag": "주가"
     },
     {
-     "t": "뉴욕증시, 긴축 우려에 하락…엔비디아 고점 대비 반토막(종합)",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbVFfSUdrd2FwM1RXaTV5NV9SNzBJNmRYU2JkZ3k5bExrcW0wYmFEbUxPLU1wODBsbVNiNXd2SEx6QTNWVlV4N3BlanZuMGsxcDF1LTRrVXNzZEXSAWBBVV95cUxOMFY0Nkp4Qm5yOGktQ2FONU8tWjhLa1d6Qmo1WF9rUEp1Q054cW1qTlV0NEZYWDA4RFlUckhlVEZQWmpUbjdHaEx6Y0dyYW81ZXY5VTZUS1JXTGY5Q2hnLWw?oc=5",
-     "d": "2026-12-16 07:02",
+     "t": "엔비디아 주가 반토막…\"저가 매수 기회\" vs \"변동성 더 커질 것\"",
+     "src": "티제이비",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QYW1XZ2ZOVzdZekF4TkcxeEkyQ1NlMmJLeFJMVGU0UnBhbS1DOTFfdGJWZGkxVjM1azItTXBCVElmaUZfVlpwZy1zRXRRUkU3dFFiaUJvcXVXTGVv?oc=5",
+     "d": "2026-12-16 11:41",
      "tag": "주가"
     },
     {
-     "t": "엔비디아, 아마존에 AI칩 대금 지급 1년 유예… 주가 3.6% 하락",
-     "src": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtY1FGM05VUktkOU5SNkdpMHZIQXJ0b1BIQUwxYmtmS0NMNTRzY3p2ajE4NzNQaWpkMjgtLVFqN0VBSjVGYXc5OGZ4ZVFKN2hSQmIwU3pQd0pTNlZEWXFNdkJzSkIxalFUUDg4VXVZZTnSAXRBVV95cUxQY1Q1RDAwYlBUQnhoV25RT2pES2MxTkRXRVhfU0dxUHA1ckhISXppS3hzSUFQaEVaNG1VUDZReU03MXctRXZYYUkyamhIM040QjdSR1o1NUIyNFJNNFpGLTJ1NG1kblJSbXhvd29EWnZpWDdvWQ?oc=5",
-     "d": "2026-12-16 06:54",
-     "tag": "급등락"
-    },
-    {
-     "t": "브로드컴, 주가 상승…AI 반도체 매출 245% 폭증, 엔비디아 독주 흔든다",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14am1hdFlXSXk0aGx3MWhTZm93QVVuVTBkdk5BRUZMeHVTVEY1TDdSRTNPUVdicEpsaTUzTHp2c0RLazlLNFhBZWREZEpfSVVIX0VWZm1taU9kdlBkT0FwWElRdUNhdDQ?oc=5",
-     "d": "2026-12-16 06:39",
-     "tag": "실적"
-    },
-    {
-     "t": "실적·수주 확인된 AI주 급등…엔비디아는 올해 최저권",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fOF9GZUpiMG1oZWpoRXpwNGVRc1o2NkRDb1BsbFdFQVBsYlZvYjBMM3VYMHdVUEh4NzJIMzRlUWNybFZWelhkd05tbkFQTktGdjJLWTdsVTVSX3fSAWBBVV95cUxQcHdIRE9FMkxNS2pJRUc3cEtSaV9lRGlBT0dfWnBQWFpyRTNPV1d4QVp6aHdXYUQwTE1sU2dwLWN5aFQwTE9WRmRzeTRwWkl0UWRuLW0wUGkwcmFRU2xuWkk?oc=5",
-     "d": "2026-12-16 06:39",
-     "tag": "실적"
-    },
-    {
-     "t": "뉴욕증시, 추가 긴축 우려에 약세‥엔비디아 52주 최저",
-     "src": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRmV0TldPZjgzc0VRcXpnV2dnVEdDSl9ZeDRIN3dTZnRjemZJS3VWV3ZzR1F6WXZhWXFsOV9pWU1yaWctbGlTYWx5MF9uWEtIMDNyaDMtdTNkYXVWWmJBdWloaWpBd3FVNXA2Q1Q5VmVueFU5NUHSAXZBVV95cUxQQ25ReVdjbUhLUXg2U1BaUUJ6Y3ZmbmJlTDNadnJzTUZpSHNKVWhRUTdESXBUUE1TRENvdTRjeEVJSHBCQzJ3RUZkamNYTWtJNk9US2JoOFJ0X1ZWRnJFOUQ5akwxQ3pSOF9pWWZ5emlVMDA5aEVR?oc=5",
-     "d": "2026-12-16 06:39",
-     "tag": "급등락"
-    },
-    {
-     "t": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저치 경신",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UU3hsYmoyV19CdWJHb0RuVktnd0NhaHNRNzRxV1FEeGc5djRvQkdKR1JHYTRKVHZMUmkwTVJjcFViWk1YbjR2R0RORVBLQ0R0MU5XNjQyNUNTWko5akVNNHNaQVlQdVU?oc=5",
-     "d": "2026-12-16 06:20",
-     "tag": "급등락"
-    },
-    {
-     "t": "엔비디아, 중국행 저성능 AI칩 4종까지 공급 중단 통보",
-     "src": "전남일보|진일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbUhCd0VrempEU21BbjhWX2JSUmlmWWFDZm4yQTZGNFBFcDYtbkJ2aV9YVVZ5Wk5FRm9zdDN6VjRVbnVMTVE3TDAzWldVYnhiN3FHb0htaFJSUnZIRzF5Q3RmcGxHUTR2SUFUWFEzbw?oc=5",
-     "d": "2026-12-16 06:09",
+     "t": "엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yb28yeUp1aDZSZFd4YnRmRTBISWxwRHNsUGRkbmx3MWIzZnZ6bDdja2pqVmtXOHFSOXlsSnUyWUt0eFI3Um13TExERjg4Z3BJeExJRHF5MXBSLUpaZkNoczU5Zy1IR0hLcUE?oc=5",
+     "d": "2026-12-16 11:36",
      "tag": "수주·계약"
     },
     {
-     "t": "[모닝글로벌리포트] 엔비디아 주가 3.1% 하락…19개월 만에 최저",
-     "src": "코리아포스트 한글판",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRjE4VEg4SktGRU0yckxXN2N6d1JIVjM4TWpqV3FEclBwNzAxeUVvZlIybFhkWjMxWDlKZF9XSVdrcFpkMVBoVDR2emR3dXhYeUYwcEhxUVZxMUVIT0U4blVKV2s3TEtGT0JibTdR?oc=5",
-     "d": "2026-12-16 06:00",
+     "t": "엔비디아 주가 반토막…3천 800조원 증발 [자막뉴스]",
+     "src": "채널A",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wSlFjYTA4dk5qM2tzTXlRR3ZPeHMxeDdXM2EzeElMSGtuSm1DenVDeWNlbC15blVqNUozQ0NLZDZwSTE5SGhpdS1nM0ZCa0tvbk1PVDlEdlRRdjA3dXfSAWNBVV95cUxQMFRocVJhNHhWSFlfdEFjanItTnlvQTA0WGppUF91cXo2X2FleDMzdkt3R2FlSHZodzRpSW5wQUgwVVhXX2VwbndETGljQjRyR1NPUks0czhSMGZ0S0RkSW5SZVU?oc=5",
+     "d": "2026-12-16 11:10",
+     "tag": "주가"
+    },
+    {
+     "t": "[서학개미 레이더] 엔비디아 주가 119달러…황 복귀 31% 급등 ‘증발’",
+     "src": "코인리더스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Sb1JMTkZoOWl3bktuQVZHZk9WZF9BZlBWRkd2QkFKem12anh2cE0wX21OZ25LcEhrRFROaHlKQ0d3ZTR5WUQ1aEpB?oc=5",
+     "d": "2026-12-16 11:03",
      "tag": "급등락"
     },
     {
-     "t": "엔비디아, 주가 120달러 붕괴…젠슨 황 리스크에 중국 AI 반도체 공급까지 제동",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85SnFHV2k3aGV6MDF5R2t0ZU5SLXFJUnk3Yk5XOUFaOUV2VmhKUlFvRGVvWE15cEJ1dFJON1pSNkluVU9JdXlzN2pZVU5jSHd6NzZ4ZHhvbkdZZEhva0FuVldFTi04N28?oc=5",
-     "d": "2026-12-16 05:26",
-     "tag": "수주·계약"
+     "t": "엔비디아 주가 '반토막'…\"악재 더 남아있어\" vs \"저가매수 기회\"",
+     "src": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lWld3RzNmMUxwR1JWeWY5NUNCX2hEcXpXcGZBei1mTnlmMXF0SUpQeUllci1Va2dDTW84b2llWkFZWl8xbGVtRDJta3FYa2hiM1NTN2x6d1dyTzByaGtNOElvNzZ4WmE0Snc?oc=5",
+     "d": "2026-12-16 10:57",
+     "tag": "주가"
+    },
+    {
+     "t": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나 [박신영의 월가 아나토미]",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eXIza25xSnAyaWpDbEg0Q2hDV2o4bzZwZkNLY211TWc2WWw5UExXOHUxdFNWV0V4UExxTDhlTjE5djBMRElqU2ZEYmdoVlM1TUdNTkVXbnZPUQ?oc=5",
+     "d": "2026-12-16 10:52",
+     "tag": "목표가"
+    },
+    {
+     "t": "엔비디아 매출이 122% 늘었는데, 시간외 주가는 왜 떨어졌을까?",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONTBMN3RlcFRUMUpGeVd3MldXX3VJOTJ6QjhIOXFaeDA1ZGgtalV4WDliZlBHYkZMQVlrZmVQR0NXZXo1YTU2N1E1MkJUaHluUW5vZS1hbnJqR3lrQkNsOEg0UG9jcmlUV1Y5dlZRZ0lhaUpnY1dadFpZUkp3ZmFUV05sanFoX3dDbkpKUHdqMEY?oc=5",
+     "d": "2026-12-16 10:48",
+     "tag": "실적"
+    },
+    {
+     "t": "엔비디아 주가 두 달여 만에 반토막…52주 최저가로 추락",
+     "src": "콕스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NRlhBZkd0aVJDTDBBcndyWXhuOVY3QU9WTF9RZkxLWHZEN0JPWllBdXQ1bktNaEJFaEhORVdtVDhtb3VkaG1OaEo1SUdXUUNIaGtLNERnZ19xRXlyNGJ2THplZjFpb0E5LWc?oc=5",
+     "d": "2026-12-16 10:46",
+     "tag": "주가"
+    },
+    {
+     "t": "주가 반토막 난 엔비디아, 월가서 매도·저가 매수론 팽팽",
+     "src": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wRFQweDlvR3VHbm1Yc0d1dlhTWUhQNF9UcjlkVnhXM0I1Z1lhSk4wSDZGYkpReHZlR3prSEhUN243dWZBaWF0QlE0LUVQeFoycEE?oc=5",
+     "d": "2026-12-16 10:39",
+     "tag": "목표가"
+    },
+    {
+     "t": "엔비디아 주가 두 달 만에 반토막…나스닥100 데드크로스·코스피 4800선 터치",
+     "src": "얼리어답터뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xTnV6ek82LS1RVGM2RmpNSGM0RWVMVXROUDlFZ0tlcXpLNUExOWZmVVFINi1iSjFZVURwZmR5YThOUm1naWxqUkJR?oc=5",
+     "d": "2026-12-16 10:19",
+     "tag": "주가"
+    },
+    {
+     "t": "엔비디아, 美 고객사 납품 조건 완화⋯中 매출 공백 메우기",
+     "src": "포커스온경제",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwWDdUc0pob0VBM05JTlZzVl92VDMxR1l4WHFacGNyRTM3YU9Na1Zud05aSEsyUGhRb1ZEUTdLcjNvTWNTRTV4OWRJTFZLWGdmZWw5NkZkaHM4dzdtNHdj?oc=5",
+     "d": "2026-12-16 10:08",
+     "tag": "실적"
     }
    ],
    "gnews": [
@@ -511,12 +511,19 @@
   "AMZN": {
    "name": "아마존",
    "price": {
-    "date": "2026-12-15",
-    "close": 250.87,
-    "prev": 253.28,
-    "chg": -0.95
+    "date": "2026-12-14",
+    "close": 253.28,
+    "prev": 252.39,
+    "chg": 0.35
    },
    "news": [
+    {
+     "t": "아마존, AI 기반 신소재 연구 프로그램 ‘디스커버리 랩스’ 공개…최대 1억달러 투입",
+     "src": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZWtDTHlYQWdtQUNjaFFVUmRiSW1PQWRPQVZ3M1phX21HenRFZExlbmdHWERkN3NTX1F1RTA1S0Rac0VBcXBiYkFkX0NkUkxoU0pxaWhFZ1hyZEo5SzJZa1hoa00zQmht?oc=5",
+     "d": "2026-12-16 08:40",
+     "tag": "주가"
+    },
     {
      "t": "엔비디아, 아마존에 AI칩 대금 지급 1년 유예… 주가 3.6% 하락",
      "src": "IT조선",
@@ -593,13 +600,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zSWk4c2oxLVNzX3c2NUI2WHhwU20zb3UwR1ByZjZjNUdGYThVSGpienhBT0ZQazlXcGZmRGtOYk1uelJMdkRNVTlCR3JNczVqN2VDVGIzeGsySW93RDRzRXE4RTB4a1hL?oc=5",
      "d": "2026-12-15 13:08",
      "tag": "실적"
-    },
-    {
-     "t": "아마존, AI·로봇 신소재 연구에 최대 1억달러 투입",
-     "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wTW56RXFxWVZDcEVDN0dwdG1FbGJSTXQzU2xCbmRoeGN4TE9TNDVPQWg4RE9FZXQ5VUF5aGxibDYzRFhHNzFJOTlpUzRick00S1dHd1pzWDAtZw?oc=5",
-     "d": "2026-12-15 10:54",
-     "tag": "주가"
     }
    ],
    "gnews": [
@@ -650,10 +650,10 @@
   "SPCX": {
    "name": "스페이스X",
    "price": {
-    "date": "2026-12-15",
-    "close": 149.25,
-    "prev": 146.95,
-    "chg": 1.57
+    "date": "2026-12-14",
+    "close": 146.95,
+    "prev": 144.76,
+    "chg": 1.51
    },
    "news": [
     {
@@ -664,46 +664,11 @@
      "tag": "M&A·지분"
     },
     {
-     "t": "[美특징주]스페이스X, 내년 AI 인프라 대폭 확대 추진…주가 상승",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRktRMzh4cHloUnpSVDlJQXZxYUZQZnpOYU00R1NEOE5mQl8xWXBpcFpuSmJJRGhzakpRLTAxOHNXTDk5Rmg4ak92YVBHdWlfNEtXbzRnWVVTdllKVVBiVXNHMzU4X1pwVnJXbzEtSl9kd0tFR3BMc3RwZFhMVmZHaw?oc=5",
-     "d": "2026-12-16 06:09",
-     "tag": "주가"
-    },
-    {
-     "t": "중국 소식에 테슬라 주가 5% 상승…스페이스X 합병 무산",
-     "src": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaHAzOHd0ZmRfb3NZRTFTUlFjWTB1aGkzdGdKYVpKWW9SRXFrbWdOTnYtWEc0UU1uMnVnN0Z5SnFSTWRaQ1JUbmJGd2JrRk8xbkQ5TFV1c1pnbmN3QXBsRllVRWVVME81dmpuNFFGWTk?oc=5",
-     "d": "2026-12-16 00:49",
-     "tag": "급등락"
-    },
-    {
-     "t": "SpaceX Is Up 15% in a Week While the S&P 500 Fell. Is Walking Away From Tesla Really That Good?",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY25WMmNvYk52cmhuREJrT0VtTG4tdjZWX0lIZjZydEN5Tmw0NHRlWFlhWFNQU3A3dnhrZXdoQUpHcWlMQTkzX1N3UXNXTGxXMXA0S3ZhS3I5UFZlZk15LUlyWkxwT1VHeFUtQWUxTm5RcURJck43djBaNWRkM2xVcllBcEVYNTBpWXNWNGg5WVJkQk5JM0MyN2stTHhualRiellxeUVlVXVDN052ZzhFTVBrV2RJWjhWWk5EVw?oc=5",
-     "d": "2026-12-16 00:30",
-     "tag": "급등락"
-    },
-    {
      "t": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
      "src": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEOFByb0k3M2JCYUNJTmdmaTlwdUJ1OFRSZ09rd2ZtUDN0NzVVTGNSaDlSbW5wZVN6LV8ycUhNVUNMOUNMeS1iVmVMTFVWbTNLR0dmcV9xS01ydw?oc=5",
      "d": "2026-12-16 00:21",
      "tag": "주가"
-    },
-    {
-     "t": "테슬라(Tesla·TSLA) 3.84% 상승…스페이스X 합병 불발 딛고 자율주행 기대감 부활",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nUDdXNnYzNTdMdHRXclluVE9ud3JpaUsxOEhVUlNNXzY4X08yeWt2MzhIZGdWWDZQT1I1V2I1ZlkyeHFfc2hpa0tDVmMyOWhlb0R0eEtZdFlUVVFFc0pES1NpZUNsNHc?oc=5",
-     "d": "2026-12-15 13:42",
-     "tag": "급등락"
-    },
-    {
-     "t": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEk3a1Z5ZUxLM0hueFhRZl91VUl0NGhaVE45b0pWajZCRzk1V2F4TmNQeTFDV2pWRTVNaG5QSnpuM2ZPSEV6dE1CSHl3NXRkS0doRllHMVJXbWE4MzZzb1FzX1ptU05NelUzMXZnTFN5UHExUXppbENodU15eDU0RDA0MkgxTVVFWWt5UXFIZV9wbjVWQWgzbEE1MVljZ3kyLVlTUkdB?oc=5",
-     "d": "2026-12-15 11:26",
-     "tag": "급등락"
     },
     {
      "t": "\"스페이스X, 아직 싸다\"…실적 발표 후 월가가 내놓은 목표가는?",
@@ -739,9 +704,58 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uN3NCNFdsdEwzVmtMZXdmSnhkWXdIanlrWnAtT0xMWHVxWWtfMU1sbnZHZnRPckJKTHVpdVotc0dBeEFYZzVISWRKTXowa3pkSkFLMXJkUmZVR3R0TmRTbjhxUWhFQkJlSUE?oc=5",
      "d": "2026-12-14 23:15",
      "tag": "주가"
+    },
+    {
+     "t": "LIG아큐버 | 5G 단독망 투자 회복과 스페이스X 공급 확대, 2027년 실적 도약 기대",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWpNZUtGU3Z2ODctcVRjOXJydXB2NklleUtZZDloNWU3U2FMWC1zZEc5RFprUEtrNkRhbGJVN3h3ZTA5SVpZR1BVbjNsZlQ4MTllTHdta1ZSU1c3bDVucGtBVWFSTEU3dmdqc3p0b0lZU2xFSVExRkpBU2p1by1TLU5XOW90RFk3?oc=5",
+     "d": "2026-12-14 16:32",
+     "tag": "실적"
+    },
+    {
+     "t": "스페이스X, 한국에서 어떻게 사나… 테슬라 합병 무산 뒤 투자자가 볼 숫자, 저는 115~130달러까지 기다립니다",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYTRWN05jVE9CSlNyNFVjSXA0bVBxNkZBZmRhSE1pUC1SOVlVZElxMnczU2lDd2E1bU5TWUVXRlpRY1Vmd3JaV0RnZGhHSUx4bDUyMkVudFBUZE1jaG93WkRWY2thald4ZDE0cnh5NGNjZ3lGRjFwdmxDa0lzazhkdlBycFZlMlFwWkxNM2RpTVdVWm9u?oc=5",
+     "d": "2026-12-14 10:13",
+     "tag": "M&A·지분"
+    },
+    {
+     "t": "특징주, 에이치브이엠-스페이스X(SpaceX) 테마 상승세에 5.0% ↑",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DQWdXUEw1TWJwWk0yTGt3UEo3RklZSkR2cVNsVHFjTkhRVzFmSVpDTWJHNVpZNHc3Y0RRUVNhRWluVWtyMzNaZHJVMjlYa2RSWEE?oc=5",
+     "d": "2026-12-14 09:16",
+     "tag": "급등락"
+    },
+    {
+     "t": "[김대호 인물] 머스크 책임론? 테슬라-스페이스X 합병 무산",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUdHdlR2eFp4aVFnTVJoOTJZSTBJM2dzbERYMDRZQld0aDljemFxOTd4MFZERjlsS2JndkptbGJ0SW9Hd2lSdExTRzFMY3ZETmFVZGlNbExNQ0w1QnA2aUYxWlY0Z2syVk1zMHNudWNScVlyS3hBcjN6VUNSdnJUTnBB?oc=5",
+     "d": "2026-12-13 09:03",
+     "tag": "M&A·지분"
+    },
+    {
+     "t": "테슬라·스페이스X 합병 불씨 꺼지지 않았다…머스크가 판 다시 짜는 까닭",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY053VXJ1OXVHVnpiZjZYajUwMERtRWdEaDg2MGJsdGdoWWplbW01dkRxRFFDYjBjWnpvQktNR2EwQTZaU2VHZHRzV0xLc3E4T2w2MDVFeXd5RV8wX0gxYnh2TEdwY2ZUS0QzSXdTamtSR0cwNU5MYUNWVXkzU3NRSjVB?oc=5",
+     "d": "2026-12-13 07:02",
+     "tag": "M&A·지분"
     }
    ],
    "gnews": [
+    {
+     "t": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+     "src": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU1RrM3ZlNmVQZzIxRlhKUkExRENWeHdrQUhlcllLQVR3elo4a0M0UmpfYTA0MXJLRlBCVXhHNXV5RGxjcHlyeGtSTW9jWTBrMmlRM0xWVzRNREJXdTVCdlI3VFVVODRrTGpJTUFsVFYyTUpjbGlwelRUelNoXy1VR0VTNkNjWGwxNU9sTE9Yb0lCVldfZGtNS015aGYyWldmRWI0ZlU0Ni03eERQeU1mMDZ4bW4?oc=5",
+     "d": "2026-12-16 09:51",
+     "tag": ""
+    },
+    {
+     "t": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0Z2SnllSFpNVTBUUWxDdXlzRkpDT1BQN3ZQb2kxelFURkt0QjBWZi1MdlppelA1TVM1RmN0SEkzZlhsRUFIVkV5aE1Od2dvRTlOWFBWXzlUSUdZXzJWZnUteGJqd3NTc3UwTEQwNWRhMS1TdFpRcFRMTV9JTU1TOFhQS0xJQnV0c2lkcDQzQjIxMEZUTVRwdA?oc=5",
+     "d": "2026-12-16 09:40",
+     "tag": ""
+    },
     {
      "t": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
      "src": "Nasdaq",
@@ -757,31 +771,17 @@
      "tag": ""
     },
     {
+     "t": "Free SpaceX Shares Hit Trump Accounts: Who Actually Qualifies",
+     "src": "Kiplinger",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93b0RqQ001QlFkNk40WWVWTTdLdlBFOC1DU2oyWVMzQ21jYjlDNG85VG5hTGdrQndmTHJDSXlWbUJyVG1feFdoMV9jUkZHaFpydDkwNF9FelUzazBwQ1VKUDJSaGtIa1ZpZVhNeXlvZnNsSXlERXl3cg?oc=5",
+     "d": "2026-12-16 02:28",
+     "tag": ""
+    },
+    {
      "t": "SpaceX’s stock gift to Trump Accounts raises questions beyond its dollar value",
      "src": "Washington Examiner",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOXhjY2o2bXZhNmQ2UHpHZDJXa2tZVVdZVi00VDlRZkVFOUlBcHZuM2VIRURYMWdMdEN4UFE5aXRaSGdZVDgyRGR6Y0hkT1ByT0YwMHd0ZFBESE9zeThXQ1piYVNiNGttaFF6bUI2ZEEwUXFpLUZPTkx4LUZrb0JsWkEydWZWOUE0Z0x5RWcyd19HaGJQMWhpVHh5SV84N2kydWlqYTlkbGhRQ1B5b1AxaGlfR0R3dXFEZ0k4N2lmM2dIaGJXb3l5SWlOSm1tX01ONV9qcmx6RElSWU9fTmltZzNuMFMtSUFwSnlEMUpyUGU?oc=5",
      "d": "2026-12-16 02:00",
-     "tag": ""
-    },
-    {
-     "t": "2 Million Kids Just Got SpaceX Stock in Their Trump Accounts",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEJmNW0wYkh5X3FPakFUSXQwREp5cnRVTnIxUTVDNkVONUpSX1Vuek5mLUI1b0tTSnVUMDdDOUhOeFR1dmF6SjhlZ25rWVNVbXljSTZudDNnQ3lHYnhEQW13WTdXbm9UejlyWWFBUEZJdV9IVWVjbWhhMXFXT2h5OVdkeWRZNF9XZ1kwUXZRSmlYQQ?oc=5",
-     "d": "2026-12-15 23:33",
-     "tag": ""
-    },
-    {
-     "t": "SpaceX Stock $147: 5 Straight Gains Before Starship Flight",
-     "src": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDdlcUVfZDJMU2hsbmo2ZmpudFl5ZXNna3BjWGc0T3V6aHhWVHgyV1JKZFhVLTREcC00VXRvMnhEMUhZaHhoeXo0ejFPS2ROVHh2Rzl5MFo1QWFGa2oyZGNORWU1X0pXMkRKOHRhYW5ITEVBREVBam1qZTNhblc5a0dXRHpubWEyQnNMeWU4R0RIRFpZT1lLSm9uVjUwYzNuTzNhQnU5MGdkaE12elFRcHlUSG1zS2dJRms4?oc=5",
-     "d": "2026-12-15 22:42",
-     "tag": ""
-    },
-    {
-     "t": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-     "src": "Crunchbase News",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2ZXRUhreXZwLXNMajNxekFsZlJrdjIzX3dXMHZyeEJDU0ROUmphOUZVWFNZMnJ4Y0RQaEJ6OVIyWEhVdlRkbTVKRUFoR0ZDQU9mQmFwbXlkTkZJUWJ6cFMwbDg4a2RIdV8tc2t2RE1rQjhGMGFQUzBfV04waWg4eVp2NFBLeWhFR2lNWkljdTZWQm9X?oc=5",
-     "d": "2026-12-15 21:00",
      "tag": ""
     }
    ]
@@ -789,12 +789,26 @@
   "TSM": {
    "name": "TSMC",
    "price": {
-    "date": "2026-12-15",
-    "close": 317.41,
-    "prev": 323.2,
-    "chg": -1.79
+    "date": "2026-12-14",
+    "close": 323.2,
+    "prev": 330.97,
+    "chg": -2.35
    },
    "news": [
+    {
+     "t": "TSMC, 텍사스 브라조스 카운티에 226억 달러 반도체 공장 부지 선정",
+     "src": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QnU2OHZXSHhjM3hVellBNlc3ZkRQbHhHdm9uOHNER1psc0d4ajRZVmlEdjFOc25admVkVE85MnBxQ1FlWjNSeFdPUHRxUndNRXFxUURudHBrLV9GeTNfTU1Ra2xYbklWX0NXWXJaRmQtQWJHWWJr?oc=5",
+     "d": "2026-12-16 12:03",
+     "tag": "주가"
+    },
+    {
+     "t": "TSMC, 3분기 순익 68.7% 증가…파운드리 74% 장악",
+     "src": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtU09fa19MamdpYXA3dHpRcURta1pGNmVZNlJydWxycnZRS0VYUGRsQmg4OGV6Y1FqLVVtVUdqWVZ2bkxBeENKTGZINA?oc=5",
+     "d": "2026-12-16 09:48",
+     "tag": "실적"
+    },
     {
      "t": "TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up?",
      "src": "TIKR.com",
@@ -817,18 +831,18 @@
      "tag": "급등락"
     },
     {
+     "t": "엔비디아 AI 칩 공급망 개편에도 대만 반도체 영향 제한적…TSMC·ASIC 수혜 전망",
+     "src": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBajRyTHhFX1MycXp2M3ozUzRYVUM0YUZrWGtOeHVFUU9qTk8wMnFNYXBVcjA1XzRWU2QwaWhaN0sya1Z6MnI4QnhCM3NYYVpsNDZ4QVpYUHVHekZRcDdUb25LYVRoUi1wMG1TcWc5eHgwUQ?oc=5",
+     "d": "2026-12-15 14:58",
+     "tag": "수주·계약"
+    },
+    {
      "t": "AI 호황에 '구형 공정'도 귀한 몸…TSMC 10% 인상설 : 네이버 블로그",
      "src": "Naver Blog",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenJyYURVR1FWN1BVWUJraFdOcTEwaVNjWUFwZWp1UmF3OHl4bTA0X1pjOEYwakxKektFS3M4RDQ2Yl9ZQTNvTFctc2dWaXNlNkJkblBzb0Rtc1M1ZzR4a2pfTGRDaFN5cUQ5S1VaYzJDdWpLdjRLdElXcVVZNVJCNk9CZnRNTjdkVF8wNE9rZw?oc=5",
      "d": "2026-12-15 13:52",
      "tag": "급등락"
-    },
-    {
-     "t": "에이치케이, TSMC 협력사향 레이저 가공기 2대 추가 수주",
-     "src": "뉴스타운",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpb1d5U2lqelctVGV1RDF4aFNGVDlNekJFdUpjcHJ2aG0yd0RTZFlNTFBhNktMc215Wkp0b1Z4TC1uN0dxWURrTzFfdnNfblRhWEpiZ3NpT0JkcnNabXQtcV94S1pvT1pvTHdRdWln?oc=5",
-     "d": "2026-12-15 10:40",
-     "tag": "수주·계약"
     },
     {
      "t": "에이치케이, TSMC 협력사에 레이저 가공기 2대 수주",
@@ -845,6 +859,13 @@
      "tag": "수주·계약"
     },
     {
+     "t": "美 후면전력공급 기술 수출통제…인텔·삼성전자·TSMC 경쟁구도에 새 변수",
+     "src": "데일리시사닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85MW9Fb09EUHNnZ0RQc0kzNUgyclEtM3ZiQ2dEbjNHT0xHWXNPeno0TS1RRXc0X3VMYVRtNmdXWHp0bkR3aUtybzlnS09qVU9LTFZzZ1ltOHVlV2xZQ01fV0gwY19FMTJnOVlN?oc=5",
+     "d": "2026-12-15 10:20",
+     "tag": "수주·계약"
+    },
+    {
      "t": "에이치케이, TSMC 협력사향 레이저 가공기 2대 추가 수주… 팹 증설 수혜",
      "src": "머니투데이",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qQW9OS1ZsdFZRSmI1NVZsSU41cHB0Z0tDeE1PSTJZamh5amNpUkh1Ny1tdWdGWDFoQ1EybEdzRlEzQ2NxdERJOWQ0c0hPVEJ3VWNGMkN1NkxpTVUyRlI0NC1aZ2FoMnBI0gFuQVVfeXFMT18wZndqUjdBaFdjZnJuMDVETkc2dURZMHFoYXB3ckFxXzVsOXgzQWVuOTdFMEpjQ1BvMUFaTFhUMGp6NlFSWHcyRGxGMzhBQkx1eDM1dzVqbUt0M3NJdEtGN0pLWV9HUDFRN2Ita2c?oc=5",
@@ -857,49 +878,35 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01WkNCRnRQSTRGb1N4UVF1a0trdko4cUllOHY0Q3RYcjA4N0s4QUp3bE5fbTdXQmQ0d2VKNXVwRDhxcmFTT0tKWGFOLVhnMTF3RHlNNUlEblkyVlhZRWc4Sg?oc=5",
      "d": "2026-12-15 10:05",
      "tag": "수주·계약"
-    },
-    {
-     "t": "TSMC, 3분기 글로벌 파운드리 시장 점유율 74% 장악",
-     "src": "IDNFinancials",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZUR3WEE2Q05XU1prTzMwX2hDazYzSVI0a2JXSDN6eWttM0lHb254OU0zbUQ3TnoyY1ZBVXhPeFhGaExsSDlscXkyVVBUckZMVUMtR2Q5SXBsNmpKX2gyQ2ZXME5DQUtHZDdhdXB5Qmp4cmdXdElVakRsZWt2c3B5QUUyNmJNa3RTWjdmZmIxVTFWWUJoV0R4SjE3MFB3TVJEV25VWG1ndW8wbC0yTXE0S2U4ek1OdDFhVXdOcnUwNHQ0NlZnQVRKemd6VkNLR0NTaV94bDhNUEdTQTFxS2dIMXFWcDNTMzFoYXMwc1d5YmpfM3d6aGtpcTFTS2FoOXNOYjlRWWRKSlZBaF9hQjB2R1ZmSHoyZlBXbk5yaDVHcUl5cXVmeWl1VGtB?oc=5",
-     "d": "2026-12-15 10:00",
-     "tag": "실적"
-    },
-    {
-     "t": "파운드리 수요 폭발…TSMC, 1분기 순익 '사상 최대'",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55emI2ajlsVjBPSVhYWk5RNlgzVUJ5YUxITThSbVpDYUl2MXZlVmE1X0NzVVB0ZVFMT1ZLS0JqX0lTb01WbFptVHpPMEYtS2xuRnBVY1F4b2x6ampTUHh3bDZyMGhjVGpy?oc=5",
-     "d": "2026-12-15 09:49",
-     "tag": "실적"
-    },
-    {
-     "t": "Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTXlLemlseGRPcVR2cWxicjVEcDdhRTBmVldMcXVtUWZ3SHRTdG1NYnBlZUVSWkUwN1lSUU1xckg5aGlIVGg3OEMtWlFGWGZ5Z3RIUFFVeVA2M3dhWWhmSHN2NnVpMndMM1o0azBLSjI5TzNKVi0wTkdaUXh6YUZ1VkZHZDF3UQ?oc=5",
-     "d": "2026-12-15 01:49",
-     "tag": "주가"
     }
    ],
    "gnews": [
+    {
+     "t": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
+     "src": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUFPYWNfc0puT0h6VjZBMldGaGhTcW5veU9QNjZMSkdMQXFVQ3pfVHZ2ZUROdnJjTGszcUhFT1VvdzFXRkZtSnJuVUQ1VjRXZjk5RTRfSlJYck9mX01CcHBLbFpuQlYxYkpMc0FjZjloVGRqSUxiY0FWQ3YzdFlucDRybS1lTF9IeHZkeDM0dkE4MVJHUW8ybU9haWF4S3Qwa2NZLUhLczdWNjkyenNNVnAyenRVUHJBUlE4cGZnckk?oc=5",
+     "d": "2026-12-16 12:03",
+     "tag": ""
+    },
+    {
+     "t": "Texas Gives TSMC $261M for Its $22.6B, 2,099-Job Chip Campus",
+     "src": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZU9pcS02Q1RXN0h5TkxwNXI2a0ZIV2JMcUZyYnNzUlVHX3F2eXk1LVQza3h3VFM5cHI2bHNRM3I5OFFObXV0aWtVQ1pMU2xiUXhqNHZ5WDNITGI2WkJnX1YwRHVoY1J2b2Z0WDBjMlE3dUVGR19HUVVFRVAxUHRZUnJJTDNMVENWdjBteA?oc=5",
+     "d": "2026-12-16 10:02",
+     "tag": ""
+    },
+    {
+     "t": "Key facts: TSMC plans Texas campus; sales up 45.3%; TrendForce sees foundry sales up 16.2%",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUThORlpvck1XT05weV9YOV83VWFhVG5sNHZPN1Z6YV9uRnhsMDdiVDBRMXoxX1R3LXVnRFVsbm9Eb0VtR3o0eHF6b0E3UUNKTTEwWFFnUm15NG9GTEx3R01sT2p3UjZpV0MyX2hwYjN4OEZCcUtkY1VHUnRWZXpPT2ttSmIyUmE4YTZUbDl4UDVpOExkc21MZ00zMFR0TGczTG1DWFhhSlZPalNael9Qbk5iRGJ4WXBLbW9uRDhOa0VjUm1ERmprM0FfbUpwUmIzdmhhWG1HN2duMlFHdGxVVQ?oc=5",
+     "d": "2026-12-16 10:00",
+     "tag": ""
+    },
     {
      "t": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
      "src": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRW9CMjZXN3RlamM4TzNZbnVlanlhd3NSd2VVdThtLTZZZDc5Y2NIclpMenl6STZpdmdiSnRmaEJRaXNWcFBHRk5EUTdiOWRFa0ozQXhNWkJOMmp5bmVSOTNkQllfb0pDS0kyU0c5dDU2RGpuT09haTQtMTZ5OE43S3JFNEdJSHFrelZaQ0NYbWtVVWt0Q1ZmeUl4eVRVa1NZYzFGcUFLRQ?oc=5",
      "d": "2026-12-16 05:09",
-     "tag": ""
-    },
-    {
-     "t": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUY2ZUpnZndrTVZxZEdUZlpLUU4yenAwTlJMaGlnRkJIcG1tcjB2U0IzRHFFbUlYX3BjNWlra2xfbE5rWlNwMUN0VkxvaS1RVGFneE9PeS1NMFJVT2dIZ2paS0txVFAtUjFERVhhS1hDUHc2b0ZUSlVlNmJKZXJWTExrX1g5Y1ZfY0lVckRBeEZDa2dWVEVQTEN5LTRIQmNxclZYMFNpOVYtZTZaR3FXeHpiclFwNFVvUzJzY00wdkRqeUc3bnhTMTNEX29xVktENHp3?oc=5",
-     "d": "2026-12-16 03:57",
-     "tag": ""
-    },
-    {
-     "t": "Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjY1M19td1VraHNxdmIzSks3TEo3Rjg3YlotZEVIMkEwUFhoWjRjZ2xDMU54RzZNV3dueUNCaE1TTU1mUGF4U2FrX1VqU3kzcVdqSXBIWFk1RXdKUHYxQlp2NFVQYVYtNDZIckdSYXdlTExiLTcwQUUtYkpYUDdMZ003dHlROEdwSnBjRV9zenRWbFg4akgwSnV1a3kydkZMWm5rbzFueG1QS0UteFdOUWtmczRJdXhSZW13?oc=5",
-     "d": "2026-12-16 01:52",
      "tag": ""
     },
     {
@@ -915,23 +922,16 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ051QlRVWFJNZl9JMjlRbllLekVManRKcDNyMU44bGgzck13RGxOQnJqWXJ0QVBQc0l4Zmtwb0o1bElJNU16Q192SFRnaTRNZUJnTU9LT3dqZGZsN3RFRWZoOXFqZzhldXMydUZyeEhpN05RcHNFdW53elZsUHhXdVFIazloY1plQlFaN1hWeFVnZ3N1dTVtNUxFSXZleFdKWUU0?oc=5",
      "d": "2026-12-15 23:14",
      "tag": ""
-    },
-    {
-     "t": "TSMC Stock (TSM): Monthly Revenue, AI Demand, Margins and News, Tracked",
-     "src": "FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1taHZJd3VpUlhTd0l0RVFpSVJqcTZMOW14NWtvdHBCbGd3ek81WU0tTXA5a1A0czEwTUluSDVhcUlCSGZSVHUxUnJ6UQ?oc=5",
-     "d": "2026-12-15 20:06",
-     "tag": ""
     }
    ]
   },
   "META": {
    "name": "메타",
    "price": {
-    "date": "2026-12-15",
-    "close": 657.72,
-    "prev": 659.14,
-    "chg": -0.22
+    "date": "2026-12-14",
+    "close": 659.14,
+    "prev": 687.34,
+    "chg": -4.1
    },
    "news": [
     {
@@ -980,8 +980,8 @@
     },
     {
      "t": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive.",
-     "src": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVdtM0d0S1BocWxhNjU5WTZGc2d4WEstS21IcDBBSmRxbVJLMTc2MTVBREFWRjc4ejhVTk5KQjFFNjZ4OUhpODJiWVh1NUsxSnl3MXU1N3dFXy1yNmFxa2VXV1VYZk1TT21qRGxQNmVVTHhtZi1oa1JwUEtHNjFwMFh2OVZjckZXUjlkaFk4a1R2LUg3V3A3cGtLdjJoSU1tTFZsZFNWai1BVmhNMmsyU2x4ZDRWWGZ5WFE?oc=5",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUi1LSDAwTWVRRTFSRjFYOHJpUXVha1lHc0k5bGs0b1NpVnFFQ1JTaFQ2d1N4NDIxbmw0VzEwcGJBQkc5aVhhT01DZGVWSXdmUUZFQ29MTWliUlYtWVRfUkdLLVpERGJiaUE2bG5WYTRiU2Q2RV9SMV93Ql9LcG1wajZBOTI0MGlJelF2X0kxSjk4bTB1UG1RVFVB?oc=5",
      "d": "2026-12-16 04:40",
      "tag": ""
     },
@@ -1018,12 +1018,47 @@
   "ANT": {
    "name": "앤트로픽",
    "price": {
-    "date": "2026-12-15",
-    "close": 129.22,
-    "prev": 123.21,
-    "chg": 4.88
+    "date": "2026-12-14",
+    "close": 123.21,
+    "prev": 121.64,
+    "chg": 1.29
    },
    "news": [
+    {
+     "t": "앤트로픽, 화요일 주가 5% 가까이 상승한 이유는?",
+     "src": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVWRFU3J3eDZwNWF3YXd2NkNKODdHR3otTVFiNU8tVGNQRzNZRjZ1U0NDMTIxOTZmeHZDUHE4NVh3bTJHYWJDbzkzbFhnS1FQTnFlaXRTTzRWN3lOOGl0WnloMldUZDRjM2pPWjdNMFlqNlBhR29aRXpLN3pwaDduRTh4cy1xcUVFQ0hIVnVBcG03S2ZyWEtuSG1iTzVmODBzbVNkdDlzLTk5ZjJXaUJ2MDY4a2VqWjlPWFRxUmVobDBKanY2YVNzcTNKRFgyenVITVpmejd1YkkzbmZJbFJCRjlJMWt4OFdpZ1BId2N3RTh2VlF6TkRlc3JQOHlXeFlVQ01BeFJCdFV5ZmZEVV9qS2RWQ3RhS2R0aTBMQ2NURXJ1Z0l5bWF1NEJtYmxVMzdPVElSbkNR?oc=5",
+     "d": "2026-12-16 11:46",
+     "tag": "급등락"
+    },
+    {
+     "t": "제주항공, 항공유 급락에 목표가 67%↑…SK텔레콤, 앤트로픽 상장 뒤 22% 급락은 비중 확대 기회 [株토피아]",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNjZnQVhxb0dDYmJSenJCbmNLRGtjbnNKUG9GSlpjYXNnTDZvT1NheWI5amRWOHMtRFk0T3MxQ2xfTEs2cV84UDd4aHdNdWJFRl9iVmFRWlZBUQ?oc=5",
+     "d": "2026-12-16 11:10",
+     "tag": "목표가"
+    },
+    {
+     "t": "SK텔레콤, 앤트로픽 상장 후 과도한 주가 조정...’비중 확대’ By 알파경제 alphabiz",
+     "src": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4MVZPYTJBeXd1bTdHakVFZW0zR3ZBN0ZHdEk4Wm9aZWl4QnNQbTRjdG55UmlSSkhZTW1oQ0NLM21tcVg1ZVNtbFFaRTZqYWhTYno1UTN3UkZRcjl1cC1MV3pEd0x6cVNXdmdVQ3dBczM?oc=5",
+     "d": "2026-12-16 10:50",
+     "tag": "M&A·지분"
+    },
+    {
+     "t": "앤트로픽, 상승세 타며 주가 130달러 근접 '매출액-목표가 크게 높이며 월가 반색'",
+     "src": "베이비타임즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5VkJMZUtQRlNOZHo4T2NMR2NxTXJVbHhiRHNXRHJnS2loX1p5bEEyYl9JVGNYLTFrSHhkQm93NUxGazB0OUpUN19Ub2lJRzExWHJKZjhPN2x4d2REZHY4TGlMRnJlWFRqZndLdg?oc=5",
+     "d": "2026-12-16 10:41",
+     "tag": "실적"
+    },
+    {
+     "t": "앤트로픽, 월가 호평에 최고가",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eVM2SVdyaHNjSjlBMEJDelRDc3Z2NWVuU0s2dVZlVnA2Z2tUWklMeDZ0TGZmZ2Jqa2tZR1NJcnZuenRQSzRCOVNsazNKdTdJRUZrNFZFRk1iLURjRGhBcTgwNWNPbmdObEsyZWZMbnI?oc=5",
+     "d": "2026-12-16 09:58",
+     "tag": "목표가"
+    },
     {
      "t": "앤트로픽, 주가 6% 가까이 급등…3억 주 매도 제한 풀려도 AI 성장 기대감",
      "src": "제민일보",
@@ -1072,41 +1107,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONFNxYUZfTEktQUpDSjI0OVAzdmJRM2N1el9ScTFoREFodGdVdzdWeV9NdmpFN2pBcERFQW1DVnRjQnk0ZExKR2huSllxMHc5QWQ4YWVRNGJGRlMtaXd0LWF0MklQV2RHT0dOR2JKZmdZNzd6RGR1VGIzdmZ3YXBzZ19PSTNxNGM1MjFZ?oc=5",
      "d": "2026-12-15 19:29",
      "tag": "주가"
-    },
-    {
-     "t": "높아진 앤트로픽 목표 주가 … 최고 185달러 전망도 등장",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JR25uM3UtWWVSTnNTSkFkSnY0SFJJQUJLb0lKbnhlR2I0aXBFTF9PUXI0NXJIaFdjVngwYW8tXzBvVEJ5Sy1RV29HOFowcktFbHc?oc=5",
-     "d": "2026-12-15 17:42",
-     "tag": "주가"
-    },
-    {
-     "t": "앤트로픽, 해제 전날 전일 대비 1.29% 상승 마감",
-     "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjBUem5pYlBoZVJJTjFxN0ZBSEllT3JqZ3ZVQ0k0R2dlWEJXZGRqWFMybWdYejlYRTBvbXh4NVUwbFlFQ1hYV0lOS1BMNEVBZE5WaHRwWU91QzDSAVtBVV95cUxOWnIwVHpuaWJQaGVSSU4xcTdGQUhJZU9yamd2VUNJNEdnZVhCV2RkalhTMm1nWHo5WEUwb214eDVVMGxZRUNYWFdJTktQTDRFQWROVmh0cFlPdUMw?oc=5",
-     "d": "2026-12-15 17:42",
-     "tag": "급등락"
-    },
-    {
-     "t": "앤트로픽(ANT), 매출 1조달러 시대 개막 기대...JP모건(JPM) \"목표주가 175달러\"",
-     "src": "코인리더스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04WDZWdDR1SVgxWEliVjZCZVk5Wmk4bnJCQ0YxcHQ4WHZGeVdDTXdsZWVVZ0pGc3J1MUtNTnVuaXFMQWtTMWNwQzBn?oc=5",
-     "d": "2026-12-15 17:30",
-     "tag": "실적"
-    },
-    {
-     "t": "모건스탠리, 앤트로픽 주가 44%↑…2027년 200억 달러 손실 전망",
-     "src": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02SFMxUW5uQlhMWEp5V19DOXJMR0pObVZDb2RmMlRkZUEzaE94WlRfYlR2UTMtWGVfaFpNOWRDSGEzbDU1aHc4YmZFc1E4VUpuYkR3S0dUa2FwX2hBbTQyQ3VtRFFIdGlNQTdDLWRWVHRkaU5pczAwVg?oc=5",
-     "d": "2026-12-15 17:29",
-     "tag": "급등락"
-    },
-    {
-     "t": "“앤트로픽 매출 1500조 간다”…입 근질거리던 월가 쏟아낸 목표가는",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZVU1qcXMzSjFCd2J0MHllVmtNbFhvUThDc2FBOXdWakZKWi1lMmtVWDZjTTM0ZWZ6YnZTRkJDZDRERlR1U2tVMHBUYjFmTVlJMXc?oc=5",
-     "d": "2026-12-15 15:59",
-     "tag": "실적"
     }
    ],
    "gnews": [
@@ -1122,6 +1122,13 @@
      "src": "Investor's Business Daily",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDNfbm1iNXotVmRtcmtKb21ZOVY3MjNYbXdXdVBTSm5XX051TDdfelh2Y1dBbGU2b21FTjNNMmFIcXl6X0tFUGt5Uk5UMGRDc1lKUlVlU0R0eEFnUGZ0RTdFaWlsU0Z2VlNoOVlNRkFLaWVCQWtOdDd6Tno1ZUQxWTc4blh4bzhq?oc=5",
      "d": "2026-12-16 06:11",
+     "tag": ""
+    },
+    {
+     "t": "Anthropic’s AI Just Went Rogue Again. Is ANT Stock Becoming Too Risky to Own?",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUkxQUQ0QVN4V1JPUkhfZUotMmQyLWh1WGlmZkV3aXZGYVlJdjFKaXB4TTBMSS1BYVl3bWJERXM4Q05BaTFRQjV6WVRJemxHT1JQb0tLbWpNeERyX1laT3JQaXhobDlJUzVmRHI1bGYtcXZTdExSWmFDOW5mOXFBeWc2a0FIUFlwdjU5aDJwMjVUNk1lUkVz?oc=5",
+     "d": "2026-12-16 05:17",
      "tag": ""
     },
     {
@@ -1144,25 +1151,25 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX19Yc1p0VjdzR0h5Wk90R2Q2NkYxWGM0QkFkam9DMGdHSzhXMnBlN1M4S1lKOExaU240TEpaN2M0SDJmV0RBNTZaNnF3ZXVRTW5TRmVRQk5NZmZzaFZPZ1pSRnh5bk9Uc2tCd3FwQUxQX0FBY2lpcUtkX25ZN1h1QVZRQlcxb25VM2JVZjFmRjJ0YlYzZ2dWWnBtemtWd19TWE43bWY3anNBMFFaN3BtY21fRUNNREdWRWlLT0dBQ1VfeF9JUVZGT3ZWbkFwcUdHU0E?oc=5",
      "d": "2026-12-16 04:06",
      "tag": ""
-    },
-    {
-     "t": "Anthropic lockup puts up to 303 million shares in play",
-     "src": "Opening Bell Daily",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0UxSWZoRkNTVmZFUm5BSmRtTkxFT1NRZ3ZMeVREcVJGQ2pFdUwwcHBNME1hbmhVWXVsRkk0R0k3aW14cFpxT0RBeDBKV2N2UkVrVHlUZTE4TVJURXQ2Nnl2M2RBdFpGZHNNRjZTS1I4Q3h4U3Z4VVQwd2liUWxGQTVER1ZSMVNfbUhB?oc=5",
-     "d": "2026-12-16 03:27",
-     "tag": ""
     }
    ]
   },
   "AVGO": {
    "name": "브로드컴",
    "price": {
-    "date": "2026-12-15",
-    "close": 349.95,
-    "prev": 348.12,
-    "chg": 0.53
+    "date": "2026-12-14",
+    "close": 348.12,
+    "prev": 350.8,
+    "chg": -0.76
    },
    "news": [
+    {
+     "t": "엔비디아, 사상 최저 PER의 함정?…월가는 규제 위험 없는 브로드컴 주목",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUdSazZKTzd2RFZfeWVESnRneHgyNlpLNjBQNTZZc1pPMlRTeThjZVpXZW5KS1JEVHJtVUpKUlRWZ0RLdjgtQzNXdWFOZFV2S283T18zS0dRUk1neElNTm9tRDFtSGdmMGczcWdES09WV2p1NjlDMnl1ZWcxbThabXF3?oc=5",
+     "d": "2026-12-16 09:50",
+     "tag": "목표가"
+    },
     {
      "t": "엔비디아 흔들리자 브로드컴 주목… 월가 “반도체 최선호주”",
      "src": "IT조선",
@@ -1185,6 +1192,13 @@
      "tag": "급등락"
     },
     {
+     "t": "오라클·브로드컴 실적, AI 인프라 온도차 뚜렷",
+     "src": "kmjournal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tVDNoMkNkVWpKSzhQbHpGazU2WWhKMkhOZ21FV19ySmE1clpNanZrRlZNUU56VTJieE1mTmc5VW5WZ1E5QjhzZmU2SEh2RjJXa3R6V0FaUjVCbnU3RFhkZmpZODlKTmd3R0Y0?oc=5",
+     "d": "2026-12-15 10:55",
+     "tag": "실적"
+    },
+    {
      "t": "브로드컴 AI 매출 급증에도 주가는 조정 중…고객 집중·투자 둔화 위험",
      "src": "토큰포스트",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Nbmp1NVlnWThubGJzTFR1cnZlWjR1dFhJc2syTjEyQVJkcFhFT2U0cHBldE5fYmQwT0xKcEpBdFotNU1ra3hNZkU4em5RS2ROb3dDVXNtRk95bkxUS2ZKZ9IBZkFVX3lxTE5yQ1FCWWNiYjNnMF9CMGtjSU1BUkZnYTNDVEliOTVZbi1faFpyR0FobE1WRkU0YzdhVWxzMkV0ZExlTHFVT1VGN1dFTkxqTlFoai1ZSWNOZGVkeEJ6dXdYek5BWWo5UQ?oc=5",
@@ -1197,6 +1211,13 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyQ0FRYmdRTG5NOWtKUW42LUF1bnVVV2MwUGxVejd5MURZYWJKQ19fWldULW41cVZWelpSYVU4SE1iV3FMRVRrMkh3NjEtc1RlQzVMRzlB0gFbQVVfeXFMTVVfX3IxRHhLUmplRkcyLUdDcjlDZzJ6NU5XTW1jVzREQ2hocE9MZE1CVlJxZVNWYW1XeDgtQlMwNzJuZURBMk9XejFDSzJsVEY2REptaVU3QUtxdw?oc=5",
      "d": "2026-12-15 02:19",
      "tag": "급등락"
+    },
+    {
+     "t": "브로드컴 주가: AVGO 향방 가를 240억 달러 AI 가이드",
+     "src": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nb1l0S1Z1TlFwQ2xvaGU2T1Exci00NGNObDNRQV90U0V4MXUwUEtGak1WMDE1ZURkS2VqaVpZWW5OWkx0cXI2R1hKdXl2YW11Zmp1MnU1SnFlNV9jM2tNYjhuUkRJOUJjemdsN3pFNGpfcUU5SC0tdQ?oc=5",
+     "d": "2026-12-15 00:55",
+     "tag": "주가"
     },
     {
      "t": "Broadcom “Needs to Keep Going to $350” for the Market’s Biggest Trade to Pay Off, per CNBC’s Oliver Rennick",
@@ -1213,20 +1234,6 @@
      "tag": "주가"
     },
     {
-     "t": "브로드컴, AI 반도체 매출 245%↑…내년 1분기 매출 387억 달러 전망",
-     "src": "더페어",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZUNNLW9kczl6OHVpX19VUXdITlVQMmkwcXk1a29QWHRmNm9NeWZZV0tyV094eWc3c194aWh3RXhOY1ptRHltNE5wNHU2d2pSUlViaV9oYkx2bjJMbFZfa3RXYm1GQU42T1M3SjBScVfSAXRBVV95cUxQM0MxUWJUM210ZkpnYXZEakZETjlXWnlCemVnbnV3NENLaWFGVkhvNTZRUV9ORnpxSlZoTVRsWFB1NlRsSDR4U1VVdTR1ZWtyRWplMVoxMFpSSFo5TmM3ZE1zVDFpYWdqV3JJMTdxcmlRRi13Ng?oc=5",
-     "d": "2026-12-15 00:00",
-     "tag": "실적"
-    },
-    {
-     "t": "Broadcom Is the Real Winner of Anthropic’s $121 Billion Google Cloud Pledge",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDRaY1JLRWJNOGNzZ1Y1ejJGOU5lME9UOXdyZ09xTlBVZklxR05fOG1RRzBtMEYyNGtlZ3hCRXZVSzg2bUZqRHg2MXV5Mm5ZSGljUkRXbXMwd01pX3ZlM0JibHVSbjAzaHlVOEk5WXYwdDl3WmVsRnpUdVhac193NEhabWNMQUpTM3lBWHBzTTVBdEVxYlF3cnc1TjFIcmw0MXNwSw?oc=5",
-     "d": "2026-12-14 22:52",
-     "tag": "주가"
-    },
-    {
      "t": "브로드컴, 유리기판 공급망 일본까지 확대하나…싱가포르 월 1.5만 장 시험라인 추진",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnZxeDMtQlVDaUh6UkJJa3oxZmt3bll3QVdIVWVZbTFLX0l0dFdMY3Y2RDQzckl0M2tuN3VrZmpsMkxtWkZRM3RHbHRsNE1rY2Vpa1V3cXd6ZXZBT25PMEFSNGc4UGdqdGlyZEJFYlRKNVJibUl2N19FNndqQTNjdEFB?oc=5",
@@ -1239,13 +1246,6 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRVGZnTmkza2RsSWM5RlFuLUJBc0ROWWluTmlvN2dxUGl6RE8zd00xSml1cnFJQTRhYlVrd3NyQmJXeTB0djk0ODBlTWs3Z2s4UHNWVHhsVE0tbXVUNUFSazhBQWd6ejBHaUNuQTlzT3JiN0lUTWprcA?oc=5",
      "d": "2026-12-14 12:45",
      "tag": "급등락"
-    },
-    {
-     "t": "지난주 화제의 주식: 게임스탑, 마이크론, 테슬라, 브로드컴 및 엔비디아",
-     "src": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOT3Y0c294SUxqdGRCTU4xMzZqMUc1WlE5cWljcUlORmw0and2UVl0enpRR3VLLXYyOFA4bWRxN1NDNVpQZzNaSTdiX2VHbENnaXM3MmlWanpmcVRNWVBfSThIdTIzVEJBaUpGcDl2aW5EN0VBSW10cDFGTWkycjJLU0RwSzVLdk1zVC0tOE5INTl5R0NRQmowSDR5TXpZWUZlNXlJRlVjaV9NcVRNd2NhcjZhZ1UyWVRleERlZmRWRDM0WlhFTzNXcmdFQUhLbnZxNEZxNmhvYy11MlRSTE5GdkRzN1VVd05xNXc4aFh3dVpiZXdxSXVDc3hqUWRILUhKVVRscGVlLTRrYWlENTd2Zm9weDBWUGxzV3ZGVXdpeVJiUjF4Z3pBSDFnOGZhZ2hPblU1SzZORURqTW5lZ01LT3kyMmhsVnJUbmNTZV9TTXdVN2phRFdNSA?oc=5",
-     "d": "2026-12-14 10:24",
-     "tag": "주가"
     }
    ],
    "gnews": [
@@ -1296,12 +1296,54 @@
   "TSLA": {
    "name": "테슬라",
    "price": {
-    "date": "2026-12-15",
-    "close": 366.18,
-    "prev": 362.57,
-    "chg": 1.0
+    "date": "2026-12-14",
+    "close": 362.57,
+    "prev": 349.17,
+    "chg": 3.84
    },
    "news": [
+    {
+     "t": "우버 주가 52주 신저가···테슬라 사이버캡 저가 요금에 로보택시 경쟁 우려 확산",
+     "src": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONlRIdlU0dFdfZVVmeXdnQjJzcy1rOXQtMUt2TERQREZRbC1zN1ZyWFJlT3loMGZtaUUyZExjWHZEWk9ZbHcxWGhmZlJubEw0UGNhLVZidmNlc0YydmtqVmYtR0Etd0dVX2pUVmNoMHhlNV85WF9xSm5VSHI0MmljRmxrOUctbG0wWjFtTFlUaUY5TENaSXZ5Ymg0Z1gtMmdHWEZoUGhGTWhOU1h3NWZhM2NfQ2s2VHpRb0lwNjRJekE0SlVaWUlmMUpreG9FU3YzWm5NMG5aclItUDJHdjBBcDFWNVpmdi1WTXZUWkJfeEt2Rzh3Nk0wZFY2aEdXeFRkUy1rOWxQdWVjNzBRa3ZtdFJWSUl3MC1qaXNWUHgxMlJFRXhtUzAyR0hja0JjSlI4TnVxdXp2OXAyRG92dDNXWWF5SQ?oc=5",
+     "d": "2026-12-16 11:11",
+     "tag": "급등락"
+    },
+    {
+     "t": "[조타수] 테슬라 '배터리 직접 생산' 한발 후퇴…LG엔솔은 물량, 삼성SDI는 주가 기대",
+     "src": "콕스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UXF6R0Y0OG9oSXdsMHB1eEJMSTZkd0g2TEh0ckt6ZHVyTWNLbGlNY3FsOW1OZDVFMTA4RnFsNVU4Yml5VkxZbU91Si1ZZUczUGRFbjlZaVhrbVZqbjNZRFM5eTMwbXU0Y2c?oc=5",
+     "d": "2026-12-16 11:00",
+     "tag": "주가"
+    },
+    {
+     "t": "퓨런티어·스마트레이더시스템 주가 상한가…테슬라 자율주행 호재, 수혜는 다르다",
+     "src": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUkt1czZ3Z0szVnZLdFMwN0FBMUVhY0hySG9DMHp3OFNyeW45aWNZUXc2Q2NSbHRWUzFvQUZZYWpmU1VZNXc2RnBrWmtYTkRSUXc0cVUyLXFMb1JGT05OY0gwSWZuVkNvY1NOR0JjdS1RUQ?oc=5",
+     "d": "2026-12-16 10:59",
+     "tag": "주가"
+    },
+    {
+     "t": "[특징주] 테슬라 자율주행 EU 전역 허용 기대에 관련株 급등",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04WThMVUhqUDhRdkRmam8wZm5xYXVTLWZucExoYUtObHY0aWQ2cDdhVlJnSl9KM0ptYjQwai1vWmtORGJ1bm00MzlieHdXamNHVUgySTBvZ3BxZVhC?oc=5",
+     "d": "2026-12-16 09:48",
+     "tag": "급등락"
+    },
+    {
+     "t": "올해 18.6% 내린 미국 테슬라, 유럽 승인에도 1% 오르는 데 그쳤다",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFRJOF9aYWVIY0l1aGJuakZ6X0dwem53ajZFMHpaU1NGa3pEUUVDQzdDS3lEb3V2cXJiZ1FILXZVSlY5UDloMnlhZnRLNHFfZ3RlTTJpclhMeE5SS2JodnNnUHlkaWU2QnkzNkRaUno2WDJhczNFSklNWWdjVUNxT3ZUWXh2OVN5MV9JY3N1RHZHZw?oc=5",
+     "d": "2026-12-16 08:47",
+     "tag": "급등락"
+    },
+    {
+     "t": "테슬라, 주가 373달러선 회복…일론 머스크, 유럽 27개국 FSD 시장 확대 청신호",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xMThRRlV1Y0ZkOWxHYXMwazA2T3JickQ0U3lvc3NrVEdFdVJmbTlFbDdpN2JVcUVOUm5CTUpwUUlnWmFla2NTY1BzUXQ5bjJOVmlFZXVsQ3BsbmlfSmI0Q09PdVZjc1k?oc=5",
+     "d": "2026-12-16 07:52",
+     "tag": "주가"
+    },
     {
      "t": "테슬라 주가 전망: 상승 추세 지속, $379.56 저항선 주목",
      "src": "Traders Union",
@@ -1343,91 +1385,49 @@
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aTmtsNXJ6Z3FaTjF1MXZlckwyS0tyYWhTZG9uSFRNVHQwQ1UxdUViYVE3bkJmMnROb2EwSEg5UTV2WmxxbklBbjFUOVNqUFZBcGl2NGtTUTRSdl80dWhTTFNDRzRmOTYteUZ2VFhDcnAzT0pUUUpV?oc=5",
      "d": "2026-12-15 21:38",
      "tag": "주가"
-    },
-    {
-     "t": "EU, 테슬라 자율주행 27개국 전역 허용…주가 2% 상승",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rdkFSQUtvdVVtTm4yQ1dDbkdza3hmZTZSMXNTRFBxMzdLQV92UlZTU3I1ZGxab3JUbXlLSkJDeXJ6Z21GWkFwMm9qU1I0SjVoZ0ZiaGVhckI1VkItUDFwNm4xSzFta0FO0gFuQVVfeXFMTWMzWlZCN3lNYmhzazZwMEdnYmwycjN2OEI3Vm9RaWRNMm12RE4zRmRZaW1lZUVQWHItTW9XTG82QnpFS0xWT0hpTXNuU0dBdnNqTmNNLW5icjhiaTBtSFNXeWRYcVN6cG9MZUtqRHc?oc=5",
-     "d": "2026-12-15 21:33",
-     "tag": "급등락"
-    },
-    {
-     "t": "테슬라 주가, EU 운전자 보조 기능 허용 소식 뒤 미국 개장 전 2% 상승",
-     "src": "이코노미블록",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qQnJ3WV9EX2NGUUg3LUlPTjA4ZXpVa01YMUxyRE1tcDRiTnYwb0pad3c0U3hRaWV5dDMza2phNUJFNXloWEVHUmFwN1I?oc=5",
-     "d": "2026-12-15 20:41",
-     "tag": "급등락"
-    },
-    {
-     "t": "[미국 특징주] 테슬라 운전자 보조 시스템, EU 전역 승인 길 열려…주가 2.4% 상승",
-     "src": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXei1qRFhrQnotMkhRdTlwdTZsU0E2MWNQS21JZ0Y2X1FDWEJMQW03dUozSUhyTERTWHpwVU9EX0RoQ3pZamd3d3kzRzJ0eWc3aWtLMGZxTjRuV2hM?oc=5",
-     "d": "2026-12-15 20:37",
-     "tag": "급등락"
-    },
-    {
-     "t": "테슬라 목표주가 최고 $475, 최저 $128… 2026년 주가 전망 총정리 (2026년 12월)",
-     "src": "Mitrade",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGlxWFYtQ3F3ZXJsYXFUeFdoMEl0SHJ1TlZMa1Z3NV9NTmZHVmpMRFZZY0hPc2ljMEsyNU00SVh0eDZhN0wtWWpyWVJObllQX3ZFNUUzOWhZaXZ3aDJOMWR3TTFhd1oxRnROV0tRWTlhRGhzX1BpQ1dPTGtIV0tBRmdfTno?oc=5",
-     "d": "2026-12-15 18:26",
-     "tag": "목표가"
-    },
-    {
-     "t": "[서학개미 레이더] 테슬라 주가, 목표가 268달러 뚝…합병 프리미엄 증발",
-     "src": "코인리더스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82cUY3eVBzVC0weHVsNTBGdVFCd1ZVWUkzVGpZdzN0MTM1dHFDQmdEWm53VmtYLTNmODNVa3dFZUFEM3JhbGZGYUJ3?oc=5",
-     "d": "2026-12-15 14:55",
-     "tag": "목표가"
-    },
-    {
-     "t": "테슬라(Tesla·TSLA) 3.84% 상승…스페이스X 합병 불발 딛고 자율주행 기대감 부활",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nUDdXNnYzNTdMdHRXclluVE9ud3JpaUsxOEhVUlNNXzY4X08yeWt2MzhIZGdWWDZQT1I1V2I1ZlkyeHFfc2hpa0tDVmMyOWhlb0R0eEtZdFlUVVFFc0pES1NpZUNsNHc?oc=5",
-     "d": "2026-12-15 13:42",
-     "tag": "급등락"
     }
    ],
    "gnews": [
     {
-     "t": "Tesla Stock Higher After EU Approves Assisted Driving",
-     "src": "Schaeffer's Investment Research",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHZKSnF2U25CVGhuTkR4dWFCMmYyYXJnOE5tbFlMcTNPZ0hfTjE3Tk5STEQ2cExiUUZlOTloN29RV2F5Ri1mbEJhNmhiN0lJT3NxU3owU29UNlZFVEdwN2Y5NGM0ZTVQZ1VoR21xTGZhN01iZWJsRkc3NmZwdFVxckdoSDF0cWR5akxpakRaUDVTdTkyaE9jd0dkR2t1SVp0UFlQWkZPdnJKdWZ5ZURnTjJn?oc=5",
-     "d": "2026-12-16 01:01",
+     "t": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkJvTVVDSW5kU0pEUVZ2SVhhS0xRd3FLcTRIc1VQNWlaNXdtTGV3blhWVlRSV3FLckFENUpxUVlveXpERHZnZEExMzZWZnZUbk1aTl9SUEVRT0t5ckZxNXRuQ2EzMVl0YTRDbnVmYmwxRkFFWnV2UkdxV0FhamdBWHhMYXFNWWRIU2hibzdOa2NpcmtCb1Iw?oc=5",
+     "d": "2026-12-16 10:11",
+     "tag": ""
+    },
+    {
+     "t": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+     "src": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjJtQ3pqMk9idUp1dTRud0JRUmNQS2hjMDdIOXpHSGpSb2FzY0gxRGJhZDJMNWQ5SkQzekFKVGRMMW41aWl2anhrTnQ4ZzlUVEx3UTV6WEVXQkZsQ25CZlFHS1ZhczJHVEl1U3dWRHhQREh2dV9iTElfbUVSc2hKRFdYS3ZRclRUVGNSXw?oc=5",
+     "d": "2026-12-16 06:15",
+     "tag": ""
+    },
+    {
+     "t": "Tesla stock rises as E.U. approves its assisted-driving software",
+     "src": "PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGtZS3hIcEJNZmdhTDZmQWF2emRrOHZjVGwyOHZUMVlBVVN6OTJiNjVFdnVnUGJlcjNUNGZaM1BUWHRRT0RyN3JMYmFLcEo5SU5oUUFlTVlkTXZBM2dPYjZvR2MtdVFoXzZ5YzRYcERUZ0s4U2VqRW9DOFp1YU96X2JaUExNZmdKOWh6dlFTcmtWTlNO?oc=5",
+     "d": "2026-12-16 05:02",
+     "tag": ""
+    },
+    {
+     "t": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+     "src": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFNJd01Bd01qUjNWYThpUWs4cGtuRlNTMGZHeEZsblNCcVJMSDMxTFlLUTh1OVc5Y0ZsOXdqUzUwd3o3ODBaZUpBMkJid3FyNF9zak1TRzlEU09YRHpSX2ctRDRMNFRXSFM5RjhYQktmRU9OTUFaWnlBLW5fNjVvYzhHeXlvdTd6S3RPOElSc3RfS3F1cmlsRkxXeUltdTRjSlNzWU5UOEFjY3QxbXdoLXFuRDFUX1pvcWdoY1JWOA?oc=5",
+     "d": "2026-12-16 04:24",
      "tag": ""
     },
     {
      "t": "Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock",
      "src": "Barron's",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlNPdF8wcEhVdFQzUzFMa05MTGc3c0NmTEotWHBsTk0zNWxQV3V1eHRISEhsT24yUFZrWWo2NU9nMXBScW03aEMyc3R0bms1S0ZFZF9EdUxhSC1MUl9ycUpoZ21sS3pYMnIzOVpVSU1yTkFuX0stTnI0MzFIWHNSVGZqT25oZ0FYeG5fMlBWdHo3QQ?oc=5",
-     "d": "2026-12-16 00:28",
+     "d": "2026-12-16 04:08",
      "tag": ""
     },
     {
-     "t": "Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: “The Software Is Ready to Go”",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazZVVVlQVER0TEpsZWpsZEUxbFRxTXR6dlp4cC00TzRqcWswTldielNNQlQ5bmpiOFppZDA1Mmd5bVU3QlJiQ3VPWDNVb3NuVThtODdpQjM1d2lvZjlUQTlTWEx6MURXR1FDSHJNRHRPdG1NT1pmcEVIUHo3LVlYTGZsM0dIXzJxNzAxT2w3Z2hLZ2R5dEE?oc=5",
-     "d": "2026-12-16 00:01",
-     "tag": ""
-    },
-    {
-     "t": "Tesla Stock Gains After EU Approves Self-Driving Software",
-     "src": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQWVUR3paMldzQVh3bG5nTDU2QnMwRHYxMXM5TmhkMWtYV3U5YWNCT1JVa0QtX1RwaDBUcW9GdlFWemt4b3RiX0NEOVpKWS1scFV1SFN1bG15blVOX2FjZWx1aUllb2hXMmphZUNXTktEZkdSM01LX0VlVQ?oc=5",
-     "d": "2026-12-15 22:29",
-     "tag": ""
-    },
-    {
-     "t": "Tesla stock jumps after EU votes to approve Assisted Driving",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNU14WjNabUU3SGRzUDFXMmI2UkxnSEVrMzRvdjBFMFUwemtwX3hJLXhCNmMxaXNsaW1vclItZHFIaW1kYnZQdUtjMmJaREJLUkFjVzVsLUJwY1hUcHJOYk9xQXl5OTU0U2hzSVNVTWR0WXg4QldDR0hiNjBfbl9tVGF4Q25Ya2hQb1I5VmoxYkNSTEJTZUFRSFRXbWgxcWxFRHRPdE81alFLQ2Q4alp6Vzlsc2o1NHJ4NnFJdQ?oc=5",
-     "d": "2026-12-15 21:59",
-     "tag": ""
-    },
-    {
-     "t": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
-     "d": "2026-12-15 20:20",
+     "t": "Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns",
+     "src": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclhVTW10TkJGeGwyNUZPM2xKNE1uM0NjbEdWdUpieGJmaXktclB2RDNxMGNGb2tIWjFxajRCVW82ZE5oYWR1eks5VmJvU0FDeE9PQ2pfanVSQnhERHR0V3lpRG5jdTZ4MzEybGVKTTJURVJ4WWU5endhVGdOa25aR2YzMklrQ3hzREVqaFJKbkVwZHYtd29JYUpSXzdCRlNoM0JpM3pocmFyMnZvTjdLOGFndklLS1hoMHh3b3FDUFl3MWs?oc=5",
+     "d": "2026-12-16 02:05",
      "tag": ""
     }
    ]
@@ -1435,18 +1435,39 @@
   "SKHY": {
    "name": "SK하이닉스(ADR)",
    "price": {
-    "date": "2026-12-15",
-    "close": 117.46,
-    "prev": 124.14,
-    "chg": -5.38
+    "date": "2026-12-14",
+    "close": 124.14,
+    "prev": 128.85,
+    "chg": -3.66
    },
    "news": [
+    {
+     "t": "엔비디아 3.63%↓·SK하이닉스 ADR 5.39%↓…오라클은 9.89% 급등, 반도체 보유자 오늘 이틀째 시험대",
+     "src": "https://www.newscenterkorea.com/",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vWldZQS1GaHB0eXpZT0NGSzhWUzc1MDdOTERmRzlHRGs1ZFFaMmZqcHY5MXFhakYyY0JqRlU4N3dQRnF5TFpKOTRKRWdBOV9SOXNKTWVIM1hMSWNwNW96MEFUd2txZ1ZULVZCMlNtSGNIdw?oc=5",
+     "d": "2026-12-16 08:51",
+     "tag": "급등락"
+    },
+    {
+     "t": "SK하이닉스 주가, 주말에도 움직인다?…해외서 일주일간 15조원 거래",
+     "src": "데일리25",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWWFONVRIcWZOM3dQUV9uTjhRZ3RpUEdJNjVVSmwtZUVpZDZsZDBMb2wxaTdkUEV4Qi1pbFlHREpsTDY4cWhRTzhHd3JxS0ZQREozYl81Rm5mRmpSaXBHT2MzY0FFR1NQc0g0LUh3?oc=5",
+     "d": "2026-12-16 02:40",
+     "tag": "주가"
+    },
     {
      "t": "마이크론 주가 상승·SK하이닉스 ADR 하락…엇갈린 이유는?",
      "src": "톱스타뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibGdYU0FQenJWTGdNUlZRRWxSQzFiNHAyc3NVUXE3TER1aEhZWFBZVnotcXhMa0tsaGJzQ0VoRmxscy14cGVnSXY4UjlrVFM0TXFCVUVNbjlid29VU1FmLWNxYlMyM1JwNWFQOThqU2Ywdw?oc=5",
      "d": "2026-12-16 00:15",
      "tag": "주가"
+    },
+    {
+     "t": "삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WcE14Xzg0Z0N3V2dLRl9SMEdwaVdZTXlLVUtWdGM0ZE5Kd3VFbFExN3FRaFRRY19LLVlJRi1hNk9xWjhwem1aa1ZPSV9OVTNhQVdtY0ttT2lkTjY5MFRCN9IBeEFVX3lxTE5BU19kcHo3TVF6d0NoWkRRdDM0dE9DZTdQSFVQUlpOQjlIWjlDUXk0VTFIV0ROclZsSGZ1cm82WWNHTWZYZ2V6VHZuVHJvQzl6dkFuTGVTOWNfNjFSbkswQXA5eml0V04yWFpEd1ZvVEFiekNWdzF0cA?oc=5",
+     "d": "2026-12-15 14:33",
+     "tag": "급등락"
     },
     {
      "t": "올해 美IPO 역대최대 342조원…SK하이닉스 ADR, 3대 IPO에 들어",
@@ -1484,17 +1505,17 @@
      "tag": "급등락"
     },
     {
-     "t": "삼성전자·SK하이닉스, 美 반도체주 급락에 동반↓[핫스탁]",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CWTV2MF9kUTJPNzQ1ZlNud1hzT0x6RnZmeFBEdmpoeHNjU2tXaWdqeDRSYzVYaE9lbmFUdnZncEE2OWN4TVhkSjh5RHdKOV8zYnlzOGo0N25yYVQ3QWl2WtIBeEFVX3lxTFBhVWJTZTlBZU1CSXFtWnM1MVhWVS0ydnRXa05vVmgyWG5KdGc1T1czamRDQ0U5aExSZ2oyb0cya1BMVG1mdEtWd0RVRjVWS21FQTdCQ0kxYjZKX3oyZ3hRaEx5bGFpaVgyOE5MbXMtUnFpOU52bGlYXw?oc=5",
+     "t": "[특징주] 삼성전자 보합권 '회복'.. SK하이닉스 2%대 '하락'",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNjOGlEcE0wRFoxQWh2ZVlYOGhpUG1fMTB4dGZibmNvQ2tCZnR6YkxxeE8xUlBpc0NobFVkYm5Ldnd4M1FrWWVhYUpMM3RpeDJSSVB5UUdQZUo5NWZJM0lhVTgzYnNycXhReFdwSGRSbkw3TkZTM2ZjQ0tka1ZuVlZhWUU?oc=5",
      "d": "2026-12-15 09:54",
      "tag": "급등락"
     },
     {
-     "t": "삼성전자·하이닉스 동시 하락, 미 증시 약세 영향",
-     "src": "데일리바이트",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEpwekQ3aGNPa1puX0ZPQWZwOHM0T09aSFFKVHNDSFhmVmhYeWJOWWFfNjN5SWlkbmhRNE56RGNKdFZ2bHBtd0dJSFFiM0IzX2IzdmhXeWlyT1VhZ0lHQXdfLVF1ckNzUDY2bDY1OEJNR3ZwcFBYTlBpU003RUdHVnBFZG1mY2ZmS1J6SGxFMzRXQjhKMVE?oc=5",
-     "d": "2026-12-15 09:23",
+     "t": "삼성전자·SK하이닉스, 美 반도체주 급락에 동반↓[핫스탁]",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CWTV2MF9kUTJPNzQ1ZlNud1hzT0x6RnZmeFBEdmpoeHNjU2tXaWdqeDRSYzVYaE9lbmFUdnZncEE2OWN4TVhkSjh5RHdKOV8zYnlzOGo0N25yYVQ3QWl2WtIBeEFVX3lxTFBhVWJTZTlBZU1CSXFtWnM1MVhWVS0ydnRXa05vVmgyWG5KdGc1T1czamRDQ0U5aExSZ2oyb0cya1BMVG1mdEtWd0RVRjVWS21FQTdCQ0kxYjZKX3oyZ3hRaEx5bGFpaVgyOE5MbXMtUnFpOU52bGlYXw?oc=5",
+     "d": "2026-12-15 09:54",
      "tag": "급등락"
     },
     {
@@ -1503,70 +1524,49 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JbUdMSFQzcVRyalNuemVtTDAwR3BSdGR1S21PNTJSZ3JabnJoZUc4TXpON184QnFhRzdEYU1KdmNyTmdTcGtIbk0zTjYyWnotTFhETHowTzJUdjhGMkJNQtIBeEFVX3lxTFBST2JTUFczM1pfR1lweWJDaDNEd3l2R3VYcUFSbDdTdnhUS1JzOTI1T3VoYTNfZkk5dXNPeXowVUFSemYtVDhpNmdDX0lpVzBJQkNIZC1FTlNFNGpEc2RVRUZtaDd6MFhxWlZ0WURreVpNRTBWZl9hVw?oc=5",
      "d": "2026-12-15 08:18",
      "tag": "급등락"
-    },
-    {
-     "t": "미국 반도체 하루 만에 3.07% 급락…SK하이닉스 ADR 3.69%↓, 외국인은 엿새간 6조7,400억 팔았다",
-     "src": "https://www.newscenterkorea.com/",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1URFNxdGotSnhBVEJTYUJNdjVCVzZaRmVTRGxoNUFySWp4enphRE5KemtBQmwwMW8tY04yWDVTUlZTUEpjVnpaWlg1amlJTG9WWEZlRUpDa1VXLURZejU1QjVZNVk3ZTF0QzFrbjhPcVloUQ?oc=5",
-     "d": "2026-12-15 07:04",
-     "tag": "급등락"
-    },
-    {
-     "t": "뉴욕증시 일제히 하락.. AI주 혼란에 SK하이닉스 ADR도 흔들 > 뉴스",
-     "src": "지데일리",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rMmhaSjN5dE04NHdHUFNCQURnYVRTQ2J2cFdncHYyWWJBcjlrTkhIa0hFODZzNXZYd1lKM2R3NW1qaDAyR1ZDUUFXb1Y2ajF6ZWphMjFrTmVqdVpCeVY0TDdTREJZQ3dJM0hqUA?oc=5",
-     "d": "2026-12-15 06:35",
-     "tag": "주가"
-    },
-    {
-     "t": "시총 3조달러도 무너졌다…엔비디아 급락에 삼성전자·SK하이닉스 주가 어디로?",
-     "src": "핀포인트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsNE84QWdnWUstNU1heEhiWHg0ZkVwTkV0VHpsY1NPMmRyODM3WjduN29GOUYydF80SWloclJPVTNvSFZTVjdCNE5WM3lUcjFNVFlLMnNqdm5ZQlFfWG15MG1jUi1VLUZOY052NnVRY3dUYmvSAXdBVV95cUxNVFl6WGVOdEd4ZHh2ZkhPYm8wSk00czdQMEtTUExta0RmaWotRUJnbWl2RXFlbko2cEIzSlRQVm91TE9aSkxHci1ENE85MTdGRHc3Rmg4WnFFT1dUZjRhLXkwUGcybUFhQm1NaUJ6N015b25IRXJFMA?oc=5",
-     "d": "2026-12-15 06:27",
-     "tag": "급등락"
     }
    ],
    "gnews": [
     {
+     "t": "South Korea's Top Traders Buy the Dip as Samsung Electronics, SK Hynix Plunge; Enki WhiteHat Surges 12%",
+     "src": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lN3FwMjMwVUM1d0xiSUJ0bGNRYU9BaDU4MDBQUEpvREcwX0F6b1pMN0pXTThodzdsUFhsbzMzN2prT3VBcnBIT1NXOUNzSDRfdlp3WDdpZHVmMEh4Y0Z6MmdtNVJZSm4tTDJhVXViYmpFeXpwZHc?oc=5",
+     "d": "2026-12-16 11:56",
+     "tag": ""
+    },
+    {
+     "t": "Top Stock Investors Now: Buy Samsung, SK hynix, Take Profits on Rainbow Robotics",
+     "src": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwcjBybExBRV9fd2J1UW5zb2UxSGt1Tzc0Yl9iVF9KbGRjX1lIVDZOUFZIWXJ6Nm02OHpRTlQySENvRDVJZlRkUC1rZGFrMzg?oc=5",
+     "d": "2026-12-16 11:01",
+     "tag": ""
+    },
+    {
+     "t": "“Foreigners Sell 6 Trillion Won of Samsung Electronics and SK hynix This Month”...What Lies Ahead for a Stock Market Losing Its 20 Trillion Won Backstop?",
+     "src": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBESzdJOW1QSHBSOFZzSjA4SnR0UUQ4alMtZXlyRGZFWWFQM2NmNXZ2MW93NWNpNnhSVFl0RmdobExyZFVucTdVRzlpQUwyMWs?oc=5",
+     "d": "2026-12-16 08:26",
+     "tag": ""
+    },
+    {
+     "t": "SK hynix CEO Vows to “Increase the Rewards” for Shareholders. A 6% Slide Tests That Pledge",
+     "src": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVdTcHk1V0dJWlpBbVFUcHNWZ1d5Y192X1VvaGVpeXZzSXJULWdDRDNzbzdfaE9OWDR2T1I3TFBjd1NqVjlPdmVFVnVPRWZwU0lmLXNkVTVVRnpYYkI1bklBQmIyNTNJX3pqN1hINE16T3BoaFFSbnlTelZmQ0hvSUhiUDVub3daRTd5MzZaV0NPNWgwTmdGR21NU1hxZTE1ZUYwMmUtb3ZvX2ZUcXByQzlR?oc=5",
+     "d": "2026-12-16 03:03",
+     "tag": ""
+    },
+    {
+     "t": "SK hynix Stocks Fall 3.02% as Japan Packaging Plant Report Meets Seoul Chip Selloff",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2xsSWV3bWpHemNHeGQxX1JNX25mcG9fN2UxSlA4TzlGYzB1c2tLMFFtSEtzVjd2MzJ3cTRpSnVHeDFnVl9jN0RNU29aSGRSSVZwbHV5bWJibzdCcDZoOW40aEE3SGYwVE04WEtKY0h5V0ExSWNUTFR5YW9lMm1rb0FCemNxUjRJQm5LVjlJampweHJzOFFFZEZPZkx4eTZWNjhtX0J0Z2M4QnRFU0toVjMxc2p4OGNTeGFoUUpEbHBaSlNZNGtHZk5aYS1JdzJPTHVkMFJZNkZQZw?oc=5",
+     "d": "2026-12-16 02:47",
+     "tag": ""
+    },
+    {
      "t": "SK Hynix Sinks 8% as Its Buyback Support Nears Its End. Shareholders Need a New Reason to Hold",
      "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbU5RN1dtRWE4M1VNM05JSmRxdFhUY1V5NW5BTXNsVVF0QzVucGJ0SVZmRHRyZS1sdWtDeFFyUmxNdXEzTUlCYlNIMkJYZHdLX1JuUDdKOUN6NDA1MDVYSGdwSW1QcUFsX3llSlJIaEo0OU9QZ0Y3cFBXZnA1dDZuTklaQWRSNlVGV0hiRHJCYlptMktSdXcxVjVSUDF3MEpqdGwyUnltbFdiZzl3?oc=5",
-     "d": "2026-12-15 23:44",
-     "tag": ""
-    },
-    {
-     "t": "Memory Stocks Micron, Samsung, and SK Hynix Face Warnings on 2028 Chip Prices and Sales",
-     "src": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnFUS2VWSXFmS3JCdDJkYXVuRE8yOFcxei1hQ0pZbzVxVUUwUkJUUC1VOFV2SUUteEdEUG9rTHlPWl82dUFFaVB3ZF9FaTZCYmUyVDNhOC14bjFUc1JrQnVZWHFJOTRiMnFRdU9ORE5pMFc1dWw2TlNjMHlIUGx0c0ZVanFieXNEMDI2Tko2U0VXbXZhamZaNVFWaW1uZlI5bFlnVjFCZXgzVmZnMmx2N0xVWXVidw?oc=5",
-     "d": "2026-12-15 20:58",
-     "tag": ""
-    },
-    {
-     "t": "SK Hynix Ends 20 Trillion Won Buyback, Raising KOSPI Supply-Demand Concerns; South Korea's National Pension Service Year-End Rebalancing in Focus",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNOUJSc0NMTXZrUVpWQVdnTndpNzI3dFM2TlBGbVZxRGdZRHUyZGJKX3NxNS00dFJ3ME02NnI3bU5pMWMtalJabGR6aFdXRE83bWo2M3VpTHRNd0ZkcjAyTDJXOHNaeUZtWW44cllmTTRXM0gxaUE?oc=5",
-     "d": "2026-12-15 18:56",
-     "tag": ""
-    },
-    {
-     "t": "KOSPI barely holds 5,000 as SK hynix buyback winds down",
-     "src": "The Korea Times",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYko3TlFDMTVrNlF0MHVHREN0RHpCbXlLRHZGemZibHpycXcxZjQ2R2pzamJxVEZleWgwZ3JwTUlTdmZlZ1VtN1loMVROamlIWHZacW5lTm9aaDRJZUFDR0tCeVlPVUg3a2RleUJnUWxpZGhvNmtFTWVhNUdFVHk0V1dYd192ekcybWZkRGloWVNDeE5LWUR3cnItYTAxTWJfZWfSAacBQVVfeXFMTVRNZnMxLV9PdjRobTluY2xBZ0I2bjdDa29yOFA3dWxHdG90U1Z1b29TVjBlU2xzcnhtZlBaSmhjd2pGbHZKV3V1TUFLTDB2SjhLNGd2STdyVFBCY0lNeTBMbEIzdmJwaEkzQVBnUm1OUHZ2b2pYSEpjMk9rbHpKd05CNnNGeV9WSnM1V0tUM3BkazNlS1l1RGhXSnJhTWcwZlhpbVk1ZjA?oc=5",
-     "d": "2026-12-15 16:18",
-     "tag": ""
-    },
-    {
-     "t": "Despite Steeper Losses, Top Investors Buy Hana Financial Group and Korean Air... Buy Samsung Electronics, Sell SK hynix [What Top Stock Investors Are Doing Now]",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PY0xMeHlPSTVhSDd6SnRRMW10SWE1RVFjc05RelZ5Y3hxX0hVSFZRNEhYVWs5aE5vZ1o3N3paNXQtT09paWRNOXJ0X1NHYkE?oc=5",
-     "d": "2026-12-15 15:32",
-     "tag": ""
-    },
-    {
-     "t": "Samsung falls 3%, SK Hynix sinks 6%: is the AI stock rout getting worse?",
-     "src": "Invezz",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb3luejU2UUFhUk1kbno0YUx0U0J2c1ppOTY1dXpyb0E5Nmo4Sm9OU1YxcTBreGptX1Y0aF9RZC1ZOVJ2OUlwdDZWSG5Dalo2Z0paRTlRc2lCRVRocVNIWFgzZzdhMGxvS2h2RmtHUW9yUEkyZlNWc3VnbElBa3Vac1BCVlRqRmxH?oc=5",
-     "d": "2026-12-15 14:32",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yYWV1ZmhJMFN0MmhpeG5rXzhrcE9teUlFYnplTG1fU0VGQXM1VHJQS0liVDJKVkhfTDdjYTFPeDlBWTBGM0MzTkkzbGJjT0VzVGFJbmRiS2Nzcy1vamRIVnVGdlZrYndyWEZXdTlBc09sRHNqbTAw?oc=5",
+     "d": "2026-12-16 00:45",
      "tag": ""
     }
    ]
@@ -1574,12 +1574,82 @@
   "MU": {
    "name": "마이크론",
    "price": {
-    "date": "2026-12-15",
-    "close": 743.26,
-    "prev": 739.65,
-    "chg": 0.49
+    "date": "2026-12-14",
+    "close": 739.65,
+    "prev": 756.75,
+    "chg": -2.26
    },
    "news": [
+    {
+     "t": "삼성전자 주가 장중 2%대 내려, 마이크론 실적발표 경계심리에 반도체주 약세",
+     "src": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xckxqcVMzdnhKLWNhWXEzYUhBM2JfWTFFamhwSHM5VmlNbVBEaHlfbi1BaUFRRl9FZjJWaFl4Sy1PQ2Y5VUJfckVZU3NkRVZpRExJQzFYQl9qaTRUZzl5bG1iTXNqOXVzQlAxNEtIbTdqU3M?oc=5",
+     "d": "2026-12-16 10:45",
+     "tag": "실적"
+    },
+    {
+     "t": "마이크론 2030년 매출 35% 상한 계약…삼성·SK엔 2035년 수주 타진설",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnd1ODlOZlBmY29GX3F0bndCeXVxTjVxTGEtRnFYREZiLVZTRWhoUm5EWVdrSVRFbDdFX0NNLVV2THFyNWV6alB3aWdRRVFuZlNTVmFXUFdUa25SMmVPTTZyTWJPTUdjdWJxS3dCeXBZNzhpYVNmakFmMXhwWmJaQ0lR?oc=5",
+     "d": "2026-12-16 10:14",
+     "tag": "실적"
+    },
+    {
+     "t": "마이크론 실적 경계감…삼전닉스 약세",
+     "src": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oRFRYUDVheTJqdUJEcGoxV3B3Y1VjZmh3Tzd5TlRXX2U4YmxGZzFCN0tnSHNKZkJWN0lka1BlMUsteFVDaEg4WktKb2RWbXUybzdneG5ydWJIdG53MWEwT0FraFBnUkx2M1E?oc=5",
+     "d": "2026-12-16 10:10",
+     "tag": "실적"
+    },
+    {
+     "t": "신한자산운용, 'SOL 마이크론커버드콜채권혼합' 첫 분배금 70원…월 분배율 0.70%",
+     "src": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxVmFIejVTM1h5Z2I3ODRKNlBDZU01V1dNUHVTdEJCSk9mVDlwdUd0b0N0WnBFUGFQSk80bzRjU21jem1ISTE5bmZnY0JWekMwdFVoVnllQmlRYU5PR0RWcmlkUzk?oc=5",
+     "d": "2026-12-16 09:56",
+     "tag": "급등락"
+    },
+    {
+     "t": "지금은 메모리 품귀, 2028년엔 공급 과잉?···마이크론·SK하이닉스 호황의 변수",
+     "src": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNU9Vc1hGWmxjT3AxcG1kZHJQZ2VSaGllNlZsZVpEaFpXRExzU2NvRVBLaEdna01TOXhuMTNEUHc5VTZhdWh4dmVndFJxUVFxd3MwSDA5d2Q3UXhNZ1BqR2s3YVJKTWxoRTlrYjUwZElkVEFWazlqOGpIQ1ZyZFpwcmx4ZE1PVndWVm51UkxSMEV3YS1ES2pycTJyenhURnNHSEhVOW5CX195bGNIMlFuaHczX2VXSW9idnFQYkJVbjNfUlF6ZXczZlpvdXA4MFMxemFpOEU0MHYxWXlFWEFTVUd1U093TGdNVDVHVU90bXNVakhHUDN4bGNFZXh3dTJCNk43ZGk4SGZjSlRSdXlBQXp4dm9BT1p4OXlZQnNuLTFoRUdTOEdIelRBSEx1OG9VT2t4SHk5MFNYMlE?oc=5",
+     "d": "2026-12-16 09:35",
+     "tag": "수주·계약"
+    },
+    {
+     "t": "코스피, 마이크론 실적 경계에 하락…2.5% 내린 4800선 출발",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3FVejNGT0FQSnBFNG5YZ1hORjhxX1FCZWlqcUFIdVpVMndDalVFaG5Qa3ZmVmhHZUlRXzA1dk9LTXFYWXdQZDlZM1NvOTdaSWVtQUxlMVFrR0RtV0p0Yk01SndEUDVXOUJIc3IyR05hcWtUd3hBclR4UU93bHRlSnBzTUo?oc=5",
+     "d": "2026-12-16 09:22",
+     "tag": "실적"
+    },
+    {
+     "t": "하나마이크론 주가 하락 중",
+     "src": "아시아뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RQm9YUkh1cGxpZS1fM0c4QjBJYnVHVDNjRlpFTUExZHYycFIzb1AwajRGLURiYlNxaEFKOHdEbjhJa29ZMW5sbENYZk9jZ1JUSFlmUUNjajhLME8z?oc=5",
+     "d": "2026-12-16 09:17",
+     "tag": "주가"
+    },
+    {
+     "t": "신한운용, 마이크론 커버드콜 ETF 상장 8일 만에 첫 월배당",
+     "src": "조세일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NRGp3dU1UdC12T0dUYXh3MGVDc3JnMWVtRjg3Z2xrVXRuQ3JwQzdpRFpnZEtta3ZtaUlvc1V5MGhoeEhIblRXN0hLWEdpTTdfYVNielEyLXhKbWRGX3M2bm1WeGhUWkQtYWt0VmFVd0RtUG1n?oc=5",
+     "d": "2026-12-16 08:49",
+     "tag": "M&A·지분"
+    },
+    {
+     "t": "신한자산운용 ‘SOL 마이크론커버드콜채권혼합 ETF’, 상장 8일 만에 첫 월분배금 70원 지급",
+     "src": "메가경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNmRjNzBkenhySm9laWhQX29iem8zb2ZsaFlEMm1OR1pIQl9uazhXX3hBb05hS0N3Nk1PTFhfMG51WFlxUjFSbWRROTNxMGh2eXpvUGJpUE5SbDQ4M3VNWE9PT3A0VlNMTXBjTUs1bURNZ9IBckFVX3lxTFBKNmRjNzBkenhySm9laWhQX29iem8zb2ZsaFlEMm1OR1pIQl9uazhXX3hBb05hS0N3Nk1PTFhfMG51WFlxUjFSbWRROTNxMGh2eXpvUGJpUE5SbDQ4M3VNWE9PT3A0VlNMTXBjTUs1bURNZw?oc=5",
+     "d": "2026-12-16 08:33",
+     "tag": "M&A·지분"
+    },
+    {
+     "t": "엔비디아 하루 −3.6%, 같은 날 AMD는 +1.8%… 혼자 빠진 이유 두 갈래와 마이크론 실적 이틀 전 저의 판단",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRms0VEdLN2R4UzNJVWlrdktReVZMVmlDX3V0bTlEbTI1VVNpWkpnSENCaVRSQl9EejNHaVdGcS1qczhpYVJ2ZVRvaEplem5EWGFweVBJOVY4WlF0UGNic1RpRllOUDA0bU9KMXl0OFRTbkpva2E0Tk01VFFFTUtjM2FaM3RvXzIzVVVMNkJwY0VTa0lR?oc=5",
+     "d": "2026-12-16 07:50",
+     "tag": "실적"
+    },
     {
      "t": "마이크론 실적 발표 앞두고 월가 눈높이 하향… 메모리 고점론 고개",
      "src": "IT조선",
@@ -1593,84 +1663,28 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mODBtWTh2RkN4VnRZUTR2WTdNbVRrMm1uMkRWbjBhcGhLbXhfaWJ1S1hGUWJmelFhRks4OHRNVDlsWnRGdlpHT0d0TWdPVUVNTVYxdmFDWDRFZGhFdEFzazFvaU44Z1E?oc=5",
      "d": "2026-12-16 06:46",
      "tag": "실적"
-    },
-    {
-     "t": "[美특징주]마이크론, D램 가격 하락 전망에도 실적 기대…주가 강보합",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUp4N0xxLWt0QTMxSmhQc3FZNXhsOFA5NHB4Q1ZXWGgzS3FMZldfZkZVdjZ4YmVwNDhNWkF1MGNweVZnVVc5NmtvRm5MUzZYSFp5WnhCRVg5Z3lfTmdhUDJKZDAyM080Mk1SRjdsV1hEQk5MQkdBbHlhMmFsci1HbQ?oc=5",
-     "d": "2026-12-16 06:11",
-     "tag": "실적"
-    },
-    {
-     "t": "프리장 일단 반등...오라클·마이크론 실적 관건 - 와우넷 오늘장전략",
-     "src": "한국경제TV",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkMFJTdkpHVWlRNWI2ZjNSYzRxRlBVUXdKNUgwR25wZ0NvcmNVaXVRTGZlNGtjUmtPNHdOS3ZXdVBQeVh3N2NLRTIwZzk5ZU9xQ0VNQjVRSUJFWk9nVmVtWEpuU1BBODFfSGNzaWE1WFk4MTRYRnZR?oc=5",
-     "d": "2026-12-16 06:08",
-     "tag": "실적"
-    },
-    {
-     "t": "마이크론 테크놀로지 주가, 오늘 상승하는 이유는?",
-     "src": "Investing.com 한국어",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CRTlrOURtZmpTTHBoM2ZEWFBBLW1zMU1nT2o0VU1ndC1sSmFyM2J4RXBZQ09QMlNfRldDcGtKMmwxT0I1VkdnRW92dE5HNWtHZUhuX3pTY3BYTlo0WUFkQi1DTllONEFSQzl1N3VoU2V3NzJXSksw?oc=5",
-     "d": "2026-12-15 23:50",
-     "tag": "주가"
-    },
-    {
-     "t": "오라클 호실적에도 꺼지지 않는 'AI 거품론'···마이크론에 쏠리는 눈",
-     "src": "서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jb2E4N1U5enhITEFiYW1WZ25NUUZsa1dHaE51a0hiX3BJUk94RmU3LVZONkhkZGQxcEFhSHFLVXlOZ2RFcXBHcGRDQXNVRmFLVkp4blhPVTQ4dzBLdzRLX01LbUJ3d0VMX3c?oc=5",
-     "d": "2026-12-15 17:38",
-     "tag": "실적"
-    },
-    {
-     "t": "마이크론, 기록적 실적 예상되지만…",
-     "src": "SBS Biz",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KUDMtU2h6WUk0SUpudjk4cG5xd1Atd0pGUUoyZ2pPNEZwWnpacVNKM05NNnY1OVE4Uzk5TmdMbjVhTWlXZktscWlJVHFRRWpBRzFr0gFYQVVfeXFMTUVrTk0yc2FZdWI5NnphOXNNWm1aSEZ2bWs0M0JFbDFJbTZnUkg4LTVXT1I1bmZfbW9sRzZYaGgxRWJEMy16aUZhQjhUMFljbzh2SDlSLWpOZA?oc=5",
-     "d": "2026-12-15 17:37",
-     "tag": "실적"
-    },
-    {
-     "t": "마이크론 12월 17일 실적발표 및 주가 전망 : 반도체 주가 다시 상승시킬까?",
-     "src": "네이버 프리미엄콘텐츠",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTURTRlk1Z1hwS1o4VndEYmoyc01iRDdxX2Y0dHhRM2RYVXNxR1ItR3czRlZuUmFxbG51a2o1MkR0NldvYUlwWHlBQ21kOG5fd3ZLN0paM2tUaWlXWjQyazl3U0N5dW53MVVoRVpleFkzUVVEamQzSEN3NFR3cEtRRTZjbw?oc=5",
-     "d": "2026-12-15 16:04",
-     "tag": "실적"
-    },
-    {
-     "t": "'AI 투자 우려'에 코스피 5010선으로 마이크론 실적대기…삼성전자 2%↓",
-     "src": "중소기업신문",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBETUpKTUYtTUJRbVZRSm9PMUsxUzM3b3FyMEx3NG5qTUN6WjFrUTFVb1hLbmN1d3VHR3dZcDBTRHVkdVFIUnVZUjAtNnJkVTc1WGxnLWFKQjZDMXQ5T3V1cFB5cXdlb2dUd0JSTXFB?oc=5",
-     "d": "2026-12-15 15:49",
-     "tag": "실적"
-    },
-    {
-     "t": "“AI 수요는 탄탄한데 주가는 왜?”···마이크론 실적 앞두고 목표주가 잇단 하향",
-     "src": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxObU5xYk5jM2J0OUlvVDcwNm4yTTNnc1NObU12dmNhRk1FV0RqNFZxZ09ZU1p5b3owS2dSMHRrMHFod01oMUFjNkRBdF9kRllUNDlaOFBrMVVUdGlFaTNRZTZxbG9qSWtKbmprWGQtUTdZblpqQUdKeFdNWnNvSjdOX0ROTEh6Y0phYUVZZlFDdm1JY3A0Q25SRllzYWotc0NKczRjNmpzTUJaQzhzWHFWZEg2QV9kbFdNYkx0VXRvRWtka2JDeWplT1huRWpXSnExNWVaaFRrQ1VpS1ptay1nbHltRER1c093dTZkT3NtR0tKVnY2RExZVU9kM2NGMDZMLV9kWVFxUXo5QTNDSENxdnJtbDFOZnpmUG9YaDRXSktTVk9BRVpxVkhLY1hadTM1TTlV?oc=5",
-     "d": "2026-12-15 15:35",
-     "tag": "실적"
-    },
-    {
-     "t": "서학 초고수들, 하루 만에 반도체 지수 하락에 베팅…마이크론·엔비디아 저가 매수",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VN1JJQ3QxeDlIdTkxd0h5cW42R0paSkhQOUY1TWd3SU02NWRMLUVJZVNMUzVBVUlMWDZMSG1Kak5rb2Fybm5oejlFZkVpTV9QNWFhdmlUYnhhUQ?oc=5",
-     "d": "2026-12-15 12:36",
-     "tag": "주가"
-    },
-    {
-     "t": "마이크론, 분기 매출 621억 달러 전망…HBM·D램 호황에 실적 기대감",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16anZfcjZTdkRYdlN6cWxPc0p2QWwyR0NfS0ZtQzFteU0tOUpid2xlWDdsa1VJYXEtYVhmTkJKSkZSbW5ackFUdzdPYl9Md1RCd3ZHSW5BaF9nd0tHamtZMks5UldYMzg?oc=5",
-     "d": "2026-12-15 10:17",
-     "tag": "실적"
     }
    ],
    "gnews": [
+    {
+     "t": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+     "src": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUpNLTU0akFNelQ5RFdib084NVRrUjJsenhxOUU5elpOakVxWE1KSmZJZTJGR1c0UWpvUU5LSUNaYWZhcFdwQ3gyNWZwNVVkbUVJeUxHMFYxT3FwaTZ3SDFrY1ZRM09ienJxeHZEbUV4OE9jcjVxYmVaT1pCVDhvYmlHcjhVMlV6SzBSN0RrUnZBTDlkRG5ZbXVhd3Z3Q3M3TGxMQUVTZXlDOGh0ektB?oc=5",
+     "d": "2026-12-16 11:20",
+     "tag": ""
+    },
     {
      "t": "Why Micron Stock Keeps Going Up",
      "src": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamdSSnhnU3d1eFNtVmozdndUcjQzeldEbDFBUmg2UGNIR1NhRGlQQWVoUU9WcUNFUXVnSVdIQUFIM0Y1RjFEcmM1SDBvN2o0Mjd0bm05ZzBWMkI2VlFCd29pcVVIWDFBNG8tVXBKT3pXcmVwM3hmS1IzMVIzWXVwemp1VjVmc2FoRk1BcURYZUpuWF9yUzN4RA?oc=5",
      "d": "2026-12-16 03:27",
+     "tag": ""
+    },
+    {
+     "t": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQm16UWdmQXlid21vVVFNbDVaaGN3MENsR1R5VmxrSUlvMlZERlFWQVhnTHpZMFNuSjc3TDd1UFFUSTNNOXpzNFhTLVctNHdWenMtbV9SN2ZVb0FUYVd0WE5SRGhQYzMwRjRKQmlmb0hFNW0yMW5KNmlMQmFTTGczWjhYTDNHN3ZzektIUXlQQlpXTF9qZDcyY0JEUWc?oc=5",
+     "d": "2026-12-16 02:45",
      "tag": ""
     },
     {
@@ -1693,36 +1707,29 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVlpbVVRLWJ1VF9PUDVxdmlQNGVqRnNDbVFxektTLVd4eHh5VkJ3QXZOb09QaWVWZXBiSU90VkdXQVh1d1o4ajdDaVdZYVBTOWVUMDdLc29rU0c5Sm5NekhuNjBxQTdWQ0Fod0prUm9VRUhrd1RMRmxRc0RfZWhSekREX2dHYzdydEpwNDNNYTRnSThRVXpnd0dXbXgtMGx6VHFSRC1rS3FVcTNtSmt2WA?oc=5",
      "d": "2026-12-16 01:17",
      "tag": ""
-    },
-    {
-     "t": "Why Micron Stock Popped Again on Tuesday",
-     "src": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlBlRHFBdWZDSk95VnEwSUwzNUpPNE9PQnFpOHM3WVlrZUw3WnlCcHVvZ2QzZWs5ZFlOQU9fX19ocld4QXRka1g0cmxVSEROeVZEYllXaVZ0OWpaalZaenNZancwbThnTlZ0S3FXM2FxNUxucWt4VVlkZ0pDWWpDblBWUDNUcHhmVXg0?oc=5",
-     "d": "2026-12-16 01:14",
-     "tag": ""
-    },
-    {
-     "t": "Micron's Secret Weapon Just Turned On. Here's Why That Makes the Stock a Buy.",
-     "src": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnRwVjNzZ1QtTlBUSklpMjdfQVh5YmVjWmk3VFFOR2ZqMGg0YjNKM1lyRzdKMnpWclN2MU9ycFR3YjFVX1J2VVJQY2xDSFBEUVI4dVQ5UzFuLWdSOGxBbTI5NnNoOUJqU1NyTXBGVzY5Z0JRMUVzZEZDTm1CWWlpTzBydXF2aGJPbndqUDVRYXZvSkFGbVRWbzRKOUFqSEk?oc=5",
-     "d": "2026-12-16 00:50",
-     "tag": ""
     }
    ]
   },
   "AMD": {
    "name": "AMD",
    "price": {
-    "date": "2026-12-15",
-    "close": 415.79,
-    "prev": 408.5,
-    "chg": 1.78
+    "date": "2026-12-14",
+    "close": 408.5,
+    "prev": 420.28,
+    "chg": -2.8
    },
    "news": [
     {
+     "t": "뉴욕증시 마감 직전..엔비디아·샌디스크 '뚝', AMD·ARM '급등'",
+     "src": "초이스경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sWDV4MjY0V3JZcERtWmJ0QWdBTEdHM09yeDZHYmJFRmgtSGRJYnRpYUhsSFZDTEx2R0FONGVzZHhtbTlEbm5iaGF5NERTLVNnSng5T3ZoRjJOdmFxRS03MHFpNmpsODZwWUk3NDExR1HSAXNBVV95cUxNX2IxUEIwOXdkR25YeU1IRmtyVXNVVE5fc1lkbTJQVVVneFRrLUJLcHFNY0I3OTNHVUVxaFdVVGxLNENiX1otSkxDNFhsd24tbExDWXloU0Z2V3JsN2E5amNYWFladktaLWhid1Bjc0o5TElz?oc=5",
+     "d": "2026-12-16 06:25",
+     "tag": "급등락"
+    },
+    {
      "t": "[김대호 인물] 리사수 AMD 공매도보고서",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3FuS3IyTXJHRDBMSzl4NDNLM1RFdDI4M1JSS0tJcHFPMDJWRTFMbmM5WlRrSXR4eTJuRXhoX01sUUdLd2VCQzFhdnFqTlZndVRtcDBpQnQ3cmp4QTJmV2ZQTFk2OU0xY1V2N1hTczNMM0JhcGJHYktSaHlyYVRkYnlGY0hTZ2cy?oc=5",
+     "src": "초이스스탁US",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sQS12cE5zYlFxMkpIdXBVbFhGZk1PWlNRTGsxUzRZc0g5a1dOLTdlRkpUanJndFVUT1lWaG92dlNzWDVrbDk5d1Qta2c1TlVpd1pscXRncFNsRFNDMjNMSjFGTDdxU28?oc=5",
      "d": "2026-12-13 08:21",
      "tag": "주가"
     },
@@ -1785,10 +1792,10 @@
      "tag": ""
     },
     {
-     "t": "Will AI Leadership Reset Change AMD Stock Narrative",
-     "src": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDQ4M3JmdTZveE5vLTFyZi0telk4VUtGdEduS3B5YmNjVW5zUVVRMVNmSkxrYUJsS0VXX2dLOEQ2emZ4dGFUc1o2cU5jOTBpMHBTZXM1djdiNVpFRlB2cWFQYkNRWDNBbU1xRVItSFZ2ZVJKekpuS1lLZklKRmQ5U2FtbWxmV0gybVo2V0NYX01rWUJfN3ZhLVh5UmgxeVBYU1Q4Vkhxd1drMFVyV05XdjRWQWxqUUlId0pjM3ZIWHVxZ1lJWlVRaDlWNHM3Vk5mLWZR0gHYAUFVX3lxTE05YTV6cHhLSHI0aGJrRnBMMWJIR1ZxSDNfODYzV2hCS1IzbGhaVHdqLUt4eDdubnZCbkR2cC1tQTZubVVBMHU4WTRSOTV6SlYybFp1aTJkYjlxTFpWUW45cUdlRWJUdG16eFpEbndqSS1rZ182MFJjN3NqeEQ5M0xKczRSMnQ3b0VTYTNGRDZ4S01RblpQaGV0WXJBUlBIb1o1bWJNTmJhRVdoOHpCbVY4czhRdnQ1a0Rxem9ndWNVekY2SVZCT1NvTjFjSjZOdHBXNjhyUnJDVQ?oc=5",
-     "d": "2026-12-16 03:12",
+     "t": "AI Leadership Shake Up Might Change The Case For Investing In AMD Stock",
+     "src": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGpVcFRmT1Y5X1JEVjFJdlRJNlRBSUpfLWkyRldOeGl5YkdFanpqdU4yMG9PNVhrbElNa3JfbFNMaWIwNDIxZE9tWUc4TTFNSnFSUXAyaHVSTE5nSHJ0TVdUSUJDcG9Wa2VSTG0tNHRDUy00RElLLUxQUFlfenI1WGIwbUotQUpwMjRNNS1fWmJIbWlNSWtwTTFBRlVqUQ?oc=5",
+     "d": "2026-12-16 00:10",
      "tag": ""
     }
    ]
@@ -1796,12 +1803,19 @@
   "PLTR": {
    "name": "팔란티어",
    "price": {
-    "date": "2026-12-15",
-    "close": 177.96,
-    "prev": 175.89,
-    "chg": 1.18
+    "date": "2026-12-14",
+    "close": 175.89,
+    "prev": 179.83,
+    "chg": -2.19
    },
    "news": [
+    {
+     "t": "팔란티어, 뉴욕증시 약세에도 상승…AI 모델 개발 협력에 민간 사업 확장 가속",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45TEJyZHlKd25vYlVBMGt2TGJ1THRTZDY4TFFvOGg0bl9GRUp0MWZyOEJ4enpDYjVHcmF6cnVSSkVqc1Y2UU9hUVFfYjA1bnc4c0dreXdUbDBjY2kxbnJ1VXdGVlZvUEE?oc=5",
+     "d": "2026-12-16 07:56",
+     "tag": "급등락"
+    },
     {
      "t": "약한 모멘텀과 매도세가 우세한 장중 흐름 속 팔란티어 주가 상승",
      "src": "Traders Union",
@@ -1878,16 +1892,23 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBY1BOTVVuRmNOREw5aUJrVkhnYi1oTnBuUUpqWTVwbzNaNWRPMW1lLTFvZEpmZjc4ME5BSDJtS09ST19ndXBXeVA4YXVBYkstU3JVR3lPMTFFUmxsYmVhRzRUaEdhQ29sWVgzbmphc05FVzhXRjBFMjFn?oc=5",
      "d": "2026-12-11 11:50",
      "tag": "주가"
-    },
-    {
-     "t": "Palantir Technologies Inc (PLTR) 주식 움직였습니다 하락 3.22%에 12월10일: 투자자가 알아야 할 정보",
-     "src": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORDBUUmVUTWtWUDdhdlM3emd0MHRhaml6dTB2OFlsUC1YRFp4MjNNMUFzYmVRRHFzU3BWdFpucmVZN3BkT2JoSVppblprc1NKM3lneElsWkRKejVwRWdSRElydVF6c1JWbF9vWHBpUFNrOXI5TEF1RElMU1htNE9HZnR5aDRrM09UVVpwNjZjcw?oc=5",
-     "d": "2026-12-11 04:17",
-     "tag": "급등락"
     }
    ],
    "gnews": [
+    {
+     "t": "How Expanded Palantir Partnership Will Impact Zeta Global Holdings Stock",
+     "src": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUhGbzdxUzE2OEhYYXNzenMtd2t3VmRtQ3hLMVFJRUxsSDNheVpqOTRsdFcxUkhSbnA0MGFPRXA4bHAwdEduVGhJT1RGRmVJZjBjOHB1dzdwb2J1MUZaXzhpT29GdG03RWpfVVdnVnk3ZUZucjlDRVlQMkJlYllJX2Y3RG13dHRjTUhwLWs4NlNMTUVxSGRudGpqRzZjRjJyZC1uSElCb09ydVpVdmI5dF8xTk5SVTFrZFpRaVdYcDM5NXB2ejItaGpHVFJidnBOTWJj0gHYAUFVX3lxTE1NNjNoYnpSRDJTdU9yTGFaU1ctSFJiZHhFUWQ3XzRvMF9fMy1IeVFBWTNva3F6ZXFaVWJlUFJsRmhGMWk5RWhFN0VCZWZNUUV6UXNyUGM0dzg4WTFfbFdsU3hDMDlrZWJScjNNSDNhOFJUMmhSVnM3d2ZvV3I4TEV5RU5ZQzlsQkZFdS1ZNWtBSkxnMmtSUXYyeG1BT3dZdVM3ZkM0Q1hyS0FQYTJLdnA0TW5YZ2IwbnRyTjhvTkhiRnVpOVV3ZVcteWJIZ2x2LWhESWFZeWVGbQ?oc=5",
+     "d": "2026-12-16 10:11",
+     "tag": ""
+    },
+    {
+     "t": "Palantir Price Target as My Top Stock Pick for 2027",
+     "src": "RealMoney Pro",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQTNJendUa0hOdFlhdG5kaG5OcEVxWjJuODU0ZnFXOVJYcEMwdlBrdVdPNzhjc3liYUJOVlZWNEhsbXFUcWkzQVNBdjVqcVRIZVExbGZjWlhxYlhLMDZ6bFkycjE2LXItRU52dVJ2el9MUVJGTEt6cDFZYm5GcHNLM1JrdWFZSU1VR0FCMXRFbllLMnM?oc=5",
+     "d": "2026-12-16 04:00",
+     "tag": ""
+    },
     {
      "t": "Palantir shares climb on Zeta Global $525 million Tealium deal",
      "src": "TradingView",
@@ -1915,30 +1936,16 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTRyaWhPc293UDlLWHhyOE1oaXBieDkwZW02SmdQV0U2M1VSZndyVUZQd3dFUUFSOTFKYlhMTVJrRDNtZmtDUkxRYTA3Z2txYnFOWkloSFE0Z2tJRjgtc1ZyQ1FqaEZMSk9lbklXUENSSENONy1jTTdPZlZzY2o2SkdXVWx3WjZ3?oc=5",
      "d": "2026-12-15 21:25",
      "tag": ""
-    },
-    {
-     "t": "What's Going On With Palantir Tech Stock on Tuesday?",
-     "src": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdEpkVDhSZ3NBenI1Mng1bkowWldTZk1nZGphaGZ6MjZicjFnN29XZmlGYkczbDhYcHNXUmwzWFMzeXd1ckNDLWxXUHV1YjdBTEZoUmd5N2QybkxLU3pXQWE4RUJNUzZBbFFtVE84RWRGa1ozU3ctSXVQMksxSTFhb21zNUYyaEw4V1U5UjlMY0w0Uk12TFNMNEJjX0gyREF6ZUE3c25B?oc=5",
-     "d": "2026-12-15 20:27",
-     "tag": ""
-    },
-    {
-     "t": "Palantir Eases, Setup Stays Intact After Poland Deal",
-     "src": "TradingPedia",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY05BT2liWjJIclNkcWxJblV6ZzNtVU85TlZnbmI2MVJrWXhQM2k3ZzRCXy1CUkIyYnhkczg2ajFscGsyTWhuelozcjBEU3NONDZXdVNyY2VBMEFQdGVIb25SczE4OVl0Q09WZl9LdVd4LU9tNEtkMl9HSExnb0NZOVRIU0owRHgtZG9nckhTUkpObWtTMzlV?oc=5",
-     "d": "2026-12-15 19:54",
-     "tag": ""
     }
    ]
   },
   "PANW": {
    "name": "팔로알토",
    "price": {
-    "date": "2026-12-15",
-    "close": 439.64,
-    "prev": 430.13,
-    "chg": 2.21
+    "date": "2026-12-14",
+    "close": 430.13,
+    "prev": 439.82,
+    "chg": -2.2
    },
    "news": [
     {
@@ -2028,6 +2035,13 @@
    ],
    "gnews": [
     {
+     "t": "Palo Alto Networks’ Klarich Proposes Sale of 47,197 Shares | PANW SEC Filing - Form 144",
+     "src": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQak9taFByREs3MFRBYnNaUmRxaEFGTHBPLXQ0WlR3U0RQNHo3cnJ4a051QjQyZUp2bl9NZ1B2cWVfckxzUjQ5N3M4ajhwenlFb0JiZk9fV2t0Ni1kY0tMaFhka0NGYTd3NU1wM21DNmJxVy1lUDg2cldrS1JNbmlEakY1NnJfa253dFRvZ0VDUl9mWnJZcWx3NTFhVEtLQlRX?oc=5",
+     "d": "2026-12-16 08:51",
+     "tag": ""
+    },
+    {
      "t": "Palo Alto Networks Stocks Rise 3.43% as Breach Headlines Lift Cybersecurity Shares",
      "src": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM2NfMTlUMjVBYVNiZE1VbkNGaXRyakphOUZDQ1JVU3BiSG1jb1BfRTJ5bGd3RVROU3hSTktkRXdRNWkzVGtzYlpzcnpZSVFWOEt3ajU1M3dsa2pjV09UTDBuY25TWEptZzR5YWlCcGd0U3FjV1hsU3RmQ2tyUjROWnFabGlZSjFnUEJndkFXQnNSQzBJNkR3aWNibGNNU0dJMU1LR0wyMF82SEUxdDh2NmR6S05ZSkpVUnMwbkpLa195LTUtWVM5VVJ1ZjZWMUNOdGRJNElXTmc?oc=5",
@@ -2039,6 +2053,13 @@
      "src": "Traders Union",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEJRUmRTQk4xd1d0NHlYSy1FNXVsZEdhT1haNkU1MVRrYmFEbE1tdHI2ZU9mRUhQZ0docnN2R29sSjEyVWtDS29rTlRvenhFcUhjTGQyZzFsV0pIVFVkR3F6cG5aMld0X0dZc2htWmdlS2Z5ZkpodTducmYtMWhPa2hmY2xBNGpsMzhwcnVmcnU?oc=5",
      "d": "2026-12-16 02:34",
+     "tag": ""
+    },
+    {
+     "t": "Palo Alto Networks Q1FY27 Results: Revenue up 39% YoY, margins contract",
+     "src": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFFCUzItT3BFUGFYd1YyUHdnTEVnSkN1MDZCQ0hLazNnSnp2U3hUVy02UW9xQUNWMEFDclQtUUJHSm1IUllMbXBMR0xKdjgtV2VnRnlWTUZsYW9TSXZLdE5TNTB3eU9UeG5Ea19ZRjRucUlaTThhR3lDeEN0a0k3MWZLaGZYVUNaelRjMmNMY0czaFJxbFc3bDJBVjh4Ukd5d0ZnLUtEbzlpLWRJT3VuUlFzV1JKVmZVNHkxMkVDRmdzeHc?oc=5",
+     "d": "2026-12-16 02:19",
      "tag": ""
     },
     {
@@ -2054,32 +2075,25 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmlGU0EwajdiM0J1VVo4MHo4REl1Ukw1WC03Sk1jVl9JWGJVQ2tLNGZGSjZjS01qaUVDWUR0OW4yaXlXLWRKMmMwYkpnNDVwZUNSX1VwTmxUMHpMU3NkdmpnNm1vc00zZF9ibkV5b0J1c3FCeV9nTHJzcFNlUThSbUxkQ29QaWp6Y3dUMm80OFl3akhOd1c3d2dQLWppS0hTLV9YeWhubXB4YTFnNGZKLTd0TXpLaW8?oc=5",
      "d": "2026-12-16 02:09",
      "tag": ""
-    },
-    {
-     "t": "Did The Market Get Palo Alto Stock Right?",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ21zSmNRY2xfYURJMURSVllXVDdicXBmcWYzanBnOE1fWkI0MTVUeVNwdC1BRmppdUh6dDhGbFpoY0RueDdsQjFlT05WZUJUQ1dFT3RReGZYN0VTZk9ReDR6MUE0azRTRk9TOFF3bkU1WjQtWk9yZE9icUVNOUdZVTM3UGFXb3ZtM0kwN0lPbjJQQVdaVXc?oc=5",
-     "d": "2026-12-15 23:21",
-     "tag": ""
-    },
-    {
-     "t": "Is Trending Stock Palo Alto Networks, Inc. (PANW) a Buy Now?",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZSeVVTVVFWSXJhT0dYZnRfaHljX01KMTlfd0hPaHdpMFlYZXE5a0dWVENNRUV5cUlfUlk3YTVScHV3eDhnMFNVN01QOXRoUU04ekw0X1ZMZnlydnRrZGM1a0Uwc3lsSDZKenlpcW5xREtEa3lBLUltSHgyN2NUNXdRVlhrWnN6NUhCc0wyb1BUWEcxaE5rRU9MMW9aRnc?oc=5",
-     "d": "2026-12-15 22:00",
-     "tag": ""
     }
    ]
   },
   "CRWD": {
    "name": "크라우드스트라이크",
    "price": {
-    "date": "2026-12-15",
-    "close": 231.75,
-    "prev": 227.34,
-    "chg": 1.94
+    "date": "2026-12-14",
+    "close": 227.34,
+    "prev": 231.4,
+    "chg": -1.75
    },
    "news": [
+    {
+     "t": "CrowdStrike CEO, 사전 거래계획에 따라 465만 달러 규모 주식 매도",
+     "src": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43RFhEWGR5M1praWp2eG14VUhMNVcxNWY0OWpsT3RPdlpSQjAxdllLaF93eHBjVEl6M01CaC0tX21mbTg2b3dBdUZibG5vNDZCX0x4RnJvbDk1LUhYS2ZwOEExbW5EV1FqVk5feEVNQlZ0eDE0dGxIOWEwaw?oc=5",
+     "d": "2026-12-16 10:32",
+     "tag": "주가"
+    },
     {
      "t": "크라우드스트라이크, AI 기반 모의 해킹 스타트업 노비 시큐리티 인수 임박",
      "src": "디지털투데이",
@@ -2118,7 +2132,7 @@
     {
      "t": "BTIG, CrowdStrike Holdings 투자의견 ‘매수’ 유지…목표주가 239달러→281달러 상향",
      "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWU5NSllac3Z5VnR5cnlrZWtMOHp4YmZqcFFoV1dXUFNrZnZzZTFYY2Itc21HTGdOSFVhUTNKU01wR0EtYWNfY2pwWkRsLWRKMFU0cFhDZ2RFbVJiZEc2VTQ1dGg2NC0xOUdydw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6ZG9nUERLa3AybU1IdFFRTTFSaDYweWZkbVN5cm55Vm5CeFZXTkZudHVLY3hiQ2RuTF96dHJCZmc0czRDWGxCNnkxeGdBNHdMYUpoRFcxSHRvbzlmOWlQYnc4YTJzQVJiN2ZfRQ?oc=5",
      "d": "2026-12-10 21:35",
      "tag": "목표가"
     },
@@ -2146,6 +2160,20 @@
    ],
    "gnews": [
     {
+     "t": "CrowdStrike CEO sells $4.65M in stock under trading plan By Investing.com",
+     "src": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUJ6ZDNOd1NLVngta1lGRTdrTnQzVTQ4V3FnUDlOa0E1TUg1TzhqVkQwWEdRdmNKNklYUUctaW1TMFR0N0liWmszbE80R2FuVkNMRnJIb1BnYjNNLW5oWTJ6MUcwZmZCYUJRNkM4ZUF6aHVCUXZ2RUdfYTBvQTV4ektFMUl3ZjR5NktvVzE2Y1NBZE0tdVpIT3NwNU83cTFmVWxYR2JOVnpJTHZVOVV0c3RyNHZSQQ?oc=5",
+     "d": "2026-12-16 10:53",
+     "tag": ""
+    },
+    {
+     "t": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares",
+     "src": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXFtaXVRU2xuOG1ZTWhtYlZQaUNOYlVTb1VuNE9pU2J3QmRSYmE4c1c0R3luYVd1c1BiMFRMSFlyU2F5NmNZM0tKbU0yNDY0TWdqeWZnZU5pemJSWGJkRjg3U3ZKdm15MmtXdG9GYTFFSHJJV2JTbzhwLW9uOG1SR3ExZjRGMzQwSDFiYjU4NUpPYk9hWlduS1h2UkZaNENpWVltcWZyQUtaa2xYQXJMLTFGTzl3NEszeTA0?oc=5",
+     "d": "2026-12-16 10:00",
+     "tag": ""
+    },
+    {
      "t": "CrowdStrike adds 3%, rebounding after four-session slide (CRWD)",
      "src": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkttVURZdXo0MFF5QnY4R3ZQRVpqWV9VWk5jeUEta3ZHQUo1NGkxaHJ1SlpfYW5oQ2steVFtSWpKUks3em9ORTRvVENNR3V0VkliRGN0dzgyc1EwaU1jRElsMVZ4X0Q0YU9WM3VvSlZsa012WkMxRk5rZWIteFRad00xX0h2Mnl1WUlVcXFfOFNzZ2JaZ1o4?oc=5",
@@ -2172,20 +2200,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM0RFc0h6RHB3WFdvbHBRUnE2N0dVUFUtOXVSRFdaUm1mek9qc1ZCUTRjR0pvOUprb3p3Tmd0NzMyZWg0ZlJtYkZjX3U2Uml0SFVGMW1ackhXQ2F5Y0EwY1ZVR3dNOHBsS0FjTVR4NS0tcDdfR1VsVGJDSEdXTGNsSzQyd3RoRVdqalVudEo0WGVnS1dIeDdHNWpqRzJ1emhPMGVGSHY5Z0F5VGhkdDc4WlgtNFd2a0dSaUlYQjJJSzdEdzRVU0pMeW52d25jNFhPZjdkSU1B0gHbAUFVX3lxTFBDTk1YZmphdmE4SVdNUGRKZEl3bFdoWlR3cTJTRFUxRDZ5R0lvVm9vLWhWcXl5LVh2MENCbUVDa0tBSmMxb2tvV2F1ZGlxUnJIaEpCaDEtME5ESUJiVTlKMDJld2Z1Z1FaUjFtdnZwbWQ1YmhKVkpUTDdrVjBNSWtjejdjZHVpV19EOEg4QjBTbzhVclcwSW56dnBFcjJMY0NsSkZjeWp3V0VSNnZ4b085QlZ0azNyQVhRZkxRSjVLUmV1clNfUTZSZ1F2bGUzdVUtWmE5RGJYOVgydw?oc=5",
      "d": "2026-12-15 13:23",
      "tag": ""
-    },
-    {
-     "t": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0hnOXhfMmdQSTYxM2pTaVFLLVhsQWlmbGtMc25PenZhMXk5UGgzV0QxWl9wMFM0NXlHUExmSDhGaFFhV081aWRTMTljSkc3X204YjdNMXg2NE91UTBIbzRNUXVtbU91RW5vWm9IcFZTZVlqU0p6QXBTcC1mZmpVd29mZkxhaWdIQU52VA?oc=5",
-     "d": "2026-12-15 07:43",
-     "tag": ""
-    },
-    {
-     "t": "Palo Alto Networks vs. CrowdStrike: Valuation Gap Widens as Cybersecurity Stocks Face 2027 Test",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xdnM1WV9ZeUV3V1lPeFJCRDdJTV9KVlpPYUhuajNWNUhHUFA0M3FsMGhtY2xZQ2ZHYzVGUmN1b0NfWFBUZnhRMkdkSTA1NS12alN2blJZYVdleG1wRzVUbF9ablpfTHJiZ1VTMzUyTFFBQXpGU1E?oc=5",
-     "d": "2026-12-15 05:05",
-     "tag": ""
     }
    ]
   }
@@ -2197,102 +2211,102 @@
    "desc": "생성형 AI·에이전트 경쟁, 소프트웨어 대체",
    "news": [
     {
-     "t": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 연동…상품 추천부터 결제까지",
+     "t": "'모두의 AI' 이어 네이버 '버드' 출시… 국내외 'AI비서' 총출동",
+     "src": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DSmdIZGtPbndNMVJ3bXZzN3hGSDE2dzR3V1VUMWRiNklUNFROclVNYnh4S3kwSF9pNk52RTdDdUR4eG02cHBrRG9aQmZxVVB1QjZKdlZuNk5tSS1iRHRwRA?oc=5",
+     "d": "2026-12-16 11:05"
+    },
+    {
+     "t": "인간 직원의 8배 넘어선 앤스로픽 ‘AI 직원’… 관료주의까지 닮았다",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVBUNXg2akRHQ2JoalgxUm9HQkNIQ05LUC1OalgyT1FOdU9oRVp4Wk9UWUh1Ui1tME5Hb3NTQlZRd21YOG94TzFxNjFPTEJMNUdEeWxfQU1feHZSSFN6eHh6NnoxVnhjX0FDV2ZNUlNRZ1FDak5jZHlfNmxxSmg1aWdrWQ?oc=5",
+     "d": "2026-12-16 10:36"
+    },
+    {
+     "t": "네이버, AI 에이전트 ‘버드’ 선봬…일상 업무 처리 지원",
      "src": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YakZ6MTVzMzRaWW5pUmtLV1JCRzBMWDM3TVBGZldRckw3SHBHaEUtRDR3RVlreEcyWEdKbGU2VDNzZ0F0aUFUWHNlTHZrNEJ6ZEZkdzhxdFJaWW8yTlhCTGV4OGs?oc=5",
-     "d": "2026-12-15 22:26"
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1OEFRVGltaGRocXhfdlAzUkJuaWQzRGVHYUxwSS1VNHdkaC15MzdENllfeU5ndHh2ejFKdG5ycEdNLWN5eFBmR3F4bVdmNnJiTkdMclJoZ0dFa3Bzejl2QkZwWlg?oc=5",
+     "d": "2026-12-16 10:34"
     },
     {
-     "t": "세일즈포스·구글 클라우드, ‘제미나이포스’ 공개…영업·협업·데이터 분석 하나의 AI 에이전트로 연결",
+     "t": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+     "src": "GeekNews",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00T2cxVnFpdkxJOGNNNFpTZDlvMGhvZVZiZTJLYk1ZNUxlVGZzeFE3SGZ2SjRnZG4wVUh2cy1HTnp5UmcyUUx0blkzdw?oc=5",
+     "d": "2026-12-16 10:30"
+    },
+    {
+     "t": "네이버, 일상 AI 에이전트 ‘버드’ 출시...검색부터 예약·구매·길찾기까지 대신",
      "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUOWJreHl1OHdmTWN1cHNKWTZRV1libmZOVnIybklXVlVtWEZ2RFhtRTRqQUxGdzYyRExZQzFaSUUxNnE2RkJsTkVJSGJxRkpMZ3RjMDI4NFFyMjBrREhSd3BqVXdXNk0?oc=5",
-     "d": "2026-12-15 20:22"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45SUtUeVE5U3NQdm16dC1UMlhmTmdoSXU1eVAwc25GeW11eVVOcG5RNGt0Tng4c0xtRXNORE9uVVBlbDJMN2gyZDYtU29UQkxUbGhZU0tLckkyekhjZ0UtenZZN3c2dE0?oc=5",
+     "d": "2026-12-16 10:26"
     },
     {
-     "t": "네이버 AI 에이전트 '버드' 16일 출격…피클·메타·오픈AI와 정면대결",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NR240MWVWa0xxaU50T3BwczdueXNKRGJHRF9sRW5ON3lkamZZYS1ldWZNMlA0ZWFqaUxYOS03MGcxcnJtVXg0YUNUaXV1Zw?oc=5",
-     "d": "2026-12-15 19:26"
-    },
-    {
-     "t": "제논, 한국가스공사 23억원 규모 에이전틱 AI 사업 수주…‘답변하는 AI’ 넘어 ‘일하는 AI’로",
+     "t": "라인플러스, 코딩 없이 10분 만에 AI 에이전트 구축…‘액트엔진 AI’ SaaS 공개 베타 출시",
      "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jU3Y0WVRMWG02SGc2aFJuTkMtLUltZ3E5NU9FWTJGdzZqYjR4VTUxbkpTMUZqRlVSNGMxSjloUVBWNnRsQzExeFhTOEF3U1d3SERQQ0QwOUktX2F1a2p2anZXejA1c2c?oc=5",
-     "d": "2026-12-15 19:08"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qUjY2VlBaeTZCX0hQaFV2T3JIX0FtNEYyQ2FsbnJuZklXcFI5RGFBTkNmQ0VxX3E2bTR6OGI5Sm9BMktzTDF6U1BFcU5jRnlXdW9aa0h2aktvOW9IY2w2T2RINWp2Umc?oc=5",
+     "d": "2026-12-16 10:21"
     },
     {
-     "t": "HPE, 엔비디아와 에이전틱 AI 인프라 강화...기업 AI 에이전트·데이터·토큰 비용 통합 관리",
+     "t": "구글, 개인용 AI 에이전트 공개…메타·오픈AI와 경쟁 본격화",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aYlIzTWEwTkJvdEFfVDhTTlJhX2xRVVFabjJ6RkVfeUtoWGhhQUFrR1JSOTI5N2xJTWlobEZuMU01THpQMldaUFVpR3k1d1N5MEVpNDZ4Yi1lQQ?oc=5",
+     "d": "2026-12-16 10:12"
+    },
+    {
+     "t": "솔트룩스, KT ‘이음큐브’ 공공 AI 에이전트 개발·운영…공공 AX 사업 확대",
      "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOTlSQV9GUDRrMkJCbTFfWnhFNlJvbFY1dVBYdm9HTkNZUnBUaklWV3I3MnFKSlF4dkJMM0RUQkFxczVUS05VQXUzZGcyb2NhTkhCTzRkdi1sNHdFYXZScnQtX3Z1dkk?oc=5",
-     "d": "2026-12-15 19:04"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNUER2SUhTaTAtLXgzMGlITEg4WWpEU0c2aU05MEoxeTBCYnJuQ1FScWxZN2xHUXpTNEUwLVNvYURsc2pjSTFxcnkzU1RwNm9MUVJkVWF1Qzl6QjNyYUxzRm91cFU1Z0k?oc=5",
+     "d": "2026-12-16 10:11"
     },
     {
-     "t": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-     "src": "AI타임스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSzlmSng0enpra01hNFlYT0d1LWlJYlpTbVlrZjhzSzQwd0xxWXJwRV9ZdXRZbTVxczc4WE9LMDNYd0hlODk4NEphSEk4cER2UjZlbTIzbG84b2FxWFRHWWdiM283SGg0RlE?oc=5",
-     "d": "2026-12-15 18:56"
+     "t": "네이버, 개인형 AI 에이전트 ‘버드’ 출시…검색부터 예약·구매까지 지원",
+     "src": "바이라인네트워크",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQajAzX2ZvRjh3a0w3d2FUQzRxU2lhNXlBWGFOelRxbzBmN01YM2p2TjYzTTdjVlpoRmNTVFdPbHJTaGo4c3BzSkVvYmhaY2JWY0VZVThISllyUXhWYTNTZHVRaWVnOWs1SHl1d1MtM0laejFUelhYUEk0cFZyNlpUTy1wejdOdlFCa2tLWE5hZlpBeHlKTExDdjdzaWlaSkhQTzVlRm1RSlVHdkZmdWpZVEQ3akhvR0o5eGs4NXBxTldteXl1UXZwLWhIX1VTejV2MVhpU0dBMWs5WDJHWDR0a2I3Y0tlY1VLcDlxaHN6WkRMeGpTdDRPQnp5V19CblNQdnd0RDVlcHRkQ1BXaFYwUTN6MUR4M1NUeHFoNUdQMkk0Z1NyN0tBcg?oc=5",
+     "d": "2026-12-16 09:58"
     },
     {
-     "t": "한국딥러닝, AI 에이전트 하반기 신규 수주액 4.6배 증가",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OYkZheS1pUThNdlFoNkxUOUZsQUtDQUJ4X2w1YW1oYmY2YWJrUjdmbjk5OGVyNU5malhsLWFHclotVnBscnU5eW5aZ1VQdw?oc=5",
-     "d": "2026-12-15 18:18"
-    },
-    {
-     "t": "메타 AI 에이전트 '뮤즈'에 카카오페이 결제 연동한다",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yX2ZiWEZ3bnVzQ3VOU0V6Ym5VNkN4QkJIOTNZcXdhWW1YLTFPMGtCTjFOX05wM0V3VmRWNFJGTDJyblBUZ3dPN2x6SGZ1bEdlSHc?oc=5",
-     "d": "2026-12-15 18:16"
-    },
-    {
-     "t": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
-     "src": "AI타임스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZajhfM3NocXQtTGp0elJwNHhwYVpJMmFmb3pjZTRubjdnTlFLUG15QzBZNWNYQVhxX0dOSlljeXVjbU1ibjZqdjJsMXRWNy01aUg1bVczdVh0WHpmaXZMbTBmTmRyODNiUnc?oc=5",
-     "d": "2026-12-15 17:56"
-    },
-    {
-     "t": "'AI 비서' 경쟁 가열…빅테크 상륙 속 네이버 '버드' 내일 출시",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nTl8tNUVPVzlUSnktVG45YlFQVWxDcV9zMXp0NUdNOEVnWDh3NjE0Tkhlc0dTWHQwWk91aXVJT0NuU2ExN1UxNWN6UXY0d2lmanFRT1BwekIwMUHSAWBBVV95cUxOei1vMWlDLUpuWDh0X01HVnhCMU5HVXotaHE1b3psU3U2RXItelo1T2FrRV9Pekk4XzZib3JjdkRWZkFfSlVuVnZXN1lVOERoVHlwQjNqYUlVUXU5R2VGTVQ?oc=5",
-     "d": "2026-12-15 17:21"
+     "t": "월가 \"내년 S&P500지수 10,000 간다…AI 에이전트·경기민감주 주목\"",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03ZG9WWm93TldCQm1Wb0x4VGRUcVRTWlZRUURLSHh5azhLZXN5OE9vSHpVZEFSUEc2cWlVMmE4QXdjWnI1eEk0cWZRb2oxZnR0NldrYjJQQ2NZWUpudGNfNTRIOUM5enkzQW11eldZSUjSAXRBVV95cUxPbXNleTFyUHZRRlIzbjg3SkF3WU9iOG5CUDVKUzN3WEZZdENCTVVXMmxBNTNFMDhFOG5CSXEwc2tGaWRJRHJYUDAwNmJCV29fX3lXblhEY3NqQmhYbWxYWS1raUhYTHo3eTMtWHpmX2FDcVNaWA?oc=5",
+     "d": "2026-12-16 09:41"
     }
    ],
    "gnews": [
+    {
+     "t": "AI Agents Reach Customers Only Where Meta And Amazon Allow It",
+     "src": "Yahoo Finance Singapore",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFVlMEQ4M0ZUZTVRRTNaZDJDRDVLWHI2Q1huYTk4cEtDMVYwdm1kd01IbThYY25WOXdMaVVMeURDM2t0UElOZGhBUlBHYUVMQTlnVDRnWkpoT3Z5T01ZWkVqcm1DbnZEdVdjV3pxUFpXNHBvWFdGd2dOMm9kWV9JeEVOUE4wUQ?oc=5",
+     "d": "2026-12-16 11:32"
+    },
+    {
+     "t": "Startup Investors Focused on Robotics, AI Agents for 2027",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVlGOEpwdWhjWkJhVXgzT0dtWjlhOXhndXNmczRtekFnblZYdG5MRGZySXdvWHlMUU8xREtZT3hfc1FHVERUSkFuYmlLM05wbzZraDNGSzFfUUI0OFlWNk80WjNFV1N5LXQ4WXZ4SFZGbFpYRmQ3cWtxeVBFV0w5MG9LTVFMUXdoWjdYT2lEb3lHTGh4bXlMbTVIWndNQVJHWi1iX2hHMmVTNDVpRnl2cVpSdXlqdnctWnozQg?oc=5",
+     "d": "2026-12-16 09:02"
+    },
+    {
+     "t": "From Static Flows to AI Agents: What Actually Changes in Lifecycle Marketing",
+     "src": "HackerNoon",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFBaVWoxVFlITktvb1VjWEtBWkJhcGp3M0FxaklmQ0lnYzVlUDR1M2tiVklzRzZHek0xZFp5TURMMWlrM2ppdzZTYzRiaTI0dS1hYkx4UW1EUEwzb2hzY3o4Z1lyZmpjZWd5OGE5RjlPcU1aMGcyRFhiTVBYTEl3Qk16Z09LbUp2N29HVGhTTXp6UkFjTUN3OVpwS056TVk?oc=5",
+     "d": "2026-12-16 07:53"
+    },
+    {
+     "t": "Anthropic's 43,000 AI agents at work: The takeaways",
+     "src": "Constellation Research",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5",
+     "d": "2026-12-16 07:24"
+    },
+    {
+     "t": "U.K. Regulators Investigate Meta's WhatsApp Ban On AI Agents 12/16/2026",
+     "src": "MediaPost",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUk4zUHFKR3VrUDV5MUxMX0ZqVzFGWXJEYnR2VERwRjBaSms1MFNjLS1ZMTFzSllKbTNhelJ3OVBHdktzZnZkbUZqTkd0cEVNakR4WG1JcjA1TjZVTmZHRG9acTQzUnB3OUtEU2xicnlJTVNNbkJWWDFhWmNaUDd1V083TDRmNHU0MFhaVEVhZnNWUUhEUnRLaEllM2NsdHJMOEJEUlRvTFJIQQ?oc=5",
+     "d": "2026-12-16 06:39"
+    },
     {
      "t": "Securing AI Agents and Non-Human Identities Across Government",
      "src": "MeriTalk",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTZVcUlZcUYxOUxPSktGUVAyWElBLXdwX0xsenFoalN4SkVGYmF3VmRkZmY4LUpuY3l1cjdWWmJneGtVYUdGOUI3bWhJSkJIX2pZM3I2SXNXQktnRjZ5bDZTcExHN2l1aHd6N0lrTUxSUnF3TFpKZUdqU19sUWZ6akY4Qm92MEpkV2ZUaXY3dmtBYmw4QkpKcXFDdkM?oc=5",
      "d": "2026-12-16 06:04"
-    },
-    {
-     "t": "AI agents are running into a busywork problem",
-     "src": "TechCrunch",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5",
-     "d": "2026-12-16 04:48"
-    },
-    {
-     "t": "AI Agents Will Outpace Executive Control in 2027, New MACH-10 Report Warns",
-     "src": "Democrat and Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbzV6YUZDdHZkdTd4ako2NWR3QXl3SmI4Q25US19JVUN2cVE3cGZQZnl6Zm1yTXM4djd0RlVuV0RHVWhYRXR1dVBCRF9IaWp4RWFnUnN2c0FVcS1XSjYtbG8xUkp4RGN3b21yT1lpNVhuZW1rLWoxQnJING43R0lCZW82azI0ZVZLdVQtOGNzU2tDSzdYNWxOa2U0WExFektSd3dQeGpqZTQ4YWVTUWxCdXJzQVJBN09zYnRxZE80dGYyTDFUckl0S19tMDZHR2pjSlhxbQ?oc=5",
-     "d": "2026-12-16 04:24"
-    },
-    {
-     "t": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-     "src": "Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcWUwSkVXRzIxSS04bGNQdktsNlRiaGRMaHJzbUFueUR2QWlBLUE2azFnaEs5REl2N3p2LWpWaDF5bmp1ZjlPNFc1Qm5HaE0xeUphQ3owX3UyOFluSXJNZDVGOXlXVi1aWW1QbnhZSkNzZmFqeEpJNzBSa2llTDBmRnRjd1dQS2RmdkVmWFhvaFo3dFdldVZqUFF2ZDEwRHRUY00tSWIwZVVlY1NVVFNfUXAtWVFrZmh3T045eUhyQ2xYVlZKLUxNcm1ZUmhhNGNCRG9GWDMtSU1PMHpSZ3FZbjFZaG9VUDA?oc=5",
-     "d": "2026-12-16 04:15"
-    },
-    {
-     "t": "Who’s Minding the AI Store? What Washington Can Learn From the States",
-     "src": "Better Markets",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtzQnN2Q0RXbjVHeDI0c0NMRF9vWUZWVHN4alZ5MnRRNGdQN2NZRDltcjg0VDFqU1VuYWQ2OFgyWmNadU9zSmdNREtRX0ZHaWxRTHZNSUVyQkRzMGVHeFEzRWtmdUQ5b0pWRXkxQU5QbXJpRFphMTFlUDhYdmczNEpHS2Z5eE1WdXd2SC04bkhhTXI5eG51SHJ5UHUyUU9nZ2NUanBB?oc=5",
-     "d": "2026-12-16 03:35"
-    },
-    {
-     "t": "Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs",
-     "src": "Air & Space Forces Magazine",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1NxMzdpeDVsbUxpakRDeGhOaWlNLVhWeDhZSmJ4d2Q4NFFhbzBWbXZMRkJwdnZDdXl2REpTdy1HYnVvYkkzYmRseTNLbmtvYXJKZVpSWE5seUNHTUdqWFVueEN0X3VoblNBR1d3Um44aURKenIzemEwdWZPRU1nVXNObmcxRE9VRmFTcy1PNXR5a2dwdlhFVHN5SVk1d3c?oc=5",
-     "d": "2026-12-16 03:33"
     }
    ]
   },
@@ -2302,67 +2316,79 @@
    "desc": "GPU·ASIC·HBM 수요와 공급, 메모리 가격",
    "news": [
     {
-     "t": "\"수출 절반이 반도체인데\"…美데이터센터 사업 중단에 '긴장' [테크로그]",
+     "t": "[2026 대한민국 경제산업 10대 뉴스] 수출 1조 달러 시대…AI·반도체 성장 속 산업구조 대전환",
+     "src": "폴리뉴스 Polinews",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NVRpV0cycGp5X2owTGwxRmNnZUQtaC1FNnpSZFZOX3EydmhUY2VyN0o4bnVYTG1tQm0zSHEyQlpZQVk4SmpJSTRzZVhHdTJIRzd2NUVyc2pWTzBNdlBKUmI4UWdnb1JhWnZXV2FB?oc=5",
+     "d": "2026-12-16 11:09"
+    },
+    {
+     "t": "옴디아 \"범용 D램 가격, 2028년 12% 내릴 것…2029년엔 30% 하락 전망\"",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RV3ZQaFBUZXhPdjJuUjY4YUM0aUVrX2kyMU5rOVhXa3g2dmo2OTNMeHJRYW43d2VkN19jaEI4TUZrZ3VEYVRhazB4bXdXcUx5TXM3RWMzaWpvdw?oc=5",
+     "d": "2026-12-16 10:52"
+    },
+    {
+     "t": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나 [박신영의 월가 아나토미]",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eXIza25xSnAyaWpDbEg0Q2hDV2o4bzZwZkNLY211TWc2WWw5UExXOHUxdFNWV0V4UExxTDhlTjE5djBMRElqU2ZEYmdoVlM1TUdNTkVXbnZPUQ?oc=5",
+     "d": "2026-12-16 10:52"
+    },
+    {
+     "t": "HBM 넘어 맞춤형 메모리로···삼성·SK 패권 경쟁 2막",
+     "src": "뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2UmxEMndvb2VyMWdYV0Z0eUFmVHhTeXJrT0J2dWpMRkNJZG9fZUJib1NLWXN2X2JxSzRYczJyZ09QaUhXMUN6QnVHRXRpYmlTcDV1bUkxT0ZsV2xwdlVUb055TndFOW9JV3c?oc=5",
+     "d": "2026-12-16 10:31"
+    },
+    {
+     "t": "내년 사업 전략 짜는 삼성 \"AI·반도체 투트랙\"…DX 수익·DS 격차 정조준",
+     "src": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pb1hHek1VdkQ4NERrbFFETGhwZ2lfN0ZtMklFS2RvRVhWdTc1Mk12MFFDS0ZJUHpHSkNGbnFqM3R6bWt4eC1UUUIyc2hNUWdCeFBCV0t2SHE3bHhPcUE?oc=5",
+     "d": "2026-12-16 10:30"
+    },
+    {
+     "t": "낸드 이어 D램 가격도 '내리막' … 메모리 겨울 앞당겨지나",
+     "src": "뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1leHdYTEcwN3drVXhWVHhiSVFGOTBxcGFHcGY5UFBNMzZtYmp6SmJjMHRTUkZ3Y3AweWk5cl9FRGltUWNlYTFmRjlwTF9kS2U4cTlHekxFVjR3Y2FsZXlHNnotdkhjR2lxcDJwYTQ3YVRWbkVpN0l4QWZJVdIBgAFBVV95cUxQSU1UN1pzQW5mWl9zUXpaQVdCUTIxUnpQRW9tUEEzUWJZNGtULVRHdWRmdlFYVERwNEhrbGg4TXZzSDl6elVmcWJVMVVwTW5FamoyRWhZLXRjcmNGazA4U25XOFdrMTdXelNHQzZjRDN0ckVvc0xkWVRRbHQ2TmtHbg?oc=5",
+     "d": "2026-12-16 08:34"
+    },
+    {
+     "t": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그]",
      "src": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcU9nRlNBNXYtZEFDYjVBWHpSektqTThsT0dlZVRRUlVaQUhsQmZjTE9GejRUZG5NckM0NGh4NXhfLXprNDZBVnpUYWpBWGZmWng3dHpZd1FJUQ?oc=5",
      "d": "2026-12-16 07:43"
     },
     {
-     "t": "낸드 이어 D램도 이상 신호…치솟던 메모리 가격에 ‘균열’",
+     "t": "마이크론 실적 발표 앞두고 월가 눈높이 하향… 메모리 고점론 고개",
+     "src": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2bGNFRXkxeHB2eHdWNUJQbXhwcUFVUDdhMTB0Z0x5NUdRc3hUajRtUVIxX2Z3TlM5Tkt4UUFVc0txUnYwbzZiT3VoQUtJNDBFaE5UaXlLM0djMjJPYkpHV28xR256UGNNZjJtb2MtQULSAXRBVV95cUxOR2FneGdNY1RIOUFnODdHX29LdEZnOVFLd2tfc1c1TGRVTjFZTnpHbXhMaGZEMTdTWDR4bnRlQWFzVi1RSXFzY3NyRnRYbTBxRFQ5cXdCOGdIREItVW9EOEYyOU05N2ZBbHdTam85NWFNVGM5SA?oc=5",
+     "d": "2026-12-16 07:12"
+    },
+    {
+     "t": "낸드 이어 D램도 이상 신호… 치솟던 메모리 가격에 ‘균열’",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDZDQ0dzLTVhRzMycnB6SUk1WkZZeFNWVWNBMm5kOWZSbHQ5YmNvNjNMdGN1eGNEUENwdzlsOWU4VzZLUkxyS3FsRml6YzMydkVPd1I0OGtGdEJwTGp5R0FBOVJCUmtiNXhRSXFxcHdBRVNyV1E1Q3VtZnRpdWVsQnRrTQ?oc=5",
      "d": "2026-12-16 06:07"
     },
     {
-     "t": "AI 반도체 품귀의 역풍… 보급형 스마트폰에 '재생 RAM' 몰린다",
-     "src": "얼리어답터뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoemlrM1ktT2Z4SzZrTldRRDhDdWNuNWppVVJ6bEw2UDNFSnJ4V0pmVUJiZURlSGt0WEVCVHhod05FLVJLSk92THBn?oc=5",
-     "d": "2026-12-16 03:45"
-    },
-    {
-     "t": "D램값 2028년 하락 전환 전망…삼성·SK 낙관론과 배치",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0FOLVdIblNCTE85TjhnNi1GUFU5bFMwUTk4ekdPdDU0TFBSY1JtNF9ZYnNMcEZwNWFzTnRheElTemN3M3V0c1dPQ1JRUTV3dnY0ZEZkNW5EckNtRUswQ3pYU2doWVNZUXU5YVNJYTVvaWlXNmVIcU9xX09ZSVY3b1dn?oc=5",
-     "d": "2026-12-16 02:00"
-    },
-    {
-     "t": "SK하이닉스, AI 메모리 개발 공식 바꾼다…고객 맞춤형으로 승부",
-     "src": "더글로벌기빙뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcjlPaDl5UTBrVklEanRQX2UxT2RIeHBYZVFzMnE5MU9kNW1sX0tmel9Uc3BLaWF2UUlia3lSUDJOTTJFeThyNDZ2ckZRYldYclh1Xw?oc=5",
-     "d": "2026-12-15 18:06"
-    },
-    {
-     "t": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14VnFJRzZhZkpjWTFoT3k5TlZWZ2ZzMFVFT2taalJxZ1NkV1ZCTDFMZWZET1pVdG5GTGVTVzdrRWxya0t0RHduTXowbEhQT1NvaGNSblJ1UGtwNUHSAWBBVV95cUxONFNXUXd5Q2lsZ19YOFE0S1djbEw5Y205ZTFTenhqMTdwTDNQdFJHQk9vYnV3emM0YmJ4Tm1kZFFicmgyYXFqZU1qWjdzUGdEM0dtcmxlcnN6MGtNbS14ZWM?oc=5",
-     "d": "2026-12-15 17:40"
-    },
-    {
-     "t": "AP시스템, 우익반도체 900억원에 인수",
-     "src": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0UlU1bEpTVVRSckd4SWJUMkE0Y2JRWjFQMHpZLTlHVTlUU0pZMlM2WmhzMnJfMHgxZFBtdTFMV0NydEZvazNVeGJPeTZvblVOYzFDYnJKc2xacWdncTN2TmJLTjNTQQ?oc=5",
-     "d": "2026-12-15 17:11"
-    },
-    {
-     "t": "AP시스템, '메모리 후공정' 우익반도체 인수...900억원",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wZVp2NmJhYTFFYkJzYTVicC1RaEZ1ckJGRDlTVzV6T0JxWTBtTDhPNjM1bDZUN0FYTldPSTBFN1hvMTIwT3pDYmN6YzZ0dVFjVVQ3REd3?oc=5",
-     "d": "2026-12-15 16:56"
-    },
-    {
-     "t": "[반도체포커스] SK하이닉스, 웨이퍼 본딩으로 D램 맞춤화…HBM도 무료·유료 AI별 차별화",
-     "src": "이코노미트리뷴",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDY25QTWZJNDJ3LUJrX1pXX1Ntam51WVBhV2JYd3M1Ti0tM3RrS2Z5U1lMRDJIUWpxZWl5OWl3Z2Q4eWdVLVFrU29WczE2OERnWW0wbm1kTGszN1RzM044bm01c0RxZFp0WTBpblhqR2hHcUJNQnBZ?oc=5",
-     "d": "2026-12-15 16:32"
-    },
-    {
-     "t": "반도체·반도체장비 | 중국 메모리 증설 제약, AI 투자 지속성은 자금조달이 관건",
-     "src": "네이버 프리미엄콘텐츠",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnlzanlrQWVEQklxRlkxWUxienk3WGVEaXYtSUZsdGVyLVRaR0VHeEtwQkVuS0ctNWkyTC00b2xicktJMFRTSDZHaVo2eEhLdWo5dWlmdl9uTGdYR0NpUEV3elF3bEFBbjlkRmd0RlpxVFYxeVFlZHYyWVFiNWtrQWVKVDE1dENG?oc=5",
-     "d": "2026-12-15 16:31"
+     "t": "2028년부터 메모리 반도체 가격 하락 전망…제조사 '2030년' 관측과 엇갈려",
+     "src": "Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORThSWDdVUVBpdEFGMFpGN2pxdTBJWEdjVERfcGJzZ1ZBcVdtRVdlRXJBZzJBcWtXRWNnMGRtRHFOd3F0YVBYcEF4OVhtdXdWbVZiZTdfSS1sdU5pZFRtOG1VdTFpUjJ0MUZjSE1xWVhrQ19mSWZOeG04RDNNVENmRVhWRVc?oc=5",
+     "d": "2026-12-16 04:35"
     }
    ],
    "gnews": [
+    {
+     "t": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?",
+     "src": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbmtuMGRlSkdBQ1BxSnpCMjN6b1VEaWxiUThzQVg0cXRfMzdqS1JESDlKMlduYXpvY3lZMXo2bVdvaFJ6cjNiY0hhalI0ZFRZNlNwNWpQZnlac1ZPdm8xS3BXQXF1ekdQNWN5eHdrM2ZrQTktS2hpaU15aXB5NmhFQlYxSXBpbGJ5Yi04SVQzeTdfaXZDR2hWODEyQl9STmNMQkhDbW5xa1BYWW9vdHFxVGZnRG9oMFc5bDVWRjd2anU3SVZ0V05pZDdyS045MHlyNWdPOW9rcEkxYkNDYVM3TFRMY0xGUQ?oc=5",
+     "d": "2026-12-16 11:34"
+    },
+    {
+     "t": "Broadcom Forecasts Growth in Custom AI Accelerators and Networking - News and Statistics",
+     "src": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWhnVXRmeDI1LUFQcWc3QTRJbjY2VmFPR3F3YlVMVkc1cnIwdXByeVdodzEwd2NsbWJXMldQZkxFcnhfemxZakRoX3lBM1pvdEgwZ1RBaUVyUU1mVWNfRGltbmoycUVlVW0yMjgwSTJmSmhxWFhhNXJ3ZHd3aXJsOTJMZlZweW03SkdsMzNjMmVzdG5odWpNZEU2bnpWYk4xRDI5dg?oc=5",
+     "d": "2026-12-16 08:54"
+    },
     {
      "t": "Nvidia is offering Amazon and Meta \"buy now, pay later\" on tens of billions of dollars in AI chips",
      "src": "TechSpot",
@@ -2370,19 +2396,13 @@
      "d": "2026-12-16 04:56"
     },
     {
-     "t": "Omdia expects memory chip prices to fall from 2028 as supply outpaces demand",
-     "src": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aTXp2dmRGcGlpR0lxVk1NZDc0MDB6YXVVeV9PdzZETmFETEpmMTNscnRrSEpBdnJZZkl5UEkyU2xMVWtGMXRrWHRUN3lZSXpYbWRsM0RsTWo3d3pMak96Q045TjB5TVBZVU5YMUZFaw?oc=5",
-     "d": "2026-12-15 22:49"
+     "t": "Sixth Street's Alan Waxman: $200 Billion in AI Chips Are Sitting in Warehouses Waiting for Power",
+     "src": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zY3QxUW5aOXQ1VDFKNW5OV0tkbWJXWUpieEtFU2hjYjBCUmhTMmVRbng5OVo1Z2VSb2daeERuZHVyQnZuZXRDVG9Vem5JOVg1M3pYNkcyU3FIMFU?oc=5",
+     "d": "2026-12-16 02:08"
     },
     {
-     "t": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORk9kYmpYLXVnMm52Wmd5SVhPY2FsVzVQZEZoV0RCeVhyNVlrWW5UUm9qd1F3cHN5aUhCazhiSFhtUm50bUVWaDdpZnN5NTJDV1hjaVhXY2FvZTZqVTVTdnJhcUZzQi1QUGxrOVFSYnFha2gyZzN2dTNyQWNPdDhFQkdvOGNmdnBvdHcwQlhWcjVIdzNqNFV5WDNHRk9HVlNLbU9nWEw2Umlyemc2M0pNXzhXZkI3cG51T1g3SU5B?oc=5",
-     "d": "2026-12-15 21:20"
-    },
-    {
-     "t": "VW Lambda 51° Chips: 0 Partners Named, Tesla Link",
+     "t": "VW Lambda 51° vs Tesla’s Playbook: 0 Partners Named",
      "src": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb283Nm05T2V3Vm1MMkFyVmItNEN5TDZDbENHa2ZsRUpBSlFPdHBuUzVQNWVYWTRKRjRfUjFCWmpVZmt5VTdESnQxUDBCa1FMYVlxRzN4Z3Y5UWhZeWpLOGNzd1dYMjBSZDFnZURoUzJ2VnBnLXBVam5VTXp3NFdpbmwzbVJXMXpYNG9LMg?oc=5",
      "d": "2026-12-15 19:16"
@@ -2392,12 +2412,6 @@
      "src": "electronics.economictimes.indiatimes.com",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjdvbFRDOTlUQ0daTlpHdGpHaHZxWE5OWVJfWDB3cnBaZF95a01qcTgta0JpaWtFaFo3LU5VWi1uZVZpbFU2RGVDOEpENmUtYXlyZndSYnZFZmpzU3BYeHBtNHVoQXVhNXp6SE83c0VZeVVkY2dBN0FFWHVtMXdNbnFzQlhITnVrNEZMMDA1TUVvMnBCMzhTQ3ZsSjlwT25fcnB2clZGTEtaeXUxTk5zOWhZQllSZjJVZjRSRGQ1bS0waWo0c09UYU5BdWE1dnhBcnRsTDhDdS03STh0OXZJQjZlUdIB6AFBVV95cUxNcldPS3A2R1hQOUZWYmhSdDVnRXZUMmtYdUE2MjF4bkZRSmx1RHd5eFAzaGIxTGFXZXZIWG5fS3VKcjRZZldyemk1SEQwbXRrZURJMG5wYk16SmlFUE5tZ3Rsd1RLMzlwS0l5OGFOckFZbkJNTVVjSkFnZ244cGxXYXpsenY2TkI5akNUMnRJMGhISG9RaHhpRDQ2ZHdKTjVKME9oX3NWR1dsUWVlYkVCYU5TMlp0QUN5Vngyc1Q2djg1OGxuUVhBeThrbTV4dGFyeDMtOEJtSnQ5T0JLNUh5MHJPX0ZJRS1i?oc=5",
      "d": "2026-12-15 18:28"
-    },
-    {
-     "t": "Memory Chip Prices Set to Slide From 2028 as Supply Outpaces Demand",
-     "src": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14SWpGT095X0VKa0lZWk1pU0NTVGJ0eUpyRDJnVngtWmdNbU9PMUNPZm1teXBWNG9QWm5CbXhPWG5rMGpqN2Z0TnlFX2hVVlRwaGlF?oc=5",
-     "d": "2026-12-15 17:58"
     }
    ]
   },
@@ -2406,6 +2420,18 @@
    "name": "데이터센터·전력",
    "desc": "데이터센터 투자, 전력망·발전·냉각",
    "news": [
+    {
+     "t": "[HD현대 인사 결산] 이상균 부회장 그룹 조선사업 총괄",
+     "src": "자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1paUhVQmVBcEhGM3liTUtOU3FVSGtwVDhieTdhdXcyaTRENEFyUkhIeTJqT3FSTFU1bjBTUGVyM0tQaTB3TkNIWEJhUGtBNlFsYkx2TFBWNm1oT1NNZHFDa1EzMXhiVVk?oc=5",
+     "d": "2026-12-16 12:00"
+    },
+    {
+     "t": "폴란드 석탄발전소에 SMR 6기…한국도 전환 서둘러야",
+     "src": "에너지안전신문",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uOWR5RVlfLW15b09fWnV2d0E4TU9BYTF0WlpFTVZnR0d1VEJmVlBnZ0c5Umtkc2VLVnRwTENIY1NvUm83UXJDdXdQa29ib09xUkFFRmhJQlFsSV9td2RsSXFHQk8?oc=5",
+     "d": "2026-12-16 11:00"
+    },
     {
      "t": "[2026 두산그룹 10대 뉴스] 박상수·박상우 오너 5세 첫 임원 승진…SK실트론 품고 반도체 승부수",
      "src": "소비자가 만드는 신문",
@@ -2453,31 +2479,19 @@
      "src": "시사포커스",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZEpuTWlJdFAzLVNOZW1BaXJkalIxWGI1bFBCR2p6QjZ6M0w5NUNGOFhaVkQ4azdxVkR5S0gyQU9IN19rNnV0dVdNVlJCeUNTeGEzSVZJRUhRcDhBX0tad0lQeTAyWjl6QUl0ODFDWQ?oc=5",
      "d": "2026-12-15 14:52"
-    },
-    {
-     "t": "AI 데이터센터 뛰어든 K조선…기술개발 속도에도 사업화 난관",
-     "src": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MY3ZLZDh0N1VUM2RQbHQ0SndLVnpka2lfX21pUWVtVmQtRGlyV3JFOTlpNFhBb09xSmEtZFhUN3ZnbU52T1d5UVNDWHN6TXNGOENGdURkT0RsdXRzdXU3TnlNclc?oc=5",
-     "d": "2026-12-15 14:49"
-    },
-    {
-     "t": "한화오션·한전기술, 해양 SMR 발전선 설계 돌입",
-     "src": "증권경제신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0SlNCbmpMU1RzQXRRRTEyME15amFEUC1tR2JYUGdkcjhRU2xocTRIR19pN2cxRHZ1bU8wamNqOGRWeTJWWmFrWGNaYkliSXAwRFk1TDd2a2RWYzlDN3ZBUmF4Y2J1S2lzelFUY0tSX3lrUdIBdkFVX3lxTE9PODFlRHpWNEhEU3hjdUtzYndyVzlrYzg1d2RsbElOWXFfSjJkQUFTSlpyMlBhTTBibjh6UTlqX3U2b2FGa291TjN6dUFReEZaSW54eldlVC1xUy1qYkdybUJZNGNXZjNvWS0tX0pxTFlSUVNVZkE?oc=5",
-     "d": "2026-12-15 13:17"
     }
    ],
    "gnews": [
     {
-     "t": "Digi Power X gives tenant early access at Alabama AI data center",
-     "src": "Proactive financial news",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmJQblJQSF9abFZTUWtRVEw5MlNRQmlFMFZpei1PekREcm9DRTJULU5SdGJ6RHo4SUJfQUZtaVlVc0pYTFJkc1Q2MnA0UmFOaHl2SXVTTE9kSU5id0NMM0Fjb3ZQOGVhcVVJVF92Umg1X3A2LW9jZE9JbFR1dkZkd0U0b0JPeGRkZjFiNHRva1hLZnYxZWJ4STlPTGY3UXVMeHhDeC1qSHJpMzR4MjhsYU8xTnFuWHpvYTlEUkZsOHQ5M0NnZGlnWlA0YmlZSzNZ?oc=5",
-     "d": "2026-12-15 23:18"
+     "t": "Beyond the chip: Powering America’s AI growth",
+     "src": "Spectra by MHI",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0JTQTBMZ0ZEaUNCVk5uUUtSZlpRWVJTT0pidjQ5Y0g4VzRMSExxYmFwbnlIbnJKUy1zbGN5MUxqSWdfOG9NWm5rNV9ZSUdOWEZjeG5wdzlqeVcwSmFaSVR3Qk00Y2lsa0k1d0VjYy1KblhLeVhGNTY3LVRGRDVhbE53cXpocUVja3dWODJiQmZqdw?oc=5",
+     "d": "2026-12-15 23:00"
     },
     {
-     "t": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-     "src": "TechCrunch",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTlV4SEhCbGxIc3RQeFlJdEE5U3pIRXhfOWdINzJ6VF9sNGpYQWNTeXVXUG1KXzlERWdrSUtGdExBc3JyUmlza1FRT1M1M2prTXdsWkk2V0xqdW9yNmlmMTlqRVV1MHFadllmV08xRWpzdGdDU1lsc0VIQy1YcXJkdnd6d2RiZFhJdG9GTjRiRmdaWUVhVkJwRGR1aUVwaDV1T09ka1VmazFzT1F2S2h4d1QtamdVUnRvUWtLU19oeFc0R2c?oc=5",
+     "t": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise | TechCrunch",
+     "src": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OWmhJM0dpNXdtX1AzTzRELWZ1Q3NCWHVkVktzX1RUbWhSdFNFWW85b0l2VlFQdHVkbGU4?oc=5",
      "d": "2026-12-15 04:13"
     },
     {
@@ -2485,12 +2499,6 @@
      "src": "IndexBox",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU0pWRnBnT2pSeEhZNUhmcjlqTnRjYXlKcW5KaTQ0aGhCblhndUVRc1hGRXY0MGdXUW4yNVJrT1JpVVRGRFI1TzFpUXRMR1gwV2JMUW9waVRNcWV1cjViNVd6MWtJMVRFVmJpbHR4WjhtaUxrSU43SHAxcmluQTdPcGJsbTZBNlowNzcxbVVqOUNRRkF6NlByWThZMWlBQ1pjUG5BYW1MUzRKSjZXdTFhWGhhdWlCcWl1a1FNX0VPMkgzcnY0M0hDMTF6WXhQRjNpdWcycmpEQTdUOXZxQWgwd0JQRWVPNkt2b2dz?oc=5",
      "d": "2026-12-15 03:11"
-    },
-    {
-     "t": "Wison New Energies obtains AiP for floating power data center",
-     "src": "Offshore Magazine",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRG9iajNZMEtQYnN6MmNlOWtRNkxOY0lTVDhxRGdvaWhVTmk2UEhFQ240ZUNrM3k0bUhId0hDVzh6UndEYkFtMmtBVjhFdlZoR2N4RjZIVHFEQXd4ZG9vS1Brb1BCRHA3eGM4VlFVX1JOdGc4UVVpNEdyMEVaVnlSRTlpQmYzSTVCYk9LdFZEWFdYcTdJZ0VjcVZOMFhpdXFDaDFaTUZGa190SzZ1aUIyZ2FmWVlGY3NreUhrcVB2djd3TUlXanlrVGNlQ3Z3eGpDZ0p4c3gtVHZYQQ?oc=5",
-     "d": "2026-12-15 02:49"
     },
     {
      "t": "Carson City business expanding; one of five in Northern Nevada to get tax abatements",
@@ -2503,6 +2511,12 @@
      "src": "Business News This Week",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPejloTEQxQUh5V0lueGtHTnE0UEl0SEJHbUZBNlVtUlBpdE13SnJ3OHpZYk5QTU5MajhGMlRSbmt6bHBiLVNMbUlfaXpUeDkwZEdCb3A2d3FkdWQ2dTVVdTNkSFlBZ0N3Qy1zS2lfdm1PRkVHaUdVTVgyZ0g1dEdnSzg1VExNcnF3bDRtWkZoRDU5S3BxMVlGTjh3RHMwcUV6Z1dhREIxTW94cnN1S1BOOUJCeGMzekJNcFAtNi14SEtONHc?oc=5",
      "d": "2026-12-14 17:59"
+    },
+    {
+     "t": "Aalo Atomics wins $7.87M Texas grant for modular nuclear factory",
+     "src": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGJaYUtBMWZueDBhRmQ1ZXlWcF92dS12Z0o2MmhzYjd2a081RjlfZGVSWXp2UzRsNENUeVBjTUhUcEI3cE5hUTdoOHRoLXY4WFB3UE5pZU1GcmVycnBPSEFZR0licWJUeExVRE85bUl2dGYtNlROMXB4cWxwbGpOMUppTTFVR3BOUWVB?oc=5",
+     "d": "2026-12-13 14:22"
     }
    ]
   },
@@ -2512,67 +2526,79 @@
    "desc": "휴머노이드, 자율주행, 산업용 로봇",
    "news": [
     {
-     "t": "산업안전 피지컬 AI ‘슈어포인트’, 엑스플로인베스트먼트로부터 시리즈A 투자유치",
-     "src": "와우테일",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNV0R5dXdaVXRXQkY2SGxXLXh2aktfR2VKeWc3X3gyU3BQdkpMNHY5RlIzQUZJZmRQdnp1d1poVXZHc19MZWVKXzBPRWNXbXc?oc=5",
-     "d": "2026-12-16 07:45"
+     "t": "“피지컬 AI, 단순 자동화 넘어 병원 업무 재설계로 이어져야”",
+     "src": "의약뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wQUNJYklhbUUtamJnNmlSRkszMl9KUVctYkF6NVlEQlZoSFJXWDV5ODBydDRNVzczYjlic3pQbUxJbUZ3RlpEa2FxS0xNTjlmZFFHT0h5NmdzbnlzNkFqRmg2bERnNms?oc=5",
+     "d": "2026-12-16 12:05"
     },
     {
-     "t": "피지컬 AI 데이터 기업 악토리아, 액셀 주도 600만 달러 시드 투자유치",
-     "src": "와우테일",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4YWNVdWExNU1lMHJuQlpEQ0MzeUNIbzEtN0staldaeS1hd3A0c0QwLXdBRnAyVGxac3N2X1hLTnF1aDd4blBRNGQtakVSQlE?oc=5",
-     "d": "2026-12-16 06:12"
+     "t": "[테크스냅] 딥엑스, 총상금 4천만원 피지컬 AI 경진대회 개최",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdmpEVnZzSDlzVVJoOEo5R3lTQTE2TEVFc1lRdEUtNGRVWUtYR3JyaVprSDlpSmlLblNDMDBseHd6eXBqQkdJUy0yeDJKVXBXbjh6SXJKVlg4S0XSAWBBVV95cUxNVEE4aTBON2EwbXg5a1dFTVlkZVJ3MzItd2RZQW1tQlU1SV9YcUxPaXh6eXFUOHV4SmRfX0syZGxpMTNYX1ZkcVNCZmxVYm9rLTVVb3Z5RHFORnZSYk5xcjc?oc=5",
+     "d": "2026-12-16 11:49"
     },
     {
-     "t": "중국 전기차 세레스, 피지컬 AI 브랜드 AIROB 출범…17일 사족보행 로봇 공개",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXhfdU1KZ1czalVNalBpZnI4N0JndDlMcUhwZHVXc1BIVkRuRkVkZTRIRG1Lak9DaEN5aWZIUnZWc3ZzNUxLcFl1OTFfNDVTNGdoTTFtWGwwUjZwTGRoSG1ESUh4OUw1cktpeUZmNmluRko1blZLWkhSSnV6bDhWS0J3?oc=5",
-     "d": "2026-12-16 04:10"
+     "t": "JW홀딩스, 화학·신소재 중심 ‘피지컬 AI’ 사업 착수",
+     "src": "의학신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tUzctNmxveFZfREF4TmZybHBPZUNWZ3hPRHNZTkQ0SzFXS2JpWDhvVWdscU5NejRXYkhLRUtqLVQySmFQdmZiVEF1aExheXRyS1VsZ3A2N3E0XzdReWtsWWMwSjNCNVJRZVE?oc=5",
+     "d": "2026-12-16 11:43"
     },
     {
-     "t": "중국 피지컬 AI 로봇 시장, 2030년 10배·2035년 70배 폭풍 성장 전망",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEZkbWs0QktJTWh1MXJKNU5KQkpBdVd1LURpQVVDQWF0dXRuSVpXc0tfVVVEOVY4M01OWndhcjh0NkEzSjZMdFBLRlhwWm5Hc0tLM1pYSi1yeVVMQkVGRjNnWmZMS0ZFRkh4REU0ZEc2SlpqVUxGNHhTeTRxOUEzcF9R?oc=5",
-     "d": "2026-12-16 04:10"
+     "t": "“피지컬AI 기업·전문가와 함께 현장 문제 해결”…이티에듀, 청년 피지컬AI 일경험 2기 '성료'",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZS0VHNlZVTEVoM3FMSlE4aTVPV3JKOGRSd3Q0VXZ6cG51SGlDYlVNMUVkUDM1WHJwQlJGdkJ6bVZUV0xGZkVGeTNDSl9Vdw?oc=5",
+     "d": "2026-12-16 11:30"
     },
     {
-     "t": "공학한림원, 피지컬 AI시대 미래모빌리티 혁신 방향 모색",
-     "src": "인사이트에너지뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FVUU4R1BPdExwVkFmU2EyeXFLeUQ1a0FGOWR5S1pqVDJwRm1ZMXFVd2I0MFpJdHB0MGFHeTU4LWRkQ0pEY0UyZXB5UEM0V0xzN09uaVdyNGdyY08ySzM0Wkl6bVBIcHPSAWtBVV95cUxOaWUwZnctVzJUbkpaYXRfMFE2ZThIY0pGeko1eF9XbTZraTd5TjhOVDVYRmE4WFdpeUQzMXVZUWxrX3dWcmpsbm1rMzJDNjBHUkRwdTVrUDhDZi1zYzZZOERtZ0xBSnkzek9HVQ?oc=5",
-     "d": "2026-12-15 21:17"
+     "t": "JW홀딩스, 피지컬 AI 사업 본격화",
+     "src": "데일리메디",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UUkh5WHFubTRUNjlFQ0VmYW1jVlN1YVJBNTZoUi1CaFBjcUN5dzJGSkl6Q3l4ZEVqQjc0YVIyZDBnWHJxR2NNNVNsaUctR0MyeHNFR1JZV2Mza3dTajRDSm1XOA?oc=5",
+     "d": "2026-12-16 11:23"
     },
     {
-     "t": "경북도, 피지컬 AI로 제조산업 대전환…대한민국 과학산업 실행거점 도약",
-     "src": "웹플러스뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRHRGR3M4bnNNWU9OdzZGZmVTNVk4ZGkxSUpnU3N3eEdkbWJzbndCY3NvOVROb2lwa1FwdEFtQ0pBUjNkZ2NkakpYazRjaU1uN0dPWnFkY3ZTTUVaN3ZpVjloQ1pSSVB5TVNv?oc=5",
-     "d": "2026-12-15 19:33"
+     "t": "EY한영-유디엠텍, 피지컬 AI 현장 적용 위해 맞손",
+     "src": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DT3JCTllJVUh3LUh1UGpxOUpLLUk5OENvejVab01uSFFybzdHQktaU2YwclA4aVBjRDZ0Vi1LZUszZHpsd3htb212cjd4WDBqaUt3c3I4RU1Va3phYTc0WlNLR1hmMy05aUhSYS1n?oc=5",
+     "d": "2026-12-16 11:16"
     },
     {
-     "t": "공학한림원 미래모빌리티포럼…“농업은 피지컬 AI 실증 무대”",
-     "src": "대한경제",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03TVEwRFZqRmlkRFlfMDJ5cXgzVG82cDRKeFF0a0JLdW5vYUo3OEI2Mm5KdFVwTVdiWkJyMG1VeWNKWVpQNGU0U2w1dTFNS1NTM0g5T2RaZEw4VFBQSFVsYXlJMFN2Vnlsalc4cU56N3E3Z0E?oc=5",
-     "d": "2026-12-15 18:59"
+     "t": "EY한영·유디엠텍, 산업 현장에 최적화된 피지컬 AI 모델 발굴 맞손",
+     "src": "데이터넷",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aeTI4X0NBdUlBZy1aeTRKWU1pSWtSTkVVbEVJdUpIUFdmUERvSVJrbV9RM3RITjBTaWNDNW9qMmNUa1RNOFFQR044eUozZkdRdHJyWTdkRGRmMDh5bmM2RmQ3QmpTMkI0N1prZA?oc=5",
+     "d": "2026-12-16 11:13"
     },
     {
-     "t": "[컴업 2026] 모디전스비전, 싱가포르 노달과 맞손…피지컬 AI 비전·모션캡처 결합 추진",
-     "src": "디지틀조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGJZLTZqcHdEWUlxcnRYdnRLMXBETmdOVjRJc1haY2tVaEZ6TFB2b1NKM1E5V3lxMzREOHp1UV9qMEJwQks1bU9PMHFVeWYyazBJYW5zWG51SlItOFYwU2xTRVh2ay1WM1I5X0h1Y1Itb0lUR2xOZ2E1WXJuZ2VoZ2NCRUJub03SAXtBVV95cUxPaXdUdk9hR25BNDJmSS1aV0Z3SjJBdEdBVGF2bmJMaW9GTEJkcnp3T2VUSDlIdlgyWmNlWE5BR0dsd2VJWFkxR2ZBMUNGODFLeXl2a21vVjBELURfSUdIbEZORFJLS1o1TklnNk5oXzVnbHBvX3B4dTFFS0U?oc=5",
-     "d": "2026-12-15 18:18"
+     "t": "하정우, 거제 조선소·부산항 찾아 피지컬 AI 현장 점검",
+     "src": "연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11dkpWeEswMUpIVkJCOWt5M09wX1YzNlhQcThDbFkxRFhCSHBzdUVnbElsYmdXcVIyRnlNX01nSlZEczRIS0RqZGU2ZkE4MjRhYUJtMms4TGtjWk5LNnpmZ3pLS1BsWjZEYXF5Vm9vZ21LTmF1?oc=5",
+     "d": "2026-12-16 11:00"
     },
     {
-     "t": "美 패스로보틱스, 안두릴과 ‘옵시디언’ 피지컬 AI 용접 제휴",
-     "src": "로봇신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JUEtqWlR3cHJmdnc4VW52Zk9waE55V09xbGlCUzRuOGtVcDk1Um1SQS1MeTRSMFNlSWZRZTRiUmUtZXRJYWZBREVRcHhLLXQxUjM4RFQtb0dLRk5mOEV5Z3F1MlVkR25QdmVYbQ?oc=5",
-     "d": "2026-12-15 18:05"
+     "t": "젠슨 황, CES 2027 무대 선다…피지컬 AI 관련 연설할 듯",
+     "src": "MTN 머니투데이방송",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4ckduU1pBamp4bmVnWlhleWZVSmNkb3A0cG5VMnBkV25aTElOd2JHRlo3eDlHcmVZYTlMWGZWM3dNQVk2cHdCelQzeVdaUVo1TzI3TXlCRU1jLVEtOUo0?oc=5",
+     "d": "2026-12-16 10:53"
     },
     {
-     "t": "현대차, 2030년까지 신차 100종 이상 출시…피지컬 AI 투자 확대",
-     "src": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BWkZxanpIb2tFU1RHWnBtZmV0cVZJNDFEYzFhV0dsWW1pa0JPbXZqRjBHWG1KLXJjOFlRM0hEZ1hLSmpQNjJyZTFZTngtamVoSHhDZ19VZTd5RHRP?oc=5",
-     "d": "2026-12-15 17:07"
+     "t": "딥엑스, 국산 NPU 기반 '피지컬 AI 경진대회' 개최...28일부터 접수",
+     "src": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WWc5c183LWhOaTRzaFhVOUd5NkZoTXlud0dmc1p2VnV6SUZDVWhNT2xiRWtLUUlNSUFNWFE0al8zTnQxSURfLVZCMkI5UFpVek9rS2p3?oc=5",
+     "d": "2026-12-16 10:48"
     }
    ],
    "gnews": [
+    {
+     "t": "XPENG establishes Hong Kong R&D center focused on robotics, general-purpose AI",
+     "src": "Gasgoo",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2JEcnh6R1Fjc01OTFdwbkVXNGJnaXp2UUVSR0E5OEVJanpJNUZFZ1BtYXdXOTFUVzZPeC10UTcwWDBTM1hXYVBJTU14ZzBrMFN0REdRZjB2ZGNMbEszMHFyS3F4TnFDRGJHMWNzMU5MM0U5SFpiWi1ncHM1S293R3UwNUVkNWFzZENkNEZENmRvcHFIZVJlQmRCcUJpNkQyemc0aE1obl9ra3Y2LUlJUFdlRGFlSjdfWDg4WXQtdkhpQkx3ODB0UWJ4Tmp2RHBydUE?oc=5",
+     "d": "2026-12-16 11:40"
+    },
+    {
+     "t": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Plans Make That Micron’s Business",
+     "src": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV3JEbThuR1g3YUZ2M0owelM1SGhJV3oxNXREQVplV1c0UDB1U2g3WG5uZnktRGMzWHkwY19aUVkwZ2hyMzhZX3pxcTcxTlRfd1ByNUd4aERWTTZXYWpCN2JnYzVPTHppSkF3aWVtbFB3U2lEZm1raDZrTldzVzFWVXJ3Uk8wZ21icFRST1Z3NmtKU2VseTlLeTJFcUhMRFBkQ1NaSE1ZeENMblByS3VoWjg1RXJWa3RCdFdMMzlmSkhFOE1NUElmWDk2WnNtRTlfc2NMdjgtTXV3M2tqX3JyaGt3?oc=5",
+     "d": "2026-12-16 09:50"
+    },
     {
      "t": "AI humanoid robot from XPeng could reach Australia within three years",
      "src": "Drive",
@@ -2592,22 +2618,10 @@
      "d": "2026-12-16 06:10"
     },
     {
-     "t": "The age of autonomous technology: How driverless vehicles, drones, and robots will change everyday life",
-     "src": "NEWS.am TECH",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmNXMyY3kxMXZQZnBMb0w1R1FRVmEzNVNjcDlweXdRNGt3dzNDbGZMei0xSGwwZks0dFRTUVl5SFVQMGJKcVpRWA?oc=5",
-     "d": "2026-12-15 21:28"
-    },
-    {
-     "t": "Lingyi iTech Reportedly Preparing to Manufacture Humanoid Robots for Meta",
-     "src": "AI Insider",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWldValROdEhtNGptalVPa3M5Uzh6MmxXVUpMaVJDcWFSZmFOa3hzeFlkR1dEdGlacDZTNVI0ZDJTQ2t6RmxJSnRzOFhDMDkyTDV2OWN1THpkUHdtNWplemxfTGRCVjhCMG9QOGplVDlHdWJiWVpQV1VvZEhqeW1WUlBhZVlqZEkwWkVWWE1QazdBT1RNTlV3VWZxRFAzVDJUWWFGQy1YVE1mUDU5T0NnQw?oc=5",
-     "d": "2026-12-15 20:14"
-    },
-    {
-     "t": "Seres launches AIROB brand to enter consumer robotics market",
-     "src": "CnEVPost",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wNFd1LVdsOGs3cmV6T1ZHWm9kbDZ1ZVMwMEVqOExxeFNXVzZzRlVNNFdoRnhMU0Y5ZkVLSGdPckpDVWlBRVpibzR2NDJIY2dRRHZjYVZLeUR3VlNuN0VseFlMMWpkRUItOWVZN0VBV2tnTnNrVVBJ?oc=5",
-     "d": "2026-12-15 15:34"
+     "t": "Jim Cramer Says He'd 'Much Rather Own SpaceX' Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System",
+     "src": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdTItLU9icjdkMWR0eE02QkgzVDNjcVB5UzJKVk1EWHdfWml4elVuNXdnNVNSTGhQWlpFQVU1WXYxS284Nks3UXUwU2d4Mkx4THVMaHlUMmt6eXhqZmlRM3R6RndLTXBPMk5rUlFVMEFsM1lqMGZwbGhzVGJCUkE4cHo5RHdtMWRfT2NkQnFKN1lYZlF0TW5oVzcycmZwdHRQTDNKdkt3V3VhQ1JFcGhsckxyazlKQnZ6aFQ3ZTVMZWx2SlMyR1puajZNem1DcFFYZ0xEZlU0VGNnSjR5Vm8tOG5rTzhuSTNjRGRtWlRIYU5NU2phTWpLdlRMUjczS3QzaDREWThDN3JGeGZIRkxF?oc=5",
+     "d": "2026-12-15 23:55"
     }
    ]
   },
@@ -2617,16 +2631,28 @@
    "desc": "위성통신, 발사체, 방산 수출",
    "news": [
     {
+     "t": "케이앤에스아이앤씨, 초소형 무인항공기 위성통신 안테나 KC 인증 획득",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94OG9US0JZaGRzTGNXZTI0RklfcWtQa1p6VXYxMVBsVTduWWNnSmM0TjJleXZsQzgzdWk1M1dHWld0ZEpLVEpPT2tVbEVxVFZqY1FjQzg3eHNWSlRk?oc=5",
+     "d": "2026-12-16 08:48"
+    },
+    {
      "t": "한화시스템, 1292억 규모 아리랑 8호 본체 개발 계약",
      "src": "디일렉",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93NWpqc1JlUGltZU5takM2Tk9EM040QVdOdnhrNjlzVWFQY2Q1UUhTbnUwb2VSdTFGaDhVcmJLWUc0MlNIMlc0ZWF4elpDMWlhZnFrSS1LNFZfY1lwQUg0UlEtTHpDdw?oc=5",
      "d": "2026-12-16 07:41"
     },
     {
-     "t": "한화시스템, 12월 위성 수주 4,642억 원 돌파...완제 위성 체계 종합 도약",
+     "t": "한화시스템, 12월 위성 수주 4642억 원 돌파...완제 위성 체계 종합 도약",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYmxURmNZT3VkUFViLTNtb2NoVkdBLTNPeFloOXY2QkkzM1ZsLS04cHg2TTFaQnRUN3pnM0RDSjNIVFo4LVNkZGpKOGJjWHdFOTFwUDVXZ0l1UjVFUW9Nc3ZiTkN2Qms2V19mZUdmaU1peWFHaU9fclZRVlE0Q0lQQ2J3?oc=5",
      "d": "2026-12-16 04:50"
+    },
+    {
+     "t": "제이랩스, K-DEX 참가…주파수합성기 등 주요 제품 전시",
+     "src": "뉴스통",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDNYaEppbDhTbUx4TWZ0VFVXaVNQR3pDNnVNd09pRjRmcElNbEhuRzZadTZrdF9wRjNOc3FxeXBjd1hFU1E0clEyUFBJQ1Z3SGZaQWg2TVZGSkM3VGxfNGVKYmV4ZDBvSUsyZVIwb3I2ZDN1bS00YzdBQXdoT1A4UE5UQWdmajlCRlJvQkNscFdpWVhBMzljemJGUXRhLUpyMy1saGpvZzJ2cUFRWVJkenJjQ21QMnVK?oc=5",
+     "d": "2026-12-16 00:26"
     },
     {
      "t": "[추천주 직썰] 전투기부터 정찰위성까지···실적·기술 날개 단 우주항공 3선",
@@ -2663,21 +2689,15 @@
      "src": "뉴스임팩트",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZXpzZ3FTblczLUZXVU1nQjZxb3pNY1hKWTZqUGhPMF84cUFoaExhUGk3dFdOX0RZU2pWaDY2TTlid2VMTllaYzJ2amxOUXgxM3psWG8zSWhRSzREYlNFdmk4cnNvQjNoZEx2cFA3LUxFZw?oc=5",
      "d": "2026-12-15 06:15"
-    },
-    {
-     "t": "[우주항공 룩업] 파이버프로, 항법 솔루션 수출 확대…우주 상업화 숙제",
-     "src": "Daum",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fSE8xZERwTXBkMXVDRE5iRU5zbTI4TnlTZXdhaGI4OUEzS3dqeHNLZW12blZSdllzWUtaZHVndUtZNHZJUmhvSS1VYw?oc=5",
-     "d": "2026-12-14 18:28"
-    },
-    {
-     "t": "\"군용 저궤도 안테나, 내년 수출 본격화\"",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVldDSlM3YlViSW1FdXA5V2dnbG5GOGhyMGhFYWlGOUpYQ2JUaTBTVzZtYk8tQ3A5V2tzWENhcTZ3UDJRSnRqVmNTa21XM1ZHSllOWm1obzhFUQ?oc=5",
-     "d": "2026-12-14 18:04"
     }
    ],
    "gnews": [
+    {
+     "t": "India-US pact: Data centre buildout wins, telecom exporters await fine print",
+     "src": "Communications Today",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmtaUmpDdlY5NHdoX0o0OW9wSHlwa3NESFpjS0pQWXNEQS1sNWpRRzlSSktjakx4VFo0VGZxUi1weXJvQzFqWWg0WmJZRzVBeGZoRmIyeFZDNVpmbjFMUzJETDdZc05DLTZOT3pFRjdmZl9waG0xTTc0dXVFaDRjVFFiWmh4X3pRSUJ1NktoazVOYUN2Q3NnemdfeGM5VmVscko4V09ueDJ4YWhTMTJvTWEtWQ?oc=5",
+     "d": "2026-12-16 11:54"
+    },
     {
      "t": "Gulf oil flows near pre-crisis levels, says US",
      "src": "The Hawk",
@@ -2697,22 +2717,16 @@
      "d": "2026-12-15 09:00"
     },
     {
-     "t": "Akash vs HİSAR-O+ vs Buk-M2: Medium-Range Air Defence Compared",
-     "src": "Envanter Medya",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsMEJqYmNvak1YR3RKako0RWNtRjFfcDhPVFY4SHRuZEhzLTBPV1pGMUd1YmZGQkJEWjhyOFI5cEVlOTBKMGZoVWxOeUZuRW4tQks0RHJoYlBiT0Jpd2s2YXd5SC1ITGl2XzlhcFpNYXBvNktBb080?oc=5",
-     "d": "2026-12-15 03:52"
+     "t": "Iran and Tajikistan explore joint satellite projects and space technology cooperation",
+     "src": "TV BRICS",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2t6WkVaR0o1Q2pTMExsbXhEWWpBd0xiNHJJeGtzUmMyVTBjelUyVUY2SlpFMjVFcU9JcEN6ZFhDVWtGbXFFT3Y3NmI0dE1EUHU3aVlra0FrZE5tYnlhbFZrZHp0MkFpUGJILTBMaEhMT3ZxSnVSb1VWZ3FIaklBYW9KeURHUHpPTmk1RVVPU1pyVFZUdDVrMmpneC1iMVB6MEV0ZVlaOXZjTVZhbVMwRU8tdW0?oc=5",
+     "d": "2026-12-15 06:00"
     },
     {
      "t": "“Beyond Arms Exports to Production and Technology Cooperation”: South Korea’s Defense Industry Expands Its Middle East Push, Accelerating a Shift in Global Defense Competition",
      "src": "economy.ac",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYlBUY2JTbm14QldJN3FBMlR2UHRXYWZFczEwRjdPUzAwMVlVX3hBOE81QmpraTNFR2t3ZEJuT2gwbFJMNlFtbzg0eDU3TnFxekpnVmNCQzZlUQ?oc=5",
      "d": "2026-12-14 11:34"
-    },
-    {
-     "t": "Why Germany wants weapons capable of hitting satellites",
-     "src": "Envanter Medya",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QOGVFLVVaa0xWMHFLaTk1VHpfTU9USlctdHN0eVJaelIyd21iWjA4ek1HcWpzWk9UNVI3QXlNQnM0NHpLakJWTEhTbE1RVHo2Mjk0RUNRby1NWWpfekFlUWZDV1YwaHVOR2tXVGlZMkZIY2YtTldBNzVZRnZHQQ?oc=5",
-     "d": "2026-12-14 05:21"
     }
    ]
   },
@@ -2721,6 +2735,30 @@
    "name": "바이오·헬스케어",
    "desc": "비만 치료제, ADC, AI 신약",
    "news": [
+    {
+     "t": "[2026 바이오 결산] “기술수출 넘어 FDA로”… K-신약, 글로벌 주류 시장 문 두드려",
+     "src": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kN3Y4RUhYTFJteUdaNTNDbUZGcVBmYndmTDFmREdIbXpKZUJpNHJTdHZuRS16UEFVS3ltTXVSb28wTXpTekFNRVF2MEI3VHEzYWxvcm5TbzhrQXV3SFdKeGJhM0s0WVd0c25DRTNsSlLSAXRBVV95cUxQQ3N4YmEwYzYwUHp3N1RFZndEalMtUnhLMkptMlIwSzZKS1YxSjU2NmRqaWFvUTZLazBna3lWN2VXeDdIc2MxUm1idkloUVc3MzNVZ2ZZU3duZUE1RFlNNFpXR0haM0xxaWY2djlyM1Vfc1p0Nw?oc=5",
+     "d": "2026-12-16 11:22"
+    },
+    {
+     "t": "아스트라제네카, 美 리듬 최대 15조원에 인수…LG화학 비만약 ‘주목’",
+     "src": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1lmNENsZnFKWHl6bVhsNmU5SE0wRnJoaTJCY2FzS2xjTnhUMllWbFNvNWVZNndoNDhYX21NWWh1cTdVeHlCcWk0TGFFQkJic1pyYm1QeXUyWVEzc0NtWkFjN3cyMGh3djRlV296U1lIZTVjdmZBZDl3ZlpyS3FjeA?oc=5",
+     "d": "2026-12-16 10:04"
+    },
+    {
+     "t": "대웅제약 자회사 기술수출 '순항'…美 파트너사 2600억 투자 유치",
+     "src": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16SWpLTXF2bDNEbUZpSTk0UjRnYjF2VjlYaTNlcUViTGFOTlVmNmxNcXBBcGRWVVJTQ2Q3NVl4dElWeE9ZRGxaRkJTTkwxQUdYemFPaUNsLU92d1JCOTlSNlowQQ?oc=5",
+     "d": "2026-12-16 09:13"
+    },
+    {
+     "t": "AZ, 리듬파마 인수 초읽기…LG화학 희귀비만약 품나",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZjlkaXFNQm5SeW9BdGtwZTg0LWtKaWdPaTZHOFdFTWdEYjZFNUY0MFdlU1pGQmpCVklaak5yRmRFcGgxYmFGSkE2X0RjLWpwR0c5ZHFB?oc=5",
+     "d": "2026-12-16 09:06"
+    },
     {
      "t": "[2026 바이오 10대 뉴스] 글로벌 기술수출 가속…CDMO 영토 확장·신약 경쟁 본격화 By FinancialPost",
      "src": "Investing.com 한국어",
@@ -2734,55 +2772,37 @@
      "d": "2026-12-16 06:32"
     },
     {
+     "t": "[2026 결산-제약바이오] 대형 신약·기술 수출 '환호', 14년만에 약가인하 추진 '걱정'",
+     "src": "포인트데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hZzYyb1JFTm1GRVVHc2drMmEtVU0tRTVSX3FoQ29SZ0EzUWphNDFxWHBWbTRSRU0xS2dXa29QMW5xVGdoM3lRTWFaRWl4QmEtQTV2eWRHaVdLdU11YzRIcThUaS04WlNfOUVMY2l6aFrSAXRBVV95cUxNaDFmUEpvV19wR01GWExrRzJ0TmJyTWM2TWMwNHl6TVhRRlZPQ20tdFRwRnVNMXlZMF9yWFZVQTl6SUQ3djFSRlhVUkRhNHhMZGtnNTY3V3M2SW9tZjBtOWVPdXJjUEZZelN5ekEzcGpFT1cwYw?oc=5",
+     "d": "2026-12-16 06:00"
+    },
+    {
+     "t": "AZ, LG화학 파트너 ‘美 리듬’ 15조원에 인수…희귀 비만약 ‘이므시브리’ 확보",
+     "src": "더바이오",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XV2ZfRFNEMEVRYnJmVlI0MGdEMTdrUWtBTU1pQ1RNZC1hVUJqdTQyVWVvYmx4RTJqc2xhU3BRcktQQXZpYWhtbE43dmtlc0VqLUphMzI3M1pkdmxHdE1zNjdpNEhYRkV1MmduVNIBcEFVX3lxTE5VZVlWVkpGMHBLQXpMRGhWUHRYRWlxUzFMV1lzU1FaWGlfLUVxVDVvVTFnVnA4bDFiaVprTy1XUWpBaW5Eal9RRUFaTi1jUW5IT2FhTXN3Y1Q3YkdKbl9tWDVrcC1GeVdZWW9BOTVjUUI?oc=5",
+     "d": "2026-12-16 06:00"
+    },
+    {
      "t": "한미약품 이번주 '수장 교체' 이사회 …내부 출신 무게 실린다",
      "src": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMNzNXMHZsT0ZnLWhiRzdsVDl5c1VLX3oyZFZ1X1kxMVFHSTN1NzhHeE9NVWdBQ2EwRno1WWI0MnhlR2lRUnh4eERUVmVlMEtMTUVBcW5Hc2hIaGpLd0VrQw?oc=5",
      "d": "2026-12-16 06:00"
     },
     {
-     "t": "ADC 투자 3년 만에 첫 결실 … 동아에스티, 글로벌 기술수출 재개",
-     "src": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SYnU1bVlPd0Z2b3M3TWhjY3lkZXl5UEZ6SGFodDlNd0UxLUd1N1lpZjdZa1h6M0UyRWRuSktYQTA2X25PVmZrRGRFQTBfVnc3NnppVWw3RzQ0RlROVjI3eXNtWG80R1B3OWtEc2liVXpGVFBZNGRScHgwTdIBgAFBVV95cUxNSnZEOUpybjR1RVg2bFFkRUdLZEZfR0pIVlN4cEhWTWtHZEFsbTFjUHBQYkxTRjlEMnU4MDJpcTJxbDQxNXdTeFVzUE9wMkgyS1poV2puVUFDSFhZSnVGbHVFSzJkekFuTkdqMWV1c2N1XzJBdkItM2lSZzlqbGh6LQ?oc=5",
-     "d": "2026-12-15 18:18"
-    },
-    {
-     "t": "앱티스, 美 화이트호크에 항체접합 플랫폼 기술수출 체결",
-     "src": "스페셜타임스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16dGJfU3dKa2Z0cWhEVkY2U29uaU81MXMxLW1KYVFKYnlLNkR5aWVTS3Foa0FJVUVhYzNGWENORndaM3VuWVBYbEZRNzNQalRQejFrQkl0eFY5QmxBNWh0N2pOamZPQ1J0QkxTU1gwZEdyQzA?oc=5",
-     "d": "2026-12-15 17:58"
-    },
-    {
-     "t": "아스트라제네카, 美 비만치료제 개발사 리듬파마 최대 112억달러에 인수",
-     "src": "메디컬투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13RXVxWjRNMURaRnktQk0ybHVvNEpGTVphWjdXQnlMdUFRTHpnNzRzdHhIRUJVekZwWHVGRkhQYTBxMlh0OGNVYnUwQWtEdjVqYU44RWNKbHNxUGd4dTFONHk5bmtYZUhVR2xRcA?oc=5",
-     "d": "2026-12-15 17:00"
-    },
-    {
-     "t": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOHMtTVdZWjVMTnB6Z1VWTFUtRGVBX2dXUGhRTFJjWW9YRzMtU2hiVDk1S3V1MDVwV25LMUVuenF6YllQVU1qNnU4cW1XWnlYaEJEOEM3WGxieTJhX2gzakFOMVRRVkttZnfSAW9BVV95cUxNYXNuaC1ocURIRUZ3N3NIa2hqaUx5SjRPbWpvbVJyZExiSldLTy0xbzMwX2FzWXBrUE9MVEdQS1FBc3psMk9tNDNzUkRoWXZreXdyUUNGOGZuTGlfZ0d3Z2YzVnhFQ29MZE9PNFlHeWs?oc=5",
-     "d": "2026-12-15 15:12"
-    },
-    {
-     "t": "AZ, 리듬파마 인수 초읽기…LG화학 희귀비만약 품나",
-     "src": "데일리팜",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4ZjlkaXFNQm5SeW9BdGtwZTg0LWtKaWdPaTZHOFdFTWdEYjZFNUY0MFdlU1pGQmpCVklaak5yRmRFcGgxYmFGSkE2X0RjLWpwR0c5ZHFB?oc=5",
-     "d": "2026-12-15 14:11"
-    },
-    {
-     "t": "AZ ‘14조 빅딜’에 웃는 LG화학… 비만약 기술수출 결실 맺나",
-     "src": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mU2lHa013bUpoZFJBRGJwc3k0VjNMN2l2cTJBN3hzR2FBOU02djZobHRBV0FIb01TVDhWYTBwUWRqMGpla1haUUVfelBDX1lFQ1BZSS16dWFxbnRjdHh1STRvcU1WN3p4UDUxQVdCWjXSAXRBVV95cUxQQUZoLUp4MWlET1hrbThjSlpLVGtrV0U5Y3NqWl9IdHNVVk81NE5MTHZtQW4zZGxJZU94NWV6SndoVERqNnJuaHRyZEJjdDZuajBkVFRMM0Z1ZV9iYm5Cb3U5eUhmZUpBMkVxUEdOU3l2UWdUUQ?oc=5",
-     "d": "2026-12-15 11:06"
-    },
-    {
-     "t": "\"제약바이오 기술이전 세제혜택 체급 올려야\"",
-     "src": "비즈워치",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94ZFNuYkRXalVrVVVEajRVYjBXaExwTlVlcGZzd0NFN01sbmc4blJpV0dpYm1falJZREpWNFpBSFZYSmkwV3BmNmNsWnJ2TTFLZllBZVBUTW1TRWNVQThxZGE2enBERzhQNGROa3VPbw?oc=5",
-     "d": "2026-12-15 11:00"
+     "t": "기술 수출하면 대박? … 빅파마 찬밥 대접에 우는 ‘K-신약’ 많다",
+     "src": "메디소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lVDJLMnpJY0xEVF9PZVp2TWEyMzJnZHM3eVRtY0NlUFVJX0d1cFRzS1NycFg0TllFLUFoM3M3MlF3dWlzanJ2QTlTNGY5NG0xTGNmbndxT0ttd1RuMHZrdXF1WS1FTU9RVzZ1VlNyeTRqZ9IBdkFVX3lxTE1VOWJvLXJnT3FOQkpFcDlLVlRUNWlVRTgwbTNfaFVYZjVuR0d0WWV2cXlpbXBHN1FrTjZMWnlRNzBYS2JrT1ktb1o5NU9GWnVUbC1uRGtlZHBvOW1ad2x5R196NlFEMDdkNVI3M1dyLUhzUEM5R1E?oc=5",
+     "d": "2026-12-16 05:19"
     }
    ],
    "gnews": [
+    {
+     "t": "AstraZeneca Nears $10 Billion Rhythm Acquisition; LG Chem's Rare Obesity Drug Royalties in Focus",
+     "src": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KR2h0bF9NczdPeWs4TmRWY2RQVU5RQ2hBVDVXeVphU2U4TVpiSHNsOEJxZ0RtZHN3cmh3SkhRVmZveWFIajFBSnF4OHpSNW55Q3c0Z1dOaGljeWRIME92Y2JHcUJuNjhnLUlpV0VtX21iNml5SGc?oc=5",
+     "d": "2026-12-16 03:16"
+    },
     {
      "t": "Chugai taps Frontier in $1B+ covalent cancer drug discovery deal",
      "src": "BioWorld News",
@@ -2796,10 +2816,10 @@
      "d": "2026-12-16 00:31"
     },
     {
-     "t": "Erasca advances PRMT5-RAS combo strategy via $520M deal for Apeiron drug",
-     "src": "Fierce Biotech",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmRqU3JaTVViREc1ZkU5V2lscDRvcVlnX3FmcHhya01wSW9zZ2JfMmdhN3pDbGk3WHJVc3JvMV81eFZzbjJ2V19UYXBCX1lwSVdLdWNGWFp1S0JIemZMVkVDdjVYeUdwQ3htMy1rWWpBeUc3dVlNaUxwelp0TzZrc2szamRFZmtrcGs2cGZuVDhZNk9oSm9UcGRKTmdHQ19CY2Ew?oc=5",
-     "d": "2026-12-15 21:50"
+     "t": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXpYaGNwdVlWQ1BKaVlaTE8tbVN3WjkwODQtNFVDYmM3XzhLU2I1SFl0SlBnNDB2Z1RCZ2lWLTdacWF3b3pCY3hXU0ZIT1VrNUNBdEVocVZpWHIwMG5ZV0JfRVA0bHZjbWNsdi1vbzdTVmFoQTA2UFpPS3dIalpKSkthYjludknSAYwBQVVfeXFMTjFEeGMxTTluOE53MjNqZEhQLXJJazgzam9PRHBuYTlvNm1oYlYxd2tjeWg2dG1BZ0k4UklxaEZOaEVnSW1rakk4LTFiOFdzdXZEN004MHJmcjdTdjFTRlV4M0hWcWJyVkdWc2JUTUlnOUFCcGc2MjRxQzdCVWswcnhjdGhnVHJTY3oxdVI?oc=5",
+     "d": "2026-12-15 20:07"
     },
     {
      "t": "Chugai and Frontier agree $1.046bn cancer drug discovery licensing deal",
@@ -2812,12 +2832,6 @@
      "src": "Barry and District News",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd0JUZGg0cE1kejZhd3JYazZFeUF4eDUzM0hMN0laV0NfWWZjSGNHZnBzcGtIRDltSmJzN1lHTy1wZmhmN0YyQVhUbzBtd0lUd1dNSGk4eEd1d3A5YWhvT05EZVpKcnEzWmZ4ckhwX0pwVTQtMXU2Y1cxaWVGVjNrM1I3MFFUdzJ4Y2lQWGdiam1CSWJlS0FBOTdZLV9WanBfVTBKcjVrMHVWR2diUXVLS1R5bXhYaHlhbFlPS2VHZHFXZElRakM5dm52WFo?oc=5",
      "d": "2026-12-15 19:01"
-    },
-    {
-     "t": "AstraZeneca will expand its portfolio of anti-obesity drugs through an $11 billion acquisition",
-     "src": "Oninvest",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk85SnVRRlJDS3lyUHBaUExFb1l2eVl5bko1UmVnRUg3VExpeXIzRElaa25lUkRYdTZwVC1pQmE0ZWpQOGxTVElHUTZCMVZETjNqRHVsVGhpTDVoeUdBcTdVQlRfSFQ3TTIyb1Q5dG1UcEJ5ZEt0YXFweExqdWhmRWM2SjNFODBJdjJlcWVUcXl6eUd3ZWJCWm04TUNDbHJUYV93bGg2ZW1BekQwR3hWMkVwVlc5N3ViTEliZzU3dWFzRnM?oc=5",
-     "d": "2026-12-15 17:51"
     }
    ]
   },
@@ -2932,9 +2946,39 @@
    "desc": "양자컴퓨터, 광통신·차세대 칩",
    "news": [
     {
+     "t": "ST, 포르투갈 PICadvanced 인수 추진",
+     "src": "https://www.autoelectronics.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mWWdQWEdTT0FwNjdmMUYwR0lPLXdUQm45bWIyd3o4U2Rfcm1LcDlQZ3V5bkZYc3I0andvUHFHRW8tdGczZk5jT2lHUlBCejVaRGFVbG5CZnVTN2l2a1U2SW5yMy1JTWxoS2VDQzUwVkdpUy01?oc=5",
+     "d": "2026-12-16 10:46"
+    },
+    {
+     "t": "ST, 포르투갈 PICadvanced 인수 계약…AI 데이터센터용 광 엔진 사업 강화",
+     "src": "MFG Inc",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdkN0ckNZb1dtNTdZT240WUtsbDBEQlBJVHVLQ08tVHdhNGtUck9lNDBINk9zUkM5ZDBwQ0R6VFF6TnRnMHJVTDJ3bllkWmJ6c2xIcklEMEhnTDI0T2NVTVhzT0NlQQ?oc=5",
+     "d": "2026-12-16 09:26"
+    },
+    {
+     "t": "ST마이크로, 포르투갈 광통신 설계업체 인수…AI 데이터센터 광 엔진 기술 확보",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQS1jbnhkdzBxbjVjZlJkZmpVV2M4T0JxbERKNG1zbjVRd1pwdkwtWWx0T3E0S0trMi1zaHp5SXlJb01jZmZkSnl0b1pHck5KUkVTWUd1R3ZRb1BaUGpyQzlXazAzeEx5YktsOFZzbGV0SXEyV3lLQW5EM0RTdXphcVJn0gGWAUFVX3lxTE5hTDZPY0JadDVlNFhDcnU3N0VDbUFoOVhmVVpReFgyT1BsM3RmRVk3SW9mZ3lmeWFTSWxHYnl1MlRKQklCODA2NmdxOEVaSGFqbzhhajVoTVpJS1Jad2gzQUdlaXByZzAwNUJDeWY5ZEhRSEdEaG5FbXdidHlPZU95dmdTNDBRUG9jb1l6NlY4TDEtSC1SUQ?oc=5",
+     "d": "2026-12-16 09:24"
+    },
+    {
+     "t": "ST, 포르투갈 광 커넥티비티 기업 `PICadvanced` 인수 계약 체결",
+     "src": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54T3U2cUViZ0Rwd0hkZjhhTnl2ZTdKeHFNYlI5a1BUU085eHhtRWtxLW0tQ2kya3I0YUdWRm9NakwyNzRFTWI3RU0zVmhRai1VWjB4MUJNSlViazB0cG9JUFlR?oc=5",
+     "d": "2026-12-16 09:24"
+    },
+    {
+     "t": "ST마이크로, 포르투갈 픽어드밴스드 인수…실리콘 포토닉스 역량 강화",
+     "src": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMFhsYnhiU2ZUb0NmN3RDR01ra1dPV2xPOEx6ZVhwNXQtS012OGdmRXljVmhWOWVLR1pHVWZsb3dBdUpsSnEzM0FlVXhQVXVtSXhMd2tUVnF6VVpQcVQ3Z09WYWxQZTh6?oc=5",
+     "d": "2026-12-16 09:10"
+    },
+    {
      "t": "퀀티넘, 유틸리티급 양자 컴퓨팅 미국 공급망 강화 위해 모나크 퀀텀에 전략적 투자 발표",
-     "src": "시사파일",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Q1dZZEpVN0Frcm16RXBvZU01V0JkQmdxRTh2U1MyRTRmNHhJTWZDcGFfQzlNR0k1V0Q0aHk5TWgzYXBkeHM4d0VlLXdIWlMyTjY1QTN0WTQtLXR3bXlqWHdFTXh4YlNvR2FOYm1n?oc=5",
+     "src": "코리아이글뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUdFlaQkpuMGFBa1EtekRQRFBYZTdhYVVIakd2M2NHTG5WZ1M0QzBHSTBDdUdtMUxZMWVRZngwd0dHM05kZU1XUjItR0o5VUc5bTJ6RW5tUE8zRHE5VDhjUE0zT0VnU1dKMEpwRGZjZ3lGX2M?oc=5",
      "d": "2026-12-16 01:11"
     },
     {
@@ -2960,45 +3004,9 @@
      "src": "DongA Science",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfN1JTb3NsSC1ZTVkwV3NLT0RYVE5tektFR2lDcGJVbXhpTFN4UEQ2OF9FelNIQUtMYTRnOVRZUGZZSVcyeXVLTldlQ2hDY1hod3dMSA?oc=5",
      "d": "2026-12-15 15:01"
-    },
-    {
-     "t": "신한자산운용, SOL 미국AI광통신TOP2플러스 신규 상장",
-     "src": "오늘경제",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QdVhodnpNd0M2Ml84LWxTSFU1NmpTNkxFakFhZ2xpNU5oUXM1ajA4c2tUUlJmZ241XzdjUVVibGJRR3hOQ1B6MWEyUFJ1QnJfY0c1aGJTV2ZqdWJ4T2IyYm9nMHMybVJsRkVJb0lUYkdDaU0?oc=5",
-     "d": "2026-12-15 14:35"
-    },
-    {
-     "t": "인공지능의 두뇌, 실리콘 반도체 넘어 생물학적 신경계로…차세대 AI 컴퓨팅 경쟁",
-     "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwVk14eUtvZG9pLU5MT3poU2Zrb2ltSUR1VEp3ZHF1eDR2X25HbjRCUnhaMkpFZ2trZzJNTXktbjVFNGx6NTVWX2E0dmhzNzBMbjRMMloyOU9GOXJieXpmOGhwdjVEZkE?oc=5",
-     "d": "2026-12-15 11:57"
-    },
-    {
-     "t": "신한운용, 'SOL 미국AI광통신TOP2플러스' 신규 상장",
-     "src": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JMkFrYnB0dlFIVklmRzY3YWkwRWZuR2J0X250UDROREFHOExvY2FIbkRVWjVRSEp5bVBpNU42TF9GOTlvMUZJRTh6blJ5bmtpazB1akpjb1c3Rm55QlFj?oc=5",
-     "d": "2026-12-15 10:43"
-    },
-    {
-     "t": "신한자산운용, ‘SOL 미국AI광통신TOP2플러스 ETF’ 15일 상장…CPO 핵심 밸류체인 집중",
-     "src": "메가경제",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwMVFkWkYtWmRXaVF5bXlTVEhIdDJlazVxWFJQamlzWUZvZFVYUXZDUmpvaHhHOEkwMU1ndUhjRGp3bEQ0a2k3UVlQa2RHaGpCRDFlVlBpZUp1NF9WekdpQVRZWEpJZTB2Q2NwMF9YU0c0d9IBckFVX3lxTFAwMVFkWkYtWmRXaVF5bXlTVEhIdDJlazVxWFJQamlzWUZvZFVYUXZDUmpvaHhHOEkwMU1ndUhjRGp3bEQ0a2k3UVlQa2RHaGpCRDFlVlBpZUp1NF9WekdpQVRZWEpJZTB2Q2NwMF9YU0c0dw?oc=5",
-     "d": "2026-12-15 08:36"
-    },
-    {
-     "t": "글로벌 광통신 시장 재편, 국내 기업에 기회 될까? [오늘장 탑픽]",
-     "src": "SBS Biz",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wR3dVQnVsLTZmaU5FQ2hRY1VNZjV2Vklsemp1aWZrUnlWS3dVMVdlTVRjanNoOUR0Z2tOalZaTTJRZnlaejFzN1ZlVTF6RUFBRXpJ0gFYQVVfeXFMTkV5Y1FaaGQ5RDBiM09DdUtVYjJCN0tKVkhBSl9TQWphTlhRU2pnUVBjdWtPOEJ2dzdwTXRGMUNVbVpTeDlvSFVaZTBPRHpjLWlJRDJrWHZ3WA?oc=5",
-     "d": "2026-12-15 07:47"
     }
    ],
    "gnews": [
-    {
-     "t": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
-     "src": "01net",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTDlnLTZKQ3VQN3QtVGJGZFlYWnIycC0xMmZzX0JMelNyMmZZNndCQUJ2V0lzVVhpNE9Kd3pVQzlwLVNDUmlsR1NBRjNUUmE2UDM5MTZXM2k3Ql9QVWF2Unphb0pmUDBHazROaWE0ZGNPd3l6clFpb3dxano0bWZ6Zi1YcUpYRjQyNjRkOC1WekxnVFpRNG5ia2JrOTN6UUN5SFFpdExaT3Q1cVR5Z2UtT3J4VjBibTY0SWp5VlFrOGFzUQ?oc=5",
-     "d": "2026-12-16 04:12"
-    },
     {
      "t": "How AI Infrastructure Demands Can Create New Opportunities for Barium Titanate in 2027",
      "src": "VMblog",
@@ -3024,10 +3032,16 @@
      "d": "2026-12-10 17:37"
     },
     {
-     "t": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
-     "src": "The Quantum Insider",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWtZX1o2b0tVeG5EOEZQY2FzN3RaeFByZmsyNjRiaEpfeTl2SWtVVUZEWElKNWw3QUM1QXlpNkc1M2NwUzdhMElKOV9UbTlJLU5GMlZYZ3o0TUQzbWZrQWZoYWhJVjZmYUZfWm83eXYxUlAtaWxRVk5ibFEyQTZtWDdfSWFRMlp5N3ZTb3EtNUJyUko2S1BFQ2tmckMxYzVMdTZqTno1QV9sUm91RGQ2VEFCaGpOMkk?oc=5",
-     "d": "2026-12-10 17:24"
+     "t": "Photonic integration: Advanced packaging enables next-gen applications",
+     "src": "Laser Focus World",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPelI0N1lGR21EMnZYTV9TUXVoOTdRZUtPZGdNTDZnTlZjUTRUd05uNlhZcjZYSTNJRm1zdm5NeVFQUW9reFJpbks2OGd1bkFYTWNxOXZzVXBDVkF1YUFkQ3hIUTk3ZnVLeXVTSm12QXY3WG9wcW5iazVsNDZQS3VmNmJrSmx3NDhtSU5ZbERMNko5ZmhreDlBalRGaWgwMVhoem45VGxBWHo4VnUyRFY3TFprc1podmpCUFRFOURGNnEzNTNjOFIyOHRKYlZ0Qk43aWpuSXlxS2RUY1NnN0FtSU1admNfakEzSXRoSU9KZWhfRXA5?oc=5",
+     "d": "2026-12-10 14:09"
+    },
+    {
+     "t": "Foundryecosystem Report: Rankings, China, Rapidus delays?",
+     "src": "Semiecosystem",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZWIxR185eWJpYkprUTBDYWJzSU5CNGFoSHlfWEdOSk1JdUtRSkVIZVNUbDBGOFprTFF1Ui05cnBoSjZJOHFHUDZFRFIyVlF1cWJTUm44a3BPNmNXdUNyM2hqVXJ3LTU0LXNocW4zb3hFZU94a0E?oc=5",
+     "d": "2026-12-10 05:09"
     }
    ]
   }
