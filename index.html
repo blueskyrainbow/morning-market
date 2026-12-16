@@ -1156,6 +1156,10 @@ document.getElementById('tape').addEventListener('click',e=>{const b=e.target.cl
 new ResizeObserver(tpDraw).observe(tpFig);
 (async()=>{const srcs=['tape_hist.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.unshift('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/tape_hist.json?t='+Date.now());
  for(const u of srcs){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)continue;TP=await r.json();break}catch(e){}}
+ try{const it=TP&&TP.items&&TP.items.tips,row=tape.find(r=>r[0]==='미국 10년 TIPS 금리');
+  if(it&&it.last&&row){const m=String(row[2]).match(/\((\d{1,2})\/(\d{1,2})/),ld=it.last[0],cur=m?ld.slice(0,4)+'-'+m[1].padStart(2,'0')+'-'+m[2].padStart(2,'0'):'';
+   if(!cur||ld>=cur){const bp=it.prev?Math.round((it.last[1]-it.prev[1])*100):null;row[1]=it.last[1].toFixed(2)+'%';row[2]=(bp==null?'':(bp>0?'+':'')+bp+'bp ')+'('+ld.slice(5,7).replace(/^0/,'')+'/'+ld.slice(8)+', FRED DFII10'+(it.prev?' · 전일 '+it.prev[1].toFixed(2)+'%':'')+')';row[3]=bp==null||bp===0?0:bp>0?1:-1;
+    const el=document.querySelector('#tape>div[data-n="미국 10년 TIPS 금리"]');if(el){el.querySelector('.v').textContent=row[1];const c=el.querySelector('.c');c.textContent=row[2];c.className='c '+(row[3]>0?'up':row[3]<0?'dn':'fl')}}}}catch(e){}
  if(tpCur){const nm=Object.keys(TPK).find(x=>TPK[x]===tpCur);tpCur=null;tpShow(nm)}})();
 const sched=[
  ['12/16','수','고용·소매판매','08:00 한국 11월 고용동향(국가데이터처). 한국 11월 M2(한국은행, 중순). 22:30 미국 11월 소매판매. 전날 미국 11월 PPI는 전월비 -0.1%·근원 +0.4%(예상 +0.2%)로 S&amp;P500 -1.30%'],

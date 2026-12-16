@@ -230,6 +230,11 @@ def main():
         else:
             ds, vs = weekly(ser, dg)
         item = {"name": name, "u": unit, "d": ds, "v": vs, "n": note, "src": used}
+        if key == "tips":
+            dd = sorted(ser)
+            item["last"] = [dd[-1], round(ser[dd[-1]], dg)]
+            if len(dd) > 1:
+                item["prev"] = [dd[-2], round(ser[dd[-2]], dg)]
         if ma:
             item["ma"] = {w: [round(m[d], 3) if d in m else None for d in ds] for w, m in ma.items()}
         if ref is not None:
