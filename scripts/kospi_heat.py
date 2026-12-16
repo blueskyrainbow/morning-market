@@ -756,8 +756,16 @@ def main():
             return "보통", "30~50: 뚜렷한 고점 신호 없음"
         return "낮음", "30 미만: 고점 위험 낮음"
 
-    def hist_of(sc, k=250):
-        return [{"d": days[i], "s": sc[i]} for i in range(max(0, last - k + 1), last + 1) if sc[i] is not None]
+    def hist_of(sc, k=250, with_k=False):
+        out = []
+        for i in range(max(0, last - k + 1), last + 1):
+            if sc[i] is None:
+                continue
+            row = {"d": days[i], "s": sc[i]}
+            if with_k and close[i] is not None:
+                row["k"] = close[i]
+            out.append(row)
+        return out
     fgs, fgsig = fg_state(sc_f[last]); rks, rksig = rk_state(sc_r[last])
 
     X = sc_h[last]; Y = sc_r[last]
@@ -797,7 +805,7 @@ def main():
         "caps": {"kospi": cap_ks, "kosdaq": cap_kq},
         "notes": "15개 지표·100점 배점(가격 25, 투기 25, 가치 25, 시장 참여도 15, 투자 심리 10). 각 지표를 0~100점으로 매긴 뒤 배점만큼 반영하며, 자료를 받을 수 없는 지표(신용융자/고객예탁금)는 빼고 나머지 배점으로 환산한다. 백분위는 최근 5년(1,250거래일) 기준이고, PER·PBR·신용 비율은 과거 일별 자료가 없어 장기 평균·범위 기준 정규분포 근사, 신용 증가율·기업이익 괴리는 구간 점수다. 시가총액은 오늘 네이버 전 종목 합산 값을 지수 비율로 과거에 되돌려 쓰고(상장·증자 효과 제외), 시장 폭·신고가 비율은 현재 시가총액 상위 종목 기준(생존 편향). 신용융자·PER·PBR 보도 값은 사이 날짜를 보간한다.",
         "fg": {"score": None if sc_f[last] is None else round(sc_f[last]), "state": fgs, "signal": fgsig,
-               "d1": back(sc_f, 1), "w1": back(sc_f, 5), "m1": back(sc_f, 21), "components": comps_f, "history": hist_of(sc_f),
+               "d1": back(sc_f, 1), "w1": back(sc_f, 5), "m1": back(sc_f, 21), "components": comps_f, "history": hist_of(sc_f, 375, True),
                "notes": "7개 지표를 각각 최근 1년(250거래일) 안에서 몇 백분위인지 0~100점으로 바꿔 같은 비중으로 평균(25 미만 극단적 공포, 25~45 공포, 45~55 중립, 55~75 탐욕, 75 이상 극단적 탐욕). 유니버스는 현재 시가총액 상위 코스피 200+코스닥 150종목이라 생존 편향이 있다."},
         "risk": {"score": None if sc_r[last] is None else round(sc_r[last]), "state": rks, "signal": rksig,
                  "d1": back(sc_r, 1), "w1": back(sc_r, 5), "m1": back(sc_r, 21), "components": comps_r, "history": hist_of(sc_r),
