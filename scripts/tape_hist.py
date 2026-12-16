@@ -1,4 +1,4 @@
-"""금리·환율·원자재 띠 13개 지표의 최근 2년 주간 추이를 tape_hist.json 으로 저장.
+"""금리·환율·원자재 띠 14개 지표의 최근 2년 주간 추이를 tape_hist.json 으로 저장.
 
 출처: FRED(미국 금리·스프레드), 한국은행 ECOS 공개 샘플 API(국고채 3·10년 일별, 기준금리 월별),
 Yahoo Finance 차트(원/달러, WTI, 금, 비트코인; 실패하면 FRED 대체 시리즈).
@@ -142,6 +142,7 @@ SPEC = [
     ("ffr", "미국 기준금리", "%", 2, [("fred", "DFEDTARU")], None, "FRED DFEDTARU(연방기금 목표금리 상단)"),
     ("s102", "미국 10년-2년 금리차", "%p", 2, [("fred", "T10Y2Y")], 0, "FRED T10Y2Y. 0 아래는 장단기 금리 역전"),
     ("s103", "미국 10년-3개월 금리차", "%p", 2, [("fred", "T10Y3M")], 0, "FRED T10Y3M. 0 아래는 장단기 금리 역전"),
+    ("tips", "미국 10년 TIPS 금리", "%", 2, [("fred", "DFII10")], None, "FRED DFII10(10년 물가연동국채 실질금리, 일별, 1~2영업일 늦음). 사용자가 알려 준 최신 값(tips_manual.json)을 덧붙임"),
     ("kr10", "한국 10년물", "%", 3, [("ecos", "010210000")], None, "한국은행 ECOS 국고채(10년) 일별 최종호가"),
     ("kr3", "한국 3년물", "%", 3, [("ecos", "010200000")], None, "한국은행 ECOS 국고채(3년) 일별 최종호가"),
     ("kr103", "한국 10년-3년 금리차", "%p", 3, [("ecosdiff", "010210000-010200000")], 0, "한국은행 ECOS 국고채 10년물 최종호가에서 3년물을 뺀 값(같은 날짜만). 0 아래는 장단기 금리 역전"),
@@ -205,6 +206,13 @@ def main():
                 ser.update({k: float(v) for k, v in man.items()})
             except Exception as e:
                 errors.append("hy_manual: %s" % e)
+        if key == "tips":
+            try:
+                man = json.load(open("tips_manual.json", encoding="utf-8")).get("values", {})
+                ser = dict(ser)
+                ser.update({k: float(v) for k, v in man.items()})
+            except Exception as e:
+                errors.append("tips_manual: %s" % e)
         if key in MAW:
             days = sorted(ser)
             ma = {}
