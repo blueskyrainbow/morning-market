@@ -358,7 +358,7 @@ def hy_stage(h_dates, h_vals):
             sc, st = 34, "1차"
         else:
             sc, st = 0, "해제"
-        res[h_dates[k]] = (sc, st, round(m30, 2), round(low63, 2))
+        res[h_dates[k]] = (sc, st, round(m30, 2), round(low63, 2), round(m60, 2))
     return res
 
 
