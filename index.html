@@ -113,6 +113,13 @@ tr.on td{background:var(--hl)}
 .khbar{position:relative;height:14px;background:var(--zone);min-width:110px;margin-top:2px}.khbar i{position:absolute;left:0;top:0;bottom:0}.khbar s{position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--sub);text-decoration:none}
 .khsc{display:flex;align-items:center;gap:8px;font-weight:800;font-variant-numeric:tabular-nums}.khsc small{font-weight:600}
 #kfg .khtop,#krisk .khtop{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}#kfg .khtop .big,#krisk .khtop .big{min-width:1.6em}
+.hst{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin:10px 0 4px;border-radius:10px;overflow:hidden;min-width:560px}
+.hst th,.hst td{padding:10px 8px;text-align:center;vertical-align:middle;border-bottom:1px solid light-dark(#cfd6dc,#3a4650)}
+.hst thead th{background:light-dark(#1f6f8b,#17566c);color:#fff;font-weight:800}
+.hst td.g1{background:light-dark(#cfe6f2,#1c3340);font-weight:800}.hst td.g1b{background:light-dark(#e3f1f8,#16293a);font-weight:700}
+.hst td.g2{background:light-dark(#ece5d8,#3a352b);font-weight:800}.hst td.g2b{background:light-dark(#f6f1e7,#2e2a22);font-weight:700}
+.hst td.fx{background:light-dark(#fff,#141414)}.hst tr.sp td{border-top:3px solid light-dark(#1f6f8b,#4aa3c0)}
+.hst b{color:var(--up)}
 .calc{margin:10px 0 0;padding:10px 12px;border:1px solid var(--rule);border-radius:10px}.calc .crow{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}.calc label{font-size:13px;font-weight:700}.calc td,.calc th{white-space:nowrap;font-size:13px}.calc input,.calc select{display:block;margin-top:4px;padding:6px 8px;font:inherit;font-weight:600;width:150px;border:1px solid var(--rule);border-radius:6px;background:transparent;color:inherit}.ixtip{position:absolute;z-index:3;pointer-events:none;background:var(--card,#fff);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:6px 9px;font-size:12.5px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}.ixfig{position:relative;height:260px;touch-action:pan-y;cursor:crosshair}.ixfig>svg{position:absolute;inset:0;width:100%;height:100%;color:var(--ink)}
 .kh td.kn{min-width:15em}.kix tr.na{opacity:.55}
 .mxwrap{display:grid;grid-template-columns:minmax(280px,520px) 1fr;gap:24px;align-items:start;margin-top:8px}@media(max-width:820px){.mxwrap{grid-template-columns:1fr}}
@@ -724,6 +731,17 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
  <div class="wrap">
   <h2>연금과 세금 ① 건강보험료</h2>
   <p class="say"><b>핵심 숫자(12/16 확인)</b> — 2026년 건강보험료율은 7.19%(직장가입자 본인 3.595%)이고 2027년도에도 7.19%로 동결됐습니다. 장기요양보험료는 건강보험료의 13.14%(소득 대비 0.9448%)입니다. 직장가입자는 월급 밖 소득(이자·배당·사업·근로·연금·기타)이 연 2,000만원을 넘으면 <b>넘는 부분에만</b> 소득월액보험료가 붙고, 전액 본인 부담입니다. 계산식은 (연간 보수 외 소득 − 2,000만원) ÷ 12 × 소득평가율 × 7.19%이며, 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%만 반영합니다.</p>
+  <h3 style="margin:16px 0 4px">건강보험료 산정기준 계산 구조 <small style="font-weight:400;font-size:13px;color:var(--sub)">2026년 보험료율 7.19%·부과점수당 금액 211.5원</small></h3>
+  <p class="note" style="margin:0 0 4px">직장가입자는 월급과 월급 외 소득에, 지역가입자는 세대의 소득과 재산에 부과됩니다.</p>
+  <div class="scroll"><table class="hst" id="hiStruct">
+   <thead><tr><th>가입자</th><th>보험료 항목</th><th>계산식</th><th>부담</th></tr></thead>
+   <tbody>
+    <tr><td class="g1" rowspan="2">직장<br>가입자</td><td class="g1b">보수월액보험료</td><td class="fx">보수월액 × <b>7.19%</b></td><td class="fx">회사와 본인이 절반씩</td></tr>
+    <tr><td class="g1b">소득월액보험료</td><td class="fx">월급 외 소득 중 연 <b>2,000만원</b> 초과분을 월 단위로 환산<br>(근로·연금소득은 50% 반영) × <b>7.19%</b></td><td class="fx">본인 전액</td></tr>
+    <tr class="sp"><td class="g2" rowspan="2">지역<br>가입자</td><td class="g2b">소득분</td><td class="fx">반영 소득을 월 단위로 환산 × <b>7.19%</b></td><td class="fx">세대 전액</td></tr>
+    <tr><td class="g2b">재산분</td><td class="fx">재산 점수 × <b>211.5원</b></td><td class="fx">세대 전액</td></tr>
+   </tbody></table></div>
+  <p class="note" style="margin:0 0 6px">출처: 국민건강보험법 제69조·제71조·제72조·제76조, 시행령 제41조·제44조. 장기요양보험료(건강보험료의 13.14%)는 위 보험료에 별도로 붙습니다.</p>
   <div class="calc" id="hiCalc">
    <div class="crow"><label>이자·배당·사업·기타소득 (연, 만원) <input type="number" id="hiA" value="3000" min="0" step="100"></label><label>근로·연금소득금액 (연, 만원) <input type="number" id="hiB" value="0" min="0" step="100"></label></div>
    <div class="scroll"><table class="kh kix"><thead><tr><th>기준</th><th class="r">공제 금액</th><th class="r">월 건강보험료</th><th class="r">월 장기요양</th><th class="r">월 합계</th><th class="r">연 합계</th></tr></thead><tbody id="hiBody"></tbody></table></div>
@@ -735,7 +753,16 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
    <li><b>피부양자 유지</b>: 연 합산 소득 2,000만원 이하여야 하고 1원만 넘어도 탈락합니다(절벽형). 재산세 과세표준 5.4억원 초과~9억원 이하면 소득 기준이 1,000만원 이하로 더 엄격하고, 9억원을 넘으면 자격이 없습니다.</li>
    <li><b>정산 시점</b>: 보수 외 소득월액은 매년 11월에 전년 소득으로 다시 정해져 다음 해 1월부터 적용됩니다. 직장인 보수월액은 4월에 전년 보수 기준으로 정산합니다.</li>
   </ul>
-  <p class="note">출처: 국민건강보험공단 「2026년 달라지는 제도」(7.19%·장기요양 0.9448%), 보건복지부 건정심 2027년 보험료율 결정(9/8), 국민건강보험법 시행령 제41조, SBS Biz 7/27 개편안 보도, 공단 소득월액 안내. 소득월액보험료 상한(월 459만원대)과 경감은 반영하지 않은 어림값이며 개별 보험료는 공단 고지로 확인하세요. 세무·보험 자문이 아닙니다.</p>
+  <h3 id="hiRegional" style="margin:22px 0 6px">지역가입자(자영업·프리랜서·은퇴자) 보험료는 이렇게 매겨집니다</h3>
+  <ul class="say" style="margin:0 0 0 18px;line-height:1.7">
+   <li><b>구조</b>: 소득보험료와 재산보험료를 더한 금액이 세대 단위로 부과되고, 세대원 전원이 함께 납부할 책임을 집니다. 여기에 장기요양보험료(건강보험료의 13.14%)가 붙습니다. 월 보험료는 하한 20,160원, 상한 4,591,740원 사이에서 정해집니다(2026년).</li>
+   <li><b>소득분</b>: 반영 소득(전년도 귀속 종합소득)을 월 단위로 환산해 7.19%를 곱합니다. 근로·연금소득은 50%만 반영합니다. 직장가입자와 달리 소득 2,000만원 초과분이 아니라 <b>첫 원부터</b> 부과됩니다.</li>
+   <li><b>재산분</b>: 토지·건축물·주택·선박·항공기의 재산세 과세표준과 (무주택자의) 전월세 보증금을 점수표로 환산한 뒤 <b>211.5원</b>을 곱합니다. 기본공제 1억원이 먼저 빠집니다. 자동차는 2024년 2월분부터 산정에서 빠졌습니다.</li>
+   <li><b>언제 바뀌나</b>: 소득은 매년 11월에 전년도 소득으로, 재산은 6월 1일 기준 재산세 과세표준으로 다시 정해져 11월분부터 1년간 적용됩니다. 폐업·퇴직 등으로 소득이 줄었으면 조정 신청으로 낮출 수 있습니다.</li>
+   <li><b>줄이는 길</b>: 직장가입자로 전환(사업장 가입)하면 재산분이 사라지고 소득도 월급·2,000만원 초과분만 봅니다. 퇴직 후에는 임의계속가입(최대 36개월, 퇴직 전 직장 보험료 수준)을 비교합니다. 자녀 등 직장가입자의 피부양자 자격(소득 연 2,000만원 이하, 재산세 과세표준 9억원 이하)이 되면 보험료가 0원입니다.</li>
+  </ul>
+  <p class="note">지역가입자 값은 공단 「2026년 달라지는 제도」·보건복지부 보도자료(2027년 보험료율·부과점수당 금액 동결) 기준입니다. 재산 점수표는 구간별이라 직접 계산하지 않았고, 개별 보험료는 공단 모의계산(1577-1000)으로 확인하세요.</p>
+  <p class="note">출처: 국민건강보험공단 「2026년 달라지는 제도」(7.19%·장기요양 0.9448%), 보건복지부 건정심 2027년 보험료율 결정(9/8), 국민건강보험법 시행령 제41조, SBS Biz 7/27 개편안 보도, 공단 소득월액 안내. 소득월액보험료 상한(월 459만원대)과 경감은 반영하지 않은 어림값이며 개별 보험료는 공단 고지로 확인하세요. 세무·보험 자문이 아닙니다. <b>제도 개정 자동 점검</b>: 매월 1일·15일에 보험료율·부과점수당 금액·상하한·소득월액 문턱을 확인해 바뀌면 이 섹션을 고칩니다(마지막 점검 2026-12-17).</p>
  </div>
 </section>
 
