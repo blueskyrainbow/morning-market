@@ -4,8 +4,8 @@
  "value": 23,
  "rating": "extreme fear",
  "rating_ko": "극단적 공포",
- "updated": "2026-12-17T06:52+09:00",
- "updated_label": "12/17 06:52",
+ "updated": "2026-12-17T08:59+09:00",
+ "updated_label": "12/17 08:59",
  "previous_close": 22.09,
  "previous_1_week": 27.91,
  "previous_1_month": 31.07,
@@ -97,10 +97,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2025-12-16",
-   "value": 46.4
-  },
   {
    "date": "2025-12-17",
    "value": 37.7
@@ -1111,5 +1107,5 @@
   }
  ],
  "manual": null,
- "fetched": "2026-12-17T07:09+09:00"
+ "fetched": "2026-12-17T11:11+09:00"
 }
