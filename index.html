@@ -325,7 +325,7 @@ footer a{color:var(--ink)}footer li{margin-bottom:4px;font-size:14px;overflow-wr
   <div style="margin-top:28px" id="nsiBox">
    <div class="ph"><div class="phl"><h3>한국은행 뉴스심리지수 (주간)</h3><b class="updt" id="nsiUpd">갱신일 불러오는 중</b></div><span>한국은행 경제통계시스템(ECOS) 뉴스심리지수(실험적 통계) · 경제 뉴스 문장의 긍정·부정 차이를 지수화 · 100 위는 평균보다 긍정, 아래는 부정 · 일별 값의 월~일 평균 · 매주 월요일 공표</span></div>
    <div class="khtop"><div class="big num" id="nsiBig">·</div><div><div style="font-size:20px;font-weight:800" id="nsiState">불러오는 중</div><div id="nsiSig"></div><div class="note" id="nsiPrev"></div></div></div>
-   <div class="chartbox"><div class="ph"><h3>뉴스심리지수 2년 추이 (주간 평균)</h3><span>점선은 100 기준선 · 초록선은 최근 52주 평균 · ◇는 전 고점·전 저점</span></div><div class="fig ixfig" id="nsiFig"><svg id="nsiSvg" role="img" aria-label="한국은행 뉴스심리지수 2년 주간 추이"></svg></div></div>
+   <div class="chartbox"><div class="ph"><h3>뉴스심리지수 2년 추이 (주간 평균)</h3><span>점선은 100 기준선 · 초록선은 최근 52주 평균 · ◇는 전 고점·전 저점(해당 주 월~일 날짜 표기)</span><button type="button" class="chip" id="nsiOvl" aria-pressed="false" title="단축키 N">📈 코스피 겹쳐보기 (N)</button></div><p class="note" id="nsiLg" hidden style="margin:0 0 4px"><b style="color:#e08a00">주황선</b> = 코스피 주간 마지막 종가(오른쪽 눈금) · 빨간선 = 뉴스심리지수(왼쪽)</p><div class="fig ixfig" id="nsiFig"><svg id="nsiSvg" role="img" aria-label="한국은행 뉴스심리지수 2년 주간 추이"></svg></div></div>
    <div class="scroll"><table class="kh kix"><thead><tr><th>주(월~일)</th><th class="r">주간 평균</th><th class="r">전주 대비</th><th class="r">일별 최저 ~ 최고</th></tr></thead><tbody id="nsiBody"><tr><td colspan="4" class="note">nsi.json 을 불러오는 중입니다.</td></tr></tbody></table></div>
    <p class="note" id="nsiNote"></p>
   </div>
@@ -1025,7 +1025,7 @@ const drawTo=(d,svg,fig)=>{if(!d)return;const W=fig.clientWidth,H=fig.clientHeig
  const used=[],HU=[];let HM='';d.s.forEach(([nm,a],j)=>{const col=scol(d,j,c);const th=(d.thin||[]).includes(j);Y=R.includes(j)?Y2:R2.includes(j)?Y3:Y1;
   if(d.bar){const bw=Math.max(3,iw/n/(d.s.length+1));a.forEach((v,i)=>{if(v==null)return;const x=X(i)-bw*d.s.length/2+j*bw,y0=Y(0),y=Y(v);o+=`<rect x="${x}" y="${Math.min(y,y0)}" width="${bw-1}" height="${Math.abs(y0-y)}" fill="${col}"/>`})}
   else{let path='',pen=false;a.forEach((v,i)=>{if(v==null){if(!d.join)pen=false;return}path+=(pen?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1);pen=true});o+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="${th?1.8:2.5}"/>`;a.forEach((v,i)=>{if(v!=null&&!(th||n>60))o+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${n>14?2:3}" fill="${col}"><title>${nm} ${d.x[i]}: ${v}</title></circle>`})}
-  if(!(d.nohl||[]).includes(j)){const bw=d.bar?Math.max(3,iw/n/(d.s.length+1)):0;HM+=hlMark(a.map((v,i)=>[d.bar?X(i)-bw*d.s.length/2+j*bw+bw/2-0.5:X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU);if(d.pv===j)HM+=pvMark(a.map((v,i)=>[X(i),v==null?0:Y(v),v,d.x[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU,W-pr)}
+  if(!(d.nohl||[]).includes(j)){const bw=d.bar?Math.max(3,iw/n/(d.s.length+1)):0;HM+=hlMark(a.map((v,i)=>[d.bar?X(i)-bw*d.s.length/2+j*bw+bw/2-0.5:X(i),v==null?0:Y(v),v,(d.xm||d.x)[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU);if(d.pv===j)HM+=pvMark(a.map((v,i)=>[X(i),v==null?0:Y(v),v,(d.xm||d.x)[i]]),col,W,pt,pt+ih,n>60||W<520?11:12,HU,W-pr)}
   let li=-1;a.forEach((v,i)=>{if(v!=null)li=i});let ly=li>=0?Y(a[li])+4+(d.s.length>2?j*13-4:(j?12:-4)):0;while(used.some(u=>Math.abs(u-ly)<14))ly+=14;used.push(ly);if(li>=0)o+=`<text x="${X(li)+6}" y="${ly}" font-size="13" font-weight="700" fill="${col}">${a[li]}${MON&&!th?` (${d.x[li]})`:''}</text>`});
  o+=HM;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o};
 /* 경기선행지수 그래프에 금리·주가 겹쳐 보기(켜고 끌 수 있음). 월말 값은 tape_hist.json 의 monthly */
@@ -1138,8 +1138,11 @@ calc()})();
 (()=>{let N=null;const fig=document.getElementById('nsiFig'),svg=document.getElementById('nsiSvg');
 const md=d=>d.slice(5).replace('-','/');const addd=(d,n)=>{const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const f2=v=>v.toFixed(1),ch=v=>(v>=0?'+':'')+v.toFixed(1);
+let KS=null,ovl=false;const wk=(a,b)=>a.slice(0,4)+'.'+a.slice(5,7)+'.'+a.slice(8)+'~'+(a.slice(5,7)===b.slice(5,7)?'':b.slice(5,7)+'.')+b.slice(8);
 const draw=()=>{if(!N||!fig.clientWidth)return;const w=N.weekly,m52=w.slice(-52).reduce((t,x)=>t+x[1],0)/Math.min(52,w.length);
- drawTo({x:w.map(r=>r[0].slice(2,7).replace('-','.')+(r[0].slice(8)>'15'?'.하':'.상')),s:[['주간 평균',w.map(r=>r[1])],['최근 52주 평균',w.map(()=>+m52.toFixed(2))]],sc:[0,3],thin:[1],ref:100,pv:0,u:'',t:''},svg,fig)};
+ const d={x:w.map(r=>r[0].slice(2,7).replace('-','.')+(r[0].slice(8)>'15'?'.하':'.상')),xm:w.map(r=>wk(r[0],addd(r[0],6))+' 주'),s:[['주간 평균',w.map(r=>r[1])],['최근 52주 평균',w.map(()=>+m52.toFixed(2))]],sc:[0,3],thin:[1],ref:100,pv:0,u:'',t:''};
+ if(ovl&&KS){const k=w.map(r=>{const e=addd(r[0],6);let v=null;for(const q of KS)if(q.d>=r[0]&&q.d<=e&&q.k!=null)v=q.k;return v});if(k.some(v=>v!=null)){d.s.push(['KOSPI',k]);d.sc=[0,3,2];d.thin=[1,2];d.r=[2];d.nohl=[2]}}
+ drawTo(d,svg,fig)};
 const show=()=>{const w=N.weekly.filter(r=>r[2]>=7||r===N.weekly[N.weekly.length-1]);if(!w.length)return;const L=w[w.length-1],P=w[w.length-2],a4=w.slice(-4).reduce((t,x)=>t+x[1],0)/Math.min(4,w.length),y=w.slice(-52).map(x=>x[1]),m52=y.reduce((t,x)=>t+x,0)/y.length,pct=Math.round(y.filter(v=>v<=L[1]).length/y.length*100);
  document.getElementById('nsiBig').textContent=f2(L[1]);
  const st=L[1]>=105?'긍정 우세':L[1]>=100?'평균 이상(낙관)':L[1]>=95?'평균 아래(소폭 비관)':L[1]>=90?'비관 우세':'뚜렷한 비관';
@@ -1152,6 +1155,11 @@ const show=()=>{const w=N.weekly.filter(r=>r[2]>=7||r===N.weekly[N.weekly.length
  document.getElementById('nsiNote').textContent='ECOS 뉴스심리지수는 실험적 통계로 매주 월요일 지난주 값까지 반영됩니다. 이번 주(월~일)가 아직 끝나지 않았거나 한국은행 게시 전이면 최근 주는 일부 일자만 포함될 수 있습니다. 지수가 장기 평균(100) 아래로 깊게 내려갈수록 비관이 크다는 뜻이라, 코스피 과열도가 냉각이면서 이 지수가 낮은 구간은 바닥 신호를 확인하는 보조 자료로, 과열도가 높은데 이 지수까지 높으면 고점 경계 자료로 봅니다(단독 매매 신호 아님).';
  draw()};
 new ResizeObserver(draw).observe(fig);
+(()=>{const b=document.getElementById('nsiOvl'),lg=document.getElementById('nsiLg');const tg=()=>{ovl=!ovl;if(b){b.setAttribute('aria-pressed',ovl);b.textContent=ovl?'📈 코스피 겹쳐보기 끄기 (N)':'📈 코스피 겹쳐보기 (N)'}if(lg)lg.hidden=!ovl;draw()};
+ if(b)b.addEventListener('click',tg);
+ document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target&&e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT'||(e.target&&e.target.isContentEditable))return;if(e.key==='n'||e.key==='N'||e.key==='ㅜ'){e.preventDefault();tg()}});
+ (async()=>{const srcs=['kospi_heat.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.unshift('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/kospi_heat.json?t='+Date.now());
+  for(const u of srcs){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.history){KS=j.history;break}}}catch(e){}}if(ovl)draw()})()})();
 (async()=>{const srcs=['nsi.json?t='+Date.now()];if(/github\.io$/.test(location.hostname))srcs.unshift('https://raw.githubusercontent.com/blueskyrainbow/morning-market/main/nsi.json?t='+Date.now());
  for(const u of srcs){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){N=await r.json();break}}catch(e){}}
  if(!N||!N.weekly){document.getElementById('nsiUpd').textContent='갱신일 · (nsi.json 불러오기 실패)';return}show()})()})();
