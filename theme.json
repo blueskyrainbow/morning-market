@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:36:59+09:00",
+ "updated": "2026-12-18T22:53:34+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -105,34 +105,34 @@
      "name": "네이버",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 149900.0,
-     "chg": 0.47,
-     "r5": -5.72,
-     "r21": -10.93,
-     "r63": -25.61,
-     "volx": 0.62,
-     "vol": 453553,
+     "px": 150900.0,
+     "chg": 1.14,
+     "r5": -5.09,
+     "r21": -10.34,
+     "r63": -25.11,
+     "volx": 2.85,
+     "vol": 2093975,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -34.54
+     "hi": -34.1
     },
     {
      "tk": "035720",
      "name": "카카오",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 29300.0,
-     "chg": 1.21,
-     "r5": -3.46,
-     "r21": -8.15,
-     "r63": -12.54,
-     "volx": 0.94,
-     "vol": 1346429,
+     "px": 29250.0,
+     "chg": 1.04,
+     "r5": -3.62,
+     "r21": -8.31,
+     "r63": -12.69,
+     "volx": 1.8,
+     "vol": 2591394,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -28.01
+     "hi": -28.13
     }
    ],
    "rs": {
@@ -171,12 +171,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": -9.48,
-     "k63": -19.15,
-     "rs21": -9.19,
-     "rs63": 6.06,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": -9.26,
+     "k63": -18.95,
+     "rs21": -9.48,
+     "rs63": 5.71,
      "hi": false,
      "line": [
       100.0,
@@ -200,7 +200,7 @@
       110.62,
       111.07,
       114.26,
-      106.06
+      105.71
      ],
      "bench": "코스피"
     }
@@ -214,52 +214,52 @@
    },
    "policy": [
     {
-     "t": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다",
-     "src": "블로터",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96TS1hYWIyYkhVNnIwajJwd01Ta1NmSUFsUkg4MVgzSDVCUVQ1dVJOZHBreFVmZXQxNmxOMTJ3RUdLeXd6ZWZtaUF0Nld1VHNVdTZSNDZFWmtRRDVZMWRrOHVjdHZsYmdi0gFsQVVfeXFMT1IyR0o3UHFhZGstMGxEdzJoTENjU2gtZFlZQzBRaV9VcndDTm1kdDQ3akhsbHF1MFFHY3ZfMHl4N1JUWGM1Yl9aSWdYeGNMejVRMlVHRC1aZFdra3JINzh4ZVZ2R2I3UHB3LVVJ?oc=5",
-     "d": "2026-12-18 14:05",
+     "t": "새만금개발청-전북도-김제시-현대차그룹-새만금공사, 스마트 수변도시 지원협의체 출범",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05WVJ3N0ZaT3RyMjVJQlJPY0JURGUzYjl6RmYwVDNqSEMzZEkyVFdXeG1qcC1RaFpsTGdUYllPSG9YSzlHcVJydGpCYVFCdw?oc=5",
+     "d": "2026-12-18 20:12",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "새만금개발청, AI 특화 시범도시 지원협의체 첫 회의",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82VG5MNFhOSzdnM0FEc2ZWdXhZZHhUYVpGUTFMNGt0RXdvVEJOYzFPV2lHWkhzdkoyeEVucWpLa2Vibk5Wc2JtcVBSN2xZMmpaVmVIWHBmOTA1QnM?oc=5",
+     "d": "2026-12-18 18:03",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점",
+     "src": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdUZjOHk0SVpQempjUF80em1ZZS1pWk5hak53eVJPZ1duS0lrMWVYSlpqb090c3NndDBZdmFoZ1k1TEV1LXZwQURUaldDMkI0UnJ4ZVVB?oc=5",
+     "d": "2026-12-18 17:20",
      "cat": "규제·법안"
     },
     {
-     "t": "행안부 ‘AI 정부 실험실’ 해킹…개발과제 69개 외부 무단 유출",
-     "src": "전남일보|진일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTDNaVXpmcno4MllQd24wYXEwb1doRm9pUkpLTUZ5OXQ4Ykh6UzBWbWNlZUlPbHNBdmNIZm5yaEF4N3daWjdnZkxaVDh6eGh3UDRwbjdfS2dsNlZiOWVfQzltSVoxTDVKOG5oazExVQ?oc=5",
-     "d": "2026-12-18 14:00",
+     "t": "국회 문체위원장 이재정 의원실ㆍ한국인공지능콘텐츠산업협회(준), 'AI 전환 시대, 콘텐츠산업의 미래를 설계하다' 정책토론회 성료",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uUkVxOTRsaUM0MEJKdFdNZ1hpUDc5a1E0cHV0UURfcXpwTnNiLU1fNmprcjV5dTBHTUJJbHdFU0lnTXJveFJ0RDJuOGY3dw?oc=5",
+     "d": "2026-12-18 17:09",
      "cat": "정부 전략"
     },
     {
-     "t": "“AI기본법, 시범·실증 규제 부담 완화…부처 간 합의로 중복 최소화”[일문일답]",
-     "src": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02S1VkUVJnMWNBSlZUaURfeUdBN05TOXBvYlg4eUtWVkFvb25HMk5fUERrVUlsSG53Ni1jc3hTYTRDd2syY0dhS1RPZnV5bFl3aE5TTFVMVF8zTHRvbjVQb093?oc=5",
-     "d": "2026-12-18 14:00",
-     "cat": "규제·법안"
+     "t": "행안부 인공지능정부실, 내년 5725억 원 발주…AI 민원 통합·재해복구에 무게",
+     "src": "아이티데일리",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUaWl6N0FYamp6b0Q0SUxrekhqTnBYczRjZmtHRWctTWJMYmpPdm9QSm10bkNwNVJEWlczU1N4OGE0N0N4OTlnWDROWnZRU3drNFFqZnRBOEdha0lFcHdRNW5GOEdEMENB?oc=5",
+     "d": "2026-12-18 16:44",
+     "cat": "정부 전략"
     },
     {
-     "t": "“AI기본법 모호하다” 보완 나선 정부…‘규제 의무 재분배’ [종합]",
-     "src": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kNnpNX2hzRGtVZGJINnVScGlTRzMxZzdmV1JhbDVlMHZXZVRxbFR3STVYWmVnaGpqQ3pfZzRWYU9zQ0lkZkVuRmE5eDRPUEdLRW5UZVNadjhjM252U0VlTWpR?oc=5",
-     "d": "2026-12-18 14:00",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "‘AI기본법’ 손본다 “규제 대상 세분화…병원·은행 등 ‘운용자’ 신설”",
-     "src": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oTEt2STN2TGU3YUFLRDJPU1VSazNyd3hUcmRwR2VaUEFrMmRCUllYMlFzSEVGSkVwR3BBaEtRSjNxM3k2WEJQM0lub25Rd0F0ZHJZSXpRM3drNnBsQkR2ZUdR?oc=5",
-     "d": "2026-12-18 14:00",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "[AI기본법 Ver.2] AI 개발·제공·운용 세분화…법적 책임 명확히",
-     "src": "블로터",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zVlVVcC1tVGhZQzZiSHplZzlfdUVkdjZ3M3R6VFRQbWgtbXNQUkk0Y2FKTTlDcXhXYmh4enhKdDVwLWF3bWpGdjNaY1lWc0JkemJLOVNIa0tNdWxOalhWWEZ5TGJIeWFU0gFsQVVfeXFMTTFaWWFCQ1k1SzJvTzVWZmVsUHZfc0hKVWlkRjFGV2VHY3ZLTmhrRHhvcDdTcDJrSk1YTzctWHdzTUFiejFTVTNCcjF3RU5WekhEakYyanQtWmM2VmstcHJzemRLS1ZkQlpNa0Ey?oc=5",
-     "d": "2026-12-18 14:00",
+     "t": "정부, AI 기본법 현장 목소리 반영…기업별 책임 다시 나눈다",
+     "src": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQ0hta3VZN09rNjlnY2RqUDdvSHFXTDNXZ09JZVZZUUJHYWh3R04wN0JiQU5qeTd3Zk8wQS14MnVaVmotRlBvUFFnbjZWNWZvaW90b1ZB?oc=5",
+     "d": "2026-12-18 15:42",
      "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 3,
     "down": 1,
-    "n": 4,
+    "n": 8,
     "news": [
      {
       "t": "프로그레스 소프트웨어, 4분기 매출 전망 하회…실적 가이던스 하향 조정",
@@ -386,68 +386,68 @@
      "name": "삼성전자",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 176000.0,
-     "chg": -1.68,
-     "r5": 0.06,
-     "r21": -10.61,
-     "r63": -30.57,
-     "volx": 0.6,
-     "vol": 10665442,
+     "px": 178100.0,
+     "chg": -0.5,
+     "r5": 1.25,
+     "r21": -9.55,
+     "r63": -29.74,
+     "volx": 1.42,
+     "vol": 25283905,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -48.16
+     "hi": -47.54
     },
     {
      "tk": "000660",
      "name": "SK하이닉스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 1213000.0,
-     "chg": -0.9,
-     "r5": 4.12,
-     "r21": 2.54,
-     "r63": -31.04,
-     "volx": 0.59,
-     "vol": 2177889,
+     "px": 1225000.0,
+     "chg": 0.08,
+     "r5": 5.15,
+     "r21": 3.55,
+     "r63": -30.36,
+     "volx": 1.24,
+     "vol": 4560606,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -54.62
+     "hi": -54.17
     },
     {
      "tk": "042700",
      "name": "한미반도체",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 176800.0,
-     "chg": -1.56,
-     "r5": 11.26,
-     "r21": 2.55,
-     "r63": -21.77,
-     "volx": 0.51,
-     "vol": 360851,
+     "px": 177800.0,
+     "chg": -1.0,
+     "r5": 11.89,
+     "r21": 3.13,
+     "r63": -21.33,
+     "volx": 0.67,
+     "vol": 467790,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -36.4
+     "hi": -36.04
     },
     {
      "tk": "058470",
      "name": "리노공업",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 54600.0,
-     "chg": -1.27,
-     "r5": 8.55,
-     "r21": 2.25,
-     "r63": -17.15,
-     "volx": 0.47,
-     "vol": 301117,
+     "px": 54700.0,
+     "chg": -1.08,
+     "r5": 8.75,
+     "r21": 2.43,
+     "r63": -17.0,
+     "volx": 0.6,
+     "vol": 386180,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -37.88
+     "hi": -37.77
     }
    ],
    "rs": {
@@ -486,12 +486,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": -0.69,
-     "k63": -24.48,
-     "rs21": -0.37,
-     "rs63": -0.93,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 0.03,
+     "k63": -23.92,
+     "rs21": -0.21,
+     "rs63": -0.77,
      "hi": false,
      "line": [
       100.0,
@@ -515,7 +515,7 @@
       96.39,
       96.17,
       96.39,
-      99.07
+      99.23
      ],
      "bench": "코스피"
     }
@@ -524,58 +524,65 @@
     "n": 9,
     "a50": 33,
     "a20": 78,
-    "up": 56,
+    "up": 67,
     "a50_5": 0
    },
    "policy": [
     {
-     "t": "전남광주시, '반도체 도시 재편' 정책토론회 23일 개최",
+     "t": "전남광주통합특별시, 기획예산처에 반도체 등 미래 성장사업 지원 논의",
+     "src": "K채널",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mYk5oUE9RYXE0MVRGTzU5WGlfbGF0QkJ2c1dKeVFQejZESGN4UmNTaXVOTVo1cld3WFlneDYta05RYUNtR2tCZDlIanREMGstUVdZUU00S1dfWWFMSWFyX3Q3R1VYY2kzbEE?oc=5",
+     "d": "2026-12-18 19:19",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "광주 반도체 산단·순천대 의대 신설 속도…박홍근 \"재정지원 약속\"",
      "src": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9COWJIWTdta0d5bS1YbFdVeDFveUNRcG14S0FUQ0hZNlhDYnctZXp2b3FtbU9WdHVScE40emZkdFRQRElpSlByRUJYS2xBSEhHTDBzU2xNZXNvZ05K?oc=5",
-     "d": "2026-12-18 15:33",
-     "cat": "정책"
-    },
-    {
-     "t": "전남광주시, 기획예산처에 반도체 등 미래 성장사업 지원 논의",
-     "src": "호남타임즈",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aalR6R3V2VzdaTF9jZGRWZlp5NkpYcnZROGlMUE5iZWE1Mzc0bXd2bWF0NVlqbXo0QnFpUWFTRVZEMFEtYWlrZjAtZ0pNMGxvWl9fQ1Y5X1pYcTdNT3k1U0xQakYzZ2hCMHBRSw?oc=5",
-     "d": "2026-12-18 15:32",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15eWRVWUFjSEtDR3hMalBja3A1dUZ4R2FEbGpfVGFzOG9QcnJ0LWNmUlozMzBFa29WNUN2NUh0dER1UTlnUzRmQV9ZRVJEeldlbllYMXJ1LXNtcHo1?oc=5",
+     "d": "2026-12-18 17:30",
      "cat": "예산·지원"
     },
     {
-     "t": "전남광주시, 반도체·군공항 이전 등 5대 현안 정부 지원 건의",
-     "src": "LG헬로비전",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRa3pZb1YzY1R1NmxtRG9mazMxUHJoZFo1NmpJa0p2ZEJKQUVha3NWUFJtV1NTaF9fUGs1RGdxdDFuSThmU0dKejJTUlhhX2ZaTjVSN3FuT2hTU3V0QXZwX3hYQ3BpVEliTE1NanlRWXJySFR5N0HSAXZBVV95cUxQUWt6WW9WM2NUdTZsbURvZmszMVByaGRaNTZqSWtKdmRCSkFFYWtzVlBSbVdTU2hfX1BrNURncXQxbkk4ZlNHSnoyU1JYYV9mWk41Ujdxbk9oU1N1dEF2cF94WENwaVRJYkxNTWp5UVlyckhUeTdB?oc=5",
-     "d": "2026-12-18 14:43",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "내년 정책금융 260조 푼다…반도체·AI 등에 44조 배정",
-     "src": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFNHQ0F0cUhtWFVaaEZKVlhFYy1aSGhxTUdtVDRlUVlvLWtDcm5YYnVUODZCNEN0T09pb0dRR19Dbkk2YktPZXVLNFRPY093TjhqMmRfM0NlR1BWaDNNaUl6aE9UWEF3YVZVN3BkUGZJMm5KTG5xd2E0aVY5dkFpN3o2TC0zTVpWYkdsT2ZIRkVJRTVNMU0tYlZpLVFHVFhBT3R6X3dnUktaSGRl0gFfQVVfeXFMTllYdW93WUQwazE4OWJEeDdNelVjS25wMUE4cC1aem5yb19aZUx5OWJ3bzVfS0VTbDMwVW5VcUJXSWNPcVhTdjBWTXI4aTJQSVNfVm9vNHZrSkFxUzl1eDA?oc=5",
-     "d": "2026-12-18 13:56",
+     "t": "러트닉 \"베선트 탓\"… 청문회서 드러난 美 반도체 정책 내홍",
+     "src": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hemFLVDlwdVIwUjI5VWJVZmtXb0g3eDA5Q3BxM1ZVQmxRZUw3N0g0Y1JwZVRqa2gwZzdGdDhRLW1iN28tazRuSVJVREEyZw?oc=5",
+     "d": "2026-12-18 17:20",
      "cat": "정책"
     },
     {
-     "t": "반도체 호조로 사고 위험 증가…정부, 안전관리 강화 주문",
-     "src": "안전저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGSVdkQ3lNRThxTTllTmpxc3hPRU9XNHI3OGk5eVZ5LXBuUF9aNldYek5JbnBORDdiLTZxX01PTDh4Z3VTcFhYTmRDZVJ3UXRFNU45ekIyOUl5a21ZMGFMSjVQYnpkNmM?oc=5",
-     "d": "2026-12-18 13:40",
+     "t": "SK하이닉스, 엄격 수질 관리...정부·관계기관과 ‘용인 반도체 클러스터’ 상생협약",
+     "src": "우먼타임스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1USG5FZkZJcldUamJGVS03dkM5SklHMkNtdzRSRVRhdzRCUWhXVHFnbk9sWVIzcTdKSVJNbW9mY1lDOVFHckc0bi1wbEQyTWdqNzljaWE2VmpjWXpJLVhpeHFjR2I0NXYzQ3lyVndLRGvSAXRBVV95cUxNVmhNVUpxdEVoMnBqTXBoOEMyVWlIbWdMUFVaLWJ5RWtETE9fNE9fY0djWWg5c0tNUHBlanAxSVk1cDJkZDdpZ0k1czhxdDlSa3l2VGJmVGtja2dFOE5oQ1BQVWhIZjBaT3M1TVh5QmtIcXlCZw?oc=5",
+     "d": "2026-12-18 17:20",
      "cat": "정부 전략"
     },
     {
-     "t": "코트라, 램리서치와 반도체 소부장 기업 글로벌 공급망 진입 지원",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00WEZfVzB3VWZzcnZYM3Focm02YzY4dmJsLThxYm1oWTUzTGpBNUFHaThJcEpWNkxQRlZTWW5IeEZ4ZERJTDRmSWZGelhhUQ?oc=5",
-     "d": "2026-12-18 13:36",
+     "t": "전남광주통합특별시, 반도체·군공항 이전 등 정부 지원 요청",
+     "src": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeEU4cnZLaGFKcDdvQ1JkR3laQXRLVmhxQzVTMXhRZnotQ1FDM3lvZjJiQW9HRHhxM0ZIZ01YWkVqNWpMUU5qZllVY21hNEdLem5GeG0zR2RScnh4YmRYclg2a2g?oc=5",
+     "d": "2026-12-18 17:13",
      "cat": "예산·지원"
+    },
+    {
+     "t": "SK하이닉스, 정부·안성시 등과 용인 반도체 클러스터 상생협력 ‘맞손’",
+     "src": "리버티코리아포스트",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pLW9Nbnpac1l3Z1dKMzZWVW1tOG8wRXV4aUsyV3J4bWZ2YzBWbGdPLVI1MFhIRGJGYVV0NFFVM0ctODJxRTdOMzhJNmNnYlBZTzMyYVlzRDZDLXM5a0RIR3lNbjHSAWdBVV95cUxQTHZnMFlXUklybzhfTVBmSmFGOWZLZjdWVjhYZTgzc25WUTZ3ZV9RcWExLVhPUjJraElIbmV4RVVINll1UGd0SVVGd0FlYlRoRHZOdF80d2N3cEEzcUhPY2c1czVfWE93?oc=5",
+     "d": "2026-12-18 16:38",
+     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 3,
+    "up": 4,
     "down": 1,
-    "n": 9,
+    "n": 10,
     "news": [
+     {
+      "t": "마이크론, ‘AI 거품론’에도 사상 최대 실적…삼성·SK, 합산 영업익 230조 기록 세우나",
+      "src": "CEO스코어데일리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWZ0JncXdzVjlVRjhYUjFsSUJEZTFOcktBaHVIRXRNd0VJOGUwR254V3pyRGptQWtydHpVZmpQM2p6Wl82Y1VldUVyTzVhcXdyMDR4YjYyelBpRXlxdkVpN21LTU1BdVpl?oc=5",
+      "d": "2026-12-18 17:40",
+      "dir": 1
+     },
      {
       "t": "마이크론 '어닝서프라이즈'…SOL 마이크론커버드콜채권혼합 주목",
       "src": "이투데이",
@@ -701,68 +708,68 @@
      "name": "LS ELECTRIC",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 155000.0,
-     "chg": 2.45,
-     "r5": 8.47,
-     "r21": 28.31,
-     "r63": -22.27,
-     "volx": 0.82,
-     "vol": 610620,
+     "px": 154900.0,
+     "chg": 2.38,
+     "r5": 8.4,
+     "r21": 28.23,
+     "r63": -22.32,
+     "volx": 1.48,
+     "vol": 1097078,
      "a50": true,
      "a20": true,
      "a50_5": false,
-     "hi": -41.18
+     "hi": -41.21
     },
     {
      "tk": "267260",
      "name": "HD현대일렉트릭",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 550000.0,
-     "chg": -0.18,
-     "r5": 7.63,
-     "r21": 32.37,
-     "r63": -22.21,
-     "volx": 0.46,
-     "vol": 103816,
+     "px": 549000.0,
+     "chg": -0.36,
+     "r5": 7.44,
+     "r21": 32.13,
+     "r63": -22.35,
+     "volx": 0.7,
+     "vol": 157416,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -45.65
+     "hi": -45.75
     },
     {
      "tk": "298040",
      "name": "효성중공업",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 2187000.0,
-     "chg": -0.09,
-     "r5": 5.14,
-     "r21": 21.77,
-     "r63": -22.06,
-     "volx": 0.42,
-     "vol": 23028,
+     "px": 2189000.0,
+     "chg": 0.0,
+     "r5": 5.24,
+     "r21": 21.88,
+     "r63": -21.99,
+     "volx": 0.56,
+     "vol": 30835,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -41.18
+     "hi": -41.12
     },
     {
      "tk": "034020",
      "name": "두산에너빌리티",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 51000.0,
-     "chg": 4.51,
-     "r5": 6.81,
-     "r21": 16.44,
-     "r63": -39.14,
-     "volx": 1.02,
-     "vol": 2378276,
+     "px": 50400.0,
+     "chg": 3.28,
+     "r5": 5.55,
+     "r21": 15.07,
+     "r63": -39.86,
+     "volx": 1.99,
+     "vol": 4658289,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -44.38
+     "hi": -45.04
     }
    ],
    "rs": {
@@ -801,12 +808,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 24.93,
-     "k63": -26.18,
-     "rs21": 25.34,
-     "rs63": -3.17,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 24.51,
+     "k63": -26.43,
+     "rs21": 24.2,
+     "rs63": -4.05,
      "hi": false,
      "line": [
       100.0,
@@ -830,7 +837,7 @@
       94.2,
       91.53,
       92.72,
-      96.83
+      95.95
      ],
      "bench": "코스피"
     }
@@ -879,10 +886,10 @@
      "cat": "예산·지원"
     },
     {
-     "t": "2040년 탈석탄 로드맵 나왔다…LNG 전략 배치·안보전원 9기",
-     "src": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05bWtTM3dHTWhZOU41Y0wzMUdORkRiTHlOUjFYVWVrTGZmbjBBanBhVmlCRUNtak9ycDBzcTJuX3RRbmlLekc3d0FVaVRlZ0dDUGlka2l4dWdsVjcwNzhVZQ?oc=5",
-     "d": "2026-12-16 14:00",
+     "t": "독일 총리도 인정한 탈원전의 전략적 실수… 대한민국은 무엇을 얻기 위해 탈원전을 추진하는가",
+     "src": "독립신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlSTR3NTh0U2s4dld5LWt3U3YyZXUySlVRQTZpRHVvNm5hSFd4dXpQSjRxRHNVanJhZUpsSVlaYXZka3N0UWxPVndBT2NsZ1RFajZNOW1hUVJxOFotZ0RFUjk1eDQtRUczM1NR?oc=5",
+     "d": "2026-12-15 16:00",
      "cat": "정부 전략"
     }
    ],
@@ -987,68 +994,68 @@
      "name": "두산로보틱스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 56000.0,
-     "chg": -0.71,
-     "r5": -4.27,
-     "r21": 10.45,
-     "r63": -17.28,
-     "volx": 0.49,
-     "vol": 231062,
+     "px": 56100.0,
+     "chg": -0.53,
+     "r5": -4.1,
+     "r21": 10.65,
+     "r63": -17.13,
+     "volx": 0.56,
+     "vol": 263014,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -38.86
+     "hi": -38.76
     },
     {
      "tk": "277810",
      "name": "레인보우로보틱스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 531000.0,
-     "chg": -3.8,
-     "r5": -3.63,
-     "r21": 24.79,
-     "r63": 25.38,
-     "volx": 0.87,
-     "vol": 231071,
+     "px": 527000.0,
+     "chg": -4.53,
+     "r5": -4.36,
+     "r21": 23.85,
+     "r63": 24.44,
+     "volx": 0.98,
+     "vol": 262249,
      "a50": true,
      "a20": false,
      "a50_5": true,
-     "hi": -12.81
+     "hi": -13.46
     },
     {
      "tk": "108490",
      "name": "로보티즈",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 266000.0,
-     "chg": -2.39,
-     "r5": -8.12,
-     "r21": 4.72,
-     "r63": -13.92,
-     "volx": 0.44,
-     "vol": 155711,
+     "px": 268000.0,
+     "chg": -1.65,
+     "r5": -7.43,
+     "r21": 5.51,
+     "r63": -13.27,
+     "volx": 0.51,
+     "vol": 182358,
      "a50": true,
      "a20": false,
      "a50_5": true,
-     "hi": -18.03
+     "hi": -17.41
     },
     {
      "tk": "058610",
      "name": "에스피지",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 105900.0,
-     "chg": -3.64,
-     "r5": -3.02,
-     "r21": 35.08,
-     "r63": 7.84,
-     "volx": 0.5,
-     "vol": 303329,
+     "px": 106400.0,
+     "chg": -3.18,
+     "r5": -2.56,
+     "r21": 35.71,
+     "r63": 8.35,
+     "volx": 0.55,
+     "vol": 334487,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -10.71
+     "hi": -10.29
     }
    ],
    "rs": {
@@ -1087,12 +1094,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 18.83,
-     "k63": 0.48,
-     "rs21": 19.22,
-     "rs63": 31.81,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 19.02,
+     "k63": 0.64,
+     "rs21": 18.73,
+     "rs63": 31.27,
      "hi": false,
      "line": [
       100.0,
@@ -1116,7 +1123,7 @@
       124.56,
       131.75,
       146.58,
-      131.81
+      131.27
      ],
      "bench": "코스피"
     }
@@ -1129,6 +1136,20 @@
     "a50_5": 44
    },
    "policy": [
+    {
+     "t": "[칼럼] 피지컬 AI 예산 3조 원 시대, 진짜 병목은 공장 안에 있다",
+     "src": "헬로티",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDMlJUR1dnTDBFOVVDd0ZtdVBtSXdBMU95bHhOdTNNb0xReHRUYVJ6NGxMVjRYVWNUVHNZQWpvbzg3c0ZNY0lKNnhDNklrN2xxdGtfZXNkLWh6bS1QS0l3?oc=5",
+     "d": "2026-12-18 16:31",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "서울대, 국가 성장동력 선도 ‘휴머노이드 AI 로봇 센터’ 개소… 연구·실증 본격 추진",
+     "src": "국민뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56LUNtMmpJWHhwTnNsU1kyc3FwNm5yUTdJOURDb2lWaFZDWnc5VWpKR0dFSE1UaWhpVEpZdUI5RkZlNkJpRGc0Ykhn?oc=5",
+     "d": "2026-12-18 00:03",
+     "cat": "정부 전략"
+    },
     {
      "t": "'피지컬 AI' 핵심부품 3종 육성한다…내년 개발 본격화",
      "src": "대한민국 정책브리핑",
@@ -1156,34 +1177,13 @@
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UcExUZHVpWXJzUmJST0tEdFdWUXNTdUl2R1pudC1vckMwamNXdW1COGFqdjBUVlp4X1hwRjk1TFdBTGNK?oc=5",
      "d": "2026-12-16 17:30",
      "cat": "정부 전략"
-    },
-    {
-     "t": "[상하이 로봇 리포트] 로봇도 사람도 가르친다, 톈진보누어즈의 차별화 전략",
-     "src": "뉴스톱",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTXo3X3BiZDhIZFJSSzMzY05fdVZsUnY4NG1FbFVyN2dCbGhjSS1aLUZrNjFfWUMxOVcyZFBSQ0Jqa0lZUWRsQ1N0MmFfSEZrOHlPWjlRTzVXa0hHNUE?oc=5",
-     "d": "2026-12-16 09:44",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "시사기획 창, 중국의 양산 전략·미국의 피지컬 AI·한국의 제조업 경쟁력 집중 조명",
-     "src": "한국강사신문",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOMXlkWEVmVzh5X1RaNzVNZ3F2TmpMcXg0NUR3cXRLVjZYZFppc2RlM0l0YzZXZkxqYm1mTEx2RUJVWTFBTnBsaWoycjEyTVhjVXgyTjk4RGJHT2w3QmZJRGIyNUJvN1p3dmxjcnZUcW8?oc=5",
-     "d": "2026-12-15 16:09",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 2,
-    "down": 2,
-    "n": 8,
+    "up": 1,
+    "down": 1,
+    "n": 6,
     "news": [
-     {
-      "t": "프로그레스 소프트웨어, 4분기 매출 전망 하회…실적 가이던스 하향 조정",
-      "src": "데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54ai1MWFI1bVB2dmotUXBvYzRHZFJyTzE5VEZsOEFNNXA5NmYyS3B0dllPMEhiRHpXYkhJME1WcXdGWmlWV3FRSkVDSlFPcG1lbkNHdDhwTlRUaG5nTFY5XzlHWWVUTlpXM19kakMzN2lJeDA?oc=5",
-      "d": "2026-12-18 06:08",
-      "dir": -1
-     },
      {
       "t": "신타스, 2분기 매출 30억 7000만 달러…연간 실적 가이던스 상향",
       "src": "데이터투자",
@@ -1197,13 +1197,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkViVExuNm1ZRndpZUVHbVdTNXc5WXd5eVFCa1F1cXM5WWxOWnBxM2RvWlJ5OHh0cVZPVmhmbHdhLTJ3RmRTYkFOb3RRS0ZxTjY4UUNXOTgxc0lqRG1pZ1NLejBxM2hvX1J4dzFnczR3UEVzcTZrbGg3bEtWRlFQQXdqUlJPb1Bk0gGcAUFVX3lxTFBnbng4blkwUURDZjFxMnVyRGRNeW5TRTNOVlBaVHVhdnc3ekc3aVRSRzZJMGlJY1Z3WGMxWXlKbTk3dzVZOGFWTlR4UVRabERxQmMxeEhrQmVRNjc0cklCWkhZYXhPUkRfMm5adHlmSHJudzNldjBabG54aGlERVRzNF9UWFdtSnVCNmd0Z2lucFZqSjdqODkzbUhuNg?oc=5",
       "d": "2026-12-14 07:43",
       "dir": -1
-     },
-     {
-      "t": "[증권言言] 키움증권 \"토요타, 주주환원 확대에 실적 개선까지\"",
-      "src": "마일드경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZ01JaFRCWTEzWlJLQUVsdGQzZFh3Um1hRU1CTmdaWUFpSFM5em4wRG05MkZ0Y0RHeWtDRVFRWEk2ZVl2YWRzTDdWY1ZvWUNpQ19RUXo4QkIwUXdmM3RlRFMtOWVOYmVMSVhJ?oc=5",
-      "d": "2026-12-11 19:07",
-      "dir": 1
      }
     ]
    }
@@ -1302,13 +1295,13 @@
      "name": "안랩",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 322500.0,
-     "chg": 4.71,
-     "r5": 50.0,
-     "r21": 173.54,
-     "r63": 399.23,
-     "volx": 0.95,
-     "vol": 932554,
+     "px": 325000.0,
+     "chg": 5.52,
+     "r5": 51.16,
+     "r21": 175.66,
+     "r63": 403.1,
+     "volx": 1.21,
+     "vol": 1184472,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1319,13 +1312,13 @@
      "name": "윈스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 24800.0,
-     "chg": 4.64,
-     "r5": 45.03,
-     "r21": 98.08,
-     "r63": 130.7,
-     "volx": 4.29,
-     "vol": 5479672,
+     "px": 25150.0,
+     "chg": 6.12,
+     "r5": 47.08,
+     "r21": 100.88,
+     "r63": 133.95,
+     "volx": 4.44,
+     "vol": 5670095,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1336,34 +1329,34 @@
      "name": "파수",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 10990.0,
-     "chg": 3.29,
-     "r5": 10.56,
-     "r21": 77.26,
-     "r63": 157.68,
+     "px": 11000.0,
+     "chg": 3.38,
+     "r5": 10.66,
+     "r21": 77.42,
+     "r63": 157.91,
      "volx": 0.24,
-     "vol": 585188,
+     "vol": 597347,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -12.64
+     "hi": -12.56
     },
     {
      "tk": "263860",
      "name": "지니언스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 64850.0,
-     "chg": 0.23,
-     "r5": -4.77,
-     "r21": 69.99,
-     "r63": 229.52,
+     "px": 64900.0,
+     "chg": 0.31,
+     "r5": -4.7,
+     "r21": 70.12,
+     "r63": 229.78,
      "volx": 0.36,
-     "vol": 1311807,
+     "vol": 1333587,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -12.6
+     "hi": -12.53
     }
    ],
    "rs": {
@@ -1402,12 +1395,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 106.35,
-     "k63": 233.41,
-     "rs21": 107.02,
-     "rs63": 337.37,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 107.58,
+     "k63": 235.4,
+     "rs21": 107.07,
+     "rs63": 337.47,
      "hi": true,
      "line": [
       100.0,
@@ -1431,7 +1424,7 @@
       346.31,
       351.0,
       429.2,
-      437.37
+      437.47
      ],
      "bench": "코스피"
     }
@@ -1445,45 +1438,45 @@
    },
    "policy": [
     {
-     "t": "해킹 위험 미리 포착한다…정부, 보안 특파모 내년 1월 현장 투입",
-     "src": "아이티데일리",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xd0cxRnFYdkpzOW9yaDFCSjdwXzJJU2NYYTFjdGxXRzVEeHVMQmVIUXhIVzRzZ0VYajZ2TWZ1NkRRWlpQM2NkM3V2UFF3OS1YenFyVHFSM1UzU0pvMlhzYWEyMEVTemJy?oc=5",
-     "d": "2026-12-18 15:23",
+     "t": "AI 해킹에 AI로 맞선다…정부, 국가 사이버 방어체계 대전환",
+     "src": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaWFdCdVNma3Btbk9ualZHXzNjWlJJcmtxbnRROHlPdG9lVkVscEhiU0xYbkROYk9QaU5wc1BpRXNINHNzci1VYXJnQVBHT2tBR3ZQNFlBeDNuVTBqMHgzSVJpcDRIM3dB?oc=5",
+     "d": "2026-12-18 18:44",
      "cat": "정부 전략"
+    },
+    {
+     "t": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vQnBrWGg2YWhjUzE5U0QybHVYMDR4SHFISC1wZjl4OXQzWFljXzRWU1pOMjdSVXpPaDY1REd4REVKTXZTZlVRbE9GbVg0dk5UY2FFdTVBYmZSN2xRUWc?oc=5",
+     "d": "2026-12-18 18:43",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "개인정보 유출 3배 급증…해킹 법정형 20년 상향·CI 재발급 도입",
+     "src": "https://www.newscenterkorea.com/",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85UkZ2T0dsNFBMWTBuV0p4ZWN3Qk9uM2RyLTgtM0liR0FzaEQ1clNrMXJxRWRwWVR2NmlzUm00aUxrbGJGM3VSdHNndVVzSGpHdG0tbGhUTERuRGVqV2VEbERXNEFscGZ4U1J3ZmRzQzdaZw?oc=5",
+     "d": "2026-12-18 18:00",
+     "cat": "규제·법안"
     },
     {
      "t": "정부 ‘해커 무력화 협의체’ 띄운다… 해킹 범죄 법정형 2배로",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjdnR3ljbS1XN1lBejFkY2FLYkljY2Q5MjE4R01YdGgtdTNnSTZiYnRobW9DOFRsVkhKakxIZmt2Z0o3MmhCZzRzSmlBWmdzMGNpMlVZMXIzNE4zbnJ5c1hxRzNfdDRidnVLSlJLb1RORUd5MlRQTGVPcWVSYmxEZEJkUQ?oc=5",
-     "d": "2026-12-18 15:18",
+     "d": "2026-12-18 15:34",
      "cat": "규제·법안"
     },
     {
-     "t": "정부, AI 해킹 맞서 ‘상시 예방’ 체계 전환",
-     "src": "산업일보",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ENWxmUjNPSjdrWlhzQXk5WVpKMDc4bUhRaVlEWkRXekNiVW9ZQkY5dFVSRlVKU1dUaUlPeWl5V0JGczdo?oc=5",
-     "d": "2026-12-18 15:09",
+     "t": "범정부 ‘해킹’ 조사·수사 공조 강화…특사경 권한 부여 추진",
+     "src": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sd045RUxua0dJUVljVWYzS0ZBSWpTZHhONkFLZFhxdVhVV3F0MUc0SXppS3AwNDVrM3F6Znl2UmZ4eHFCSVcwNmNyWk92WG1KeHlVV1cyM2FrQjMzMkZXV0JUaGZGdWRacGJ6SzlR?oc=5",
+     "d": "2026-12-18 15:34",
      "cat": "정부 전략"
     },
     {
-     "t": "AI 해킹에 AI로 맞선다…국가 사이버보안 패러다임 전환",
-     "src": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ReEVXZ1BWYzR4Mm9HWnNldmRiVE9KdHdDZWp3VlN3cXFxRjZIUThRUEZ3Z3ExRi1SLW1oVGFyZ2JvMlp0eUUtMElBUjJoRlNMMjZKSGg0ajJNYzRRd19yRnZYMFg?oc=5",
-     "d": "2026-12-18 15:06",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "개인정보 유출 신고 3배…정부, 국산 보안 AI 조기 투입 등 총력 대응",
-     "src": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NbkNHakNxQWtpSFd6M0tsVGVKcWR2NzdoMDRTakpWSlpod05zY3d6ZUIwVzVYOW1jc3pkdjFXQ2NwSnE3NjREZFFOQmRTWlBRQUpQV1Y1NVRFQdIBWEFVX3lxTE9hQVRIXzBlRTFiOGV0Wnk3TjhTTDFROEZwYmRUcVhGSGdST3NLVk82ZGZ4X0VXZVFrRGJxVElHQXIydXVlQkY4TTdBRXhzMHpDcHVaRmhVMUs?oc=5",
-     "d": "2026-12-18 14:50",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
-     "src": "AI타임스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CaC1VRDdOYUh2UThzWDJrVGF5d0MzY2xpdkhqQ3Y5bU1qbUpJM1pZUjBSdzZHeF93VlIzU1RUXzU2Z01NVW1ieWRla1phMk1DZTF5bmwzVVJjalBWZlBBeHlzWURLVHpENmc?oc=5",
-     "d": "2026-12-18 14:49",
+     "t": "해킹 위험 미리 포착한다…정부, 보안 특파모 내년 1월 현장 투입",
+     "src": "아이티데일리",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xd0cxRnFYdkpzOW9yaDFCSjdwXzJJU2NYYTFjdGxXRzVEeHVMQmVIUXhIVzRzZ0VYajZ2TWZ1NkRRWlpQM2NkM3V2UFF3OS1YenFyVHFSM1UzU0pvMlhzYWEyMEVTemJy?oc=5",
+     "d": "2026-12-18 15:23",
      "cat": "정부 전략"
     }
    ],
@@ -1596,68 +1589,68 @@
      "name": "한화에어로스페이스",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 624000.0,
-     "chg": -1.58,
-     "r5": -10.86,
-     "r21": -1.11,
-     "r63": -40.85,
-     "volx": 1.06,
-     "vol": 142290,
+     "px": 627000.0,
+     "chg": -1.1,
+     "r5": -10.43,
+     "r21": -0.63,
+     "r63": -40.57,
+     "volx": 2.46,
+     "vol": 332226,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -47.34
+     "hi": -47.09
     },
     {
      "tk": "079550",
      "name": "LIG넥스원",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 388000.0,
-     "chg": -1.27,
-     "r5": -6.51,
-     "r21": 4.58,
-     "r63": -41.74,
-     "volx": 0.45,
-     "vol": 55761,
+     "px": 390000.0,
+     "chg": -0.76,
+     "r5": -6.02,
+     "r21": 5.12,
+     "r63": -41.44,
+     "volx": 0.65,
+     "vol": 81205,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -53.64
+     "hi": -53.41
     },
     {
      "tk": "047810",
      "name": "한국항공우주",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 95900.0,
-     "chg": -1.13,
-     "r5": -5.52,
-     "r21": -7.7,
-     "r63": -23.34,
-     "volx": 1.04,
-     "vol": 231824,
+     "px": 96400.0,
+     "chg": -0.62,
+     "r5": -5.02,
+     "r21": -7.22,
+     "r63": -22.94,
+     "volx": 2.3,
+     "vol": 510257,
      "a50": false,
      "a20": false,
      "a50_5": false,
-     "hi": -41.56
+     "hi": -41.26
     },
     {
      "tk": "064350",
      "name": "현대로템",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 67400.0,
-     "chg": -1.75,
-     "r5": -0.59,
-     "r21": 1.2,
-     "r63": -43.6,
-     "volx": 0.89,
-     "vol": 384713,
+     "px": 67600.0,
+     "chg": -1.46,
+     "r5": -0.29,
+     "r21": 1.5,
+     "r63": -43.43,
+     "volx": 1.66,
+     "vol": 714289,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -66.38
+     "hi": -66.28
     }
    ],
    "rs": {
@@ -1696,12 +1689,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": -0.6,
-     "k63": -37.07,
-     "rs21": -0.28,
-     "rs63": -17.45,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": -0.15,
+     "k63": -36.79,
+     "rs21": -0.39,
+     "rs63": -17.55,
      "hi": false,
      "line": [
       100.0,
@@ -1725,7 +1718,7 @@
       89.22,
       86.26,
       88.66,
-      82.55
+      82.45
      ],
      "bench": "코스피"
     }
@@ -1743,13 +1736,6 @@
      "src": "파이낸셜포스트",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHT0I0dWt0bkxQRmNiSEJzYVpJSkk1MDRKZ3RYSTk4NWNEVXdsaldrak9SZGF6ZlVmM1BIM19mTjZVOFhpc0ptQnkwcEZRaHNoZXkyVU5qTmtGRTA4M0ZieGZTS2d3SUFRaUhramNwSkZzR0Iw?oc=5",
      "d": "2026-12-17 19:27",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "정부·산업·학계를 잇는 국방융합 전문가 양현상 박사",
-     "src": "유스연합",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUi1qR2NMQ3lPQWdXdFRHVV9xSFF0Y1k5QWpZcWZGdWFkMnRVdHNrZVgzcU93WVZkTG43dzk4dGpKR0xIbmJJcHV6bC1raS00UU9DMVpPVnJlZGxiQWduQzRvSmhTcExKSGFHTzhjT3FWWU5V?oc=5",
-     "d": "2026-12-17 10:37",
      "cat": "정부 전략"
     },
     {
@@ -1774,6 +1760,13 @@
      "cat": "정부 전략"
     },
     {
+     "t": "방위산업공제조합, K-DEX서 우주항공·전력지원체계 기업 유치 나서",
+     "src": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsaVBGOGpHSVJBdVM3ZUhTaHdDRkdVc0RocXJmQV91S0pJb2tBbnlycWFlSTdBbjBOS1V1UXpfYkNQQ2RfbFE4dXRUUlltdTJVdWRaVUp6ZU9GQzN4dUE?oc=5",
+     "d": "2026-12-15 09:28",
+     "cat": "예산·지원"
+    },
+    {
      "t": "나유경 의원, “진주를 저궤도 위성 대량 생산기지로 육성하자”",
      "src": "진주인터넷뉴스",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYk5kMGV3amtGS0tvdjdCM1l0ZHMtNHF0OWFaUWJGeDBHc2owQTJ6VUxnNjhOdy1rSWhVM0xSQmhwQUI4d2xNV0NLejd3NUVxWXNCNk5ZVnhVTklYVjRQZVpOMGZfNUU2dzdab01JSTNyTnY3NUJr?oc=5",
@@ -1782,10 +1775,18 @@
     }
    ],
    "eps": {
-    "up": 0,
+    "up": 1,
     "down": 0,
-    "n": 1,
-    "news": []
+    "n": 3,
+    "news": [
+     {
+      "t": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족 장기화, 2027년 사상 최대 실적과 판가 인상이 핵심",
+      "src": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHNVZS11dEpIVGJZNzh0bTFJYkhyZ1NJMG02TEVLZ254MElsaEFGU2RRMkFUcDUycWdacG9LR0xoX2xTOC04ZklzOHhEdExuWGlGLTNxUXJwWlFldjJ6THYxNG53V2ZmN0pWb1VZUzhOaFlLcXRjYTh3M0txeWd2Uk1XekVPMlpR?oc=5",
+      "d": "2026-12-18 15:59",
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -1887,8 +1888,8 @@
      "r5": -4.84,
      "r21": 0.15,
      "r63": -2.27,
-     "volx": 0.99,
-     "vol": 60894,
+     "volx": 1.87,
+     "vol": 114908,
      "a50": false,
      "a20": true,
      "a50_5": true,
@@ -1899,17 +1900,17 @@
      "name": "알테오젠",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 181800.0,
-     "chg": 2.25,
-     "r5": 7.77,
-     "r21": 5.27,
-     "r63": -28.85,
-     "volx": 0.73,
-     "vol": 345008,
+     "px": 182400.0,
+     "chg": 2.59,
+     "r5": 8.12,
+     "r21": 5.62,
+     "r63": -28.61,
+     "volx": 0.87,
+     "vol": 410514,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -47.76
+     "hi": -47.59
     },
     {
      "tk": "000100",
@@ -1921,8 +1922,8 @@
      "r5": -1.97,
      "r21": -8.0,
      "r63": -3.23,
-     "volx": 0.59,
-     "vol": 140183,
+     "volx": 1.12,
+     "vol": 266979,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -1933,17 +1934,17 @@
      "name": "한미약품",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 459500.0,
-     "chg": -0.65,
-     "r5": 1.32,
-     "r21": 8.89,
-     "r63": -8.47,
-     "volx": 0.46,
-     "vol": 41973,
+     "px": 461000.0,
+     "chg": -0.32,
+     "r5": 1.65,
+     "r21": 9.24,
+     "r63": -8.17,
+     "volx": 0.52,
+     "vol": 47143,
      "a50": true,
      "a20": false,
      "a50_5": true,
-     "hi": -14.91
+     "hi": -14.63
     }
    ],
    "rs": {
@@ -1982,12 +1983,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 1.83,
-     "k63": -9.58,
-     "rs21": 2.16,
-     "rs63": 18.61,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 2.0,
+     "k63": -9.43,
+     "rs21": 1.75,
+     "rs63": 18.13,
      "hi": false,
      "line": [
       100.0,
@@ -2011,7 +2012,7 @@
       117.37,
       117.37,
       122.3,
-      118.61
+      118.13
      ],
      "bench": "코스피"
     }
@@ -2024,6 +2025,27 @@
     "a50_5": 67
    },
    "policy": [
+    {
+     "t": "中 바이오사이토젠, 한국법인 설립…국내 제약바이오 기업과 협력 확대",
+     "src": "더바이오",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNnYyTDhNY3ZLVmVRVUoxR0FvZ0g2SFdWWTJIMXgxQzZfbHpmdjhiTm9Ya0JUYmZXcXBybUFDM0tuWFJzNU9ZT3FqaXFUZDlDM3FuQnd1ZEFKWHY1SU9MV0Q2b09qaHQ3M3RnQtIBcEFVX3lxTE5BOFNCaXEzTzFXeDF4Zi1LQWVPRnY5SW9IY29ESmlGNUFTTGZJMkFhM2hBdWtBS0U5V2djeXlmMWFhcWlDb2loMWp1a2FzTGI0bTJIOUpod09lYnJyRENCaUhQNTNhalRMLUljZVBaMlU?oc=5",
+     "d": "2026-12-18 18:30",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "FDA 심사관 출신 영입… 국가임상시험지원재단, 신약 개발 지원 강화",
+     "src": "헬스조선",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNR3d3VXNkU21EQ3ZTVmRPS1JZbkgzTV9lWkkwRV8yb3lWV3hocWNGcERvdFdJSjY3d1hKekdDZmpQb25QRTc1YmlTUkJjdS11eGNWR195eXFhUlhVVzNRRTNGSnQycFlUd2ZZcS1GTGNWaTRwZUZOclZnYlYtbmM?oc=5",
+     "d": "2026-12-18 17:37",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "엔젠바이오, 큐로셀과 MRD 분석법 검증 계약",
+     "src": "청년의사",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FSTdzZGhzT0ZVcEtwWGl2aG9la3oyLUZpTGJIN1FhWUpqRDdRamZmd1NWdjU2aFJkN0JaM1NUY09UVDVBSkdrdFAtN2FsX2hHVGF1ZnIwSTJmakxIMENVb1BtdVptbnVHaVhkRFZ4Z23SAXRBVV95cUxOUkMyYlpBNjZ5TE05OUJiSEZLcE03bHFERG0zLWFhYlpsUDBuaFlZUjZsVG5tZ0VBSWlWUWVndXJaekFOVzR2bUVBbDZHaThYMHhXai1qV2FxVFl2TmpXZTJ6SjJJdGQ1ak5kRkdZUE53QkhCZA?oc=5",
+     "d": "2026-12-18 16:47",
+     "cat": "규제·법안"
+    },
     {
      "t": "국산 1호 CAR-T 개발사와 손잡은 엔젠바이오 … 신약개발 지원사업 확대",
      "src": "뉴데일리 경제",
@@ -2044,27 +2066,6 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1VHR2RFdFFBczdGX3ExX1lFTVpIc1hWblZsRG1sZ0d3WFlXNC13QmVmaV9Qc3ZhNkZyQ3JwY0RKTGVPVDA1ZEpWMzZxb1VyV1k4Q3k0Vnd4VFJVaS1yTW1zMXc4RU9SNG54SGFzR3h6cklPN2Y2bVg1Vmxjb1dxOHVHZkx1QzUyYTRNdDRZb3J5UUI4Q04xbXp1SUw3VkUzREh5cTUyZGVSREs2VmhxUjRWLXAybG5zc0FYZTdqVExmQzM2dTQwRG5SUHdudFhSaHdNc0tSdmc?oc=5",
      "d": "2026-12-18 09:39",
      "cat": "예산·지원"
-    },
-    {
-     "t": "엔젠바이오, 큐로셀과 맞손…정밀진단 기반 신약개발 지원 확대",
-     "src": "메디파나뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FcWdhc3FhSXduYWRCUlZqNVF0Z1p5bmgwU3pBVFhRckxBVllpRy16VGhyNmVhQjV0UURSNjM5LThFN04wU2tWa1ZwT25rUnpNSUtTa1QwMS1xak1pTkVxX2NfMVhMNXNrRTZv?oc=5",
-     "d": "2026-12-18 08:44",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "식약처, 바이오의약품 CDMO 특별법 시행 채비…바이오시밀러 심사체계 정비",
-     "src": "더글로벌기빙뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBodGltd29zR1hNMGg4TzNsWmpRMXZ3WTlvUmgyT1dxcmg5X0QyQ1pSbGJiR2kwam55NUxKR3ZIOXVRVGdNZ1c0bnBTeFh2MVZxXzl2dw?oc=5",
-     "d": "2026-12-17 21:12",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "동국대 제약바이오산업·식품의료제품규제정책학과, '27학년도 특별전형 모집",
-     "src": "히트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tVXh2cXRQblhMUjZvMTBKWENaVmtzbHhFakZ0clMyZU83V1MtNldLVjhUN3hyaWFmTHYyblpCNFRybkRnbUpvd2JTVnNaTTJEMmpCY05kTUZSMG16ekZWbFUxZFJuMnJmUHpV?oc=5",
-     "d": "2026-12-17 10:33",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
@@ -2168,68 +2169,68 @@
      "name": "LG에너지솔루션",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 351000.0,
-     "chg": -2.09,
-     "r5": 6.36,
-     "r21": 16.23,
-     "r63": -4.36,
-     "volx": 0.28,
-     "vol": 195150,
+     "px": 352500.0,
+     "chg": -1.67,
+     "r5": 6.82,
+     "r21": 16.72,
+     "r63": -3.95,
+     "volx": 0.42,
+     "vol": 290558,
      "a50": true,
      "a20": true,
      "a50_5": false,
-     "hi": -18.75
+     "hi": -18.4
     },
     {
      "tk": "006400",
      "name": "삼성SDI",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 467500.0,
-     "chg": -1.48,
-     "r5": 3.09,
-     "r21": 9.1,
-     "r63": -14.06,
-     "volx": 0.43,
-     "vol": 224566,
+     "px": 470000.0,
+     "chg": -0.95,
+     "r5": 3.64,
+     "r21": 9.68,
+     "r63": -13.6,
+     "volx": 0.88,
+     "vol": 461900,
      "a50": false,
      "a20": true,
      "a50_5": false,
-     "hi": -21.03
+     "hi": -20.61
     },
     {
      "tk": "247540",
      "name": "에코프로비엠",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 99100.0,
-     "chg": 0.1,
-     "r5": 6.22,
-     "r21": 14.3,
-     "r63": -4.8,
-     "volx": 0.62,
-     "vol": 241474,
+     "px": 99200.0,
+     "chg": 0.2,
+     "r5": 6.32,
+     "r21": 14.42,
+     "r63": -4.71,
+     "volx": 0.85,
+     "vol": 330768,
      "a50": true,
      "a20": true,
      "a50_5": false,
-     "hi": -35.86
+     "hi": -35.79
     },
     {
      "tk": "336260",
      "name": "두산퓨얼셀",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 29500.0,
-     "chg": 2.08,
-     "r5": 6.31,
-     "r21": 15.23,
-     "r63": -42.5,
-     "volx": 0.6,
-     "vol": 387453,
+     "px": 29550.0,
+     "chg": 2.25,
+     "r5": 6.49,
+     "r21": 15.43,
+     "r63": -42.4,
+     "volx": 0.76,
+     "vol": 489086,
      "a50": true,
      "a20": true,
      "a50_5": false,
-     "hi": -50.42
+     "hi": -50.34
     }
    ],
    "rs": {
@@ -2268,12 +2269,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 14.3,
-     "k63": -16.73,
-     "rs21": 14.67,
-     "rs63": 9.23,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 14.64,
+     "k63": -16.48,
+     "rs21": 14.36,
+     "rs63": 8.94,
      "hi": false,
      "line": [
       100.0,
@@ -2297,7 +2298,7 @@
       97.65,
       103.91,
       109.81,
-      109.23
+      108.94
      ],
      "bench": "코스피"
     }
@@ -2310,6 +2311,13 @@
     "a50_5": 0
    },
    "policy": [
+    {
+     "t": "정부·지자체·기업, 용인 반도체 클러스터 방류수 관리 위해 ‘맞손’",
+     "src": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrelRPV2RnMmNsWDl0eHlJRWlGRXJ2YTdMalhoTUtBN2lLdlV0Vjg5dGFxWmk1WTRUcU1XZ1R5X280RWFzLXYxanZLdEZhNkZ6ak1NbmozR29qM1E5MjN4QVpWV3U1b1ItVmFCWNIBcEFVX3lxTE1zdnVHNmFMcU1IbDh1THZfU1NZN1VIQmc1YWFwOTJHWGt0V0xQb1FkS0JlbW1lNUItaHh4V3k2emlQc2tHTDlOQU1vQXdEanZ2ZEtWaUtiTHRiQlZxSmxNb0VOM0w1U2hPM2dQSWxOc2E?oc=5",
+     "d": "2026-12-18 13:30",
+     "cat": "정부 전략"
+    },
     {
      "t": "한국환경산업기술원, 2027년 환경기술개발 신규과제 공모…442억 지원",
      "src": "전기신문",
@@ -2343,13 +2351,6 @@
      "src": "에너지프로슈머",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUTEE2WXpyRUVTTy1EQUpxbnc5SEtLSTU3amZjb0theVc3ZjVYZi1VYVhIQU8yNndiRlVmdkR0aFVVbHFsbFZXZlctRDI?oc=5",
      "d": "2026-12-17 08:18",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "환경공단, 환경 신기술 실증·친환경 제조공장 전환 지원",
-     "src": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcVdSYnI1a0lIYWIxcURoZHpCMENMN3pfS2hBZFFpa25pQ2FLUmVZVmNvYnpROFoxU3Q4SjVpVl9yWVc1WmZyX3d2SnNSWWpKeE5BN1VKM21xdVBWcUVwWjF6YmF5LUZrUzMzNdIBcEFVX3lxTE54UDhBTHJTLUNvV2ViazY1VG5NZVR2SWI2MlpMOVp1TFNiUTIyZW15cm5yQ2hnNXU3dzdpVG1ZYTVOdWtyVGJsQVdOS0EwUTNYM3VwcGlTdkgxVXN2bkNsal90MlNZdEVROVk2THVGdjU?oc=5",
-     "d": "2026-12-16 15:59",
      "cat": "예산·지원"
     }
    ],
@@ -2454,34 +2455,34 @@
      "name": "우리로",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 7080.0,
-     "chg": 5.04,
-     "r5": 14.19,
-     "r21": 17.41,
-     "r63": -2.21,
-     "volx": 1.81,
-     "vol": 2038982,
+     "px": 7150.0,
+     "chg": 6.08,
+     "r5": 15.32,
+     "r21": 18.57,
+     "r63": -1.24,
+     "volx": 2.06,
+     "vol": 2324161,
      "a50": true,
      "a20": true,
      "a50_5": false,
-     "hi": -18.81
+     "hi": -18.0
     },
     {
      "tk": "189300",
      "name": "인텔리안테크",
      "mkt": "KR",
      "date": "2026-12-18",
-     "px": 60900.0,
-     "chg": 0.5,
-     "r5": -2.72,
-     "r21": 37.16,
-     "r63": -7.31,
-     "volx": 0.53,
-     "vol": 55214,
+     "px": 61000.0,
+     "chg": 0.66,
+     "r5": -2.56,
+     "r21": 37.39,
+     "r63": -7.15,
+     "volx": 0.66,
+     "vol": 68580,
      "a50": true,
      "a20": true,
      "a50_5": true,
-     "hi": -22.91
+     "hi": -22.78
     }
    ],
    "rs": {
@@ -2520,12 +2521,12 @@
      "bench": "S&P 500"
     },
     "KR": {
-     "b21": -0.33,
-     "b63": -23.77,
-     "k21": 27.7,
-     "k63": -2.58,
-     "rs21": 28.12,
-     "rs63": 27.8,
+     "b21": 0.25,
+     "b63": -23.33,
+     "k21": 28.45,
+     "k63": -2.01,
+     "rs21": 28.13,
+     "rs63": 27.82,
      "hi": false,
      "line": [
       100.0,
@@ -2549,7 +2550,7 @@
       121.72,
       121.25,
       129.32,
-      127.8
+      127.82
      ],
      "bench": "코스피"
     }
@@ -2561,15 +2562,7 @@
     "up": 100,
     "a50_5": 14
    },
-   "policy": [
-    {
-     "t": "엑스게이트(356680)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
-     "src": "ThinkPool",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03N1ExQlJfQ3N4WmxHZ1hZTWJhMEJ5Zk1PM1A4UjFCVTdzZnZZZnhBWklWX3VBWWN6U1FzbkVhRXptd29xYldXZGp6cnduN3ZQLVpYUldzMW4yRkEt?oc=5",
-     "d": "2026-12-16 08:44",
-     "cat": "정부 전략"
-    }
-   ],
+   "policy": [],
    "eps": {
     "up": 0,
     "down": 0,
@@ -2584,19 +2577,114 @@
    "name": "윈스",
    "mkt": "KR",
    "date": "2026-12-18",
-   "px": 24800.0,
-   "chg": 4.64,
-   "r5": 45.03,
-   "r21": 98.08,
-   "r63": 130.7,
-   "volx": 4.29,
-   "vol": 5479672,
+   "px": 25150.0,
+   "chg": 6.12,
+   "r5": 47.08,
+   "r21": 100.88,
+   "r63": 133.95,
+   "volx": 4.44,
+   "vol": 5670095,
    "a50": true,
    "a20": true,
    "a50_5": true,
    "hi": 0.0,
    "theme": "사이버 보안",
    "tid": "sec"
+  },
+  {
+   "tk": "035420",
+   "name": "네이버",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 150900.0,
+   "chg": 1.14,
+   "r5": -5.09,
+   "r21": -10.34,
+   "r63": -25.11,
+   "volx": 2.85,
+   "vol": 2093975,
+   "a50": false,
+   "a20": false,
+   "a50_5": false,
+   "hi": -34.1,
+   "theme": "AI 모델·소프트웨어",
+   "tid": "ai"
+  },
+  {
+   "tk": "012450",
+   "name": "한화에어로스페이스",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 627000.0,
+   "chg": -1.1,
+   "r5": -10.43,
+   "r21": -0.63,
+   "r63": -40.57,
+   "volx": 2.46,
+   "vol": 332226,
+   "a50": false,
+   "a20": false,
+   "a50_5": false,
+   "hi": -47.09,
+   "theme": "우주·방산",
+   "tid": "space"
+  },
+  {
+   "tk": "047810",
+   "name": "한국항공우주",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 96400.0,
+   "chg": -0.62,
+   "r5": -5.02,
+   "r21": -7.22,
+   "r63": -22.94,
+   "volx": 2.3,
+   "vol": 510257,
+   "a50": false,
+   "a20": false,
+   "a50_5": false,
+   "hi": -41.26,
+   "theme": "우주·방산",
+   "tid": "space"
+  },
+  {
+   "tk": "046970",
+   "name": "우리로",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 7150.0,
+   "chg": 6.08,
+   "r5": 15.32,
+   "r21": 18.57,
+   "r63": -1.24,
+   "volx": 2.06,
+   "vol": 2324161,
+   "a50": true,
+   "a20": true,
+   "a50_5": false,
+   "hi": -18.0,
+   "theme": "양자·광통신",
+   "tid": "quantum"
+  },
+  {
+   "tk": "034020",
+   "name": "두산에너빌리티",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 50400.0,
+   "chg": 3.28,
+   "r5": 5.55,
+   "r21": 15.07,
+   "r63": -39.86,
+   "volx": 1.99,
+   "vol": 4658289,
+   "a50": false,
+   "a20": true,
+   "a50_5": false,
+   "hi": -45.04,
+   "theme": "데이터센터·전력",
+   "tid": "dc"
   },
   {
    "tk": "SYM",
@@ -2618,23 +2706,61 @@
    "tid": "robot"
   },
   {
-   "tk": "046970",
-   "name": "우리로",
+   "tk": "207940",
+   "name": "삼성바이오로직스",
    "mkt": "KR",
    "date": "2026-12-18",
-   "px": 7080.0,
-   "chg": 5.04,
-   "r5": 14.19,
-   "r21": 17.41,
-   "r63": -2.21,
-   "volx": 1.81,
-   "vol": 2038982,
-   "a50": true,
+   "px": 1377000.0,
+   "chg": -1.99,
+   "r5": -4.84,
+   "r21": 0.15,
+   "r63": -2.27,
+   "volx": 1.87,
+   "vol": 114908,
+   "a50": false,
+   "a20": true,
+   "a50_5": true,
+   "hi": -14.42,
+   "theme": "바이오·헬스케어",
+   "tid": "bio"
+  },
+  {
+   "tk": "035720",
+   "name": "카카오",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 29250.0,
+   "chg": 1.04,
+   "r5": -3.62,
+   "r21": -8.31,
+   "r63": -12.69,
+   "volx": 1.8,
+   "vol": 2591394,
+   "a50": false,
+   "a20": false,
+   "a50_5": false,
+   "hi": -28.13,
+   "theme": "AI 모델·소프트웨어",
+   "tid": "ai"
+  },
+  {
+   "tk": "064350",
+   "name": "현대로템",
+   "mkt": "KR",
+   "date": "2026-12-18",
+   "px": 67600.0,
+   "chg": -1.46,
+   "r5": -0.29,
+   "r21": 1.5,
+   "r63": -43.43,
+   "volx": 1.66,
+   "vol": 714289,
+   "a50": false,
    "a20": true,
    "a50_5": false,
-   "hi": -18.81,
-   "theme": "양자·광통신",
-   "tid": "quantum"
+   "hi": -66.28,
+   "theme": "우주·방산",
+   "tid": "space"
   }
  ],
  "us_sectors": [
@@ -2838,85 +2964,85 @@
   }
  ],
  "kr_industry": {
-  "rise": 2206,
-  "fall": 1862,
-  "steady": 375,
+  "rise": 2350,
+  "fall": 1764,
+  "steady": 329,
   "groups": 79,
-  "up_groups": 47,
+  "up_groups": 51,
   "top": [
    {
+    "name": "건강관리기술",
+    "chg": 6.58,
+    "rise": 13,
+    "fall": 0,
+    "n": 13
+   },
+   {
     "name": "가구",
-    "chg": 7.99,
+    "chg": 6.15,
     "rise": 4,
     "fall": 4,
     "n": 11
    },
    {
-    "name": "건강관리기술",
-    "chg": 6.35,
-    "rise": 12,
-    "fall": 1,
-    "n": 13
-   },
-   {
     "name": "소프트웨어",
-    "chg": 5.68,
-    "rise": 42,
-    "fall": 28,
+    "chg": 5.42,
+    "rise": 43,
+    "fall": 25,
     "n": 80
    },
    {
-    "name": "생물공학",
-    "chg": 3.51,
-    "rise": 40,
-    "fall": 17,
-    "n": 62
+    "name": "조선",
+    "chg": 4.25,
+    "rise": 24,
+    "fall": 7,
+    "n": 33
    },
    {
-    "name": "생명과학도구및서비스",
-    "chg": 2.93,
-    "rise": 26,
-    "fall": 15,
-    "n": 45
+    "name": "생물공학",
+    "chg": 4.05,
+    "rise": 43,
+    "fall": 16,
+    "n": 62
    }
   ],
   "bottom": [
    {
     "name": "전기유틸리티",
-    "chg": -3.55,
+    "chg": -2.73,
     "rise": 3,
     "fall": 1,
     "n": 4
    },
    {
     "name": "창업투자",
-    "chg": -3.07,
-    "rise": 39,
-    "fall": 21,
+    "chg": -2.64,
+    "rise": 36,
+    "fall": 22,
     "n": 86
    },
    {
     "name": "석유와가스",
-    "chg": -2.55,
-    "rise": 10,
-    "fall": 8,
+    "chg": -2.21,
+    "rise": 11,
+    "fall": 7,
     "n": 19
    },
    {
+    "name": "사무용전자제품",
+    "chg": -1.96,
+    "rise": 0,
+    "fall": 1,
+    "n": 1
+   },
+   {
     "name": "출판",
-    "chg": -2.14,
+    "chg": -1.95,
     "rise": 2,
     "fall": 4,
     "n": 6
-   },
-   {
-    "name": "화장품",
-    "chg": -2.11,
-    "rise": 21,
-    "fall": 40,
-    "n": 65
    }
   ],
-  "at": "2026-12-18 15:36"
+  "at": "2026-12-18 22:53"
  }
 }
