@@ -4,8 +4,8 @@
  "value": 32,
  "rating": "fear",
  "rating_ko": "공포",
- "updated": "2026-12-18T07:24+09:00",
- "updated_label": "12/18 07:24",
+ "updated": "2026-12-18T08:59+09:00",
+ "updated_label": "12/18 08:59",
  "previous_close": 22.57,
  "previous_1_week": 24.49,
  "previous_1_month": 25.95,
@@ -97,10 +97,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2025-12-17",
-   "value": 37.7
-  },
   {
    "date": "2025-12-18",
    "value": 42.4
@@ -1111,5 +1107,5 @@
   }
  ],
  "manual": null,
- "fetched": "2026-12-18T07:44+09:00"
+ "fetched": "2026-12-18T10:21+09:00"
 }
