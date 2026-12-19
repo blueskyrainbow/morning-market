@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:55:57+09:00",
+ "updated": "2026-12-19T23:11:55+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,20 @@
    },
    "policy": [
     {
+     "t": "AI로 채용·대출 심사하면 알려야…AI기본법 손질 나선다",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02aWFqMTlPUTlwTXpHcFE5bWJQX3BXMjRPRmVmYTlnREdDUFg2eF9EZGNpV21DVGRDZDRlY25CQUhlUERydW81T09vNFd4RmtsR2xDN1NvVjdlSVFtaDFOOXRZSWRiQ1nSAWxBVV95cUxOUTM5OHBoX3I0M1lLYm1qdldEZk93X1RFX2QzVW1jRWVvQ3BoVm5fMjg0bUdKejVIVGJXU1htY3MyT2tWdGNCNmk5b2g1aE9EUmFxRVFhU0Ywa18taXlMVFVBa0NUT0hlejUxYXg?oc=5",
+     "d": "2026-12-19 18:39",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "시범 운영 넉 달 만에 뚫린 'AI 정부 실험실'…개발과제 69개 외부 유출",
+     "src": "한국안전뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyVVUtSVhhNUMyZm5tbFdvcUtIYmxkaFBMMDhTbW90Zi1SY04zNVVoRTREMWN0eWhxYjVtT2hsVk5iNXRONFVSMU11TVpLQUM0Ymx3eEdvRzNQM3ot?oc=5",
+     "d": "2026-12-19 11:57",
+     "cat": "정부 전략"
+    },
+    {
      "t": "수원특례시 인공지능(AI) 정책, 시민 일상 속으로…2027년 추진 방향 논의 > 뉴스",
      "src": "더코리아",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XTG1pSmYtdXpEZDlpRFBkVHhoTFltb1diS1hmRkNOc2ZJdGpUMWhIQXZ4eG12UGtqZ0t3TXJ0YV9Va1lIcXpQdzBhaw?oc=5",
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94N0YxVW1SSmNaWnE1SWwwOW9XY3k5YjFzaGMwTlE2dDdVZzdlOTd0RFdmVDVpRHE1SVRVZDVYRTBNdHh4T19La2YtMUtDeHBLY2pacnZSV1pDRUlGNEhqeVNqQnMtbm8?oc=5",
      "d": "2026-12-18 17:43",
      "cat": "예산·지원"
-    },
-    {
-     "t": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdUZjOHk0SVpQempjUF80em1ZZS1pWk5hak53eVJPZ1duS0lrMWVYSlpqb090c3NndDBZdmFoZ1k1TEV1LXZwQURUaldDMkI0UnJ4ZVVB?oc=5",
-     "d": "2026-12-18 17:20",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "국회 문체위원장 이재정 의원실ㆍ한국인공지능콘텐츠산업협회(준), 'AI 전환 시대, 콘텐츠산업의 미래를 설계하다' 정책토론회 성료",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uUkVxOTRsaUM0MEJKdFdNZ1hpUDc5a1E0cHV0UURfcXpwTnNiLU1fNmprcjV5dTBHTUJJbHdFU0lnTXJveFJ0RDJuOGY3dw?oc=5",
-     "d": "2026-12-18 17:09",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
@@ -565,9 +565,9 @@
     }
    ],
    "eps": {
-    "up": 3,
+    "up": 4,
     "down": 1,
-    "n": 10,
+    "n": 11,
     "news": [
      {
       "t": "마이크론, ‘AI 거품론’에도 사상 최대 실적…삼성·SK, 합산 영업익 230조 기록 세우나",
@@ -588,6 +588,13 @@
       "src": "내외뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBeTVGLS05SGFfajVwbzhseVFBX0EyZW1rWWltZElhcVR1Y1pPbFhXR29CUGZtdjZNZXUxTkpROXZKYTk0QlFzM1R4cU1kY285ZVM5N3pVS0Q2MnRvTElma09HeWYxVnd5dlM4RNIBcEFVX3lxTE5wVWVqeXRHWldSSFhoRmtNR1pLMnpDb0NnTGpuYXVENld6QWFZNEVhc0NiT0VMeDZ5VFdSb2ZmN1NrQm8wa3FmZnJBSFlBQldZTWhNRlBPTW1Sc1pYS0YzU0tUdDZSUC1SdkZJZHdZWlQ?oc=5",
       "d": "2026-12-18 09:15",
+      "dir": 1
+     },
+     {
+      "t": "마이크론 '어닝서프라이즈'…월가는 '고점 경계' [비즈 나우]",
+      "src": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hLVlXS0dJT3NoYTNvaFIxZU1PQl9kemdiRkdRcXNzOGtaeXM4VUtfYXRxRFJMSHR4OWY1RXgxRjJnZ19ydkJxcDBNR0pudTJtZG5n0gFYQVVfeXFMTjhQbXNTWEUzcGgzeWlvRXNmZ0VHYTJ5aXpPNThZUTZYXzh4dlNnUnlsckJCYkZ4RXBSVkU5enBqVmktNk8yRlBQUjl3MnlKNUhNT0Q0T2R1aw?oc=5",
+      "d": "2026-12-18 06:57",
       "dir": 1
      },
      {
@@ -1130,6 +1137,13 @@
      "cat": "예산·지원"
     },
     {
+     "t": "서울대, 국가 성장동력 선도 ‘휴머노이드 AI 로봇 센터’ 개소… 연구·실증 본격 추진",
+     "src": "국민뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZQjhielh0aEFhbTlBZTJJdVRfTm85SjkxN3Q3MDVHU3haM1JtT0NvcXc1Ty1xelIxeWt4M000cG02RXc2ZVpTTQ?oc=5",
+     "d": "2026-12-18 00:03",
+     "cat": "정부 전략"
+    },
+    {
      "t": "'피지컬 AI' 핵심부품 3종 육성한다…내년 개발 본격화",
      "src": "대한민국 정책브리핑",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGhLYU12Y3BNUnBReEF2WnB2Q3RsUjdKVkMweDN4V19hX09qMFZmZVVXQVgxQm9QeWpySXN6RWEyajNaQWxOS3BvYlg3LWxQUklOa3ZqZEJpdmxQNF9TVzV0cmJlSF9pQXlLYkpOV3dDa0pwLTFfRlc2RktyS19CTXkwdWs4SkZuZC04Sk1MeF9hY2FiSWFkUm4wSGg?oc=5",
@@ -1156,17 +1170,10 @@
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UcExUZHVpWXJzUmJST0tEdFdWUXNTdUl2R1pudC1vckMwamNXdW1COGFqdjBUVlp4X1hwRjk1TFdBTGNK?oc=5",
      "d": "2026-12-16 17:30",
      "cat": "정부 전략"
-    },
-    {
-     "t": "[상하이 로봇 리포트] 로봇도 사람도 가르친다, 톈진보누어즈의 차별화 전략",
-     "src": "뉴스톱",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTXo3X3BiZDhIZFJSSzMzY05fdVZsUnY4NG1FbFVyN2dCbGhjSS1aLUZrNjFfWUMxOVcyZFBSQ0Jqa0lZUWRsQ1N0MmFfSEZrOHlPWjlRTzVXa0hHNUE?oc=5",
-     "d": "2026-12-16 09:44",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 2,
     "down": 1,
     "n": 5,
     "news": [
@@ -1175,6 +1182,13 @@
       "src": "데이터투자",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYeGY5TkFOVXo3elpuckFTaGpNdlN2Uk16MF9sYk5wY3BwNjFJOTEyQzRGUGJFSnlVSHpXbnFINXh5SVAzYVdhYnJyNWxtbzFKYnRJYldqOFVncXdwRXhIcDU2VlU1UDRjd256cG1PU2puM2c?oc=5",
       "d": "2026-12-17 22:34",
+      "dir": 1
+     },
+     {
+      "t": "자빌, 1분기 순이익 4억 500만 달러로 급증…연간 전망 상향",
+      "src": "데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qZERleFl4cHd0S2hTNkZnM1JUYUN1MkR5bXdVaHVvNGwxSWZkb0pId3VHb3oxREMtUkRRcHhKakpHSlpiV3dVTXQyVkZNeVRNODlnY2hjM05sZkgxbXJLWGdZQWUzelFCdzg2Y3k4YkZlU2c?oc=5",
+      "d": "2026-12-16 21:33",
       "dir": 1
      },
      {
@@ -1424,6 +1438,13 @@
    },
    "policy": [
     {
+     "t": "[사이버 보안] 정부, 해킹 범죄 처벌 대폭 강화…일반 해킹 최대 징역 10년·주요시설은 20년",
+     "src": "전국뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOek1SSGF0SGdCeC1kLW5SaTJUbm04VEFOeFgxMHhOVmJucVRMaTFWZjN1RldNUXJwS2dqZjItRmpxYVA2U0J3b2x3YUdrejFmZHZKcDF1dGJKZWk0SkxkeWtvR0pzckhheEtEaDFVeFQ?oc=5",
+     "d": "2026-12-19 19:07",
+     "cat": "정부 전략"
+    },
+    {
      "t": "잇단 해킹·개인정보 유출에 정부 종합대책…CEO 책임 강화·해킹 처벌 최대 징역 20년 추진",
      "src": "https://www.ppss.kr/",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LdmRBQ00wQXhabjJwSEVSQ2czdmFKZ2l3dTliZ3EzMEhZNHBLRnNNV19QYld3Q3pnLXdDbVZjZmJ6NUxzX3dkOWlLak5HNFJydnFwUENSNFVRcjBtcVBZaVhUamI?oc=5",
@@ -1457,13 +1478,6 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjdnR3ljbS1XN1lBejFkY2FLYkljY2Q5MjE4R01YdGgtdTNnSTZiYnRobW9DOFRsVkhKakxIZmt2Z0o3MmhCZzRzSmlBWmdzMGNpMlVZMXIzNE4zbnJ5c1hxRzNfdDRidnVLSlJLb1RORUd5MlRQTGVPcWVSYmxEZEJkUQ?oc=5",
      "d": "2026-12-18 15:34",
      "cat": "규제·법안"
-    },
-    {
-     "t": "범정부 ‘해킹’ 조사·수사 공조 강화…특사경 권한 부여 추진",
-     "src": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sd045RUxua0dJUVljVWYzS0ZBSWpTZHhONkFLZFhxdVhVV3F0MUc0SXppS3AwNDVrM3F6Znl2UmZ4eHFCSVcwNmNyWk92WG1KeHlVV1cyM2FrQjMzMkZXV0JUaGZGdWRacGJ6SzlR?oc=5",
-     "d": "2026-12-18 15:34",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
@@ -1717,13 +1731,6 @@
      "cat": "정부 전략"
     },
     {
-     "t": "정부·산업·학계를 잇는 국방융합 전문가 양현상 박사",
-     "src": "유스연합",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUi1qR2NMQ3lPQWdXdFRHVV9xSFF0Y1k5QWpZcWZGdWFkMnRVdHNrZVgzcU93WVZkTG43dzk4dGpKR0xIbmJJcHV6bC1raS00UU9DMVpPVnJlZGxiQWduQzRvSmhTcExKSGFHTzhjT3FWWU5V?oc=5",
-     "d": "2026-12-17 10:37",
-     "cat": "정부 전략"
-    },
-    {
      "t": "최종현학술원 “한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야”",
      "src": "뉴스로드",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaVUxGRkZsSTR3RDlsdTVZRk52cWU5TXFfM0ZRNHhWeURXR1NKTlNNTW1ueDJoeUhscmdkU0I4aDJaVDJ3VE82cmxCZmpwWWJBTmRwNUtPUWc0cXZGcTZ5M2JHZ1VBVk95Q3FR0gFvQVVfeXFMT3Bfb3BKYklqR0JIOU1IamJQVUtVejVOQ2l6T1VWMFRmZ01ta3JuOTRVZGROcUFPbUljX2o3LWM3VHVVaEpJRzRDTUZDSXFnOEE4MURmYXRFS1IzRWtmNUlSSmFTQlFhSmtHOHMxMlg4?oc=5",
@@ -1750,12 +1757,19 @@
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYk5kMGV3amtGS0tvdjdCM1l0ZHMtNHF0OWFaUWJGeDBHc2owQTJ6VUxnNjhOdy1rSWhVM0xSQmhwQUI4d2xNV0NLejd3NUVxWXNCNk5ZVnhVTklYVjRQZVpOMGZfNUU2dzdab01JSTNyTnY3NUJr?oc=5",
      "d": "2026-12-15 02:44",
      "cat": "예산·지원"
+    },
+    {
+     "t": "[우주항공 룩업] 파이버프로, 항법 솔루션 수출 확대…우주 상업화 숙제",
+     "src": "Daum",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEdnlnYU4waGVBSWpjNEFzRWhPS2FfRWFLOWRkZTVoTUM0Y2VhRmM5RkZVSkhRUWp6Tlg1d0pYcE1NRUpSOUlheHRJdw?oc=5",
+     "d": "2026-12-14 18:28",
+     "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 1,
     "down": 0,
-    "n": 2,
+    "n": 3,
     "news": [
      {
       "t": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족 장기화, 2027년 사상 최대 실적과 판가 인상이 핵심",
@@ -2007,7 +2021,7 @@
      "t": "美 FDA, 40년 만에 임상시험 규제 대수술…신약개발 환경 대변화 예고",
      "src": "헬스코리아뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fODFNOWVEQUhxWXVDVTRXSTVpRTJTTk16eThjNE5XajRkZjhLQ05BT0l4dVdlZmdyRUdFb1R0SnJKODNXajZYT2V6dEQzaXFJT2xrMTdYa09EMjNjOXZnaGlwcWZlWVk?oc=5",
-     "d": "2026-12-19 14:35",
+     "d": "2026-12-19 08:49",
      "cat": "규제·법안"
     },
     {
@@ -2016,6 +2030,13 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VdXozREhyRXRhRlRrTFM4VTJTSVRPTmNwS0IzcGVFOXVCc2tDUXRWSVU0QXU4X0FjME1CdFUtTlp6RHdQOFFaUG12YXRiSkdFOXIta2ZvYjJXV2ZBSExJZ2xDbVhtUklHQ3hF?oc=5",
      "d": "2026-12-19 06:01",
      "cat": "규제·법안"
+    },
+    {
+     "t": "식약처, 내년도 예산안 8829억 편성…K-식의약 성장 견인",
+     "src": "메디칼타임즈",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01R1BUSWgzYnRKWDNuV1NPOFRtaF9jWnNzeU5WX2dLSXhwT1FvZVdGN3phcXNsY3M5M2NJMDI5OWxBRnNXUkN2bXZJcnFiXzRwYWIzdTYxUDJGdkVIbmNLcDRMWlRUWjJiY0Q5QzBkY0RiZw?oc=5",
+     "d": "2026-12-19 00:19",
+     "cat": "예산·지원"
     },
     {
      "t": "中 바이오사이토젠, 한국법인 설립…국내 제약바이오 기업과 협력 확대",
@@ -2037,13 +2058,6 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNR3d3VXNkU21EQ3ZTVmRPS1JZbkgzTV9lWkkwRV8yb3lWV3hocWNGcERvdFdJSjY3d1hKekdDZmpQb25QRTc1YmlTUkJjdS11eGNWR195eXFhUlhVVzNRRTNGSnQycFlUd2ZZcS1GTGNWaTRwZUZOclZnYlYtbmM?oc=5",
      "d": "2026-12-18 17:37",
      "cat": "예산·지원"
-    },
-    {
-     "t": "엔젠바이오, 큐로셀과 MRD 분석법 검증 계약",
-     "src": "청년의사",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FSTdzZGhzT0ZVcEtwWGl2aG9la3oyLUZpTGJIN1FhWUpqRDdRamZmd1NWdjU2aFJkN0JaM1NUY09UVDVBSkdrdFAtN2FsX2hHVGF1ZnIwSTJmakxIMENVb1BtdVptbnVHaVhkRFZ4Z23SAXRBVV95cUxOUkMyYlpBNjZ5TE05OUJiSEZLcE03bHFERG0zLWFhYlpsUDBuaFlZUjZsVG5tZ0VBSWlWUWVndXJaekFOVzR2bUVBbDZHaThYMHhXai1qV2FxVFl2TmpXZTJ6SjJJdGQ1ak5kRkdZUE53QkhCZA?oc=5",
-     "d": "2026-12-18 16:47",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
@@ -3409,6 +3423,6 @@
     "n": 6
    }
   ],
-  "at": "2026-12-19 16:55"
+  "at": "2026-12-19 23:11"
  }
 }
