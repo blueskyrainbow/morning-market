@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:58:50+09:00",
+ "updated": "2026-12-20T15:20:36+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,11 +214,32 @@
    },
    "policy": [
     {
+     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+     "src": "경기평화신문",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzJVVE00R3dxWk9IalN5VDRNVmZmeXZxXzJvYzFvdXEydU1VRjJMczFEUE1UM0NjYWY0Y2REajFzaGhXT1JsRndLbkFsdkRoaTZOZFJrNEZUcGJONXNWbk9YM1Y3TzdiSVpkWkJqX1dtaHJFZ2lfOFFLeXpDNzdTaWZQdlhiRG9GX3drMDdsTGl2ekJiQ3c?oc=5",
+     "d": "2026-12-20 09:58",
+     "cat": "정책"
+    },
+    {
      "t": "수원 청소년참여기구 연합포럼, 시에 AI 정책 3건 제안",
      "src": "광역행정신문",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96WGFpbkhRcGlPWEV6MWNZWWZJV3RMMER3RVhoWWxNNDBkYWlHb2tBejlwV0tKSXN3X2VnTmJ6TVo5WVR3?oc=5",
      "d": "2026-12-20 08:48",
      "cat": "정책"
+    },
+    {
+     "t": "AI로 '해상 조난' 구조 지원...신고음성 실시간 분석",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbnViSUJtNXdhZE0zaER1T2dqUHFhQjRSSUZKMU0tUXE4Z2Z0QWN4czl4RzV4akZkb0s1Mkl5bmxxWlVoc0xpS01NRlhDTWhydmRrc3dZbExLWUpsd2c?oc=5",
+     "d": "2026-12-20 08:29",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "[AI 세계 리더] 다리오 아모데이, 안전의 헌법으로 인공지능 질서를 세우다 (5)",
+     "src": "센머니",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QbjFxSjZmNk5vYWQtU1k4NS1kYlI1cDBUbnhGclozRlh3WGw1X1BfZHF3dWlWTmhTSk1XWk9mQWFQT1VPWE5WaEhoT0hHekhZdTVja0VKdlNkd1kzZnpieWtVbTRMR3NTREZPbA?oc=5",
+     "d": "2026-12-20 03:17",
+     "cat": "규제·법안"
     },
     {
      "t": "정책금융 내년 260조5천억 원 공급…지방 지원 107조 원 확대",
@@ -228,31 +249,10 @@
      "cat": "예산·지원"
     },
     {
-     "t": "수원특례시 인공지능(AI) 정책, 시민 일상 속으로…2027년 추진 방향 논의 > 뉴스",
-     "src": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XTG1pSmYtdXpEZDlpRFBkVHhoTFltb1diS1hmRkNOc2ZJdGpUMWhIQXZ4eG12UGtqZ0t3TXJ0YV9Va1lIcXpQdzBhaw?oc=5",
-     "d": "2026-12-19 07:20",
-     "cat": "정책"
-    },
-    {
-     "t": "2025년 1차 추경을 통해 문화 인공지능(AI) 예산 215억 원 확보",
-     "src": "서울Pn",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYy1JVWFJdUIxSDFiOXgzU0pEYVRFMEt6TXlGSmZBR1liVjlBWFB6STJoYUN3eDB6b2N3MTltVjJTTUVKSHlmbloxOHhYWHpFZjJnaktiVEdxTWlob1BaNjIyMWpXb0NuSHlfWU1BZ01pUUFXUWhtSGZUaw?oc=5",
-     "d": "2026-12-19 00:25",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TblFpOG9tRy13Skh3NmVvbDhFcnF3NVQxeVRyaC1CMXMyUDRpQjBnNHY5T21HbHFJWlNTcWY1WDVkSTlJRmIyRVdHeHItdw?oc=5",
-     "d": "2026-12-18 18:10",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "배경훈 부총리 “에이전틱 AI 시대 골든타임 놓쳐선 안 돼”…정부, 2027년 AI 에이전트 산업 육성 본격화",
-     "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94N0YxVW1SSmNaWnE1SWwwOW9XY3k5YjFzaGMwTlE2dDdVZzdlOTd0RFdmVDVpRHE1SVRVZDVYRTBNdHh4T19La2YtMUtDeHBLY2pacnZSV1pDRUlGNEhqeVNqQnMtbm8?oc=5",
-     "d": "2026-12-18 17:43",
+     "t": "[인공지능 정책] “모두의 AI, 자생력 키울 때까지 재정 지원”…“뒤처지면 서비스 산업 전체 넘겨줄 수도”",
+     "src": "AI라이프경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2xHamRCQ3RwRktLa3dsMXRIaVpjYnZZaHFqTkFHcGFRbkNqMExHdmh4X2wzUXNvUlVSeS1xSFY3R3dLWmt2b0xUVjNjaVF0Nm5tQ3JRRDJ2Q1NEb3VReWIwVXRiZzJkeDBB0gFvQVVfeXFMTXhDSmQ0VTRwZVFHelBJRjlyS3B6Ty13WkotQlBLb0JtbXcyUlB4V09YZC1RYTNVeDVnT3lBR3lBcjkxLVBpZU5maGhiN1FYbTV2N1I3aGg0M3FXeEtLT05TbV82RVpNenV0bDVUZURz?oc=5",
+     "d": "2026-12-19 10:11",
      "cat": "예산·지원"
     }
    ],
@@ -522,45 +522,45 @@
    },
    "policy": [
     {
-     "t": "경기도 지원 시스템반도체 기업들, 매출 성장·해외 진출 성과",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41U3FWbTJyY3NHM2RrTkFhOTVuTXpCQlhCcUNLY2ppRUp0MW1yb1lyRGNzR0RDTExuaEpnMm9CbWRaODJORjZSY2hnUWpKajNrZkJqeG12NjVMdzhFMHU4Vg?oc=5",
-     "d": "2026-12-20 09:39",
-     "cat": "예산·지원"
+     "t": "\"젠슨 황, 바이든 때부터 반도체 규제 막으려 로비…의회 증언과 배치\"",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9STXJ6QlA2ZUlqUjJrXzV1SzR0Q3dqVWZ5TzdsZnRYU3RwRzc4ZGthcGd6bzNtajF3dkFpcHMwZ1NaOVo3MnRtczYybHNWMHdaZHBrc2lGX2s?oc=5",
+     "d": "2026-12-20 13:39",
+     "cat": "규제·법안"
     },
     {
-     "t": "유호준 경기도의원, 반도체산단 균형발전·왕숙산단 지원 활동… ‘올해의 의원상’ 수상",
-     "src": "천지일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMGlCLS1icUlIbzN1YzU5ajhRTkNFSkt1cWptV1NHZ2M4OG5SYnFETW04MkUxQUVvTUZLLVV3eDhreW1lbHlKVVFwS2hjYndWaG9PR3J1WnlIb3AzZFA3OHR5RmhDSHN0U3c?oc=5",
-     "d": "2026-12-20 08:31",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[굿모닝! 이 법안] 인공지능반도체 발전·진흥법 대기 중⋯“체계적 육성·경쟁력 강화”",
-     "src": "굿모닝경제",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VN0hMWGt2VzlTak9wM2daa0pEYXV2UWxvTXFHdEt0LW9NLXRPdGhobmZUN2dYUkNiV0dTSVBIWVVUQndjak5JMXNwYU11SXRXLXRfdFlEdkJIVDN5cXRRSWFUOHA5YXk3dFNPZw?oc=5",
-     "d": "2026-12-20 08:22",
-     "cat": "예산·지원"
+     "t": "美 반도체 수출 통제, 용산 전자상가까지",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
+     "d": "2026-12-20 13:27",
+     "cat": "관세·통제"
     },
     {
      "t": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 기술력까지 입증",
-     "src": "서프라이즈뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XLVBaeWYwZ3pUZ25VNVByV25ydTJzWWliRnFld1JDcHFQYmdOM29wZFJ4TVY3emJURk9VSnFxWXBQUDUydGRfQVdzTFc2TWRlNUdYMlYtUml4VzhyMVFvbXkxWG1zanRzXzczX1pn?oc=5",
-     "d": "2026-12-20 07:08",
+     "src": "경기평화신문",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGRU4yQ2tGZV9Kcy1DY0JZcjdrMTJ4LUsyZTlYZGR0TDRGaHZmcFVOOW5sR1RjZ2lNaHFzVHdsVlZIZUh0NEVxQUNn?oc=5",
+     "d": "2026-12-20 12:31",
      "cat": "예산·지원"
     },
     {
-     "t": "전남광주, 기획예산처에 반도체 등 미래 성장사업 지원 논의",
-     "src": "News in 전남",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHWlkzTWNHNTRXd2xGc0xDSVFZNnF6UEZVNGdXa1g5ZE5VVUtTdnVLTWt4REZyN3JJdHJmb0ZhOTM5VEVKOUdGVU1HSjU1aUxaWk55cHB0LWFoZ1IwTlJEOElYNDBRYjY0ckE?oc=5",
-     "d": "2026-12-19 23:38",
+     "t": "경기도, 시스템반도체 기술개발 지원…참여기업 매출 성장",
+     "src": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibmpHOHF5RkMxWld6X29MZHpKaTR6TnNjZ25TTkNESEJOcVpNbF9aN1pmZWlxUmxvcE80TzF2SWZpUkxnWWh2cnZpc2l2WmduQ2h4QmJpYW5KSUlsU3pwR0l1bGlvUTJHMEs1dWxybGU?oc=5",
+     "d": "2026-12-20 12:25",
      "cat": "예산·지원"
     },
     {
-     "t": "임문영 의원, ’Made in 광주’ 간담회 개최… 국산 AI 반도체·서버 기업 유치·육성 추진",
-     "src": "FA저널",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYjhJb3dnWklzTm1PTE9EajB5dkE1dWZkeF9XZkQ2N2JjY1R0M2gzMTg3OGZyZHUwRlIxNGdTai1GbXd2aUpxYW5yNlJBM2dmamdKeTQ3RjFLWmNrZU1oNXd5WndyQjlzTkhv?oc=5",
-     "d": "2026-12-19 14:20",
+     "t": "경기도 반도체 지원, 매출·수출로 결실",
+     "src": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42anlBaDZ0ckpVLTJOLTlNSXFrcVlXM1BhQzBOMVBQQXJUZXlONXlkeW1uaUpici1wUWNhOFFKNXF3dw?oc=5",
+     "d": "2026-12-20 11:40",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "경기도, 반도체 기술개발 지원 결실…매출·수출 성장 견인",
+     "src": "메트로신문",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM2VIbTVLRjhwWUF2OVlYUEpkUkNlYzM4U0FmQk9xMXg3VngxdDJpdnBPa2FncmpoZjFQOVlCeWdJY3JXNGZVc2pmNmlnN0t2ZGRiWU5yVTNhQkhSN2FwUw?oc=5",
+     "d": "2026-12-20 09:52",
      "cat": "예산·지원"
     }
    ],
@@ -1431,6 +1431,13 @@
    },
    "policy": [
     {
+     "t": "12월 대기업 사이버 침해신고 전년比 10배 육박···정부 긴급 점검",
+     "src": "시사저널e",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6UV9ubUllN2xwSktoUkNlWGtZR0ZhZl84R1RIZ0h1ZXpUckY3bVltbWZ0TDRXUlBwZFEtQlQ2UV9ieFdNaEFROTRITFU3UTZTNTVwbGpqWjczb19YenRjLUM4dTBVVzNjaXo2ZXE1UEdYQdIBdkFVX3lxTE1OWDUzUzhGelZ6N2JfajczTXNkeVZtQ01WajVVdzZwU1VwNjBDNHh3eERPdC1XU29pT3pTa0NGb255RlBBZzJEUkdRcFAwMjA5V04zM0ViN0I1UjQwNGFaYlJvYm9ROFBoWlBJWUNxYjRPZ1REZWc?oc=5",
+     "d": "2026-12-20 12:02",
+     "cat": "정부 전략"
+    },
+    {
      "t": "[사이버 보안] 정부, 해킹 범죄 처벌 대폭 강화…일반 해킹 최대 징역 10년·주요시설은 20년",
      "src": "전국뉴스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOek1SSGF0SGdCeC1kLW5SaTJUbm04VEFOeFgxMHhOVmJucVRMaTFWZjN1RldNUXJwS2dqZjItRmpxYVA2U0J3b2x3YUdrejFmZHZKcDF1dGJKZWk0SkxkeWtvR0pzckhheEtEaDFVeFQ?oc=5",
@@ -1464,19 +1471,12 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vQnBrWGg2YWhjUzE5U0QybHVYMDR4SHFISC1wZjl4OXQzWFljXzRWU1pOMjdSVXpPaDY1REd4REVKTXZTZlVRbE9GbVg0dk5UY2FFdTVBYmZSN2xRUWc?oc=5",
      "d": "2026-12-18 18:43",
      "cat": "정부 전략"
-    },
-    {
-     "t": "“AI 해킹은 AI로 막는다” … 해킹 범죄 최대 20년 징역 등 정부대응 강화",
-     "src": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wUlY2cmV3NHZpdTcyOHpOVHcxX0t5NEM3aURDRnJEU0NybUFtcmhDSnR0WW00UkdzYVVPcG43R2hpVTdGSFB2QXBNWThoNmwtbUlJX2lTVlNnZ3RhYVR6elMxdDZKRzVBMXBlZWwxMzVtM29aVVNxS1dZc9IBgAFBVV95cUxNd2ZhV2ZKMHRJc1MzMU5YYzh4d2ZNRk8yY2pMaGdyVlM0RVBmWi03MEtESGw1RC1jMTZpRnN5MnZveXBNa3pSUUJXTk0xR1Y1Qm1JVktDZ0Q1Wm9NU1NMNWJHQW1pOUp4SG5FTDlBOGZnSl9NRXFJdnNFalJPdS12Ug?oc=5",
-     "d": "2026-12-18 17:00",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 2,
+    "n": 1,
     "news": []
    }
   },
@@ -1717,10 +1717,10 @@
    },
    "policy": [
     {
-     "t": "최종현학술원 “한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야”",
-     "src": "뉴스로드",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaVUxGRkZsSTR3RDlsdTVZRk52cWU5TXFfM0ZRNHhWeURXR1NKTlNNTW1ueDJoeUhscmdkU0I4aDJaVDJ3VE82cmxCZmpwWWJBTmRwNUtPUWc0cXZGcTZ5M2JHZ1VBVk95Q3FR0gFvQVVfeXFMT3Bfb3BKYklqR0JIOU1IamJQVUtVejVOQ2l6T1VWMFRmZ01ta3JuOTRVZGROcUFPbUljX2o3LWM3VHVVaEpJRzRDTUZDSXFnOEE4MURmYXRFS1IzRWtmNUlSSmFTQlFhSmtHOHMxMlg4?oc=5",
-     "d": "2026-12-17 09:27",
+     "t": "美·中은 6세대 전투기·무인기 질주…투자·전략 한계 마주한 한국 [K항공우주, 미래 전장을 열다①]",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KWnJjQVdvUER4eDJObEdDU0VCMFhMdmkyU1NpY1Rfdm5XMDVpMnBpOHJEdWxnZFFOTDdKcVcxakR0aUJjVlFSSnJjbnV5aDVyZXN5b2hpTjlLS1d2NlJrWdIBeEFVX3lxTE9HN191QnVWUkJFZmlOUUZuRUxIVEk3R19iZnA1aVdkWFF6OEg5cGVmQlJyRHNlaHF0Rk5fdmJqci1fa1NiQXdjRnFmNE4zejRVS2NUNlkwQTU1ZFNoRjdTVEhCc0pYdEQya2U4dEVNWXdQUFdiNy1KVQ?oc=5",
+     "d": "2026-12-20 14:00",
      "cat": "정부 전략"
     },
     {
@@ -1731,6 +1731,13 @@
      "cat": "예산·지원"
     },
     {
+     "t": "대전시, 위성 후속사업·해외 판로 지원 등에 306억 투자한다",
+     "src": "뉴스인스페이스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IOEk3OXFLazZ0YWRNUXhpU2lJcWk1b3NPam9uNGRJMlRwS0M3Zno0LTI5cDZlS2VTdHdDbDJQSWNGajlXWnA2NFFKVk1iaHRPOEpNR2FfZ1lhV2lVRGhsSWxud0JyRFA5RldV?oc=5",
+     "d": "2026-12-17 08:18",
+     "cat": "예산·지원"
+    },
+    {
      "t": "국가 위성 '민간 주도' 확대…부품 넘어 위성 전체 제작으로",
      "src": "포쓰저널",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80TG1hVXVQOTFoVzRId0RsdUtZWnkyUDBXTjVhWnExSWNpR0RwRHowUjlfbnVnd0dZamJGancyVG4yWXRXQmRzcVl0SnRRdE0zbVk5TmN1eC1vYTZwWmVtWU1zYlM?oc=5",
@@ -1738,24 +1745,17 @@
      "cat": "정부 전략"
     },
     {
+     "t": "방위산업공제조합, K-DEX서 우주항공·전력지원체계 기업 유치 나서",
+     "src": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsaVBGOGpHSVJBdVM3ZUhTaHdDRkdVc0RocXJmQV91S0pJb2tBbnlycWFlSTdBbjBOS1V1UXpfYkNQQ2RfbFE4dXRUUlltdTJVdWRaVUp6ZU9GQzN4dUE?oc=5",
+     "d": "2026-12-15 09:28",
+     "cat": "예산·지원"
+    },
+    {
      "t": "나유경 의원, “진주를 저궤도 위성 대량 생산기지로 육성하자”",
      "src": "진주인터넷뉴스",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYk5kMGV3amtGS0tvdjdCM1l0ZHMtNHF0OWFaUWJGeDBHc2owQTJ6VUxnNjhOdy1rSWhVM0xSQmhwQUI4d2xNV0NLejd3NUVxWXNCNk5ZVnhVTklYVjRQZVpOMGZfNUU2dzdab01JSTNyTnY3NUJr?oc=5",
      "d": "2026-12-15 02:44",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[우주항공 룩업] 파이버프로, 항법 솔루션 수출 확대…우주 상업화 숙제",
-     "src": "Daum",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEdnlnYU4waGVBSWpjNEFzRWhPS2FfRWFLOWRkZTVoTUM0Y2VhRmM5RkZVSkhRUWp6Tlg1d0pYcE1NRUpSOUlheHRJdw?oc=5",
-     "d": "2026-12-14 18:28",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "경력 대신 문제해결 역량 본다···텔레픽스 차세대 ‘우주인재’ 육성",
-     "src": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OWGV6WElsNG12R1FMemRBSFVtY2NPMFhKVUNRTk5lVkJGMHZ6NDNfcmEtdnlyQ3prcW4zbThpdTBKQl8xZXFJOTZIdk9zdS0yOUgxNlBKbUtucmVPbFB0WTZoR09hRVFad0NuWmtCTXTSAXRBVV95cUxNZmFYTzhwM2Foemx6bGdnTUV5MlRERW04QzZzaUV0N0RQN2pNNlFBVmtrY0VwQ3ZpNHJRWG02VEx4bEV1Yzc1OHZ0RGM3UnBLMmVfMHpLRGtGRTQ1YXFQTkE2T2N6NVZ0dDVJU0pNOE5CajRveg?oc=5",
-     "d": "2026-12-14 15:23",
      "cat": "예산·지원"
     }
    ],
@@ -2297,18 +2297,18 @@
    },
    "policy": [
     {
+     "t": "정부, 친환경 냉매기기 교체에 200억 지원…중소기업 최대 70%",
+     "src": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcS1raW1PUDNsNjRKU01BZWVaU3d4TFowMC1CRmthYnoxQTk4VkVjY19YZlE5ME5XXzkxVklsaXMtVHdFRmVaeThyVS1oTTFzanNjVU1kaEFvSHhSM2RWTndRYzZ5dHBRWXpv0gFwQVVfeXFMT2Z2b0hUQ3F3Ql9rYWpvc1RLWlVUbGRCTVBhckltbjBBT2Nxck0tei1tZENfdjdUT01ZZG1ieGM3NVpWTXUwaDFKOF9jd3dJMGhKRXdqd3pmZW9idnlVcm5qS2IwcE4tN3FYN0tSYnlsbw?oc=5",
+     "d": "2026-12-20 12:00",
+     "cat": "예산·지원"
+    },
+    {
      "t": "정부·지자체·기업, 용인 반도체 클러스터 방류수 관리 위해 ‘맞손’",
      "src": "전기신문",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrelRPV2RnMmNsWDl0eHlJRWlGRXJ2YTdMalhoTUtBN2lLdlV0Vjg5dGFxWmk1WTRUcU1XZ1R5X280RWFzLXYxanZLdEZhNkZ6ak1NbmozR29qM1E5MjN4QVpWV3U1b1ItVmFCWNIBcEFVX3lxTE1zdnVHNmFMcU1IbDh1THZfU1NZN1VIQmc1YWFwOTJHWGt0V0xQb1FkS0JlbW1lNUItaHh4V3k2emlQc2tHTDlOQU1vQXdEanZ2ZEtWaUtiTHRiQlZxSmxNb0VOM0w1U2hPM2dQSWxOc2E?oc=5",
      "d": "2026-12-18 13:30",
      "cat": "정부 전략"
-    },
-    {
-     "t": "한국환경산업기술원, 2027년 환경기술개발 신규과제 공모…442억 지원",
-     "src": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yc3lDNk5GNC00eVBfWGJnYXVqQ3F4Y0NJdUdKeXJkWFdSQTBDLVo5amQzbXo1N3FiVzVZeElRemZMQUdqX0kyOG9lYUNsUjBuWDItc1hiNXZEVUdQM21ONXFkanV1YzRZc3F2NtIBcEFVX3lxTFB5STViOGZmUlJxUWJ3bm5hU05Rb0gyM0VPR0IzeVJ3bDRZZmdFZjNqc3VSNDBNbmNKUnVrV2NnbHpBeldSeXZnRVBzaVJJeGloS3AwUWNseks4aGEyLUk3QlAxSkZ6bkdkcHNrSTVvTjA?oc=5",
-     "d": "2026-12-18 10:33",
-     "cat": "예산·지원"
     },
     {
      "t": "순창 햇빛소득마을 계통연계 해법 찾는다…김성환 장관 현장 방문",
@@ -2342,7 +2342,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 0,
+    "n": 1,
     "news": []
    }
   },
@@ -2553,13 +2553,6 @@
      "src": "CBC뉴스",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWY0VoaDRYakhoNi1yXzkzWEV6RWtWV2s0V0g2VlN5N25mTHRuakRtekV1VUIzbW42ZU44NlBwRUpuVWM5R2t2S2ZWVXdzNmI0RXZuOERTeU45eHJQa3ZTZDNQQlJ1R2hq?oc=5",
      "d": "2026-12-18 16:32",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "엑스게이트(356680)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
-     "src": "ThinkPool",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03N1ExQlJfQ3N4WmxHZ1hZTWJhMEJ5Zk1PM1A4UjFCVTdzZnZZZnhBWklWX3VBWWN6U1FzbkVhRXptd29xYldXZGp6cnduN3ZQLVpYUldzMW4yRkEt?oc=5",
-     "d": "2026-12-16 08:44",
      "cat": "정부 전략"
     }
    ],
@@ -3423,6 +3416,6 @@
     "n": 6
    }
   ],
-  "at": "2026-12-20 09:58"
+  "at": "2026-12-20 15:20"
  }
 }
