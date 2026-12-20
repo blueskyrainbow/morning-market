@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:23:50+09:00",
+ "updated": "2026-12-21T07:25:09+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -221,6 +221,13 @@
      "cat": "정부 전략"
     },
     {
+     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+     "src": "중앙뉴스미디어",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LVlBGYjh2Mm1KWkZTaWVWTVR4cW5VamZ5WEdIeE5yZFlDMzctSlg0VWhETFotZXhfZGVKay1adjJiNnotWmJPTVc0cnZiX2drekMtdjQyMFlYQ1po?oc=5",
+     "d": "2026-12-20 14:31",
+     "cat": "정책"
+    },
+    {
      "t": "AI 시대 중국의 인재 양성 전략과 교육정책 조명",
      "src": "한국교육신문",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwd1ppTGhwNV96QW1FMkdXcVpDVEF5cGFCa1h4OXI1Mm9PZUJNZEFDVmVSZ1paZ2ZULWxENjNPQzN4R2tQaUtXWm5UN1dqWFhzRjhNNW4tb2JBNmVBcXJF?oc=5",
@@ -235,9 +242,9 @@
      "cat": "정부 전략"
     },
     {
-     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
-     "src": "경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YVUYzdHh4akZ0U0dvY1p5Y29uLTZmOEtLRnFCc3BfRDRCWXVyN25IZENicURUeDM4QncwN0Z3N1c5RU9mUUhsclp3?oc=5",
+     "t": "수원시 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+     "src": "www.newszoom.kr",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4UDJSV0VvaEZSejNtZENtclk0VVBVQU1ueDB2eFlQYngtTmtxM2pvbVFZMkZxeG1jRjNEUHRQcDBNTDhYQkE?oc=5",
      "d": "2026-12-20 09:58",
      "cat": "정책"
     },
@@ -247,13 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96WGFpbkhRcGlPWEV6MWNZWWZJV3RMMER3RVhoWWxNNDBkYWlHb2tBejlwV0tKSXN3X2VnTmJ6TVo5WVR3?oc=5",
      "d": "2026-12-20 08:48",
      "cat": "정책"
-    },
-    {
-     "t": "AI로 '해상 조난' 구조 지원...신고음성 실시간 분석",
-     "src": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbnViSUJtNXdhZE0zaER1T2dqUHFhQjRSSUZKMU0tUXE4Z2Z0QWN4czl4RzV4akZkb0s1Mkl5bmxxWlVoc0xpS01NRlhDTWhydmRrc3dZbExLWUpsd2c?oc=5",
-     "d": "2026-12-20 08:29",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -522,6 +522,13 @@
    },
    "policy": [
     {
+     "t": "美 상원, 만장일치로 대중 반도체 수출 규제 법안 통과",
+     "src": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MbUdtTVdTelVlaGlBdkFhUElrVU9ucEdhYUVTLXFhNEV5WmxCay0zS1VkOFAyLVdOM0QxUl9GUExVbDlDYkNCN0pBeGkxejhQTjZQWEpPZEt1Z9IBWEFVX3lxTE9KZW5KcDduNGMzVjBkRjMtWVNEdm9Uc3hKakJvREFWZ1RtZUdIZi1pQmJ6Tmh0V0xIc0I2MWdMdDg3a0lZNTBuLXpiWGljR0RrX05VYUVKajg?oc=5",
+     "d": "2026-12-21 05:30",
+     "cat": "규제·법안"
+    },
+    {
      "t": "美 반도체 수출 통제, 용산 전자상가까지",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
@@ -555,19 +562,12 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FVjdpTzgzRFlueFZWejdJVlNrMTZIcHlVdTZrUGkyWUdhVmVEZ3N3Zk1HLTZ5N21SWGJ2ejRvcWR3SWg5U1ROT29oSlBqNUtiSVItWlgzVWN6SGVXYUpFSU80UExjMUhsbXNJaXB3cw?oc=5",
      "d": "2026-12-20 16:42",
      "cat": "정부 전략"
-    },
-    {
-     "t": "[속보]김민석 \"반도체 초과세수, 소비와 고용으로...정책 개발 중\"",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QTVZ5STYxdjQ0U2RUSHM2bUZPb1lBSHhSbDM4UUYzTDN2Y1NQdU91T0lPNF9kX2RmaU1HeEdleFkwSEF3QlgwdVFXYzRJZ0pSdl9iOE1iYnh1VE1SaHVhenJERDg4eHB5M1phUtIBckFVX3lxTFBMcXFfb0J0b3V6dE4xUXIzLTd3QXBDMjRpWUMtMS1fZEdRQ1hpdWwxeHVkX1BUMWxCal9IMkhVbHBvXzRLMVVLdjNXTzF2RDNDNUVqbk5GTzNMWU9ZLU1RTnpMNlJVM3hDTm9fUEpPNHFiQQ?oc=5",
-     "d": "2026-12-20 16:34",
-     "cat": "정책"
     }
    ],
    "eps": {
     "up": 4,
     "down": 1,
-    "n": 11,
+    "n": 10,
     "news": [
      {
       "t": "마이크론, ‘AI 거품론’에도 사상 최대 실적…삼성·SK, 합산 영업익 230조 기록 세우나",
@@ -872,18 +872,18 @@
      "cat": "정부 전략"
     },
     {
+     "t": "“원전과 에너지 정책기능 산업통상부로 복귀시켜야”",
+     "src": "한국원자력신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbnNkRkZlVUxMTm9hVkRaQl84MHZPMXJ0MjVfQWl6UjQ0emh6NlBtMzlteW1CUzBxN2xTYjFfenNLWng3aFZoQm12Q21KVWt6SVVrdWdqeFE1RVhwWktsdHpDT2tOQmPSAWtBVV95cUxQdl95TlZtRUNrR1NCazhkdnpZR09uTWxPaWtyclZDckpGRmloZS1DUXlZb2JXNEQ1S1Z3M3QyNGwzdlBtbmxkUUZEUjhEakdvYmNLVlMzRGdLZzgwVDJFZmhiYWZkeV9CRmlVVQ?oc=5",
+     "d": "2026-12-17 14:19",
+     "cat": "정책"
+    },
+    {
      "t": "AI發 전력수요 어디까지 믿어야 하나…英 규제당국, 전력망 과잉투자 경고",
      "src": "전기신문",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ncEcxUnNOc1VCdzQ4MmJJREdhc21zSDJHeXNNWXhoei1ESW5UQzNqUUkxMTVwWXhESzFqZVBSbW5zWXBVYV9teG45eXJWOFBCWHlmVkJ4TWR4R3NlMTN4aHhlazNYUzZYWW02etIBcEFVX3lxTE50V3JULTIwck04Y1ZKdk9Md2REQXpENVRGSmlVanpNVkl6WU1ENllMcUdLYWJWekNwYjRQdVdTVDlvWFdfRnNsdnhxOFpIck1Nb1dvbUpvVmpwRHBWYkFZdnl2ak5pcjI2dzI2di14d0U?oc=5",
      "d": "2026-12-17 08:27",
      "cat": "규제·법안"
-    },
-    {
-     "t": "경북도, 풍력·분산에너지·수소 신산업 육성 본격화",
-     "src": "에너지프로슈머",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUTEE2WXpyRUVTTy1EQUpxbnc5SEtLSTU3amZjb0theVc3ZjVYZi1VYVhIQU8yNndiRlVmdkR0aFVVbHFsbFZXZlctRDI?oc=5",
-     "d": "2026-12-17 08:18",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -1173,10 +1173,25 @@
     }
    ],
    "eps": {
-    "up": 0,
-    "down": 0,
-    "n": 2,
-    "news": []
+    "up": 1,
+    "down": 1,
+    "n": 4,
+    "news": [
+     {
+      "t": "자빌, 1분기 순이익 4억 500만 달러로 급증…연간 전망 상향",
+      "src": "데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qZERleFl4cHd0S2hTNkZnM1JUYUN1MkR5bXdVaHVvNGwxSWZkb0pId3VHb3oxREMtUkRRcHhKakpHSlpiV3dVTXQyVkZNeVRNODlnY2hjM05sZkgxbXJLWGdZQWUzelFCdzg2Y3k4YkZlU2c?oc=5",
+      "d": "2026-12-16 21:33",
+      "dir": 1
+     },
+     {
+      "t": "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
+      "src": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkViVExuNm1ZRndpZUVHbVdTNXc5WXd5eVFCa1F1cXM5WWxOWnBxM2RvWlJ5OHh0cVZPVmhmbHdhLTJ3RmRTYkFOb3RRS0ZxTjY4UUNXOTgxc0lqRG1pZ1NLejBxM2hvX1J4dzFnczR3UEVzcTZrbGg3bEtWRlFQQXdqUlJPb1Bk0gGcAUFVX3lxTFBnbng4blkwUURDZjFxMnVyRGRNeW5TRTNOVlBaVHVhdnc3ekc3aVRSRzZJMGlJY1Z3WGMxWXlKbTk3dzVZOGFWTlR4UVRabERxQmMxeEhrQmVRNjc0cklCWkhZYXhPUkRfMm5adHlmSHJudzNldjBabG54aGlERVRzNF9UWFdtSnVCNmd0Z2lucFZqSjdqODkzbUhuNg?oc=5",
+      "d": "2026-12-14 07:43",
+      "dir": -1
+     }
+    ]
    }
   },
   {
@@ -1416,10 +1431,10 @@
    },
    "policy": [
     {
-     "t": "정부, AI 해킹에 AI로 맞선다… 국가 사이버 방어체계 대전환",
-     "src": "충청도민일보",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vZ25DZUJ4OWs5blo2S1B4ZFdfNml0cV9jZUlvYjVneF9TcWxEeHdOM29JUDd3c21vdWRhQVFwWHZFMjkyOU85VGItWHYyWXhPMXctMlAxcGZURUo2T1MyV0tTNTU5VXc1TENEUg?oc=5",
-     "d": "2026-12-20 17:50",
+     "t": "기업 책임 강화한 사이버보안 대책…국가 대응체계 실효성은 과제",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55ZHMzLTdOMmxRbUxUbUNabWYyU2ZpOVo2ZVdYcGtzM2VObXhCRE1EQjRLeERFYWpUVnNZVHZMTGF0Y25qSi1VUHlJcWpzZG1fclJvZllIbEFVdjY3cy1XczFONGJOODg?oc=5",
+     "d": "2026-12-21 05:13",
      "cat": "정부 전략"
     },
     {
@@ -1459,10 +1474,18 @@
     }
    ],
    "eps": {
-    "up": 0,
+    "up": 1,
     "down": 0,
-    "n": 1,
-    "news": []
+    "n": 2,
+    "news": [
+     {
+      "t": "플래닛랩스(PL.N) 3분기 실적 예상치 상회..역대 최대 수주로 내년 가시성 확보",
+      "src": "알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNVJwOGtTM2hKYTJGbUlnMDR0MzNmSmEzNmZnQWFpTWQwclFHN2tTMEJSOHduWjZtajJCMElHZmV3RmJKd21RUlZZdmJxclg5ZWVseC1KREY4WDZwQTY4Nkloei1kNjBTaWVndGR3?oc=5",
+      "d": "2026-12-14 09:26",
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -1747,7 +1770,7 @@
    "eps": {
     "up": 1,
     "down": 0,
-    "n": 5,
+    "n": 4,
     "news": [
      {
       "t": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족 장기화, 2027년 사상 최대 실적과 판가 인상이 핵심",
@@ -1996,6 +2019,27 @@
    },
    "policy": [
     {
+     "t": "제약바이오에 수혈 나선 그룹사…경영 안정·신약개발 지원",
+     "src": "메디칼타임즈",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZVNSYXZVckpYZGdTQnJUUzEtcVBLeElGNWIyM0gwZkh1RlpET3hkV0xURVp5dkZ4d19rclI1RVBFc0pPVUE2MHZ6cTIxQTFybVJlQm54WUhHWnc3S28xV3piWm9HMXByaWdGbmJ1NzQ?oc=5",
+     "d": "2026-12-21 05:20",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "[약가 45%의 경제학㊦] 규제 피해 '화장품·반려동물'로…제약사의 영토 확장",
+     "src": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yM1RNX0Q2SGhUaVlCRU9tT3pFb3ptMWQxTFNHQ2djaWQ0c0JTMDl2TDFiTFhTdVVvRmRoZUtYMlg4NzhnWWlGcmY2NHlBQ3V4WDJJSVdBbmlta2pxdFk5Z3cyVQ?oc=5",
+     "d": "2026-12-20 07:00",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "제약바이오 예산, 산업 육성 증액ㆍmRNA 백신 감액",
+     "src": "의약뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UUV9uUUppU1lIMkFzeTl6NTJRcUlqOTR4Zm5HSV9haDQxbm1iVG5mbWFuSnpNUk9RWDZZQVBIbTFBTkJPT1FCVjlIQUlXdF9TMEcxalZjYTR2cncxdVVVVVZUTTllZ1E?oc=5",
+     "d": "2026-12-19 17:00",
+     "cat": "예산·지원"
+    },
+    {
      "t": "美 FDA, 40년 만에 임상시험 규제 대수술…신약개발 환경 대변화 예고",
      "src": "헬스코리아뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fODFNOWVEQUhxWXVDVTRXSTVpRTJTTk16eThjNE5XajRkZjhLQ05BT0l4dVdlZmdyRUdFb1R0SnJKODNXajZYT2V6dEQzaXFJT2xrMTdYa09EMjNjOXZnaGlwcWZlWVk?oc=5",
@@ -2014,27 +2058,6 @@
      "src": "메디칼타임즈",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01R1BUSWgzYnRKWDNuV1NPOFRtaF9jWnNzeU5WX2dLSXhwT1FvZVdGN3phcXNsY3M5M2NJMDI5OWxBRnNXUkN2bXZJcnFiXzRwYWIzdTYxUDJGdkVIbmNLcDRMWlRUWjJiY0Q5QzBkY0RiZw?oc=5",
      "d": "2026-12-19 00:19",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "中 바이오사이토젠, 한국법인 설립…국내 제약바이오 기업과 협력 확대",
-     "src": "더바이오",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNnYyTDhNY3ZLVmVRVUoxR0FvZ0g2SFdWWTJIMXgxQzZfbHpmdjhiTm9Ya0JUYmZXcXBybUFDM0tuWFJzNU9ZT3FqaXFUZDlDM3FuQnd1ZEFKWHY1SU9MV0Q2b09qaHQ3M3RnQtIBcEFVX3lxTE5BOFNCaXEzTzFXeDF4Zi1LQWVPRnY5SW9IY29ESmlGNUFTTGZJMkFhM2hBdWtBS0U5V2djeXlmMWFhcWlDb2loMWp1a2FzTGI0bTJIOUpod09lYnJyRENCaUhQNTNhalRMLUljZVBaMlU?oc=5",
-     "d": "2026-12-18 18:30",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "엔젠바이오, 큐로셀과 MRD 분석법 성능 검증 연구용역 계약 체결",
-     "src": "포인트데일리",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HNTdlbFFXZ2gwREUzdUdpV0ZtSUZsa0dlWklOOHNrQ25jUXdIWWNlRWYzTG1MQjZGNXp6TGhuMjZGUWhvRmE2VHFoVFB4X2FScXBUaE41WG5FWE5WN1padU9ZYk4zSlI2MEhLSG1qU27SAXRBVV95cUxPZ2pTS1JXNER6endWQ1JSYWkzaG9ZbXJWNVJQVlR3UE5OS2ZPbG5SaFJhY3VGN1IxbnJGRTctcC1qeFdVd0xPQ19xeldlbTE1bzFPdXN2Q3VrbXBMX1BieXRyNEdYLXRJNk95RWthbXlITExnUQ?oc=5",
-     "d": "2026-12-18 17:55",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "FDA 심사관 출신 영입… 국가임상시험지원재단, 신약 개발 지원 강화",
-     "src": "헬스조선",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNR3d3VXNkU21EQ3ZTVmRPS1JZbkgzTV9lWkkwRV8yb3lWV3hocWNGcERvdFdJSjY3d1hKekdDZmpQb25QRTc1YmlTUkJjdS11eGNWR195eXFhUlhVVzNRRTNGSnQycFlUd2ZZcS1GTGNWaTRwZUZOclZnYlYtbmM?oc=5",
-     "d": "2026-12-18 17:37",
      "cat": "예산·지원"
     }
    ],
@@ -3401,6 +3424,6 @@
     "n": 6
    }
   ],
-  "at": "2026-12-21 03:23"
+  "at": "2026-12-21 07:25"
  }
 }
