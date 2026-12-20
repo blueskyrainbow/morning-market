@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:20:36+09:00",
+ "updated": "2026-12-20T22:20:42+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,9 +214,23 @@
    },
    "policy": [
     {
+     "t": "지방정부 AI 혁신 대상 특별상 수상",
+     "src": "안산뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvSmdVOEtpR1dNMVlVai1VN0c2MlU2QzZicXpIY05vdGQ0NTBVU0JOczc5V1VMUTF1LTU5djJpcThDbUpqQjBDOElidnNqS0lTbmR6cFNtemgxcm5qUWRJaG0zeFh6bGN5UUo5WA?oc=5",
+     "d": "2026-12-20 17:17",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "‘대한민국 AI 행정 선도도시’ 화성특례시, 「2026 지방정부 AI 혁신대상」 특별상 수상 > 뉴스",
+     "src": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jZDE1OXJJZElwdnlOTXRER2xCaEdvRHZQeFZ6LUFET1ZhNU5FMmVMN08zeXhBWEowMmdjNGUyOElFQ0YzLXVyVkRkOA?oc=5",
+     "d": "2026-12-20 12:21",
+     "cat": "정부 전략"
+    },
+    {
      "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
      "src": "경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzJVVE00R3dxWk9IalN5VDRNVmZmeXZxXzJvYzFvdXEydU1VRjJMczFEUE1UM0NjYWY0Y2REajFzaGhXT1JsRndLbkFsdkRoaTZOZFJrNEZUcGJONXNWbk9YM1Y3TzdiSVpkWkJqX1dtaHJFZ2lfOFFLeXpDNzdTaWZQdlhiRG9GX3drMDdsTGl2ekJiQ3c?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YVUYzdHh4akZ0U0dvY1p5Y29uLTZmOEtLRnFCc3BfRDRCWXVyN25IZENicURUeDM4QncwN0Z3N1c5RU9mUUhsclp3?oc=5",
      "d": "2026-12-20 09:58",
      "cat": "정책"
     },
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QbjFxSjZmNk5vYWQtU1k4NS1kYlI1cDBUbnhGclozRlh3WGw1X1BfZHF3dWlWTmhTSk1XWk9mQWFQT1VPWE5WaEhoT0hHekhZdTVja0VKdlNkd1kzZnpieWtVbTRMR3NTREZPbA?oc=5",
      "d": "2026-12-20 03:17",
      "cat": "규제·법안"
-    },
-    {
-     "t": "정책금융 내년 260조5천억 원 공급…지방 지원 107조 원 확대",
-     "src": "경북구미신문",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nQkdMYW5NVDZOUEJlWnJtSERQWVV1M0tFX0NkdlR6a215ZjhSdHVGM1FEb3F5TVNfdk91by1Lelp4SkgwZjEyTDloLURyWVNzQl8xWlZpZHNQdzBDMHlQNkJpb0Q5dDZuTnc?oc=5",
-     "d": "2026-12-19 17:17",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[인공지능 정책] “모두의 AI, 자생력 키울 때까지 재정 지원”…“뒤처지면 서비스 산업 전체 넘겨줄 수도”",
-     "src": "AI라이프경제",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2xHamRCQ3RwRktLa3dsMXRIaVpjYnZZaHFqTkFHcGFRbkNqMExHdmh4X2wzUXNvUlVSeS1xSFY3R3dLWmt2b0xUVjNjaVF0Nm5tQ3JRRDJ2Q1NEb3VReWIwVXRiZzJkeDBB0gFvQVVfeXFMTXhDSmQ0VTRwZVFHelBJRjlyS3B6Ty13WkotQlBLb0JtbXcyUlB4V09YZC1RYTNVeDVnT3lBR3lBcjkxLVBpZU5maGhiN1FYbTV2N1I3aGg0M3FXeEtLT05TbV82RVpNenV0bDVUZURz?oc=5",
-     "d": "2026-12-19 10:11",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -522,46 +522,46 @@
    },
    "policy": [
     {
-     "t": "\"젠슨 황, 바이든 때부터 반도체 규제 막으려 로비…의회 증언과 배치\"",
-     "src": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9STXJ6QlA2ZUlqUjJrXzV1SzR0Q3dqVWZ5TzdsZnRYU3RwRzc4ZGthcGd6bzNtajF3dkFpcHMwZ1NaOVo3MnRtczYybHNWMHdaZHBrc2lGX2s?oc=5",
-     "d": "2026-12-20 13:39",
-     "cat": "규제·법안"
-    },
-    {
      "t": "美 반도체 수출 통제, 용산 전자상가까지",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
-     "d": "2026-12-20 13:27",
+     "d": "2026-12-20 17:23",
      "cat": "관세·통제"
     },
     {
-     "t": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 기술력까지 입증",
-     "src": "경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGRU4yQ2tGZV9Kcy1DY0JZcjdrMTJ4LUsyZTlYZGR0TDRGaHZmcFVOOW5sR1RjZ2lNaHFzVHdsVlZIZUh0NEVxQUNn?oc=5",
-     "d": "2026-12-20 12:31",
+     "t": "시스템반도체 기업 '날개'…경기도 개발 지원 빛났다",
+     "src": "인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VMzN5WUxjVEJ5Sm1FdERwUWw2ZDcwaUZwOGtQU2ZOWnpBNTQyS2JHVUNoVmZUanBNWjNraEtzWXJFcVZvVlAyYzhxWVp6QkNqNDcwZnVGYllsSnR2VWU1b29fTFZjbTdocGN1SE9Wang?oc=5",
+     "d": "2026-12-20 17:18",
      "cat": "예산·지원"
     },
     {
-     "t": "경기도, 시스템반도체 기술개발 지원…참여기업 매출 성장",
-     "src": "신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibmpHOHF5RkMxWld6X29MZHpKaTR6TnNjZ25TTkNESEJOcVpNbF9aN1pmZWlxUmxvcE80TzF2SWZpUkxnWWh2cnZpc2l2WmduQ2h4QmJpYW5KSUlsU3pwR0l1bGlvUTJHMEs1dWxybGU?oc=5",
-     "d": "2026-12-20 12:25",
+     "t": "전남광주시, 기획예산처 장관에 ‘반도체’ 지원 건의",
+     "src": "광주타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqVjFtQXRETE1jSE5lNGluNmpqc2Q5MjBTRDhjQ2JEdXJia21VZVlWZVNuSEFWTW8xSXZpS3dWcDVadzVDWVM0VEZCQ2VZUm04d3NVNWZoZEtqYnFUQ0NrMl9fcTJyS1RsOHc?oc=5",
+     "d": "2026-12-20 16:45",
      "cat": "예산·지원"
     },
     {
-     "t": "경기도 반도체 지원, 매출·수출로 결실",
-     "src": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42anlBaDZ0ckpVLTJOLTlNSXFrcVlXM1BhQzBOMVBQQXJUZXlONXlkeW1uaUpici1wUWNhOFFKNXF3dw?oc=5",
-     "d": "2026-12-20 11:40",
+     "t": "트럼프 대만산 반도체를 중국산으로 언급…대만 정부 이례적 반발",
+     "src": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FVjdpTzgzRFlueFZWejdJVlNrMTZIcHlVdTZrUGkyWUdhVmVEZ3N3Zk1HLTZ5N21SWGJ2ejRvcWR3SWg5U1ROT29oSlBqNUtiSVItWlgzVWN6SGVXYUpFSU80UExjMUhsbXNJaXB3cw?oc=5",
+     "d": "2026-12-20 16:42",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "경기도, 반도체 기술개발 지원기업 해외시장서 성과…매출 61% 증가·1000만 달러 수출탑",
+     "src": "필드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1waUVLNkVtd0dUczB3U0RRMDhHdTAya0ZnTXBuWTZhbnVFMDRTVXU5ZFdBZW1JeDlWUVgwUEhiQXpQTm9adDJqU0lyeFI0U3NXRTk2ZVZuYThtN3lMTkxiNEsyd2VhcjF20gFsQVVfeXFMTXB5RDZyUTJWcEdTZ2tyTGlrSGdSTmNGTmNzUVFZZVkwNWVCQzN6aXZuVEwtVWNONGtHQkZlV2ZYaWc4N1N1LVpjeWtwcXBoaWFGQUx5ZUstdVFBY1E0THRlVlc4X0M2VzgxY3Ri?oc=5",
+     "d": "2026-12-20 16:25",
      "cat": "예산·지원"
     },
     {
-     "t": "경기도, 반도체 기술개발 지원 결실…매출·수출 성장 견인",
-     "src": "메트로신문",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sM2VIbTVLRjhwWUF2OVlYUEpkUkNlYzM4U0FmQk9xMXg3VngxdDJpdnBPa2FncmpoZjFQOVlCeWdJY3JXNGZVc2pmNmlnN0t2ZGRiWU5yVTNhQkhSN2FwUw?oc=5",
-     "d": "2026-12-20 09:52",
-     "cat": "예산·지원"
+     "t": "대만산 반도체를 중국산으로 부른 트럼프…대만 정부 공개 반발",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0o3QlU1RUJzZXR3cTNWVlNlQUtuS0NEZ0F5WldzQjJlNGpjY0FQT25Qam9hR3BPQUVSX25sUHhLOUJIZ0JFS0pPa3JjWUlaMEY1dFhtdEpQQ0xDbWJsNldQRUFKODRiYVJZLUhLQ1VYTXYzS2x4WFBDSEM1RlZKUmlB?oc=5",
+     "d": "2026-12-20 16:18",
+     "cat": "정부 전략"
     }
    ],
    "eps": {
@@ -1174,8 +1174,8 @@
    ],
    "eps": {
     "up": 1,
-    "down": 1,
-    "n": 4,
+    "down": 0,
+    "n": 3,
     "news": [
      {
       "t": "자빌, 1분기 순이익 4억 500만 달러로 급증…연간 전망 상향",
@@ -1183,13 +1183,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qZERleFl4cHd0S2hTNkZnM1JUYUN1MkR5bXdVaHVvNGwxSWZkb0pId3VHb3oxREMtUkRRcHhKakpHSlpiV3dVTXQyVkZNeVRNODlnY2hjM05sZkgxbXJLWGdZQWUzelFCdzg2Y3k4YkZlU2c?oc=5",
       "d": "2026-12-16 21:33",
       "dir": 1
-     },
-     {
-      "t": "키움證 “삼성전자, 범용 메모리 가격 하락으로 4분기 실적 기대치 밑돌 것”",
-      "src": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkViVExuNm1ZRndpZUVHbVdTNXc5WXd5eVFCa1F1cXM5WWxOWnBxM2RvWlJ5OHh0cVZPVmhmbHdhLTJ3RmRTYkFOb3RRS0ZxTjY4UUNXOTgxc0lqRG1pZ1NLejBxM2hvX1J4dzFnczR3UEVzcTZrbGg3bEtWRlFQQXdqUlJPb1Bk0gGcAUFVX3lxTFBnbng4blkwUURDZjFxMnVyRGRNeW5TRTNOVlBaVHVhdnc3ekc3aVRSRzZJMGlJY1Z3WGMxWXlKbTk3dzVZOGFWTlR4UVRabERxQmMxeEhrQmVRNjc0cklCWkhZYXhPUkRfMm5adHlmSHJudzNldjBabG54aGlERVRzNF9UWFdtSnVCNmd0Z2lucFZqSjdqODkzbUhuNg?oc=5",
-      "d": "2026-12-14 07:43",
-      "dir": -1
      }
     ]
    }
@@ -1431,6 +1424,13 @@
    },
    "policy": [
     {
+     "t": "정부, AI 해킹에 AI로 맞선다… 국가 사이버 방어체계 대전환",
+     "src": "충청도민일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vZ25DZUJ4OWs5blo2S1B4ZFdfNml0cV9jZUlvYjVneF9TcWxEeHdOM29JUDd3c21vdWRhQVFwWHZFMjkyOU85VGItWHYyWXhPMXctMlAxcGZURUo2T1MyV0tTNTU5VXc1TENEUg?oc=5",
+     "d": "2026-12-20 17:50",
+     "cat": "정부 전략"
+    },
+    {
      "t": "12월 대기업 사이버 침해신고 전년比 10배 육박···정부 긴급 점검",
      "src": "시사저널e",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6UV9ubUllN2xwSktoUkNlWGtZR0ZhZl84R1RIZ0h1ZXpUckY3bVltbWZ0TDRXUlBwZFEtQlQ2UV9ieFdNaEFROTRITFU3UTZTNTVwbGpqWjczb19YenRjLUM4dTBVVzNjaXo2ZXE1UEdYQdIBdkFVX3lxTE1OWDUzUzhGelZ6N2JfajczTXNkeVZtQ01WajVVdzZwU1VwNjBDNHh3eERPdC1XU29pT3pTa0NGb255RlBBZzJEUkdRcFAwMjA5V04zM0ViN0I1UjQwNGFaYlJvYm9ROFBoWlBJWUNxYjRPZ1REZWc?oc=5",
@@ -1463,13 +1463,6 @@
      "src": "공감신문",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaWFdCdVNma3Btbk9ualZHXzNjWlJJcmtxbnRROHlPdG9lVkVscEhiU0xYbkROYk9QaU5wc1BpRXNINHNzci1VYXJnQVBHT2tBR3ZQNFlBeDNuVTBqMHgzSVJpcDRIM3dB?oc=5",
      "d": "2026-12-18 18:44",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"",
-     "src": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vQnBrWGg2YWhjUzE5U0QybHVYMDR4SHFISC1wZjl4OXQzWFljXzRWU1pOMjdSVXpPaDY1REd4REVKTXZTZlVRbE9GbVg0dk5UY2FFdTVBYmZSN2xRUWc?oc=5",
-     "d": "2026-12-18 18:43",
      "cat": "정부 전략"
     }
    ],
@@ -1724,6 +1717,13 @@
      "cat": "정부 전략"
     },
     {
+     "t": "최종현학술원 “한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야”",
+     "src": "뉴스로드",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaVUxGRkZsSTR3RDlsdTVZRk52cWU5TXFfM0ZRNHhWeURXR1NKTlNNTW1ueDJoeUhscmdkU0I4aDJaVDJ3VE82cmxCZmpwWWJBTmRwNUtPUWc0cXZGcTZ5M2JHZ1VBVk95Q3FR0gFvQVVfeXFMT3Bfb3BKYklqR0JIOU1IamJQVUtVejVOQ2l6T1VWMFRmZ01ta3JuOTRVZGROcUFPbUljX2o3LWM3VHVVaEpJRzRDTUZDSXFnOEE4MURmYXRFS1IzRWtmNUlSSmFTQlFhSmtHOHMxMlg4?oc=5",
+     "d": "2026-12-17 09:27",
+     "cat": "정부 전략"
+    },
+    {
      "t": "허태정 대전시장, 우주기업인과 현장 소통…“후속 위성·핵심부품 지원 확대”",
      "src": "신아일보",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PMi02eWhVWWNhZTJScWdWWDV4aVRidFd0R1pCU2FQZVZIc240YjNTNFJVTkZadl9BdEswSVhfY2l3UmcwcDNJNGhhNUNOYXBOUkFJalJsVktHcnZ0TExYSEo2emV3NVVDWm1VdmFIQjM?oc=5",
@@ -1750,19 +1750,12 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsaVBGOGpHSVJBdVM3ZUhTaHdDRkdVc0RocXJmQV91S0pJb2tBbnlycWFlSTdBbjBOS1V1UXpfYkNQQ2RfbFE4dXRUUlltdTJVdWRaVUp6ZU9GQzN4dUE?oc=5",
      "d": "2026-12-15 09:28",
      "cat": "예산·지원"
-    },
-    {
-     "t": "나유경 의원, “진주를 저궤도 위성 대량 생산기지로 육성하자”",
-     "src": "진주인터넷뉴스",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYk5kMGV3amtGS0tvdjdCM1l0ZHMtNHF0OWFaUWJGeDBHc2owQTJ6VUxnNjhOdy1rSWhVM0xSQmhwQUI4d2xNV0NLejd3NUVxWXNCNk5ZVnhVTklYVjRQZVpOMGZfNUU2dzdab01JSTNyTnY3NUJr?oc=5",
-     "d": "2026-12-15 02:44",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
     "up": 1,
     "down": 0,
-    "n": 4,
+    "n": 5,
     "news": [
      {
       "t": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족 장기화, 2027년 사상 최대 실적과 판가 인상이 핵심",
@@ -2297,6 +2290,20 @@
    },
    "policy": [
     {
+     "t": "김성환 기후장관 “내년 재생E 10GW 이상 확대…말이 아닌 실제 행동으로”",
+     "src": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRc2pGc2JrU0R2WGw2aFprS0txc0tyTW5oWUw2dHJ6anNuVTZORzI2SlhFemszMVhzTlZhMTRUVmJGbXB1MnFvTXpVVkdmYkpjc3F0V1NzUHU0eFVTMU5OUGFaMVVFOWNodEF4TdIBcEFVX3lxTFBlWVA2OG55aUUyNHpncklhUTVoUUNZbFpmVWVhRW5yeEs1T2RHWXZkSTJVYXJJMHkzcGVmTTIzRnRCN3ljckhzUUNidTFkQ2kzcDl2YlppUUl2T1EzZHYyV0IyX1MyYjJOMmpsZnJNZU4?oc=5",
+     "d": "2026-12-20 16:53",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "[현장] 충북 에너지기업, 2027년 R&D 지원사업 대응 나섰다…에너지 분야 연구개발 기획·사업계획서 작성 실무 특강",
+     "src": "브랜드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRUtLOHZOQUlGaHZ5THVBN2JXN1Q2VkFoS3pNcmRhVVZhRldydnJ2N204d20tNGtiRnFUN3k4bC1qNU9tckN1R2tsejlCU21Ma1oxTTQxZE9GRXk0YVAxSGxSSVRTX2o0S3NSaQ?oc=5",
+     "d": "2026-12-20 15:48",
+     "cat": "예산·지원"
+    },
+    {
      "t": "정부, 친환경 냉매기기 교체에 200억 지원…중소기업 최대 70%",
      "src": "전기신문",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcS1raW1PUDNsNjRKU01BZWVaU3d4TFowMC1CRmthYnoxQTk4VkVjY19YZlE5ME5XXzkxVklsaXMtVHdFRmVaeThyVS1oTTFzanNjVU1kaEFvSHhSM2RWTndRYzZ5dHBRWXpv0gFwQVVfeXFMT2Z2b0hUQ3F3Ql9rYWpvc1RLWlVUbGRCTVBhckltbjBBT2Nxck0tei1tZENfdjdUT01ZZG1ieGM3NVpWTXUwaDFKOF9jd3dJMGhKRXdqd3pmZW9idnlVcm5qS2IwcE4tN3FYN0tSYnlsbw?oc=5",
@@ -2311,32 +2318,18 @@
      "cat": "정부 전략"
     },
     {
+     "t": "AI가 배전망 접속대기 푼다…한전KDN, 정부 ‘AI 활용 ESS 구축’ 2차 사업자 선정",
+     "src": "https://www.2news.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qd2txd0hXWXJ5WVVFMDdCZnF4bE5vSDNqVDU3TFVfZGZMNDR0QUVreVpXNmUtLXdsSkMxWWNnWmYyOEdWTHdjcnlIbVRCRXFxZXFpUkhVTl9vODRsZzlpNHdDM0lOTlFP?oc=5",
+     "d": "2026-12-18 10:19",
+     "cat": "정부 전략"
+    },
+    {
      "t": "순창 햇빛소득마을 계통연계 해법 찾는다…김성환 장관 현장 방문",
      "src": "전기신문",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcmpvZTNwSkRlaFAtOVF4YldQS3JzU0RYem5IdWhFVzNRUUljSkNISFFrS1M0N3NyUG5OQXZZQ3NuZGttYW5qaWtDUUFLOGY0YTBQd3ZFT1dvX3UwdTFiN09NWS1pb0RDMGZLadIBcEFVX3lxTFBOMEMxQjFNbEtxRU82RjVTQkNmdmVMMUJOem9WdTJydGJkTmRxeGJfNDdmQ2lTQUwwd1FCUDVNMFlIY1pwMC04bkZnbDc2MzhIMFl4ZFdXRTZ0Wmh5MUgyVDdSRHg3S2tGcFFDeWVfRXA?oc=5",
      "d": "2026-12-17 17:00",
      "cat": "규제·법안"
-    },
-    {
-     "t": "배터리협회, 국내생산세액공제 도입 필요성 강조...회원사 세미나 개최",
-     "src": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vMDMtNWZ5ZmhRejV3dUNsWkMzRFBOTVNjN0tmb0ZWaF95YVI1M25YaXFqWm9OaHRtZFh0dkdXdjF4NEVRMHljRWVJSl9ZWVhtZzRsOEU1c2tCXzA4a2xIeXo1eUYwTDl0XzVvUdIBcEFVX3lxTFBDelE2bENzVnMyRnNEeW9QTGVTYkNyR2k2c016Uml4MXZxMXNYanRiVFJhMUdVdHIyakJBZENjMWZrVnlvdk5pejRfVzh2NDFNTmVFZm1TNUhiYTNXYWNtTWhJZ3lVUGNLRHhiLXJIeG4?oc=5",
-     "d": "2026-12-17 15:14",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "에너지공단, 6000억원 ‘RE100 펀드’ 조성...IBK 재참여로 2.4배 확대",
-     "src": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heG5mbUNtVmRoQmt2clhvV0ZVX2tVaEc4YjBaYjVxQzRlLXNyaDZrRktnd3JfbkR1YmMwSGgzcUIxNXpYTXJackFISXV4N09UalEwV0FjYVZoUHpFellKNmRFNFZkMWh3aXBrcdIBcEFVX3lxTE9ZbmJveEV0aXRXcGNUakMyZzYwNnBrdkVZaDlFQS1TWk1GUUlKZHMzVG82VHBFemJnS0duS09hX0taVEs3dTdVYmhUdHJ0ZVgzM25XdHMxcGh6Tjg2UDg3eTZjbkRyRFZzcXoxcHViVlI?oc=5",
-     "d": "2026-12-17 15:12",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "경북도, 풍력·분산에너지·수소 신산업 육성 본격화",
-     "src": "에너지프로슈머",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUTEE2WXpyRUVTTy1EQUpxbnc5SEtLSTU3amZjb0theVc3ZjVYZi1VYVhIQU8yNndiRlVmdkR0aFVVbHFsbFZXZlctRDI?oc=5",
-     "d": "2026-12-17 08:18",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -3416,6 +3409,6 @@
     "n": 6
    }
   ],
-  "at": "2026-12-20 15:20"
+  "at": "2026-12-20 22:20"
  }
 }
