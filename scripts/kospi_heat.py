@@ -443,6 +443,14 @@ def main():
         hy_raw = fred_daily("BAMLH0A0HYM2")
     except Exception as e:
         hy_raw = {}; diag["hy"] = repr(e)[:200]
+    try:   # FRED 가 일시적으로 막히면(403 등) 마지막 성공 값 캐시를 쓴다
+        if len(hy_raw) > 70:
+            json.dump(hy_raw, open("hy_cache.json", "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)
+        else:
+            hy_raw = {**json.load(open("hy_cache.json", encoding="utf-8")), **hy_raw}
+            diag["hy_cache"] = "used"
+    except Exception as e:
+        diag["hy_cache"] = repr(e)[:80]
     try:
         man = json.load(open("hy_manual.json", encoding="utf-8")).get("values", {})
         for k, v in man.items():
