@@ -18,6 +18,7 @@ META = {
  "s_ddr4_8g": ("DDR4 8Gb (1Gx8) 3200", "spot", "달러/개"),
  "s_nand_64": ("NAND MLC 64Gb 8GBx8", "spot", "달러/개"),
  "s_nand_32": ("NAND MLC 32Gb 4GBx8", "spot", "달러/개"),
+ "s_nand_512tlc": ("NAND 512Gb TLC 웨이퍼", "spot", "달러/개"),
  "c_ddr5_16g": ("DDR5 16Gb (2Gx8)", "contract", "달러/개"),
  "c_ddr5_8so": ("DDR5 8GB SO-DIMM", "contract", "달러/모듈"),
  "c_ddr4_16g": ("DDR4 16Gb 2Gx8", "contract", "달러/개"),
@@ -29,12 +30,13 @@ META = {
 }
 SPOT_RX = [(r"^DDR5 16Gb? \(2Gx8\) ?4800/5600$", "s_ddr5_16g"), (r"^DDR4 16Gb? \(2Gx8\) ?3200$", "s_ddr4_16g"),
            (r"^DDR4 16Gb? \(1Gx16\) ?3200$", "s_ddr4_16g1"), (r"^DDR4 8Gb? \(1Gx8\) ?3200$", "s_ddr4_8g")]
+WAFER_RX = [(r"^(TLC )?512Gb( TLC)?( Wafer)?$", "s_nand_512tlc")]
 FLASH_RX = [(r"^MLC 64Gb 8GBx8$", "s_nand_64"), (r"^MLC 32Gb 4GBx8$", "s_nand_32")]
 DRC_RX = [(r"^DDR5 16Gb? \(2Gx8\)$", "c_ddr5_16g"), (r"^DDR5 8GB SO-DIMM$", "c_ddr5_8so"), (r"^DDR4 16Gb? \(?2Gx8\)?$", "c_ddr4_16g"),
           (r"^DDR4 8Gb? \(?1Gx8\)?$", "c_ddr4_8g"), (r"^DDR4 16GB SO-DIMM$", "c_ddr4_16so")]
 NFC_RX = [(r"^NAND 128Gb 16Gx8 MLC$", "c_nand_128"), (r"^NAND 64Gb 8Gx8 MLC$", "c_nand_64"), (r"^NAND 32Gb 4Gx8 MLC$", "c_nand_32")]
 SECS = [("DRAM Spot Price", "dspot"), ("Flash Spot Price", "fspot"), ("NAND Flash Spot Price", "fspot"), ("DRAM Contract Price", "dcon"), ("NAND Flash Contract Price", "fcon"),
-        ("Module Spot Price", "other"), ("GDDR Spot Price", "other"), ("LPDDR Spot Price", "other"), ("Wafer Spot Price", "other"), ("Memory Card", "other"),
+        ("Module Spot Price", "other"), ("GDDR Spot Price", "other"), ("LPDDR Spot Price", "other"), ("Wafer Spot Price", "wspot"), ("NAND Flash Wafer Spot", "wspot"), ("Memory Card", "other"),
         ("Mobile DRAM Contract", "other"), ("eMMC", "other"), ("SSD", "other"), ("NAND Flash Wafer Contract", "other"), ("PC-Client OEM", "other")]
 def get(u, tries=3, t=60):
     err = None
@@ -71,13 +73,13 @@ def parse(h):
             d = pdate(x)
             if d: sdate = d
             i += 1; continue
-        if sec in ("dspot", "fspot", "dcon", "fcon") and sdate and not NUM.match(x) and "%" not in x and i + 3 < n:
+        if sec in ("dspot", "fspot", "wspot", "dcon", "fcon") and sdate and not NUM.match(x) and "%" not in x and i + 3 < n:
             nums = []; j = i + 1
             while j < n and len(nums) < 6 and (NUM.match(tk[j])):
                 nums.append(fnum(tk[j])); j += 1
             nm = re.sub(r"\s+", " ", x).strip()
-            if sec in ("dspot", "fspot") and len(nums) >= 5:
-                rx = SPOT_RX if sec == "dspot" else FLASH_RX
+            if sec in ("dspot", "fspot", "wspot") and len(nums) >= 5:
+                rx = SPOT_RX if sec == "dspot" else (WAFER_RX if sec == "wspot" else FLASH_RX)
                 for r, k in rx:
                     if re.match(r, nm):
                         lo, hi, avg = nums[1], nums[0], nums[4]
@@ -105,8 +107,8 @@ def cdx(url, frm):
     try: return json.loads(get(u, 3, 90))[1:]
     except Exception as e:
         print("cdx fail", url, e, flush=True); return []
-SRC = ["dramexchange.com/", "trendforce.com/price/dram/dram_spot", "trendforce.com/price/dram/dram_contract", "trendforce.com/price/flash/flash_contract", "trendforce.com/price/flash/flash_spot"]
-LIVE = ["https://www.dramexchange.com/", "https://www.trendforce.com/price/dram/dram_spot", "https://www.trendforce.com/price/flash/flash_contract"]
+SRC = ["dramexchange.com/", "trendforce.com/price/dram/dram_spot", "trendforce.com/price/dram/dram_contract", "trendforce.com/price/flash/flash_contract", "trendforce.com/price/flash/flash_spot", "trendforce.com/price/flash/wafer_spot"]
+LIVE = ["https://www.dramexchange.com/", "https://www.trendforce.com/price/dram/dram_spot", "https://www.trendforce.com/price/flash/flash_contract", "https://www.trendforce.com/price/flash/wafer_spot"]
 def main():
     backfill = "--backfill" in sys.argv
     db = load(); done = set(db.get("done", [])); errs = []
@@ -119,7 +121,7 @@ def main():
     jobs = []
     for s in SRC:
         for ts, orig in cdx(s, frm):
-            key = "%s|%s" % (ts[:8], s)
+            key = "%s|%s%s" % (ts[:8], s, "|w" if s == "dramexchange.com/" else "")
             if key in done: continue
             jobs.append((ts, orig, key))
     print("jobs", len(jobs), flush=True)
