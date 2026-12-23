@@ -1,15 +1,15 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 44.11,
+ "score": 44.03,
  "value": 44,
  "rating": "fear",
  "rating_ko": "공포",
- "updated": "2026-12-23T08:59+09:00",
- "updated_label": "12/23 08:59",
- "previous_close": 40.14,
- "previous_1_week": 24.03,
- "previous_1_month": 18.59,
- "previous_1_year": 54.89,
+ "updated": "2026-12-23T10:00+09:00",
+ "updated_label": "12/23 10:00",
+ "previous_close": 44.11,
+ "previous_1_week": 28.2,
+ "previous_1_month": 14.88,
+ "previous_1_year": 58.57,
  "parts": [
   {
    "key": "market_momentum_sp500",
@@ -44,7 +44,7 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 12.4,
+   "score": 11.8,
    "rating_ko": "극단적 공포"
   },
   {
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-22",
-   "value": 44.11
+   "value": 44.03
   },
   {
    "date": "2026-12-23",
-   "value": 44.11
+   "value": 44.03
   }
  ],
  "history": [
@@ -1099,13 +1099,13 @@
   },
   {
    "date": "2026-12-22",
-   "value": 44.1
+   "value": 44.0
   },
   {
    "date": "2026-12-23",
-   "value": 44.1
+   "value": 44.0
   }
  ],
  "manual": null,
- "fetched": "2026-12-23T10:14+09:00"
+ "fetched": "2026-12-23T15:05+09:00"
 }
