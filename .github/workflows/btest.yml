@@ -8,4 +8,4 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u probe/p.py
+      - run: pip install -q xlrd && python3 -u probe/p.py
