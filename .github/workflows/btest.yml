@@ -1,0 +1,11 @@
+name: btest
+on:
+  push:
+    branches: [bottom-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u probe/p.py
