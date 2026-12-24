@@ -2,10 +2,15 @@ name: btest
 on:
   push:
     branches: [bottom-test]
+permissions:
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q xlrd && python3 -u probe/p.py
+      - run: pip install -q xlrd && python3 -u scripts/bottom_hist.py tape_hist.json
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add tape_hist.json && git commit -qm data && git push -q origin HEAD:bottom-test
