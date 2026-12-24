@@ -251,6 +251,8 @@ def main():
         if key not in monthly and key in old.get("monthly", {}):
             monthly[key] = old["monthly"][key]
     out["monthly"] = monthly
+    if "bottom" in old:   # 바닥 신호 그래프 데이터(bottom_hist.py 가 이어서 갱신)
+        out["bottom"] = old["bottom"]
     if errors:
         out["errors"] = errors[:20]
     if not out["items"]:

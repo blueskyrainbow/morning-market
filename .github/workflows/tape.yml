@@ -7,7 +7,7 @@ on:
     - cron: "45 7 * * *"
   push:
     branches: [main]
-    paths: [".github/workflows/tape.yml", "scripts/tape_hist.py", "tips_manual.json", "hy_manual.json"]
+    paths: [".github/workflows/tape.yml", "scripts/tape_hist.py", "scripts/bottom_hist.py", "scripts/vix.py", "tips_manual.json", "hy_manual.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +22,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch tape history
         run: python3 -u scripts/tape_hist.py tape_hist.json
+      - name: Bottom signal charts (breadth, S&P 500, HY, VIX term)
+        continue-on-error: true
+        run: pip install -q xlrd && python3 -u scripts/bottom_hist.py tape_hist.json
       - name: Commit
         run: |
           git config user.name "github-actions"
