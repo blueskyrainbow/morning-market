@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:07:58+09:00",
+ "updated": "2026-12-25T19:33:38+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,7 +214,21 @@
    },
    "policy": [
     {
-     "t": "[칼럼]대한민국의 국가적인 AI인공지능 관리청 신설의 중요성..2026년 12월!",
+     "t": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
+     "d": "2026-12-25 16:44",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "트럼프, 중국 AI 칩 규제 법안에 서명 예정",
+     "src": "뉴스타운",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTXdHVlVUNVpNNHJCcWFONVQ3V3BvNEFvWFBfZ0pvaG5hWjJLRW5xUXhPYjNxT1dyNUx2WWFPTU0weHRfOFVXRHF2SVotZ0g0cDlwd3R3WkJWa04weThwRmVoZ1NZbEI0NDU3akpn?oc=5",
+     "d": "2026-12-25 11:11",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "[칼럼]대한민국의 국가적인 초지능 대응 AI인공지능 관리청 신설의 중요성!!",
      "src": "전국안전신문",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04dXFQaklqenVhc29ZOGdFMDdOWDRadVp0YTBkX0pwNnZuMDd5OFpBMzdSVldMT0pacXRDVUdESGZHUkk0Vm1TbnFfTjM?oc=5",
      "d": "2026-12-25 08:30",
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqS0tGQ0wwQ01CXzQ5VFlNTUZGS1g4R1ZCSEJadWpSVEVUaTNnOWFuT1FPRUJSMlh4V2hneUhVUUdQdmdnenN3TFdDb01vM3VOTlZxLTJxMTQ?oc=5",
      "d": "2026-12-24 23:22",
      "cat": "예산·지원"
-    },
-    {
-     "t": "올트먼 \"AI 지능도 제한해야\"… 美 연방 규제기구 신설 촉구",
-     "src": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xU1VKU2xBeTNkYlNVWFFyVnlNYlVGSnB0eVU3T0haVkd4U0xHSndPX0hnT0ZtVEdRZDRvOURxRkJ4a3FfN19GQUFzTTFQNXM3NDFuaWR6WllrY1JGeFJfdnFSX2tOUGp3RnVxWHNMaDTSAXRBVV95cUxNenh3TUlmX3ZKTTNOT2pGWTFBbnh2YzJLOW1GRWhSeGRqVEZFQ0RyWUFud2xmX1psakdqZW5aNEU2eGV1SDRnVXVEWGNHY0RwV3EzenZYVEhrcmUyalZ3U21Zemo2RENNX1pob0E2MWJPdUZBdA?oc=5",
-     "d": "2026-12-24 21:03",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "전력거래소, ‘AI 위원회’ 출범…인공지능 분야 핵심 정책·윤리원칙 결정",
-     "src": "에너지플랫폼뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MZTdBUlNRQ29XTDBpOHRINkMyVjB4aHpRbkZlTGhycTlIcWttUEdObkJUWmlTQnVwMUFLY3pNMTBtdG1ETmRUWlRrNnk1VFhjREo4Nm5PckdrSjlucTJSTzduZlJIQXFxV2VyaGFR0gFwQVVfeXFMTm1NRmYzNDhJTWNIbjdDZFRpWDZ1TlBIVHFBaThwU2tPdTNpSVF5UFZYdXVrSmplS2pZWGZpN0tQbGpKTXNid1FJUEotN1c5WjNqZS13a3lrcC1wRERLSjlGN3VzNG5qZExQckdUV1FITw?oc=5",
-     "d": "2026-12-24 20:06",
-     "cat": "정책"
     }
    ],
    "eps": {
@@ -508,6 +508,20 @@
    },
    "policy": [
     {
+     "t": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MbXp0VDY0ZlpGaG12eWFBZEJ5aEI3T1EwRC11dEhwc1RTWUl4QWMxcEY2Y1FjUjRfRTAxOVJzU1RLcjRoOHAyRDRHQWFiNGRya2JzY2U4OFBFbVJFMVFlai1McEdkSE0?oc=5",
+     "d": "2026-12-25 16:53",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5",
+     "d": "2026-12-25 16:49",
+     "cat": "규제·법안"
+    },
+    {
      "t": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
      "src": "에너지경제신문",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5",
@@ -515,46 +529,39 @@
      "cat": "규제·법안"
     },
     {
+     "t": "트럼프, 대적국 첨단 반도체 수출통제법안 서명한다",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdGxKa1l1SWIydHpLdmdVOEJBRnRBazM0TEV0RE9SdmI2enRVVHhPajdxV1pKX3J3Vk1hQk5nZW5vVXlKSVZWXzFscEVuMC0tc051ZExfMVllUQ?oc=5",
+     "d": "2026-12-25 09:00",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "트럼프가 서명할 중국 반도체 규제 법안의 내용은 다음과 같다",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53UklTRWYwOTMyT3Y3N1ZrQ3ZXaGpHaXNCVEcwN01HcEpuOVRSdUo0VHk4SzcxRGJoaXdVRVpZU0Y2QTN0MFNVUEoxenB2MGxoUTRoeWR5Uk1sQ3diV2syUkpLWGdfS3lteUVGcnRtdTB4ZzlYMEpN?oc=5",
+     "d": "2026-12-25 06:49",
+     "cat": "규제·법안"
+    },
+    {
      "t": "트럼프 \"반도체 수출 통제 법안, 거부권 행사 안 하고 서명할 것\"",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1o2TUdjR0tmbmNBaFBVemttcU1rVzhIRUxkZmxZT3dERWV6dl9OUXl1eW41R2ZNUlBQNnlYanNMUm1UallUakFsVV9WOU82UVFqMlBTalpCZ2hSbm93TkJZTFFBTm9sb0U4STMxWlctRDBMSUl3Vm45MUxLWHo1LURVZlI?oc=5",
-     "d": "2026-12-25 05:39",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "트럼프, 반도체 규제 강화 법안 서명 예정…월가 상승, 달러 약세",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iT0ZNbXRmOFlDY3BscW9JTzl0X3lRQ0hJbzRGVGwxTHdSNEh5YkdCTU52bUxERUFXOUNCNE5xZFZDVXdXS2ZiQllpTmpLRDZuUnB4WVJ4RmJ6WENvSDJzY3hsc19wMFhnQ2JhNjFWcDg2ZEZwQ0d3?oc=5",
-     "d": "2026-12-25 04:40",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2cEYtSzhNT0tnM3Y0Uy02WTJTbEF1YXBjcHg2WnNRaWE5bTQyWEx6alpETlFRZnI3eHFQM1dmckxPdVJDWHkyVUlZZml0QXJiYkV1bllWcmpGUQ?oc=5",
-     "d": "2026-12-25 03:20",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "트럼프 \"반도체 수출통제법안에 곧 서명할 것\"",
-     "src": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tSlFIVW52YXFfVTlUZkR6T1kzWVQ5WExtczNSQ2Rnamc2Q1JWZnFaSWRtUWlhTEQ1MzRtTDFreTNyWGdHZUlhMl9kUEppekk0ejh5XzNjRkdId1Rm?oc=5",
-     "d": "2026-12-25 02:58",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "마이크론, 미중 무역 휴전에도 장전 약세…반도체 규제 불확실성 지속",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwVDJOWlRReW9SOEtWTWhqcjJ6WlRrUWRWWEdTRUNaeFpkMWRkR2Vhak9LQUk0OXU3SmhmNXNtM3B5ZEN0ZmkzR0hQUmlUMm9TeDd5STNxeEduSU1QTUVnOGNBQnVKR1U?oc=5",
-     "d": "2026-12-24 21:53",
+     "d": "2026-12-25 05:44",
      "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 1,
-    "down": 4,
+    "down": 5,
     "n": 11,
     "news": [
+     {
+      "t": "“모바일·가전 부진 뚫은 ‘메모리 382조’의 힘…삼성전자, 내년 영업이익 649조 시대 연다”",
+      "src": "뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41bUV3emFCOUN2b3ktNjF2YktHc3RUVzRsNnUwLXdwcGlpOW5MeWpiby1JTDdseE5GYXRKczJYS29FdmlaMXJoR3RNQ1BQZ3RtNUVWeGZlSFRaT2NmX094TVZ0MDBENktfdUJyQ2c0VQ?oc=5",
+      "d": "2026-12-23 14:04",
+      "dir": -1
+     },
      {
       "t": "하나증권, 삼성전자 4분기 영업이익 전망치 126.3조원으로 하향",
       "src": "한국투데이",
@@ -1133,7 +1140,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 1,
+    "n": 2,
     "news": []
    }
   },
@@ -1374,10 +1381,31 @@
    },
    "policy": [
     {
+     "t": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상",
+     "src": "법치뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
+     "d": "2026-12-25 18:25",
+     "cat": "관세·통제"
+    },
+    {
+     "t": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
+     "d": "2026-12-25 16:44",
+     "cat": "정부 전략"
+    },
+    {
      "t": "금융권·기업·정부기관 이어 국가기간산업까지…대한민국 사이버보안 ‘비상’",
      "src": "https://www.ppss.kr/",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRXJDa1hUQWtINVMzY3c5a1IybU8wZUttY3RJcUl0YUM2ZzctRl9lMmUteGlINDl1Vllhcm5HTkxqNFBjdTNvazJTTGNqbm1DemFoZlNsWENqdl9iMzl3WkoxYlA?oc=5",
      "d": "2026-12-24 10:17",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "캐나다 정부가 시민들에게 '현금 보유' 당부하는 이유",
+     "src": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RXNXdkVvUmlLREpqcDVOeTZGanQzX2xHYWRIYXBvRnBiTldSbE01UFN3ekNZQk9ZQ3laTUJKbkZVUDlzV1pQWHhab1V0RGZQdGhkWnhWMDZrbm15WVHSAWNBVV95cUxNeUdERW9NMmpFczd0XzhoQUpVVTVmcDlJZXFlY1VwM0hYZHpHUENzY08zaU14X3NZN2VCYlRxb2VPbDd0Qm1YWVBvdFB6b0w0WHpVeGVTM1dVdXVVM21mMEFWdnc?oc=5",
+     "d": "2026-12-22 12:00",
      "cat": "정부 전략"
     },
     {
@@ -1393,27 +1421,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGZvTmVNY0tOVzdBRS1OM29FY3Njdm5UNjd2eW0yX3lBci1Pc2lCLTVhNWtuTV9iSjJEWGRyWnVNZGdod2QtMmhTQWpoTFIwMV84Wi1aVGkyLUlUSWdNRdIBeEFVX3lxTE9UUUtpN1dmMEpTbFUycEhRbjhaOVJQMGdHSlNIc1ZHcEgxRjlidzNQM19nV3J5M2NhZmRCdExfSjF0SnJhUTItSU1WdDZPckIycjVPWldfUUxqRVBIZGtDcl9lcVhBVWxpWUxUcURrMTBidVcwQUVzOA?oc=5",
      "d": "2026-12-21 18:22",
      "cat": "예산·지원"
-    },
-    {
-     "t": "AI가 뚫는 금융 보안…홍콩 은행들 IT 예산 10% 쏟는다",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1k4LU5IUm05cTJfX1A3SXoydktlVWxDUGNvdDJKczRRYzhGeU5oVHctSkJIOGJqM0pxSHBHVXlQV0F0UFJqUGs3YkRDN05INDJySVh3Y0VzZk5KWkhYLV9mMVY0cDZRWUtUeFNvRUJlWG5hNVJjMHVJTEFxMlFzZQ?oc=5",
-     "d": "2026-12-21 14:47",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "정부, 핵심기술 해킹 방지한다…사이버침해 기술유출 대응 TF 출범",
-     "src": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FT1FyNWdIdHVrMmdmZ09SNWtoSFdDR3NqZ0ZpekV1Z05IV2lSdVFYcnRQWUdNd1hhUUNtTHJsR01pUE5WQjl4TTJhOW95elJhazBHMmdWUGVkdDZVNlFWcENZVDI?oc=5",
-     "d": "2026-12-21 14:07",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "개인정보 유출신고 지난해 3.4배…개인정보위, 부처 정책협의회 개최",
-     "src": "디지털투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10NkM2UjRmSGRfUlRRZzFKdndJRDBiY2Z3VE1Wak9EV0FnaEs1WlFoZE9TaVE2RkRSZlBKOE5UcjRQMDFaNDlpdHA1Ul9VX1VFYXdodm9QajR0UGxOLTZ6UUdwcVItSTZtUTBEdzlxc29iUEU?oc=5",
-     "d": "2026-12-21 12:00",
-     "cat": "정책"
     }
    ],
    "eps": {
@@ -1940,6 +1947,13 @@
    },
    "policy": [
     {
+     "t": "FDA, 연말 임상시험 현대화 가속…글로벌 제약바이오 R&D 지형 바꾼다 : 병원·제약",
+     "src": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoRUprZFJDUGNQZ1ZCcmtMS01EMmRnYmF4UjlmSWZCQ1ZNdE1nc0diclRXaGMxRVozRXpsdkVSTVJIcG5yN1c3VUJaOVdoQ3dIdzE4Rg?oc=5",
+     "d": "2026-12-25 12:36",
+     "cat": "예산·지원"
+    },
+    {
      "t": "혁신형 제약기업 57곳으로 확대…신약 개발 지원 강화",
      "src": "포쓰저널",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wajE3Y08tVzhramN0SEdjQTVEeWpSWEcxOVJLcmN0bGpUb0V5bXJtMkRDcm5FVHUzNnpTdmVJaHFZVW9IZ0VsLXVyZkRHdVhMcGhPcVBoNXZSU1oyMmU5aEQwYU4?oc=5",
@@ -1973,19 +1987,12 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTy1fVW03YzR6cGJDenBKcVhKT0RDcllBVWNlZ1dnSTJEdUdmRjFFeElkWXpnMGhzbW1wS09wRDZYeTZUV1VaWlV4eWttcDlMSUM5ZnIyRGtlV2YxdFFlaXRmbkxGSEU?oc=5",
      "d": "2026-12-23 21:21",
      "cat": "예산·지원"
-    },
-    {
-     "t": "AI 신약부터 세포·유전자치료제까지…정부, 내년 8736억원 투자",
-     "src": "메디파나뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhb2dNM2JBeURyYXJPUVJfYmNkbWVCbmFQZkdKaGNMSHIwb2NfazN2bzdWNEFUNVdsTUFtRUNFT0xtZXpNNV8xLTIzOEJnUmJRYTNGdlgzcktVMV9wU0luMjdOTWNfRUpxeUpR?oc=5",
-     "d": "2026-12-23 19:58",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 8,
+    "n": 9,
     "news": []
    }
   },
@@ -2478,6 +2485,13 @@
    },
    "policy": [
     {
+     "t": "美 의회 위원회, 중국 양자 전략·암호 데이터 수집 경고",
+     "src": "사이언스모니터",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xQmtwZEpXWkx3STlrVmZ6QWc3N0hBQklRYkljdU94Tm1COTJuYm04SWpFTHB4YkJUSGh0WURqUEpaMGF6YzdSRldYSE5oZ0pMUEZaRFhKdkY0UmtoVUtDTDhqaUMwNjdnYnN3c3J1M2UxNzhGWEM1VA?oc=5",
+     "d": "2026-12-23 10:48",
+     "cat": "정부 전략"
+    },
+    {
      "t": "코위버(056360)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략",
      "src": "ThinkPool",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXeVRUMmxpcDBDTFBnMF9fVXM3QmwtRHhLWTNiem5Wd09xaDN0a3MxdUN5RExYNFltQUx1VXdZRTg5WUQxT3oxU1o1Y21qRTZZV0JBR1NlNkFhWnFC?oc=5",
@@ -2774,6 +2788,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-25 12:07"
+  "at": "2026-12-25 19:33"
  }
 }
