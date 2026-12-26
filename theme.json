@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:59:42+09:00",
+ "updated": "2026-12-27T01:26:20+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,20 @@
    },
    "policy": [
     {
+     "t": "장성교육지원청, 「제9회 장성 기후환경 창의융합 페스티벌」 성료 > 뉴스",
+     "src": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rMzFzOWxrR1REakxBUW5nckdVZzZGaGJqdWR2VXJaeER6WXBWTXpSOWpOOXZOeWtVOXhWdGxUWS1OMVFVd2hqcWRkUQ?oc=5",
+     "d": "2026-12-26 22:21",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "구리시 수택건강생활지원센터, 2027년 1분기 ‘스마트 인공지능(AI) 근력운동’ 참여자 모집 > 뉴스",
+     "src": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uN3NiZnJNTlFudE9GUTNCQUlnNElsZWd0a2RvZ21heWVwX2pCRG1QU3hYQjlsMDh4WWFTU3ZqY1UwMjhfNF8yTUp4WQ?oc=5",
+     "d": "2026-12-26 17:51",
+     "cat": "예산·지원"
+    },
+    {
      "t": "놔둬도 문제 규제해도 문제...세계가 빠진 'AI 딜레마' [자막뉴스]",
      "src": "YTN",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQkNZSlB1d1lwaHBLNzlaQkFsNEVfMG5ZNGxKWDJ4SzM1bTY3N3hXX3EtQmw0UkVlUEcwVEhZbkNyek85RkRzamR6S1NuZDVjWVFkX2ZkYl85ZF9YdGRiVWZaMFZtUjNrNzJHcnJpLUVvazVZRVE?oc=5",
@@ -240,27 +254,20 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LV1VleVNRejQ2b25sY29WaFMwQ1RhRDItMmRHdDBhSU5ORFdhbmxJZXk3T0R0M2tvVEhLZmxkWUNMdDRDTHBlcmdhUQ?oc=5",
      "d": "2026-12-25 22:57",
      "cat": "정책"
-    },
-    {
-     "t": "[경남교육청] 창원교육지원청, 생성형 AI로 학생지원의 문턱을 낮추다 > 뉴스",
-     "src": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wMFZwa0NzMW1OUVF0ZXVUS0Rha0wyTjJjRWdUZ1VfdXc5RjFsSkxDWXRlNERITXVhWnh1S0hoNnpWelNBQ0JhRHdPVQ?oc=5",
-     "d": "2026-12-25 18:31",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "트럼프 美 대통령, 대중국 AI 반도체 수출 통제 강화 법안 서명 예고",
-     "src": "VOV5.VN",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRFJGOGlTU0hjdjBMODFIVXY0X2RNMjE3ejM5c0tYUmtDRGpCMnh2c3A0cGRwZ3VUR29SeXQ4M3lyek5DTm0ycHlPQVlta0JHVnh4blJrcTZwdExNWGNGbDhYQ3hlUVQ0VWVSVFMzdWpncU9JenRTMjBuYmE4bnk2SG1RZG1kVkprbEFvX1ZkcXVBZlE4OXI3QWRPOWhSSV9rZDJ2V2UtM0pySnhUUGhZOGdUejRXalBqbFBCV2JtV1dkYkN3ZmFYeEZheVdQSnp6N0stZG0tRGM?oc=5",
-     "d": "2026-12-25 18:31",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 2,
     "down": 0,
-    "n": 2,
+    "n": 4,
     "news": [
+     {
+      "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
+      "src": "note",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMEpiampETENubUpmUmtEMFpqNVp1TmxRUk1PYldNTkQtNi03bkZuQ3o2emhXb1E4N3hldk1uUWV0Ym1zRm1tSGNRTHlvQUpiaEtPRU1qM3oyMGhWY2tkSFZxZw?oc=5",
+      "d": "2026-12-25 22:00",
+      "dir": 1
+     },
      {
       "t": "세일즈포스 인공지능 사업 호조 속 연간 매출 전망치 상향",
       "src": "재경일보",
@@ -511,7 +518,7 @@
      "t": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVVTFNsN1ZBN3NwNGxZc0tiRjl3cEhYSlBNZjltMUtMVGR4V2ZaemVLdGZMR1FhTEF2UzFiRzNHbzRjczJJdGtsOTJFazdJYnkyeTdTQVE4ZndXcTFQQXhuUjNJUnB6SU5tZERWWFFBajJidGI5N1VNQjZwaHRselNfMA?oc=5",
-     "d": "2026-12-26 16:27",
+     "d": "2026-12-26 16:33",
      "cat": "규제·법안"
     },
     {
@@ -529,6 +536,13 @@
      "cat": "규제·법안"
     },
     {
+     "t": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
+     "src": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43VFFMb2NmazZNQ05ETElCNTg4T3UwSDVJWU83MTJpdkZGR2pTek9qcjNzSDVIR3hxVXJNUTAwUGxwNkFRbEFBaFJyeVVITDVMcXc?oc=5",
+     "d": "2026-12-26 12:21",
+     "cat": "규제·법안"
+    },
+    {
      "t": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
      "src": "뉴스핌",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
@@ -536,24 +550,17 @@
      "cat": "규제·법안"
     },
     {
-     "t": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것'",
-     "src": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaVVHeGc4X05hNlo5Rkh6dC1ZMlVQd3ZHLXZVaTZRc0llMzRySjlUd19mdUJORzl6ZDBYRkNaU2xPWWtEd205eGQ0UTZlZm1FbXpjS2pleG1ucjBFNEHSAWNBVV95cUxOcXNfM05LcDl6cTludnVCMklqMFRycVp5WUtVZVFOdzYtdHpkMllfSXA1WnBCOE16M3pKWFlxVjRZZjFFeGRUN1JWWUNKeklCZlR5TzdBbVFsaGEyekc5bDYyd2c?oc=5",
-     "d": "2026-12-26 11:29",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5",
-     "d": "2026-12-26 10:43",
+     "t": "일자리 창출 효과 반도체 6배…정부, 15년 표류 ‘서발법’ 재추진",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNzhmdDFzUDJoa3ZReDUzTkJUSnFMaGowWWRSUHNfUHV1dDVJN0lLNHh2X09CQ3VYQWZUcl9ZOWpyR0EwOEp6YzlvY2VxWjFkM01HdDBXVFlhLTNKNGFrTVNqQ3Y?oc=5",
+     "d": "2026-12-26 10:23",
      "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 1,
     "down": 5,
-    "n": 10,
+    "n": 11,
     "news": [
      {
       "t": "“모바일·가전 부진 뚫은 ‘메모리 382조’의 힘…삼성전자, 내년 영업이익 649조 시대 연다”",
@@ -1426,7 +1433,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 3,
+    "n": 2,
     "news": []
    }
   },
@@ -1683,7 +1690,7 @@
     {
      "t": "'매치법' 공포에 반도체 휘청…조선·방산·보안은 질주",
      "src": "경제타임스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52YjljU0J0cnRUYzF5VlhkSVFVbE1iNVJRYWlubFF6d1ZfU2E3UTFNVGhWOXNjUFhQUjh6dW5jUmtpQ3gwSElBSnNLTEFrV0FhRGJlRHZSZ2g?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42U1lBaktnRGpFdTVieElUdndwc0xCdV85d3A1M1lwcmptTmU5ZnVzcEt0MjJYNU1lamg3Yy15dmdGOEJva0I1X1pHdTlaUVNnZ21V?oc=5",
      "d": "2026-12-22 10:15",
      "cat": "규제·법안"
     },
@@ -1992,7 +1999,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 8,
+    "n": 9,
     "news": []
    }
   },
@@ -2490,13 +2497,6 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xQmtwZEpXWkx3STlrVmZ6QWc3N0hBQklRYkljdU94Tm1COTJuYm04SWpFTHB4YkJUSGh0WURqUEpaMGF6YzdSRldYSE5oZ0pMUEZaRFhKdkY0UmtoVUtDTDhqaUMwNjdnYnN3c3J1M2UxNzhGWEM1VA?oc=5",
      "d": "2026-12-23 10:48",
      "cat": "정부 전략"
-    },
-    {
-     "t": "코위버(056360)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략",
-     "src": "ThinkPool",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXeVRUMmxpcDBDTFBnMF9fVXM3QmwtRHhLWTNiem5Wd09xaDN0a3MxdUN5RExYNFltQUx1VXdZRTg5WUQxT3oxU1o1Y21qRTZZV0JBR1NlNkFhWnFC?oc=5",
-     "d": "2026-12-22 04:15",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
@@ -2788,6 +2788,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-26 18:59"
+  "at": "2026-12-27 01:26"
  }
 }
