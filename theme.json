@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:26:20+09:00",
+ "updated": "2026-12-27T05:54:49+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,10 +214,10 @@
    },
    "policy": [
     {
-     "t": "장성교육지원청, 「제9회 장성 기후환경 창의융합 페스티벌」 성료 > 뉴스",
-     "src": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rMzFzOWxrR1REakxBUW5nckdVZzZGaGJqdWR2VXJaeER6WXBWTXpSOWpOOXZOeWtVOXhWdGxUWS1OMVFVd2hqcWRkUQ?oc=5",
-     "d": "2026-12-26 22:21",
+     "t": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
+     "src": "연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUjRXRDhaN0x4dUFPYWRxVFByOTlrSEY0M043YXBLdnFNVWpxRGpyQjFudEphMml3SW1LUDlWQmZjeVZtNEZieG4tYlJUWVd6YnI5ZHVPVHVSaHlPQ2lPT01zQTZLaDlwRzg3TGFGb1RGY0d1?oc=5",
+     "d": "2026-12-26 20:00",
      "cat": "예산·지원"
     },
     {
@@ -257,10 +257,17 @@
     }
    ],
    "eps": {
-    "up": 2,
+    "up": 3,
     "down": 0,
     "n": 4,
     "news": [
+     {
+      "t": "실적 호조가 오토데스크(ADSK)의 투자 전망을 바꾼 것일까?",
+      "src": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEo5T0s4alBvRW45ajRlUTJTcm1Rc25JbWlsZmNvd0xMTmxxQUJyeFBfQ1UxbW9NYkRpQXk4WEdHeHZvM3FGMkRSVEdZRUlobkJtLWhhS1B0cmZIeFl1TzdVT0pFU0p6UDdYVVEtUmR3RVdfalFwQzZwZ3piU2ZLWllRbEZHY19TR3gyU2FLSdIBlAFBVV95cUxQNkx2VTVCckd6WGQ3dGRMNUhmS29tc3gyZktNSndWWXN2T2lFNk1aOGRvZ2NPUmkzOEY4YzJLd2NCSmNjbTZsd2ZlZzFic3FGdHJoX0tqcXM5YmhCdmllbVY4S2VJVWpoRTA4cnBxSVRHY2RSU2l0NGVKTF9zZ280N3FOaFFRSzByNjBiWDR1WWt1bUxk?oc=5",
+      "d": "2026-12-26 17:11",
+      "dir": 1
+     },
      {
       "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
       "src": "note",
@@ -515,6 +522,13 @@
    },
    "policy": [
     {
+     "t": "日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43%",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXk2Z1pSZzd3QkJvU0JaN0VrT0hpR1dDS04zNnctYVF2WnlLNnA1QnpjRzFWZVhSTWt4OHBvSnR4UnNOTElSaVh0T0JtZ0Jkc1l0UE9QdWY3QWZoa1FjWFoxU1ZDbF96OWJfS0FPb05saGt2Si1QV3RseGVyWnVTSzJn?oc=5",
+     "d": "2026-12-27 02:00",
+     "cat": "예산·지원"
+    },
+    {
      "t": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어",
      "src": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVVTFNsN1ZBN3NwNGxZc0tiRjl3cEhYSlBNZjltMUtMVGR4V2ZaemVLdGZMR1FhTEF2UzFiRzNHbzRjczJJdGtsOTJFazdJYnkyeTdTQVE4ZndXcTFQQXhuUjNJUnB6SU5tZERWWFFBajJidGI5N1VNQjZwaHRselNfMA?oc=5",
@@ -548,19 +562,12 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
      "d": "2026-12-26 12:00",
      "cat": "규제·법안"
-    },
-    {
-     "t": "일자리 창출 효과 반도체 6배…정부, 15년 표류 ‘서발법’ 재추진",
-     "src": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNzhmdDFzUDJoa3ZReDUzTkJUSnFMaGowWWRSUHNfUHV1dDVJN0lLNHh2X09CQ3VYQWZUcl9ZOWpyR0EwOEp6YzlvY2VxWjFkM01HdDBXVFlhLTNKNGFrTVNqQ3Y?oc=5",
-     "d": "2026-12-26 10:23",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 1,
     "down": 5,
-    "n": 11,
+    "n": 9,
     "news": [
      {
       "t": "“모바일·가전 부진 뚫은 ‘메모리 382조’의 힘…삼성전자, 내년 영업이익 649조 시대 연다”",
@@ -1102,6 +1109,13 @@
    },
    "policy": [
     {
+     "t": "SOOP, 피지컬 AI 로봇 '수퍼스' 공개…방송 촬영과 소통 지원",
+     "src": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HYTlFMVJDX1gxeHlMV1JObmFXSXVaTjM3WTE0ZnpKeWx1Q2tuVzBkZnF2dE5CTDE2ZHkyeFdGMGx4OW03VWpaUTNRbXBnLXdOX1hvLTA1eWkzN0hsTEVRaGRpZ2l4aE96VVk0?oc=5",
+     "d": "2026-12-27 03:31",
+     "cat": "예산·지원"
+    },
+    {
      "t": "추경호, 산업장관에 ‘2조원 피지컬 AI 거점’ 지원 요청",
      "src": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHA5SnpOd0hzZ2lBbXhCRG42QUxiVHZhcWNISmxXbGNDRFRIdFFPLVZ0TTVSVUNzRXEtcmFQTGd0NFkzbzByM3JEUC0wYjBtcFYzVldOYXdtMDRGd0Z1ejY2YmZVcjJzNm0zbWd0QmZXUU9RQlVKQWZwZnhLb1ZvTw?oc=5",
@@ -1135,13 +1149,6 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iU2pucXplNE9XUUpFc0VCZmNhLUVVUFNOcXpRMGNzdkpkSEVuNW9RaTN6Y0hEWjdPUHd0M1NsWFpCTmRtSHhrR290bw?oc=5",
      "d": "2026-12-24 09:42",
      "cat": "정부 전략"
-    },
-    {
-     "t": "대구시·산업통상부, 피지컬 AI·로봇산업 육성 맞손…2조 원 규모 핵심 거점 조성 추진",
-     "src": "웹플러스뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlRFRhU29DZWtDUWNNZjRxRXNONS10YjVieHp1anZUek03NFR0SENJSnRUYlVta3czb3RKTldfUG5zY1VwN0hWRElFc2xHbUNtd09LcTdvMW9rTjl4X0JWNTVKcjdxOVQ5eHp3?oc=5",
-     "d": "2026-12-24 09:01",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -1690,7 +1697,7 @@
     {
      "t": "'매치법' 공포에 반도체 휘청…조선·방산·보안은 질주",
      "src": "경제타임스",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42U1lBaktnRGpFdTVieElUdndwc0xCdV85d3A1M1lwcmptTmU5ZnVzcEt0MjJYNU1lamg3Yy15dmdGOEJva0I1X1pHdTlaUVNnZ21V?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52YjljU0J0cnRUYzF5VlhkSVFVbE1iNVJRYWlubFF6d1ZfU2E3UTFNVGhWOXNjUFhQUjh6dW5jUmtpQ3gwSElBSnNLTEFrV0FhRGJlRHZSZ2g?oc=5",
      "d": "2026-12-22 10:15",
      "cat": "규제·법안"
     },
@@ -1998,9 +2005,17 @@
    ],
    "eps": {
     "up": 0,
-    "down": 0,
-    "n": 9,
-    "news": []
+    "down": 1,
+    "n": 10,
+    "news": [
+     {
+      "t": "온코닉, 올해 매출 전망 ‘1118억→990억’ 하향조정…영업익 54%↓",
+      "src": "메디팜스투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55QjZsbHpjLVZnRU8weDRfT243a0pXZGNjOHl3cEtDOE54QVFiRHM4WC1ReURQUFk5NmV5cF9ST1laUWcxTlQ5Y3ZVRUUwZk9NTDloV2tCdmgyVXR5dGxPM2VTcGxwaGFyeTIxUGVLRQ?oc=5",
+      "d": "2026-12-24 16:20",
+      "dir": -1
+     }
+    ]
    }
   },
   {
@@ -2261,13 +2276,6 @@
      "cat": "정부 전략"
     },
     {
-     "t": "[2026 산업결산] 관세 버틴 K자동차, ESS로 돌린 K배터리…내년은 '본업 수익성'",
-     "src": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZDFTV29jdmRydEFVMEhMQ1k1UkFoQ2FxRzlHRHJWcnpUUkpadDRDbDZhRmc2a3g1WkJoSHZjUlRKZVFUMG9xdmpNQQ?oc=5",
-     "d": "2026-12-22 07:00",
-     "cat": "관세·통제"
-    },
-    {
      "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
      "src": "생생비즈플러스",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
@@ -2280,6 +2288,13 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZkpiYWhueDdveW9xZnhnWWNEbUVRMU1DeXdqLTFOVkZYVWxLYl9YdkRvVDg1NTlCRFoxU215bTlhaGRfcGNWTldncV9HUE9XY1k5OUhWakRfUXJybGdMWnVISDAxOTR5?oc=5",
      "d": "2026-12-21 17:00",
      "cat": "예산·지원"
+    },
+    {
+     "t": "솔루스첨단소재, 유럽 통합특허법원 전지박 특허소송 1심 판결에 항소",
+     "src": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTV8yWC1lYWFoS2RhcHlQSktMZG9xNmN6MzNPMmhyaHJWY1RnRktQVG9VcHMyblNLaEgyY2N1a0gzVDg4OWtIa0Z0RW5WdDA5OVlEUGloNUxhb0VicG1CcmNkSjdfLWg3SGozWdIBcEFVX3lxTE9MbzNmRUVmNWJ4Z1ZkRmtvaFk5ZlI3a3BVWjZxTVVCWklwZG1kak1sd0RSTUE0TWNyU0VXT1FJX0k2U3lwWERGaktzenEyRVg0S2FLb1BDMWpaeFVpMC1lNlpjaGNRamg0cjVJQ3ZRbmQ?oc=5",
+     "d": "2026-12-21 16:24",
+     "cat": "규제·법안"
     }
    ],
    "eps": {
@@ -2788,6 +2803,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-27 01:26"
+  "at": "2026-12-27 05:54"
  }
 }
