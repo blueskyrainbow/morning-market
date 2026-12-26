@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:01:24+09:00",
+ "updated": "2026-12-26T18:59:42+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,13 @@
    },
    "policy": [
     {
+     "t": "놔둬도 문제 규제해도 문제...세계가 빠진 'AI 딜레마' [자막뉴스]",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQkNZSlB1d1lwaHBLNzlaQkFsNEVfMG5ZNGxKWDJ4SzM1bTY3N3hXX3EtQmw0UkVlUEcwVEhZbkNyek85RkRzamR6S1NuZDVjWVFkX2ZkYl85ZF9YdGRiVWZaMFZtUjNrNzJHcnJpLUVvazVZRVE?oc=5",
+     "d": "2026-12-26 12:33",
+     "cat": "규제·법안"
+    },
+    {
      "t": "中, 美 반도체 수출통제법 반발… “단호히 반격” 경고",
      "src": "천지일보",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5",
@@ -247,27 +254,13 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRFJGOGlTU0hjdjBMODFIVXY0X2RNMjE3ejM5c0tYUmtDRGpCMnh2c3A0cGRwZ3VUR29SeXQ4M3lyek5DTm0ycHlPQVlta0JHVnh4blJrcTZwdExNWGNGbDhYQ3hlUVQ0VWVSVFMzdWpncU9JenRTMjBuYmE4bnk2SG1RZG1kVkprbEFvX1ZkcXVBZlE4OXI3QWRPOWhSSV9rZDJ2V2UtM0pySnhUUGhZOGdUejRXalBqbFBCV2JtV1dkYkN3ZmFYeEZheVdQSnp6N0stZG0tRGM?oc=5",
      "d": "2026-12-25 18:31",
      "cat": "규제·법안"
-    },
-    {
-     "t": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
-     "d": "2026-12-25 16:44",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 2,
+    "up": 1,
     "down": 0,
-    "n": 3,
+    "n": 2,
     "news": [
-     {
-      "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
-      "src": "note",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMEpiampETENubUpmUmtEMFpqNVp1TmxRUk1PYldNTkQtNi03bkZuQ3o2emhXb1E4N3hldk1uUWV0Ym1zRm1tSGNRTHlvQUpiaEtPRU1qM3oyMGhWY2tkSFZxZw?oc=5",
-      "d": "2026-12-25 22:00",
-      "dir": 1
-     },
      {
       "t": "세일즈포스 인공지능 사업 호조 속 연간 매출 전망치 상향",
       "src": "재경일보",
@@ -515,45 +508,45 @@
    },
    "policy": [
     {
+     "t": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVVTFNsN1ZBN3NwNGxZc0tiRjl3cEhYSlBNZjltMUtMVGR4V2ZaemVLdGZMR1FhTEF2UzFiRzNHbzRjczJJdGtsOTJFazdJYnkyeTdTQVE4ZndXcTFQQXhuUjNJUnB6SU5tZERWWFFBajJidGI5N1VNQjZwaHRselNfMA?oc=5",
+     "d": "2026-12-26 16:27",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5",
+     "d": "2026-12-26 15:31",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "美·中 반도체 수출 규제 강화 파장…공급망 재편 속 주목할 핵심주 3선",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXVES1hFZGlUNi1pUzQ2WFZZNGpqcXhYTkNTREFxeTExRnJIb2NEZE8zdXcwYzBac2k1MTltR1JHMjc0ZDZYWkhuQTc1emtWNFBfbzUyUnROV3pQOTdzbkJhcTJtYUhWcWhRWGhLMUVxWXFhTzVSWDIyZHZKRWlhcEhn?oc=5",
+     "d": "2026-12-26 15:20",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
+     "d": "2026-12-26 12:00",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것'",
+     "src": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TaVVHeGc4X05hNlo5Rkh6dC1ZMlVQd3ZHLXZVaTZRc0llMzRySjlUd19mdUJORzl6ZDBYRkNaU2xPWWtEd205eGQ0UTZlZm1FbXpjS2pleG1ucjBFNEHSAWNBVV95cUxOcXNfM05LcDl6cTludnVCMklqMFRycVp5WUtVZVFOdzYtdHpkMllfSXA1WnBCOE16M3pKWFlxVjRZZjFFeGRUN1JWWUNKeklCZlR5TzdBbVFsaGEyekc5bDYyd2c?oc=5",
+     "d": "2026-12-26 11:29",
+     "cat": "규제·법안"
+    },
+    {
      "t": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
      "src": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5",
      "d": "2026-12-26 10:43",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "일자리 창출 효과 반도체 6배…정부, 15년 표류 ‘서발법’ 재추진",
-     "src": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNzhmdDFzUDJoa3ZReDUzTkJUSnFMaGowWWRSUHNfUHV1dDVJN0lLNHh2X09CQ3VYQWZUcl9ZOWpyR0EwOEp6YzlvY2VxWjFkM01HdDBXVFlhLTNKNGFrTVNqQ3Y?oc=5",
-     "d": "2026-12-26 10:23",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협",
-     "src": "VOA 한국어 홈페이지",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UVVmUWRScFY3LTNMX29pc3pWU0RhWnByZU0zbkoxMzNiVWVpY0JubDNGVTFsX3FSMlhidElzR3pTeDViaHJyNUdOb2M3ejlIZzBjYzlsMk0xYmtZNVc3dkg2dXRhc2dm0gFrQVVfeXFMT0huOXhZUWFsdjJ5WlNRVkFpbDBoY2JIRy1OcF84Y3pKQlREY1R5VTYxSENCclBIb3ZCVEpKYlhjMHFZZldHSUFZdFV2aDdnYXhUTE5obzNLamtaQ1FZZWxHeTFIY0JjUkpXbVU?oc=5",
-     "d": "2026-12-26 04:07",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SaXA1NUpUdExDcks4a0RoSlVCR1RuN0RSX01qUDhHS09iYzZEMUJXd0JnbllZRHZrOU5kNDJFVkowMkRBOFl4UmlFLS1Cc3dVN0J3dXVnQ3pNOFpUM1NqVNIBeEFVX3lxTE4tdkVfdmI3b09vYjFZTWF1dXRDSW0yTWR6cUdjZGNqOXM4M2xtYnBqdHp4aTZ6T2lwNzlGMUpzTnpSWTVDZ2wxcGhKMEN3dDRFT3BYcjN3WnpwUlN5R0I2NzhyTWVCbktNZ3hLeVdyeFdxaDlrU21heA?oc=5",
-     "d": "2026-12-26 00:00",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MbXp0VDY0ZlpGaG12eWFBZEJ5aEI3T1EwRC11dEhwc1RTWUl4QWMxcEY2Y1FjUjRfRTAxOVJzU1RLcjRoOHAyRDRHQWFiNGRya2JzY2U4OFBFbVJFMVFlai1McEdkSE0?oc=5",
-     "d": "2026-12-25 16:53",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5",
-     "d": "2026-12-25 16:49",
      "cat": "규제·법안"
     }
    ],
@@ -1102,6 +1095,13 @@
    },
    "policy": [
     {
+     "t": "추경호, 산업장관에 ‘2조원 피지컬 AI 거점’ 지원 요청",
+     "src": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHA5SnpOd0hzZ2lBbXhCRG42QUxiVHZhcWNISmxXbGNDRFRIdFFPLVZ0TTVSVUNzRXEtcmFQTGd0NFkzbzByM3JEUC0wYjBtcFYzVldOYXdtMDRGd0Z1ejY2YmZVcjJzNm0zbWd0QmZXUU9RQlVKQWZwZnhLb1ZvTw?oc=5",
+     "d": "2026-12-26 17:54",
+     "cat": "예산·지원"
+    },
+    {
      "t": "추경호 대구시장·김정관 산업부 장관, 대구 피지컬 AI·로봇산업 도약 위해 협력 강화",
      "src": "OMATE 시니어",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43OG1nWlVuemdxa3ZGc0xvWTVjb0NvQzc4LUVZaWk4UXJpNmEtWkZvdkRWLW8yY01pV0h1UVlUY2NKbHJLUWg1YmM0ZVVGS1ByU3gwbUlLaThRV2kxeVQxb1QyUkQ?oc=5",
@@ -1134,13 +1134,6 @@
      "src": "웹플러스뉴스",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlRFRhU29DZWtDUWNNZjRxRXNONS10YjVieHp1anZUek03NFR0SENJSnRUYlVta3czb3RKTldfUG5zY1VwN0hWRElFc2xHbUNtd09LcTdvMW9rTjl4X0JWNTVKcjdxOVQ5eHp3?oc=5",
      "d": "2026-12-24 09:01",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "피지컬 AI·휴머노이드 선점…지자체 로봇산업 육성 경쟁",
-     "src": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LbmlRNUNwNTVkUEhDcVVYUHpDVFFwN3YxWDJKZGNPa29aX1hoUzhvNzVOT2xWSWdMZHhOQnM5ZUJOVng2dWVZeExkTV9vd2NaM25nUTFkYno3VnplSmZmOTlCc3g?oc=5",
-     "d": "2026-12-23 23:26",
      "cat": "예산·지원"
     }
    ],
@@ -1416,18 +1409,18 @@
      "cat": "정부 전략"
     },
     {
-     "t": "靑 '해커 무력화 협의체' 발족…AI 위협 범정부 대응",
-     "src": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tMUZ4WXByZXZYYTR6dm5iYXdnYzZ1ZlRWTEswZkIwa0o5a3pReGZBTWNFTG5VSmEyM3BpMlMzczVjQ1RnUGhlTkZTWQ?oc=5",
-     "d": "2026-12-21 20:08",
+     "t": "靑 '해커 무력화 협의체' 발족…AI발 해킹 위협에 범정부 대응",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4VmlSLWFabFEyd1N6eDBpQnFxQzVic1ZEeC1XeTR3RkRsOUJxZmsxbzZ3OEdvenZ4VHZqbTY4T1FFclNBUnB2RXhYOHhTZzdIZ2hhblY4S01Xbk3SAWBBVV95cUxNXzVIMEhHakQyZ3J3ZHkySHZ3Y3pZYXJoVExYczdLV3ZzZllzcE8yWjRiMlZBUFVsbXNFUFFXczdzbktEN1E3ZER1aW1Da05SQlNKaVFLMnNHOEpNMFVsU0Q?oc=5",
+     "d": "2026-12-21 19:15",
      "cat": "정부 전략"
     },
     {
-     "t": "AI 해킹까지 쫓는다…정부 ‘해커 무력화 협의체’ 가동",
-     "src": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jWUFjSFV5aXp4LU9NdVJvMXMtdlBvN2tRQnZSSW5ZeW4wei10VFFqRS12U1JfVzlCb3FseGl2NzREQlhQOEZJYWNmWQ?oc=5",
-     "d": "2026-12-21 19:33",
-     "cat": "정부 전략"
+     "t": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGZvTmVNY0tOVzdBRS1OM29FY3Njdm5UNjd2eW0yX3lBci1Pc2lCLTVhNWtuTV9iSjJEWGRyWnVNZGdod2QtMmhTQWpoTFIwMV84Wi1aVGkyLUlUSWdNRdIBeEFVX3lxTE9UUUtpN1dmMEpTbFUycEhRbjhaOVJQMGdHSlNIc1ZHcEgxRjlidzNQM19nV3J5M2NhZmRCdExfSjF0SnJhUTItSU1WdDZPckIycjVPWldfUUxqRVBIZGtDcl9lcVhBVWxpWUxUcURrMTBidVcwQUVzOA?oc=5",
+     "d": "2026-12-21 18:22",
+     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -1954,6 +1947,20 @@
    },
    "policy": [
     {
+     "t": "AI 신약개발 시장 연 30% 성장…“바이오벤처 지원 확대해야”",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdmdwV3JlN25ReXVWMG1aZkRSWnRZTGhLeUYwbDB2R0ptMWNEa3d6NUhQS0xNcXEzUC1ETkdDT3ZGNDRYTXBtTUxnbWRoVnhxSWxtRWktMVh5SFNkdWdkdGctZk0?oc=5",
+     "d": "2026-12-26 12:03",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "해외신약 도입 잇따르는데…수백억 마일스톤 '관세' 복병",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UN2VRZUF4V2YtVTl1ck9tSXY2N0V3dXVScmVreU52R1VvV3VnVUpmai1MU3VnRFlzcnRsaVVJdlBXQmVZSGc1WXVOczc2Zy1XZGJOc2JR?oc=5",
+     "d": "2026-12-26 10:05",
+     "cat": "관세·통제"
+    },
+    {
      "t": "혁신형 제약기업 57개사로 확대… 정부, 글로벌 신약개발 경쟁력 강화 나선다",
      "src": "고령자주택신문",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mU05KeEExZy0xOFJieEo2Ulp2eVFNMFdjV2pKSzhCTXhGSENOMzJaNElCWnl1X2dtQ3FGenh3Z0NmMThoMzhDOExiUGJyZjl6V0dqaTdBYkVPWUswNEJZU3Z0OTVOeXBUdEgxUTJIdDJoQQ?oc=5",
@@ -1968,31 +1975,17 @@
      "cat": "예산·지원"
     },
     {
+     "t": "메디치노바, 루게릭병 임상 실패…제약바이오 R&D 리스크 재점화 : 병원·제약",
+     "src": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdzF5YVJLY3U1ZlFLYXRZc1psdDJLakF6dW1objJRMzhHb09VdFhCWW1jYjdYZXY0dVgzQ3U2cEJkd09sXzBFNU5Fbm05QnJ5d1pndA?oc=5",
+     "d": "2026-12-25 17:18",
+     "cat": "예산·지원"
+    },
+    {
      "t": "FDA, 연말 임상시험 현대화 가속…글로벌 제약바이오 R&D 지형 바꾼다 : 병원·제약",
      "src": "의약일보",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoRUprZFJDUGNQZ1ZCcmtMS01EMmRnYmF4UjlmSWZCQ1ZNdE1nc0diclRXaGMxRVozRXpsdkVSTVJIcG5yN1c3VUJaOVdoQ3dIdzE4Rg?oc=5",
      "d": "2026-12-25 12:36",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "혁신형 제약기업 57곳으로 확대…신약 개발 지원 강화",
-     "src": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wajE3Y08tVzhramN0SEdjQTVEeWpSWEcxOVJLcmN0bGpUb0V5bXJtMkRDcm5FVHUzNnpTdmVJaHFZVW9IZ0VsLXVyZkRHdVhMcGhPcVBoNXZSU1oyMmU5aEQwYU4?oc=5",
-     "d": "2026-12-24 14:33",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "혁신형 제약기업 57곳으로 확대…신약 개발 지원 강화 나선다",
-     "src": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWcUxaSHV6OXdXdXNBLThyMFZidGtWYXFFSHJwTmY4d2xoeUVLLUNaUTRaNFRGVUVUNTZlR29WVXY4UWJjUjBGdloyd01qMFVscExhV21odUgwRlJrWEE?oc=5",
-     "d": "2026-12-24 14:32",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[2027 신년사]노연홍 제약바이오협회장 “어려울수록 R&D·투자 매진”",
-     "src": "PRESS9",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16alNuNTAwMnFxaGN5SDB6QXJsNkgtamFzd3VtazJPemEyTEw2aVEwS0w3ajZCMk5YbVRSSVpZZUNaQTB4WVgzc284MFVuTE1ILVRWdkJ4WkMzMFlRWDVfWmdsVDBoZw?oc=5",
-     "d": "2026-12-24 11:28",
      "cat": "예산·지원"
     }
    ],
@@ -2254,32 +2247,32 @@
      "cat": "예산·지원"
     },
     {
-     "t": "LG엔솔 해킹 불똥 튄 전력망…정부·ESS 업계 보안체계 점검",
-     "src": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5S0FWZ3JES0Z4QUZiZWs2SG55MkljeVJsMmxzMmVhbklvQ0VvMGZrS0I5emNUekZVR2R3Mk95R3VtUzVJcUw1Q2ZZTnIwLWh3eTBUSFNWNnBNOEdtOEpjX3BtOENYZw?oc=5",
-     "d": "2026-12-23 16:54",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "ESS 해킹 막는다···정부·민간, 생산부터 전력망까지 ‘철통 보안’ 점검",
-     "src": "ebiznews",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLUy1aWTdNUERwNG1qVGE3RmJ6TmdYdl9ITDIxT1V0cFhPQ1QtZFJuQTJzbGRDcVRTbUFLdEFQLWtXVXdzdml1Mjl0QjdNYkZ0eWFxMVlVSW9RTzBJQ2I5V3hWeFV3eDVTMndR?oc=5",
-     "d": "2026-12-22 21:37",
-     "cat": "정부 전략"
-    },
-    {
      "t": "ESS 보안 강화 나선 정부…전력망 사이버 위협 대응",
      "src": "투데이에너지",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LWjN5bFhBVXNzNXlCSWxqeUZEa3dwREdyMklEMFA1em40eHdRVmVDbGpJZVhOZVN0M1dPWl92MGNsOENpU2d5cEFKZXNfcUdBMEQzN2xjSGlfaFU5WmpOdHBjQXotUWd5Y0s2SmRB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ldk9lNURTMkJRRk15b3pWelo1RVMwU2dweHJtOEc4RVNFR0o3VE5hd2w0c245MmxUZ0M1NGxlMHQ3VXlaeE9WLVhvOWxvSmR5dS1OSExWMkUycnk5cFVFREw4c1paek9aeGVFQg?oc=5",
      "d": "2026-12-22 16:41",
      "cat": "정부 전략"
     },
     {
-     "t": "ESS 보안 뚫리면 전력망도 위험…정부, 보안체계 점검",
-     "src": "에너지신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RUh3OUxrUU96TFZtMFJqSzhyendiWlNRQk80eGNraDEwSS1rbUNXc04xZVpuRWFGaUtzR3kyUkc0TXBLTTl2SW9EV3J6aDhOcnlwNzU2WnF2ZndBeDlRVXEwV2YwT0VOaFM2YnAyZFo3QQ?oc=5",
-     "d": "2026-12-22 13:23",
-     "cat": "정부 전략"
+     "t": "[2026 산업결산] 관세 버틴 K자동차, ESS로 돌린 K배터리…내년은 '본업 수익성'",
+     "src": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZDFTV29jdmRydEFVMEhMQ1k1UkFoQ2FxRzlHRHJWcnpUUkpadDRDbDZhRmc2a3g1WkJoSHZjUlRKZVFUMG9xdmpNQQ?oc=5",
+     "d": "2026-12-22 07:00",
+     "cat": "관세·통제"
+    },
+    {
+     "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
+     "src": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
+     "d": "2026-12-22 06:00",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "재경부 자문단, 에너지 과제 모색…“VPP 핵심 인프라 육성”",
+     "src": "https://www.2news.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZkpiYWhueDdveW9xZnhnWWNEbUVRMU1DeXdqLTFOVkZYVWxLYl9YdkRvVDg1NTlCRFoxU215bTlhaGRfcGNWTldncV9HUE9XY1k5OUhWakRfUXJybGdMWnVISDAxOTR5?oc=5",
+     "d": "2026-12-21 17:00",
+     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -2496,6 +2489,13 @@
      "src": "사이언스모니터",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xQmtwZEpXWkx3STlrVmZ6QWc3N0hBQklRYkljdU94Tm1COTJuYm04SWpFTHB4YkJUSGh0WURqUEpaMGF6YzdSRldYSE5oZ0pMUEZaRFhKdkY0UmtoVUtDTDhqaUMwNjdnYnN3c3J1M2UxNzhGWEM1VA?oc=5",
      "d": "2026-12-23 10:48",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "코위버(056360)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략",
+     "src": "ThinkPool",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXeVRUMmxpcDBDTFBnMF9fVXM3QmwtRHhLWTNiem5Wd09xaDN0a3MxdUN5RExYNFltQUx1VXdZRTg5WUQxT3oxU1o1Y21qRTZZV0JBR1NlNkFhWnFC?oc=5",
+     "d": "2026-12-22 04:15",
      "cat": "정부 전략"
     }
    ],
@@ -2788,6 +2788,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-26 12:01"
+  "at": "2026-12-26 18:59"
  }
 }
