@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:56:12+09:00",
+ "updated": "2026-12-26T12:01:24+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,13 @@
    },
    "policy": [
     {
+     "t": "中, 美 반도체 수출통제법 반발… “단호히 반격” 경고",
+     "src": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5",
+     "d": "2026-12-26 01:00",
+     "cat": "규제·법안"
+    },
+    {
      "t": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나",
      "src": "YTN",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMmlxOVIzMGY5NmNCbjlSM1NDVlh4bWs1VmluWWI2YWtBQ2FQeHJLbmNVc2pZcGM1bGZRaTZzUm8tbnZOS1FPWFhEZHlreHE5dkhBeC1FcDV6ZV9aMTQtUTB6MGlnTXNYb0NzWkQ1UjBRZzlEclE?oc=5",
@@ -247,20 +254,20 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
      "d": "2026-12-25 16:44",
      "cat": "정부 전략"
-    },
-    {
-     "t": "트럼프, 중국 AI 칩 규제 법안에 서명 예정",
-     "src": "뉴스타운",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTXdHVlVUNVpNNHJCcWFONVQ3V3BvNEFvWFBfZ0pvaG5hWjJLRW5xUXhPYjNxT1dyNUx2WWFPTU0weHRfOFVXRHF2SVotZ0g0cDlwd3R3WkJWa04weThwRmVoZ1NZbEI0NDU3akpn?oc=5",
-     "d": "2026-12-25 11:11",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 2,
     "down": 0,
     "n": 3,
     "news": [
+     {
+      "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
+      "src": "note",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMEpiampETENubUpmUmtEMFpqNVp1TmxRUk1PYldNTkQtNi03bkZuQ3o2emhXb1E4N3hldk1uUWV0Ym1zRm1tSGNRTHlvQUpiaEtPRU1qM3oyMGhWY2tkSFZxZw?oc=5",
+      "d": "2026-12-25 22:00",
+      "dir": 1
+     },
      {
       "t": "세일즈포스 인공지능 사업 호조 속 연간 매출 전망치 상향",
       "src": "재경일보",
@@ -508,6 +515,20 @@
    },
    "policy": [
     {
+     "t": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+     "src": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5",
+     "d": "2026-12-26 10:43",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "일자리 창출 효과 반도체 6배…정부, 15년 표류 ‘서발법’ 재추진",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNzhmdDFzUDJoa3ZReDUzTkJUSnFMaGowWWRSUHNfUHV1dDVJN0lLNHh2X09CQ3VYQWZUcl9ZOWpyR0EwOEp6YzlvY2VxWjFkM01HdDBXVFlhLTNKNGFrTVNqQ3Y?oc=5",
+     "d": "2026-12-26 10:23",
+     "cat": "규제·법안"
+    },
+    {
      "t": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협",
      "src": "VOA 한국어 홈페이지",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UVVmUWRScFY3LTNMX29pc3pWU0RhWnByZU0zbkoxMzNiVWVpY0JubDNGVTFsX3FSMlhidElzR3pTeDViaHJyNUdOb2M3ejlIZzBjYzlsMk0xYmtZNVc3dkg2dXRhc2dm0gFrQVVfeXFMT0huOXhZUWFsdjJ5WlNRVkFpbDBoY2JIRy1OcF84Y3pKQlREY1R5VTYxSENCclBIb3ZCVEpKYlhjMHFZZldHSUFZdFV2aDdnYXhUTE5obzNLamtaQ1FZZWxHeTFIY0JjUkpXbVU?oc=5",
@@ -533,20 +554,6 @@
      "src": "제민일보",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5",
      "d": "2026-12-25 16:49",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "트럼프 \"반도체 수출통제 법안 서명할 것\"... 중국 반발",
-     "src": "OhmyNews",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQTZOX0RVZzRLMGNSdlZKTkVGWDVmcktETHhERVhRQk5uN0xISU8ydHlyek9FaWUwZlA1WDBORG1Mel9zR1NzNUhJbXI0TXFVellBYlYtaUZnTjJndWNUbTVEQ0pMV2x2aFF3S1RxbnUyR3FRTUtZ0gF0QVVfeXFMUHZmN2RCdkxtR3pmejQ4dFRUVmhSbTc5dEhiYTdMR2RTOFRsdnpacEhNbjJ4VVJXMmhvaVFKdG5iQXNXeWxCVHhXaFp3YW1WbUR6UHUwYmp3dUxUU0d6dG5tYlpicmtsNl96TkVDM0hjRW9aZV8?oc=5",
-     "d": "2026-12-25 15:21",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTkI1UlNwdHJIUkh1U3JsTTNyUXFxZEViblhQWVp1cEhpcUNhbG5ZYWxxUnhXYnM0R2M0N3huXzF0NFNhYktEYk5QbmtiTjFXTFlSUEJB?oc=5",
-     "d": "2026-12-25 12:32",
      "cat": "규제·법안"
     }
    ],
@@ -2233,6 +2240,20 @@
    },
    "policy": [
     {
+     "t": "에너지신산업 연평균 예산 37조원…사업화 지원은 0.3%",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIS2xGaXg4T3dHYU5wR2I1MUJhS0RaREhsdVpNdjUwM3lqWjd4TEloMUpKRm1waDB1WkxRSEJOcWFkNlo4ZWhSVmFRaWMyYmI2SGd4Ymh6QUJ0NlFoOTV3SFY4UFg?oc=5",
+     "d": "2026-12-26 08:32",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "아직도 모호한 '에너지신산업'…37조 예산 중 사업화 0.3%뿐",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DbU1kWDNrX1hHd1R3aFJmT2J0ZVUza3NGd1o0bGtGU1k0Y0F3SmNjN3B5bjJzM2NqdGV3RmQwdTNWZmo2QndwLUhZcnprNEhzSmc?oc=5",
+     "d": "2026-12-26 08:13",
+     "cat": "예산·지원"
+    },
+    {
      "t": "LG엔솔 해킹 불똥 튄 전력망…정부·ESS 업계 보안체계 점검",
      "src": "디일렉",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5S0FWZ3JES0Z4QUZiZWs2SG55MkljeVJsMmxzMmVhbklvQ0VvMGZrS0I5emNUekZVR2R3Mk95R3VtUzVJcUw1Q2ZZTnIwLWh3eTBUSFNWNnBNOEdtOEpjX3BtOENYZw?oc=5",
@@ -2259,20 +2280,6 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RUh3OUxrUU96TFZtMFJqSzhyendiWlNRQk80eGNraDEwSS1rbUNXc04xZVpuRWFGaUtzR3kyUkc0TXBLTTl2SW9EV3J6aDhOcnlwNzU2WnF2ZndBeDlRVXEwV2YwT0VOaFM2YnAyZFo3QQ?oc=5",
      "d": "2026-12-22 13:23",
      "cat": "정부 전략"
-    },
-    {
-     "t": "[2026 산업결산] 관세 버틴 K자동차, ESS로 돌린 K배터리…내년은 '본업 수익성'",
-     "src": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LZDFTV29jdmRydEFVMEhMQ1k1UkFoQ2FxRzlHRHJWcnpUUkpadDRDbDZhRmc2a3g1WkJoSHZjUlRKZVFUMG9xdmpNQQ?oc=5",
-     "d": "2026-12-22 07:00",
-     "cat": "관세·통제"
-    },
-    {
-     "t": "[2027 생생 車산업 전망] ③ 보조금·보상금 약발 사라진 배터리 업계, ESS가 내년 성적표 가른다",
-     "src": "생생비즈플러스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
-     "d": "2026-12-22 06:00",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -2781,6 +2788,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-26 07:56"
+  "at": "2026-12-26 12:01"
  }
 }
