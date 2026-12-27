@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:54:49+09:00",
+ "updated": "2026-12-27T09:50:17+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,20 @@
    },
    "policy": [
     {
+     "t": "미국의 대중국 첨단 반도체 규제 강화와 대한민국 인공지능 기술주권 확보전략",
+     "src": "아시아통신",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fcTdwZnRDOEdKakRPUFpxTG5qb3A1WHc0eklLRnBnSFBaMXl6a2w4c3VwZW9WRGxMLVN5U0FfX3Vfa3M4RExwd2JqTFhJSTMwZXlpMFA4aUVUaGM?oc=5",
+     "d": "2026-12-27 08:09",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "의왕시청소년재단 의왕시진로지원센터, 백운고 학생 대상 인공지능 진로탐색 시범 사업 운영 > 뉴스",
+     "src": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MMWFsempWOGdrek5XWmhCRVUxX3o0YVEzS0hoX3k3TTc4eWhzM0tEbW9XVG01dUxQUExoV3ZLcW9SNm03bG1Rclc2MA?oc=5",
+     "d": "2026-12-27 07:32",
+     "cat": "예산·지원"
+    },
+    {
      "t": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
      "src": "연합뉴스 한민족센터",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUjRXRDhaN0x4dUFPYWRxVFByOTlrSEY0M043YXBLdnFNVWpxRGpyQjFudEphMml3SW1LUDlWQmZjeVZtNEZieG4tYlJUWVd6YnI5ZHVPVHVSaHlPQ2lPT01zQTZLaDlwRzg3TGFGb1RGY0d1?oc=5",
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5",
      "d": "2026-12-26 01:00",
      "cat": "규제·법안"
-    },
-    {
-     "t": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나",
-     "src": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMmlxOVIzMGY5NmNCbjlSM1NDVlh4bWs1VmluWWI2YWtBQ2FQeHJLbmNVc2pZcGM1bGZRaTZzUm8tbnZOS1FPWFhEZHlreHE5dkhBeC1FcDV6ZV9aMTQtUTB6MGlnTXNYb0NzWkQ1UjBRZzlEclE?oc=5",
-     "d": "2026-12-26 00:20",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안 > 뉴스",
-     "src": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LV1VleVNRejQ2b25sY29WaFMwQ1RhRDItMmRHdDBhSU5ORFdhbmxJZXk3T0R0M2tvVEhLZmxkWUNMdDRDTHBlcmdhUQ?oc=5",
-     "d": "2026-12-25 22:57",
-     "cat": "정책"
     }
    ],
    "eps": {
@@ -522,7 +522,14 @@
    },
    "policy": [
     {
-     "t": "日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43%",
+     "t": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전망 밑돌아",
+     "src": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdEdha0dWb1Z1YlhtUm4tTVBGa0Fzb3hqWnJlZUJxbTlZNDFjM3VPaU9weE94QXdoYXFwS0RidlI5S1hOaWdobkRleDcxd2ZvYTRTcjRzblY0NjRJSmRUOA?oc=5",
+     "d": "2026-12-27 08:27",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "日, 피지컬 AI 개발에 7조원 편성…AI·반도체 예산의 43%",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXk2Z1pSZzd3QkJvU0JaN0VrT0hpR1dDS04zNnctYVF2WnlLNnA1QnpjRzFWZVhSTWt4OHBvSnR4UnNOTElSaVh0T0JtZ0Jkc1l0UE9QdWY3QWZoa1FjWFoxU1ZDbF96OWJfS0FPb05saGt2Si1QV3RseGVyWnVTSzJn?oc=5",
      "d": "2026-12-27 02:00",
@@ -555,19 +562,12 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43VFFMb2NmazZNQ05ETElCNTg4T3UwSDVJWU83MTJpdkZGR2pTek9qcjNzSDVIR3hxVXJNUTAwUGxwNkFRbEFBaFJyeVVITDVMcXc?oc=5",
      "d": "2026-12-26 12:21",
      "cat": "규제·법안"
-    },
-    {
-     "t": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
-     "src": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
-     "d": "2026-12-26 12:00",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 0,
     "down": 5,
-    "n": 9,
+    "n": 8,
     "news": [
      {
       "t": "“모바일·가전 부진 뚫은 ‘메모리 382조’의 힘…삼성전자, 내년 영업이익 649조 시대 연다”",
@@ -603,13 +603,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16Ul9WOGhtZkFERGtqR2pZVGNiLVFPbEZjS1A3dGk3bmlUUXdNVmxzaEpjYXNXTFRCRjBZeVRtSnlVa29IMEhfdmItN3lxc0NkdHZ3dnYzME53NHNH?oc=5",
       "d": "2026-12-23 08:23",
       "dir": -1
-     },
-     {
-      "t": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수",
-      "src": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dEt4ZGFFVWVxQVV2Y2dNS1B6VHhiWFU0dmdTanhMejJsVVVrank5OVdtV2N2YTFhVmMybDhNay1sWmZkTmdOU3d3dGMwRkl1YWp2V1lTMVlkbTJZa3BlbEFyU0M?oc=5",
-      "d": "2026-12-20 06:00",
-      "dir": 1
      }
     ]
    }
@@ -1395,6 +1388,13 @@
    },
    "policy": [
     {
+     "t": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐",
+     "src": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnN2lOMjBpQTBJMzhyeVVjTi1Ca1dIcU1OU041aTRjU1BxZ3hUZzhhOTVOZjBnb3FXYm52QXRkcGJmd1RPaHpzU1dHYldoQlhzczZRNERsRGlmRUJ1bDBPOU9abzBXcFp1OVhta2p0cFjSAXRBVV95cUxOYkxqblUtWVUyNzE1Mm1GSjNqX1U0Vy1BVG9NSlZqRmhRQjN3LWQwa1NPVWo1TDlHOVBCVExYelBobEVQc0xUOUIxTzkyeThVUVotMXp5eDdhektxbFNDRGZKSEdEVmgyYnRVcTJLczRZSzE2Xw?oc=5",
+     "d": "2026-12-27 06:00",
+     "cat": "정책"
+    },
+    {
      "t": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상",
      "src": "법치뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
@@ -1428,13 +1428,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4VmlSLWFabFEyd1N6eDBpQnFxQzVic1ZEeC1XeTR3RkRsOUJxZmsxbzZ3OEdvenZ4VHZqbTY4T1FFclNBUnB2RXhYOHhTZzdIZ2hhblY4S01Xbk3SAWBBVV95cUxNXzVIMEhHakQyZ3J3ZHkySHZ3Y3pZYXJoVExYczdLV3ZzZllzcE8yWjRiMlZBUFVsbXNFUFFXczdzbktEN1E3ZER1aW1Da05SQlNKaVFLMnNHOEpNMFVsU0Q?oc=5",
      "d": "2026-12-21 19:15",
      "cat": "정부 전략"
-    },
-    {
-     "t": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGZvTmVNY0tOVzdBRS1OM29FY3Njdm5UNjd2eW0yX3lBci1Pc2lCLTVhNWtuTV9iSjJEWGRyWnVNZGdod2QtMmhTQWpoTFIwMV84Wi1aVGkyLUlUSWdNRdIBeEFVX3lxTE9UUUtpN1dmMEpTbFUycEhRbjhaOVJQMGdHSlNIc1ZHcEgxRjlidzNQM19nV3J5M2NhZmRCdExfSjF0SnJhUTItSU1WdDZPckIycjVPWldfUUxqRVBIZGtDcl9lcVhBVWxpWUxUcURrMTBidVcwQUVzOA?oc=5",
-     "d": "2026-12-21 18:22",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -1681,6 +1674,13 @@
    },
    "policy": [
     {
+     "t": "한화시스템, 제주 우주 산업 육성에 1조 투자",
+     "src": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vR2t3MXotcGZ4WmhDbndDMkI3NWVrWFplZlpnMVM0MGFrNXJ4YnRQQkNkZEpIQTJGSmdya011YkJrSVNvZEhhVXpWM1BkMUZuX0p1bmJOUXJ5VnBuNzY5NUNTQnhQUQ?oc=5",
+     "d": "2026-12-24 16:29",
+     "cat": "예산·지원"
+    },
+    {
      "t": "백로그 쌓인 항법·데이터링크 판... 그린광학·한화에어로스페이스 매수벽 두터워졌다",
      "src": "핀포인트뉴스",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtRWh5QmdjeVl2OGZpVHBmZ3pRZ0dfLXhvWGhlanNidDRPLVFVaDZIT3M2ajJ2alBWN1lFandkVzlVWFl2MnUtd1ZXaE4yaHlVRDM0SWlVUU9yMzJ2dEg4UmNWQ0hIRHpVblZrUjgxdENEMWvSAXdBVV95cUxQVFBrdjgyczBITzJEejBNa1NLakZOSXJCdEtsbzZ4LXRrNG9ocFF6Q1lVMlNTUC13NUNDMERNdGJSTGFHb1R5SkNKNmpmQjF0VzI5MXFpaWVYOTZMUDJoLVBwZzhaS3cxc29qM0QwWldUYU14eWY2dw?oc=5",
@@ -1697,7 +1697,7 @@
     {
      "t": "'매치법' 공포에 반도체 휘청…조선·방산·보안은 질주",
      "src": "경제타임스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52YjljU0J0cnRUYzF5VlhkSVFVbE1iNVJRYWlubFF6d1ZfU2E3UTFNVGhWOXNjUFhQUjh6dW5jUmtpQ3gwSElBSnNLTEFrV0FhRGJlRHZSZ2g?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42U1lBaktnRGpFdTVieElUdndwc0xCdV85d3A1M1lwcmptTmU5ZnVzcEt0MjJYNU1lamg3Yy15dmdGOEJva0I1X1pHdTlaUVNnZ21V?oc=5",
      "d": "2026-12-22 10:15",
      "cat": "규제·법안"
     },
@@ -1961,18 +1961,18 @@
    },
    "policy": [
     {
+     "t": "해외신약 도입 잇따르는데…수백억 마일스톤 '관세' 복병",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UN2VRZUF4V2YtVTl1ck9tSXY2N0V3dXVScmVreU52R1VvV3VnVUpmai1MU3VnRFlzcnRsaVVJdlBXQmVZSGc1WXVOczc2Zy1XZGJOc2JR?oc=5",
+     "d": "2026-12-26 23:10",
+     "cat": "관세·통제"
+    },
+    {
      "t": "AI 신약개발 시장 연 30% 성장…“바이오벤처 지원 확대해야”",
      "src": "서울경제TV",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdmdwV3JlN25ReXVWMG1aZkRSWnRZTGhLeUYwbDB2R0ptMWNEa3d6NUhQS0xNcXEzUC1ETkdDT3ZGNDRYTXBtTUxnbWRoVnhxSWxtRWktMVh5SFNkdWdkdGctZk0?oc=5",
      "d": "2026-12-26 12:03",
      "cat": "예산·지원"
-    },
-    {
-     "t": "해외신약 도입 잇따르는데…수백억 마일스톤 '관세' 복병",
-     "src": "데일리팜",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UN2VRZUF4V2YtVTl1ck9tSXY2N0V3dXVScmVreU52R1VvV3VnVUpmai1MU3VnRFlzcnRsaVVJdlBXQmVZSGc1WXVOczc2Zy1XZGJOc2JR?oc=5",
-     "d": "2026-12-26 10:05",
-     "cat": "관세·통제"
     },
     {
      "t": "혁신형 제약기업 57개사로 확대… 정부, 글로벌 신약개발 경쟁력 강화 나선다",
@@ -2269,10 +2269,24 @@
      "cat": "예산·지원"
     },
     {
+     "t": "ESS 해킹 막는다···정부·민간, 생산부터 전력망까지 ‘철통 보안’ 점검",
+     "src": "ebiznews",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLUy1aWTdNUERwNG1qVGE3RmJ6TmdYdl9ITDIxT1V0cFhPQ1QtZFJuQTJzbGRDcVRTbUFLdEFQLWtXVXdzdml1Mjl0QjdNYkZ0eWFxMVlVSW9RTzBJQ2I5V3hWeFV3eDVTMndR?oc=5",
+     "d": "2026-12-22 21:37",
+     "cat": "정부 전략"
+    },
+    {
      "t": "ESS 보안 강화 나선 정부…전력망 사이버 위협 대응",
      "src": "투데이에너지",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ldk9lNURTMkJRRk15b3pWelo1RVMwU2dweHJtOEc4RVNFR0o3VE5hd2w0c245MmxUZ0M1NGxlMHQ3VXlaeE9WLVhvOWxvSmR5dS1OSExWMkUycnk5cFVFREw4c1paek9aeGVFQg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LWjN5bFhBVXNzNXlCSWxqeUZEa3dwREdyMklEMFA1em40eHdRVmVDbGpJZVhOZVN0M1dPWl92MGNsOENpU2d5cEFKZXNfcUdBMEQzN2xjSGlfaFU5WmpOdHBjQXotUWd5Y0s2SmRB?oc=5",
      "d": "2026-12-22 16:41",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "ESS 보안 뚫리면 전력망도 위험…정부, 보안체계 점검",
+     "src": "에너지신문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15RUh3OUxrUU96TFZtMFJqSzhyendiWlNRQk80eGNraDEwSS1rbUNXc04xZVpuRWFGaUtzR3kyUkc0TXBLTTl2SW9EV3J6aDhOcnlwNzU2WnF2ZndBeDlRVXEwV2YwT0VOaFM2YnAyZFo3QQ?oc=5",
+     "d": "2026-12-22 13:23",
      "cat": "정부 전략"
     },
     {
@@ -2281,20 +2295,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZGJveDdJeEN0eWEyMTNpcDVIOVhndS1YSXEwbm9JVUZfZUtLLTVqY3daczRCYXZUeXlZMXZnaS1WNklfSUEwdUpTdVUyUENCZ0dmOUdETDZGQnJfVGs0RTFseEMzQmpfNnJsUg?oc=5",
      "d": "2026-12-22 06:00",
      "cat": "예산·지원"
-    },
-    {
-     "t": "재경부 자문단, 에너지 과제 모색…“VPP 핵심 인프라 육성”",
-     "src": "https://www.2news.co.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZkpiYWhueDdveW9xZnhnWWNEbUVRMU1DeXdqLTFOVkZYVWxLYl9YdkRvVDg1NTlCRFoxU215bTlhaGRfcGNWTldncV9HUE9XY1k5OUhWakRfUXJybGdMWnVISDAxOTR5?oc=5",
-     "d": "2026-12-21 17:00",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "솔루스첨단소재, 유럽 통합특허법원 전지박 특허소송 1심 판결에 항소",
-     "src": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTV8yWC1lYWFoS2RhcHlQSktMZG9xNmN6MzNPMmhyaHJWY1RnRktQVG9VcHMyblNLaEgyY2N1a0gzVDg4OWtIa0Z0RW5WdDA5OVlEUGloNUxhb0VicG1CcmNkSjdfLWg3SGozWdIBcEFVX3lxTE9MbzNmRUVmNWJ4Z1ZkRmtvaFk5ZlI3a3BVWjZxTVVCWklwZG1kak1sd0RSTUE0TWNyU0VXT1FJX0k2U3lwWERGaktzenEyRVg0S2FLb1BDMWpaeFVpMC1lNlpjaGNRamg0cjVJQ3ZRbmQ?oc=5",
-     "d": "2026-12-21 16:24",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
@@ -2803,6 +2803,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-27 05:54"
+  "at": "2026-12-27 09:50"
  }
 }
