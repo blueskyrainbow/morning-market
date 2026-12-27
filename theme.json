@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:38:58+09:00",
+ "updated": "2026-12-28T04:48:04+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,11 +214,25 @@
    },
    "policy": [
     {
+     "t": "“고가치 특허 10만 건 육성, 5만5천 기업에 특허금융 지원”... 중국, 세계 최대 IP 혁신지원망 구축",
+     "src": "특허뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sak0wTm9hVFdtSG5OajZCVEdGbnBXenh3QXkxM2hZSHh5NmstQ0JERTNUeEJVaDRkdDdCSjN3Y2ppWE1abGRueg?oc=5",
+     "d": "2026-12-27 19:51",
+     "cat": "예산·지원"
+    },
+    {
      "t": "브로드컴, AI 반도체 성장 속 주주환원 확대…배당 정책에도 관심",
      "src": "제민일보",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpQzhZMHFsSmJjNS1yQXlLa2R4SjE0cjFWaFFad1FsVE5Zd2c1Nk5RYWdmLXZRUl9RNzZDZUpObmVSRTBDdmhCZEJRS3lKTDJidGhPSXY4cEhTWWZDSVg0MDVidkhrQQ?oc=5",
      "d": "2026-12-27 18:42",
      "cat": "정책"
+    },
+    {
+     "t": "'모두의 AI' 서비스 개선 속도…답변 정확도 높이고 KTX 예매 지원",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQTU92OFl6Q1BSQXpUZGxVVjdVcFh1cGR6dlVBUTYxS2I1bS01MmlOTkNGMzJnZkNmQlcyQ0NYRGRSWU1uZjY0X0UtX2Vrdw?oc=5",
+     "d": "2026-12-27 17:03",
+     "cat": "예산·지원"
     },
     {
      "t": "경북도, 과학산업 국비 3763억 원 확보로 5대 전략산업 대전환 시동",
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnV21MLWh1S0hhUHVDNU15OW9kOEd6VXk3SUdzbjZhel9DRmppQzdFN0kwX25xQkFybG9UdjlvcjhzbHZUVnZoRVZ5el9LMGg4MFVmdVNoY21wZw?oc=5",
      "d": "2026-12-27 14:32",
      "cat": "규제·법안"
-    },
-    {
-     "t": "미국의 대중국 첨단 반도체 규제 강화와 대한민국 인공지능 기술주권 확보전략",
-     "src": "아시아통신",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fcTdwZnRDOEdKakRPUFpxTG5qb3A1WHc0eklLRnBnSFBaMXl6a2w4c3VwZW9WRGxMLVN5U0FfX3Vfa3M4RExwd2JqTFhJSTMwZXlpMFA4aUVUaGM?oc=5",
-     "d": "2026-12-27 08:09",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "오픈AI 샘 올트먼의 연방정부 감독 강화 촉구와 대한민국 인공지능 행정 혁신전략",
-     "src": "아시아통신",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wR1kzTC1tdEVFZWNLbUZzMDhjTzlqZWttRndYY2QyY2dNT3NrbS1tVVZZbHpqWjdnTTc4NzBvWU5kME1SM3RuWHV6YTlsbEozd3FGTkFQb2dDRms?oc=5",
-     "d": "2026-12-27 08:08",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
@@ -567,7 +567,7 @@
    "eps": {
     "up": 0,
     "down": 5,
-    "n": 10,
+    "n": 8,
     "news": [
      {
       "t": "“모바일·가전 부진 뚫은 ‘메모리 382조’의 힘…삼성전자, 내년 영업이익 649조 시대 연다”",
@@ -1388,6 +1388,13 @@
    },
    "policy": [
     {
+     "t": "정부 AI 보안 종합대책 발표…공공 클라우드 인력 확보가 과제",
+     "src": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSnM4ak5Fb1hJV0lVSFVwempmQlJHSTZKcVJzN01SZjlxRTF4cHFPazVzWE1OTERtZXZuZXdyYmdIRkpYVTlQOTdkRnJYdWZvNXh6YnJyTFNGOHV0V1Y2RzV4Qk4?oc=5",
+     "d": "2026-12-27 22:18",
+     "cat": "정부 전략"
+    },
+    {
      "t": "일 정부, 들끓는 해킹에 '사이버보안 긴급대책' 발표",
      "src": "지디넷코리아",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyTUs1OURfRU96dE1oQlo3SHlyTDRRbXM0Q0pJa2l0NUkwWlh0TFBvajcwYU8xLTdrSGxOYTU2cDh1Q2YzampfTkViMmtndjQwSkhqNy1n?oc=5",
@@ -1420,13 +1427,6 @@
      "src": "연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtRGVjWXQxak9qQkdleTlobnRIdVk3TjdXR0M5Y0VOQUhURlozRDlNREliZTZuRzd0ZGpoZFpkUkc4aTBSVi13WE5oVURLNVFnUlRDZXVNcXlZMjTSAWBBVV95cUxQNDBwd19XeVNpekZSQTZWVEs1S0FNcGxOZlNwdWdCbkxKeXluUFB3cUU5R252c0tqcURhUlJwbm1KWEYxSkZwT2pXelJLX003cGV1ZDRHR3RKM2tkejRYWlc?oc=5",
      "d": "2026-12-25 16:44",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "금융권·기업·정부기관 이어 국가기간산업까지…대한민국 사이버보안 ‘비상’",
-     "src": "https://www.ppss.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRXJDa1hUQWtINVMzY3c5a1IybU8wZUttY3RJcUl0YUM2ZzctRl9lMmUteGlINDl1Vllhcm5HTkxqNFBjdTNvazJTTGNqbm1DemFoZlNsWENqdl9iMzl3WkoxYlA?oc=5",
-     "d": "2026-12-24 10:17",
      "cat": "정부 전략"
     }
    ],
@@ -2788,6 +2788,6 @@
     "n": 65
    }
   ],
-  "at": "2026-12-27 23:38"
+  "at": "2026-12-28 04:48"
  }
 }
