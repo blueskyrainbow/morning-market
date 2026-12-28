@@ -1,38 +1,38 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 54.29,
- "value": 54,
+ "score": 51.86,
+ "value": 52,
  "rating": "neutral",
  "rating_ko": "중립",
- "updated": "2026-12-25T08:59+09:00",
- "updated_label": "12/25 08:59",
- "previous_close": 48.74,
- "previous_1_week": 37.4,
- "previous_1_month": 10.96,
- "previous_1_year": 58.0,
+ "updated": "2026-12-29T02:04+09:00",
+ "updated_label": "12/29 02:04",
+ "previous_close": 54.29,
+ "previous_1_week": 43.26,
+ "previous_1_month": 29.46,
+ "previous_1_year": 54.86,
  "parts": [
   {
    "key": "market_momentum_sp500",
    "name": "시장 모멘텀",
-   "score": 18.4,
+   "score": 18.0,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "stock_price_strength",
    "name": "주가 강도",
-   "score": 52.2,
+   "score": 52.0,
    "rating_ko": "중립"
   },
   {
    "key": "stock_price_breadth",
    "name": "주가 폭",
-   "score": 63.4,
+   "score": 67.0,
    "rating_ko": "탐욕"
   },
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 98.0,
+   "score": 89.4,
    "rating_ko": "극단적 탐욕"
   },
   {
@@ -44,21 +44,17 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 15.2,
+   "score": 15.8,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "safe_haven_demand",
    "name": "안전자산 수요",
-   "score": 82.8,
-   "rating_ko": "극단적 탐욕"
+   "score": 71.6,
+   "rating_ko": "탐욕"
   }
  ],
  "recent": [
-  {
-   "date": "2026-12-14",
-   "value": 24.0
-  },
   {
    "date": "2026-12-15",
    "value": 24.03
@@ -89,11 +85,15 @@
   },
   {
    "date": "2026-12-24",
-   "value": 54.29
+   "value": 52.4
   },
   {
-   "date": "2026-12-25",
-   "value": 54.29
+   "date": "2026-12-28",
+   "value": 51.97
+  },
+  {
+   "date": "2026-12-29",
+   "value": 51.86
   }
  ],
  "history": [
@@ -1095,13 +1095,17 @@
   },
   {
    "date": "2026-12-24",
-   "value": 54.3
+   "value": 52.4
   },
   {
-   "date": "2026-12-25",
-   "value": 54.3
+   "date": "2026-12-28",
+   "value": 52.0
+  },
+  {
+   "date": "2026-12-29",
+   "value": 51.9
   }
  ],
  "manual": null,
- "fetched": "2026-12-27T10:20+09:00"
+ "fetched": "2026-12-29T02:12+09:00"
 }
