@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:37:31+09:00",
+ "updated": "2026-12-30T03:01:28+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -110,8 +110,8 @@
      "r5": 0.7,
      "r21": -3.49,
      "r63": -20.23,
-     "volx": 0.84,
-     "vol": 589474,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -127,8 +127,8 @@
      "r5": 3.29,
      "r21": 0.97,
      "r63": -8.2,
-     "volx": 0.76,
-     "vol": 1095386,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -214,10 +214,38 @@
    },
    "policy": [
     {
+     "t": "관세청, ‘2026년 하반기 인공지능 전환(AX) 챌린지’ 개최",
+     "src": "물류신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YMUUtVnNCMkZDWV9ObXJUYUJyY01PODNud0pXQlR6NE9nZEZlNmZLRG96RmFObkthWjU5cUdfS3BMRnVXalBTS0tZSUhDNFFGSFZ1cDYtNXg4RjVKUFBwVlROOUhfdUFBM0d3?oc=5",
+     "d": "2026-12-29 20:19",
+     "cat": "관세·통제"
+    },
+    {
+     "t": "김포시, 한국산업기술시험원과 손잡고 AI 산업육성 본격화",
+     "src": "일간투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FaWNUUERWd2xFN2lYV2RJSDFlb3J6SDkzRXRtR3BlZkd0M01MSEppTnVaa3pjRHd3Y1ZDTFZ6MG4ybmhqckdnUWlOcllVSmw3Z0kwbFVXa0lUX05faThHQzZ5dl83OVduVEN3?oc=5",
+     "d": "2026-12-29 19:52",
+     "cat": "예산·지원"
+    },
+    {
      "t": "김포시, 한국산업기술시험원과 손잡고 인공지능（AI） 산업육성 본격화",
-     "src": "국민기자뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kTHZGcGRfNlVUeU9jdGVVQjBNdV9paVpOc2x1Q1RsZDRBQW5fbzdGdkRpdjdReVZZd0Y4TWlleXo4QmpLcEt0TUxWWjJPclMxcE1ZSjc0RkpPTWZlN1ljcks2WdIBZ0FVX3lxTE9SR3FrOVI1a0xTNllVS0VUTnViSVdodjMtTHl3eVpZaG5taHUwRnFLWlA5OU4zbVVBcTFocGJFbThnMDQtNmNlVzduYWRhU2NqUk96U0FNQ3lCejA2ckJEcDJaV1ptUm8?oc=5",
-     "d": "2026-12-29 17:20",
+     "src": "누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJZFBXd3BFVkJrM05fTldkUWpWclVuc254WjlrbERickFuTFNsU0pEeVpraTdDMHlTTUxwd1FJZWFUMkJFMFhZUkQ1TDhIM2l0aXdlTWhHYVJ3RE0?oc=5",
+     "d": "2026-12-29 19:10",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "고용노동부, 인공지능(AI) 시대, 정부와 기업이 함께 청년 일자리 길을 열다",
+     "src": "저널25방송",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzYzZ5YnA4LTNVd0g5WWxUVjU5YnNUbTZZTkpmV1g4RGJ3ZElTNS1LQU1zdU1zeDBueUZNV0h3UDZ6SEt5ZjlQSWtyeVJYbTR5QTN1RTVsWjBYSmswdzBocFVnYUR0OE9NdXl5dA?oc=5",
+     "d": "2026-12-29 18:53",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "정부, 경계선지능인 위한 '쉬운 정보' 콘텐츠 제작 지원한다",
+     "src": "느린인뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XSjVDb3BBbEloNVk3bGhBYndDWUhCaUY1dnZXSzFNWVF4S3ZMY3Z1NGN0b2FrYXItemhXaHU3cE5OcHhrWTdlRjFxV0hhckVMekktdG9nVmNGYzBVZjVidjl2V0JRdWxYeHpwamNzN1RUdw?oc=5",
+     "d": "2026-12-29 17:46",
      "cat": "예산·지원"
     },
     {
@@ -226,48 +254,13 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Tk4weUVSZzVmUk5hVGt3UXNKRE9BQTd1YkFvbG1fdUZ3Ui1GZHd4ZlI2dkpMRDZrZExSY2tYT09yN2JZWDFOY1g0UUhtOVRsVTVUVTlTY3lFZw?oc=5",
      "d": "2026-12-29 17:08",
      "cat": "정부 전략"
-    },
-    {
-     "t": "인공지능(AI) 시대, 정부와 기업이 함께 청년 일자리 길을 열다",
-     "src": "서울Pn",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjcnV0MXZ1dVFTWlZMcGRLRzdERWd4MExYUjhrUngxOGF5R0FZT0VEUU9VQVZqVVJwQy1xRXdhaXR6UTNVcUgtMHZET2hTYWpnUGhiS3Q0ZkdhdllGQ0pDc3Rn?oc=5",
-     "d": "2026-12-29 17:04",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "'청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원",
-     "src": "한국방송뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mLVZUWkE5WklYa0lPTHNCajJITVM2RWhxbUg0RmtueDNtcXRDTTZwS09EZ3E0RGFMYkJSUVptdnJreWlfbzdyMjdfbGJhNk9iVWpORG15VFU5QjQ2OGc?oc=5",
-     "d": "2026-12-29 16:50",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "충남도 정책자문위, 내년 AI 수도 등 도정 핵심 업무 미리 점검",
-     "src": "당진신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCNThBWGhCX09yTU43S1VoaU9BUjk0eGljSmJJaTdXX19lTlhCQXNIZG14VWpTeTdVNEZzUkJJTWJfZy1EZWNacnNUdFVaQTE1LTlLSVF5Q01sMU1Oa0YySVhNMmQ0RzhK?oc=5",
-     "d": "2026-12-29 16:47",
-     "cat": "정책"
-    },
-    {
-     "t": "[김경진의 AI전략노트]〈44〉인공지능발 복합 위기, 대책은 굳건한 의지와 적응 속도다",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yU2dOenM1cDR0MEpRNVhqQzZtU3I1VlpjTTdZTGZ6TVZ0M25rcG94N3RZX2lmMTV4WXFWNGZmZ0JEZGJfSm1DOEUxZWN6UQ?oc=5",
-     "d": "2026-12-29 16:00",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 2,
+    "up": 1,
     "down": 0,
-    "n": 3,
+    "n": 1,
     "news": [
-     {
-      "t": "실적 호조가 오토데스크(ADSK)의 투자 전망을 바꾼 것일까?",
-      "src": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEo5T0s4alBvRW45ajRlUTJTcm1Rc25JbWlsZmNvd0xMTmxxQUJyeFBfQ1UxbW9NYkRpQXk4WEdHeHZvM3FGMkRSVEdZRUlobkJtLWhhS1B0cmZIeFl1TzdVT0pFU0p6UDdYVVEtUmR3RVdfalFwQzZwZ3piU2ZLWllRbEZHY19TR3gyU2FLSdIBlAFBVV95cUxQNkx2VTVCckd6WGQ3dGRMNUhmS29tc3gyZktNSndWWXN2T2lFNk1aOGRvZ2NPUmkzOEY4YzJLd2NCSmNjbTZsd2ZlZzFic3FGdHJoX0tqcXM5YmhCdmllbVY4S2VJVWpoRTA4cnBxSVRHY2RSU2l0NGVKTF9zZ280N3FOaFFRSzByNjBiWDR1WWt1bUxk?oc=5",
-      "d": "2026-12-26 17:11",
-      "dir": 1
-     },
      {
       "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
       "src": "note",
@@ -377,8 +370,8 @@
      "r5": -2.42,
      "r21": 1.12,
      "r63": -32.93,
-     "volx": 0.9,
-     "vol": 15865114,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -394,8 +387,8 @@
      "r5": -7.22,
      "r21": 4.23,
      "r63": -34.56,
-     "volx": 0.7,
-     "vol": 2347119,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -411,8 +404,8 @@
      "r5": -8.84,
      "r21": 1.67,
      "r63": -30.11,
-     "volx": 0.59,
-     "vol": 369821,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": true,
@@ -428,8 +421,8 @@
      "r5": -4.52,
      "r21": 0.76,
      "r63": -25.84,
-     "volx": 0.41,
-     "vol": 207797,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -515,6 +508,13 @@
    },
    "policy": [
     {
+     "t": "美, 中 CXMT 블랙리스트 제외…반도체 규제 강화 속 이례 조치",
+     "src": "블로터",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zTnJlOE55NUtMbm1XM3FYYVFhcUhMVE1EbjQ1dE9WQWpjWmxvcXBSYnVmdDlFeUNoYUpsTzFqWHlZa0N0dzlQdTNtbU4yZXVJbXJpMFN2VEY2LWdVWVVBZG9UaU40MHJI0gFsQVVfeXFMTmE1NTlNdGlHeFA5V2tvY3FGaURmc1VIWEMtdjVWNFZYZ3c4d0RuNVB6RHZ6anhiMzY4U0V5ZjZmYVpfQ0JlTTZMcWJaQzNuWS1RLVZWVE5fZC1oQ1BmcWhxYXFReDJzeHBXSnlp?oc=5",
+     "d": "2026-12-30 00:58",
+     "cat": "규제·법안"
+    },
+    {
      "t": "美 반도체 규제에 전문가들 \"中 보복 가능성…희토류·농산물 카드 주목\"",
      "src": "연합인포맥스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9INHJPcXZJeDliN0JoZjMxYjAxS3hudi1PekMyNEI2X05qZTFJRlQtZ0lyWTg1LUNSREZKcjd5SFZLNjFyckV2Sng4ektXdFA2b1J5aUNOTzAybzFnemhGd2RhX0EtaFJ1N3JvMzJqSzDSAXRBVV95cUxPR1JHSDctZ1Ywd0hoNUpCY3pxUVNMdEN0RXZFb3lrVVJuVXo3NG5pVFBfdG9ITndDbFVLaDh4T3FJd1JCS2VpZWtaRUlDSHdkdmpsNWFHR3lqaDhDYWQzUndFVWJDTXRPS3kyZ2hrODRMVUVMNg?oc=5",
@@ -536,13 +536,6 @@
      "cat": "규제·법안"
     },
     {
-     "t": "[핫타임] 美 반도체 규제 우려 딛고…삼전·닉스 동반 강세",
-     "src": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42VUNzSTRJX1lWRGpLbEFUb2N5WDNsSm5fQjhDaVhpcmtGU3lTRDRmT0NGYUFvWFZpZTEwdDdDMnNWLVRyMG9zQW0wQ09VZnlOalVRSjc5RzBoZw?oc=5",
-     "d": "2026-12-29 09:54",
-     "cat": "규제·법안"
-    },
-    {
      "t": "비트코인, 美 쿠바 공습·대중 반도체 규제에 5만달러선 반납",
      "src": "Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEZ5OUF0bVp5RlhrR2h0d0tBLWZyUlNEclk1QnhkQVl5MmNnWVlJWUthek82TDRHbzNvTUxHZjNBRFJiWjQ0dlBacDJRNVZvZ0tuSHRuUFdkc3BhcTVvUFF0dFNXSEI2bHdxUUN2UFk3TUFvdFREeG1CUkFsSjJmaNIBlAFBVV95cUxNNDl5dVRwTXhTMXd6U3k1NHg1cE5iUUp3NU44VzhrQWhxZ3VqNDZ5YmVUYS1pbGN3T0Y2Q3NxUXNOcGZaX21NZDI0dl9XdHFvcUdxWHpTMGdaV1EwTUNBYy1DQVpjWllhcjJXRzliOEpaa1RKZ1F0SGFQcGx2RjlLSFR0Ylk5ZGoyZlYzWDg1NjJ0Q2xC?oc=5",
@@ -559,8 +552,8 @@
    ],
    "eps": {
     "up": 0,
-    "down": 4,
-    "n": 4,
+    "down": 5,
+    "n": 7,
     "news": [
      {
       "t": "삼성전자, 실적 추정치 하향에도 밸류에이션 매력 유효-iM證",
@@ -581,6 +574,13 @@
       "src": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YUWtwdmQzekc3cVRfcWhEZ0lRNkFMOTk3TWM5T3VkdUZYT3huaXZXeV9ZcE94S2NueUU5aDFTUnV2ZmFKUUoxYWFEeV9hcUNkMU0tRS1DeDRvYXl4UkxMeHBPWnE4UjM0UlY5LVB6RXFtRDA?oc=5",
       "d": "2026-12-23 11:06",
+      "dir": -1
+     },
+     {
+      "t": "삼성전자, 반도체 독주 속 스마트폰 적자 확대..4분기 영업이익 9.3% 하향 전망",
+      "src": "한국정경신문",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LdDhjZXI1LTFQVE93OGJJN2VMYjZ3SVpsNGpkcENYeWQzN1o1TERGaHZ5R2dGOENRQUdyYmpva25ndlQ3TnFKM3UwQkdHSXVUUGc?oc=5",
+      "d": "2026-12-23 09:48",
       "dir": -1
      },
      {
@@ -692,8 +692,8 @@
      "r5": 3.13,
      "r21": 32.79,
      "r63": -20.98,
-     "volx": 0.67,
-     "vol": 477359,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -709,8 +709,8 @@
      "r5": 1.23,
      "r21": 38.11,
      "r63": -16.59,
-     "volx": 0.57,
-     "vol": 127509,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -726,8 +726,8 @@
      "r5": 3.55,
      "r21": 33.58,
      "r63": -17.16,
-     "volx": 0.84,
-     "vol": 42594,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -743,8 +743,8 @@
      "r5": 7.71,
      "r21": 27.33,
      "r63": -31.83,
-     "volx": 0.67,
-     "vol": 1758282,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -950,8 +950,8 @@
      "r5": 2.58,
      "r21": 9.16,
      "r63": -14.12,
-     "volx": 0.72,
-     "vol": 310546,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -967,8 +967,8 @@
      "r5": -1.64,
      "r21": 1.51,
      "r63": 27.88,
-     "volx": 0.43,
-     "vol": 101070,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": false,
      "a50_5": true,
@@ -984,8 +984,8 @@
      "r5": 5.69,
      "r21": -4.79,
      "r63": 2.31,
-     "volx": 0.6,
-     "vol": 169254,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1001,8 +1001,8 @@
      "r5": 5.58,
      "r21": 19.98,
      "r63": 15.15,
-     "volx": 0.58,
-     "vol": 305969,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1116,17 +1116,17 @@
      "cat": "예산·지원"
     },
     {
-     "t": "SOOP, 피지컬 AI 로봇 '수퍼스' 공개…방송 촬영과 소통 지원",
-     "src": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HYTlFMVJDX1gxeHlMV1JObmFXSXVaTjM3WTE0ZnpKeWx1Q2tuVzBkZnF2dE5CTDE2ZHkyeFdGMGx4OW03VWpaUTNRbXBnLXdOX1hvLTA1eWkzN0hsTEVRaGRpZ2l4aE96VVk0?oc=5",
-     "d": "2026-12-27 03:31",
-     "cat": "예산·지원"
-    },
-    {
      "t": "피지컬 AI 원년 앞두고 커지는 '로봇 공공구매·실증' 지원 목소리",
      "src": "Dosya Haber",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZDdfUlBSRXIzc0k3THpnS0Z6TmdmU0JFUTB4REZRZ3BSWXdpUGdVR2tya1J6MmJWSWgzOG5FYlZmVDRhYmFkNm9mdkROZ3prWW5tM0p1R1E0YzBWN0xsTjl1NUM?oc=5",
      "d": "2026-12-27 00:54",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "SOOP, 이벤트 현장 스트리머 지원을 위한 휴머노이드 SOOPers 공개",
+     "src": "Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF9pdDdkQ21OR1p1eW02ZS1ZS2pTeW5xbWxRSXVwVTdja1BtV0NPczA4Q3E1Y3pXajAyQWU2M0l0QUowOUNiQklFRnhqZkVsQzhNaS1HNVo1Y2VZbWtGS2FEMEpsbFRUWDViYl91blRrQ2drTGEzZFkyd0hnWE9zT2hzTlRVMGJ6anRwazhDVHBlYm1CaFE?oc=5",
+     "d": "2026-12-26 23:30",
      "cat": "예산·지원"
     }
    ],
@@ -1244,8 +1244,8 @@
      "r5": 15.0,
      "r21": 117.48,
      "r63": 408.71,
-     "volx": 1.57,
-     "vol": 1485204,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1261,8 +1261,8 @@
      "r5": -18.59,
      "r21": 69.37,
      "r63": 100.18,
-     "volx": 0.72,
-     "vol": 1320818,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1278,8 +1278,8 @@
      "r5": 5.64,
      "r21": 56.83,
      "r63": 203.11,
-     "volx": 0.94,
-     "vol": 1741358,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1295,8 +1295,8 @@
      "r5": 25.2,
      "r21": 89.26,
      "r63": 301.55,
-     "volx": 0.47,
-     "vol": 1441954,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -1382,52 +1382,52 @@
    },
    "policy": [
     {
-     "t": "정부, AI 해킹 대응 속도 낸다...보안 특화 AI 내년 1월 조기 투입",
-     "src": "M이코노미뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KQnJCdE93X2FPbDkzT2V0YWlIQmNGWm14WEJZNTBwalc1NDVGT3A2YXVHYmJyMmFURzNBQUlBVkZncEFlLTJkVTQxZk10VWZ4cHAya25sMHBsYjJ3c1RLSXFBWTVYZDA?oc=5",
-     "d": "2026-12-29 13:42",
+     "t": "[이슈] 정부, 연말연시 사이버안보 특별대응 가동…보안특화 AI모델 조기투입·李지시 '사이버보안 차르' 공개 앞둬",
+     "src": "폴리뉴스 Polinews",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qc25XYzVvTnB4MmtPYkxqTVJzdklLQkhkZXBsMFh0dlJfQkZZMUJxVF92NFlaWmd2NlNCOEk3MnpiTVVoSnNOUDJGWWRnd0ZEbHBoZE92NWMxb1FDVGVQY0gyMkhoVVpGSnIxQ1VR?oc=5",
+     "d": "2026-12-29 20:08",
      "cat": "정부 전략"
     },
     {
-     "t": "해킹 비상에도 '반쪽' 과방위⋯국힘 불참 속 정부 대응 점검(종합)",
-     "src": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUnBLVWtwX2gyN1JEOHJSN2RVSVV2cjRzc2FZVVJLaWFMejN0bTRYeU1xV0hwaTlXUTBLdUdaLWQzMkpaRFBIZnd2cw?oc=5",
-     "d": "2026-12-29 12:58",
+     "t": "AI 해킹 위협 커지자 정부, 클라우드 기업 보안 대응체계 긴급 점검",
+     "src": "데일리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPeG1VdW9EWkI4TGxZQjFfQUdvaVV3R3Z6WFg4Y2lqUVlCV29UVDBfN1d0aG1aZzg2WkRvYW9lV3B3M3lZUUNaVGJsRndiYkFqMEFFVlp5Y0RNMnQ4cFlSSlVHOW1CRWZQNnFUQUtvd28tRG41NFVoRERmckFwM0RyanRxOHFXY0Z5X1AwTXp6YjJ4MUJoNzh5OWVsWXI5Rk1TOEtIYnlyeklhQnIweDhnRFVNLTlXaW9xcXFwa1B6cG1yLTZQd011SkpDV2VkaExUdmxTaTJfdE5vUnI4bTJDd1g1ZjRBamxfWEluM0hNZ3docFNNMzlGQXUzVWdTSlRWWWFpd2ZGQWV5cEk2ODRpYWU4azBJOUE5Z1ktbW5RaUtkaGhESVBVd2Q4RVl6bU13YmlBOGlkbzVaUEN1VEVLeEREV3NCTHFqckRsZzRnYXhyYzQzTE9NcXV2NFRLSmRLR0IwVEp1Z1hzZ3duekItZWtaTW5TYVlycjlPWWs0SlBDU0tL?oc=5",
+     "d": "2026-12-29 18:09",
      "cat": "정부 전략"
     },
     {
-     "t": "\"정보 유출, 민간엔 책임 묻고 공공은 감싸나\"…정부 관리·감독 도마(종합)",
-     "src": "데일리안",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcmFaekEzbW15YVNuM2RuNDFSZ1h4YkxVZ3BpV1JtMFVsbDZpcU9qOTI2dzBhMHJwNHo1UHNKOHJxdFRNbzFkNXZRcF9OUWs4X29sMHRITlE1VWZBQUlGM0p1NERDcFgtVk9OcmVtb3F4cFFaYlZhcGxPLWhDbG5idzVFeGdyY2lIRm8xbndnX3J2NmpxbzkxMnBmelEtZTVOWmdOTGRXMDE0Z1I4NzFCSGl0MGlTZUFkalBmNW1hajhwLTRjOHZ0RVhUMy1OaUk5SXRqeWZhVHExOGQyY0dtX0FheGMwTHdydG9TNjNLTm9vMEYzN0Z0bGdOM19YVk01eDlRd1dHUnlndHhUQ0E?oc=5",
-     "d": "2026-12-29 12:56",
+     "t": "AI 해킹시대, 책임은 기업에만?…국회서 국가 방어체계 재편 요구(종합)",
+     "src": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxbUxWa1g3bHhyaFNFVGJSSWNsaXAzUkp2Wnk4YnJfN0NMWDItQ2QycUp0TjdVcTJaOGJhWkJiQk5nMU05dkFkVDB6bmJpS1NsY3o3LUMwWjhXSWtuRjdoV0NBNzE?oc=5",
+     "d": "2026-12-29 17:40",
      "cat": "정부 전략"
     },
     {
-     "t": "\"AI·무선 해킹 날뛰는데 정부는 뒷북?\"…국회, '사후약방문' 보안 질타",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40VU1DbHJTS1Fac2NpMUx0OGRFUEhaVE9DZFdsYWFVOFVPX3lDYURERzA1X3NfeHFMYV9aancxaEZXUWVNNDJqY1BZVVJDS01vWlM5YTR5cF9zZlNrS0JNN9IBeEFVX3lxTE5MQjFKZjdfWEdoY1ZEcGg0VDlhRjYwYzFTQkFTTmVrX0tzTFQ0LTNIZXhvdUxPMTBSMlZLNDRCN2RZNlZEMF85dmtUZXFSSmxfeExKMU96VDJaUHcyd1FpMmh0Q3NJLVNpdVo3WGF4UHhRd2FTODJ2RA?oc=5",
-     "d": "2026-12-29 11:40",
+     "t": "과방위, 잇단 해킹에 정부 대응 질타…보안인증 실효성 도마",
+     "src": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGOG5GQ3JLRVJQT2FRcWNsZEFndFVQM2Nfc0J4NlFFU1lhYkZoc0E2eHpESm5lMF9GQ3l4YU1Ham9YT3lMSDI3MkdBaTZfOHZ0ZWEzMEJ3OHB5UHlVN1c2cTRUMGFGZTJNYk9zcjZ6RdIBc0FVX3lxTFBkbWIxUGtLMlp4bW9hWnduSFNHQURNU2lmUnBJYndZM3pIcklxMVFJYWtQdEg0Ri05N0g1S0RSSHZ4bWd5WjRRa09nMGlLSnh6c2pBZDNxVXpmWUJwVUpjaTkwRjJMVWdSRU5kVEk5RFdUTVk?oc=5",
+     "d": "2026-12-29 17:06",
      "cat": "정부 전략"
     },
     {
-     "t": "최형두 \"개인정보 줄줄이 유출…정부는 해킹 위기 외면\"",
-     "src": "국제뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YbTlDdzFtUWNVdkJrTWVReUhXZlV3QnEyX1ViWWVQWUI3d0w0bjlSdG81a3E1X1ZDZkxvdEZuY25UN1NIc0tvTTg2aTlWeXRzWHdDc0tmYkNNMlluZkNpcFVaM3JPbmEyd0ZjV0JB?oc=5",
-     "d": "2026-12-29 10:50",
+     "t": "해킹 표적된 클라우드 기업들…정부 긴급 보안점검 회의 열어",
+     "src": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZFN2eXFXZGNFYVExc1RGbXNwOFRzenBNSU1Mal82UXRDOHpnUWkzZWpjOWJfOGJabkhLZC1yLUpFbFcya1loX2U4NzNLblhIVmI4TXZR?oc=5",
+     "d": "2026-12-29 16:20",
      "cat": "정부 전략"
     },
     {
-     "t": "美 은행들, AI 해킹에 IT 예산 재배분…“보안투자 최우선”",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZzBFVUtwQTVsaFBCZHU5TkhrUU5vN1JrVzhXWlVObTBQbFZUWTdURE1JSTlDUy1VN2t1NWIzM2pIazduYjF6RzlZY1dzQQ?oc=5",
-     "d": "2026-12-29 09:48",
-     "cat": "예산·지원"
+     "t": "네카오 연이은 해킹에 정부 클라우드 업계 긴급 소집...\"AI활용 사이버공격 다른 차원으로 전개\"",
+     "src": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hLUQ0T05pR29QT09sTFF0S1IwalgwRDFJSlVVZ3dfWUlBYzRVSjFOczBHczdvVEY5X2J1c0oyc2hvRmgwQ3d5TEVyMzE3eUlQM3p4VURPWndqUUdtd0dZYmdyX1lZbHJsMmZWSw?oc=5",
+     "d": "2026-12-29 16:12",
+     "cat": "정부 전략"
     }
    ],
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 2,
+    "n": 3,
     "news": []
    }
   },
@@ -1530,8 +1530,8 @@
      "r5": 11.16,
      "r21": 17.19,
      "r63": -24.85,
-     "volx": 1.15,
-     "vol": 160594,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -1547,8 +1547,8 @@
      "r5": 8.84,
      "r21": 8.84,
      "r63": -34.27,
-     "volx": 1.05,
-     "vol": 137882,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -1564,8 +1564,8 @@
      "r5": 13.96,
      "r21": 8.93,
      "r63": -12.42,
-     "volx": 1.31,
-     "vol": 338072,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -1581,8 +1581,8 @@
      "r5": 7.86,
      "r21": 20.41,
      "r63": -34.75,
-     "volx": 1.06,
-     "vol": 430432,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -1668,24 +1668,24 @@
    },
    "policy": [
     {
+     "t": "국민성장펀드 지원 대상에 우주항공·양자 추가…14개 산업으로",
+     "src": "와우테일",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OOEIyc05IbG8tS3huOGRRS0ZTdkswUTdUeWRPcUIzbk9UNmI3NDY3YlJBeG1YZXBWRTBXMkpZWnh1R3NRSzFBeDkwbGFxWDg?oc=5",
+     "d": "2026-12-30 00:33",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "국민성장펀드, 우주항공·양자까지 지원...첨단전략산업 14개로 확대",
+     "src": "www.ppss.kr",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QNzJseC1VSm1jS0VhZFJ1dTh4dnVoYWJKejZnLVM0ZWZkY216WXByYkV5QldqZDBsZ05adFNoanVEOGRzamtKQ25GQ2stUkFVejlxMFpZSV94Q3hFaTZHNUJodms?oc=5",
+     "d": "2026-12-29 22:52",
+     "cat": "예산·지원"
+    },
+    {
      "t": "국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 늘려",
      "src": "매일경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oV1JDQzFrTGxaNE9wSGxUb1NEY2VCSnRYcms5T3I3VGhzNHBNWHJOY1ZlMkwzWkFqVkZtTVBQcEhrdzJReEJXQXZYMXhmcWRSOGRaeEVHZmxrU2V0dVRyZ2tPeXpXdWlN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMHBidFlwTUtVWnN1Y04xNkE3cEVER2dQNVNPeGsyd3k2UmEyUXJLYWo4QjRtTmNkUk81aExSRkhCRXhVdDlvWnBmcGlTYUhZQjJmRGZmT3VzMFBvUmFQUHM1bTlKTVh1MGt3?oc=5",
      "d": "2026-12-29 17:03",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "국민성장펀드, 우주항공·양자산업까지 지원…내년 40조원 조성",
-     "src": "헬스케어N",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUl9fMEhDa3hjN1M0cFptODlObmlyMkEwWlBTUXFFOEluelo3Vk0zRmdnZWxxNlJ3dWhLa2txaEd0a0pDTkNTLVE1VW1GS01SWFJPVVREV1pMbElXeXpmNl8tRDZtX29nUmNvdUU4ZHVnUkhS?oc=5",
-     "d": "2026-12-29 16:30",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "국민성장펀드, 우주항공·양자까지 지원 확대",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HU2o4UTNhQUYxQzVEMndpZXdJSVg1TXlKOG0tUjd3TzQxSGlNX2xCd0FLQnRCTkFvNk9tQnlHX3MwTWVQd1pSWXJEMlBHUQ?oc=5",
-     "d": "2026-12-29 16:06",
      "cat": "예산·지원"
     },
     {
@@ -1703,10 +1703,10 @@
      "cat": "예산·지원"
     },
     {
-     "t": "국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 확대",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSRHZwTzNsejlud3RObmJCNWFWNzA2ZzZMT1lpREV3ckFBTVg5R1VPT2ktb1lPM2dJV2hOMl9ibEJxbmJMUVpDMngxRVQ2YjB1Vmc?oc=5",
-     "d": "2026-12-29 14:15",
+     "t": "국민성장펀드, 우주항공·양자산업 지원…대상 14개로 확대",
+     "src": "뉴스웍스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wZDJhZm9CUzU3WHY4SDZWX01iWnMtRHRWQmNfNHdndkczQ0RxMkRJNmtIQ3d2SEVqa1R3czdzVnFld2daQWhDQVd3MnRBUGpYZmFyY3NNQ0tYb3BoQnFUWDZvUGhjQUkwbHVXejMtUdIBc0FVX3lxTE5ra093bEIxZWRrMU10ZUJYaGNRampFWlcwVTY2MVI5aUZwVEpkbjhRNXd5bW8wZnIwbzJBOTgzcUozSXNHeTE0TGU2MnVhNkVyazFCa0EwckZZZUF1LXMxLXZ6V3FIUmFySjlfc2dDZkN6cnM?oc=5",
+     "d": "2026-12-29 14:33",
      "cat": "예산·지원"
     }
    ],
@@ -1824,8 +1824,8 @@
      "r5": 7.47,
      "r21": 8.59,
      "r63": 5.5,
-     "volx": 0.65,
-     "vol": 42486,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": false,
@@ -1841,8 +1841,8 @@
      "r5": 3.46,
      "r21": 1.23,
      "r63": -25.31,
-     "volx": 1.67,
-     "vol": 588726,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": true,
      "a50_5": false,
@@ -1858,8 +1858,8 @@
      "r5": 0.93,
      "r21": -8.77,
      "r63": 1.61,
-     "volx": 0.65,
-     "vol": 143622,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": false,
@@ -1875,8 +1875,8 @@
      "r5": -2.22,
      "r21": -10.39,
      "r63": -12.7,
-     "volx": 1.12,
-     "vol": 78483,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": false,
      "a50_5": true,
@@ -1990,17 +1990,17 @@
      "cat": "예산·지원"
     },
     {
+     "t": "해외신약 도입 잇따르는데…수백억 마일스톤 '관세' 복병",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UN2VRZUF4V2YtVTl1ck9tSXY2N0V3dXVScmVreU52R1VvV3VnVUpmai1MU3VnRFlzcnRsaVVJdlBXQmVZSGc1WXVOczc2Zy1XZGJOc2JR?oc=5",
+     "d": "2026-12-26 06:00",
+     "cat": "관세·통제"
+    },
+    {
      "t": "노연홍 제약바이오협회장 “약가제도 개편 등 엄중한 환경… R&D·혁신 멈출 수 없다”",
      "src": "팍스메디컬뉴스",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wamYwVlltWTlQdjlKaTJrSnpPUE55Qy1ERExldVpnd1YyR1dGM3dhME1aQW5jWUdtWlVuU3EzRkNZS01Ha1BBMFp6ajBtZVVwYk02c3Ezb0RacC0tTzRFMk1PQnZ4T0d2bnBfYWRIa0E?oc=5",
      "d": "2026-12-25 20:29",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "메디치노바, 루게릭병 임상 실패…제약바이오 R&D 리스크 재점화 : 병원·제약",
-     "src": "의약일보",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdzF5YVJLY3U1ZlFLYXRZc1psdDJLakF6dW1objJRMzhHb09VdFhCWW1jYjdYZXY0dVgzQ3U2cEJkd09sXzBFNU5Fbm05QnJ5d1pndA?oc=5",
-     "d": "2026-12-25 17:18",
      "cat": "예산·지원"
     }
    ],
@@ -2125,8 +2125,8 @@
      "r5": 0.71,
      "r21": 12.01,
      "r63": -2.61,
-     "volx": 0.76,
-     "vol": 203140,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -2142,8 +2142,8 @@
      "r5": 0.11,
      "r21": 3.98,
      "r63": -11.73,
-     "volx": 1.85,
-     "vol": 902726,
+     "volx": 0.0,
+     "vol": 0,
      "a50": false,
      "a20": true,
      "a50_5": false,
@@ -2159,8 +2159,8 @@
      "r5": 4.4,
      "r21": 13.48,
      "r63": -6.2,
-     "volx": 1.29,
-     "vol": 454907,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -2176,8 +2176,8 @@
      "r5": 3.92,
      "r21": 20.83,
      "r63": -34.45,
-     "volx": 0.72,
-     "vol": 419691,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -2270,16 +2270,9 @@
      "cat": "규제·법안"
     },
     {
-     "t": "에너지신산업 연평균 예산 37조원…사업화 지원은 0.3%",
-     "src": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIS2xGaXg4T3dHYU5wR2I1MUJhS0RaREhsdVpNdjUwM3lqWjd4TEloMUpKRm1waDB1WkxRSEJOcWFkNlo4ZWhSVmFRaWMyYmI2SGd4Ymh6QUJ0NlFoOTV3SFY4UFg?oc=5",
-     "d": "2026-12-26 08:32",
-     "cat": "예산·지원"
-    },
-    {
      "t": "아직도 모호한 '에너지신산업'…37조 예산 중 사업화 0.3%뿐",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DbU1kWDNrX1hHd1R3aFJmT2J0ZVUza3NGd1o0bGtGU1k0Y0F3SmNjN3B5bjJzM2NqdGV3RmQwdTNWZmo2QndwLUhZcnprNEhzSmc?oc=5",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nV1lsX0dhM3VCalR6anBSWnAtdG9NbVNrXzd3VDdVb3huRkJwcFhQUVpmczRJRWY4NzBuMGlVT2QzZzBJMnJmUUlpQk90TV9jOFZ4blpGUVBnR0XSAWBBVV95cUxPN0owa2otZTlOUmFSWXZhdU9zbW5HMmhYZTV5SG5UV25wN1JOTWF3M3lNMkZ6RDNTNXg3TV9LU0I1eGpyVkhuQnlGZ0V2SVZWN0lpZFNWeGc5dElydnRaUWE?oc=5",
      "d": "2026-12-26 08:13",
      "cat": "예산·지원"
     },
@@ -2397,8 +2390,8 @@
      "r5": -10.82,
      "r21": 16.13,
      "r63": -11.51,
-     "volx": 0.37,
-     "vol": 562553,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -2414,8 +2407,8 @@
      "r5": 17.82,
      "r21": 41.05,
      "r63": 15.9,
-     "volx": 1.45,
-     "vol": 177352,
+     "volx": 0.0,
+     "vol": 0,
      "a50": true,
      "a20": true,
      "a50_5": true,
@@ -2508,65 +2501,7 @@
    }
   }
  ],
- "volume": [
-  {
-   "tk": "006400",
-   "name": "삼성SDI",
-   "mkt": "KR",
-   "date": "2026-12-29",
-   "px": 470500.0,
-   "chg": 11.89,
-   "r5": 0.11,
-   "r21": 3.98,
-   "r63": -11.73,
-   "volx": 1.85,
-   "vol": 902726,
-   "a50": false,
-   "a20": true,
-   "a50_5": false,
-   "hi": -20.52,
-   "theme": "배터리·에너지 전환",
-   "tid": "energy"
-  },
-  {
-   "tk": "196170",
-   "name": "알테오젠",
-   "mkt": "KR",
-   "date": "2026-12-29",
-   "px": 188600.0,
-   "chg": 8.45,
-   "r5": 3.46,
-   "r21": 1.23,
-   "r63": -25.31,
-   "volx": 1.67,
-   "vol": 588726,
-   "a50": false,
-   "a20": true,
-   "a50_5": false,
-   "hi": -45.8,
-   "theme": "바이오·헬스케어",
-   "tid": "bio"
-  },
-  {
-   "tk": "053800",
-   "name": "안랩",
-   "mkt": "KR",
-   "date": "2026-12-29",
-   "px": 379500.0,
-   "chg": -7.44,
-   "r5": 15.0,
-   "r21": 117.48,
-   "r63": 408.71,
-   "volx": 1.57,
-   "vol": 1485204,
-   "a50": true,
-   "a20": true,
-   "a50_5": true,
-   "hi": -7.44,
-   "theme": "사이버 보안",
-   "tid": "sec"
-  }
- ],
+ "volume": [],
  "us_sectors": [
   {
    "tk": "XLK",
@@ -2768,85 +2703,85 @@
   }
  ],
  "kr_industry": {
-  "rise": 2807,
-  "fall": 1348,
-  "steady": 299,
+  "rise": 2830,
+  "fall": 1334,
+  "steady": 290,
   "groups": 79,
-  "up_groups": 54,
+  "up_groups": 59,
   "top": [
    {
     "name": "에너지장비및서비스",
-    "chg": 13.79,
+    "chg": 12.96,
     "rise": 31,
     "fall": 4,
     "n": 39
    },
    {
     "name": "우주항공과국방",
-    "chg": 7.38,
-    "rise": 35,
-    "fall": 2,
+    "chg": 7.22,
+    "rise": 36,
+    "fall": 1,
     "n": 38
    },
    {
     "name": "생물공학",
-    "chg": 6.56,
+    "chg": 6.73,
     "rise": 45,
-    "fall": 12,
+    "fall": 11,
     "n": 62
    },
    {
     "name": "전기장비",
-    "chg": 5.92,
+    "chg": 6.01,
     "rise": 29,
     "fall": 6,
     "n": 39
    },
    {
     "name": "전기제품",
-    "chg": 5.58,
-    "rise": 50,
-    "fall": 10,
+    "chg": 5.79,
+    "rise": 49,
+    "fall": 11,
     "n": 67
    }
   ],
   "bottom": [
    {
     "name": "운송인프라",
-    "chg": -2.4,
-    "rise": 0,
+    "chg": -2.43,
+    "rise": 1,
     "fall": 7,
     "n": 8
    },
    {
     "name": "광고",
-    "chg": -2.19,
-    "rise": 11,
-    "fall": 8,
+    "chg": -2.07,
+    "rise": 12,
+    "fall": 7,
     "n": 20
    },
    {
     "name": "가구",
-    "chg": -2.01,
+    "chg": -1.94,
     "rise": 4,
-    "fall": 5,
+    "fall": 4,
     "n": 11
    },
    {
-    "name": "음료",
-    "chg": -1.92,
-    "rise": 6,
-    "fall": 7,
-    "n": 16
+    "name": "교육서비스",
+    "chg": -1.89,
+    "rise": 3,
+    "fall": 17,
+    "n": 24
    },
    {
-    "name": "기타금융",
-    "chg": -1.81,
-    "rise": 2,
-    "fall": 5,
-    "n": 7
+    "name": "음료",
+    "chg": -1.87,
+    "rise": 4,
+    "fall": 9,
+    "n": 16
    }
   ],
-  "at": "2026-12-29 18:37"
+  "at": "2026-12-30 03:01"
  }
 }
