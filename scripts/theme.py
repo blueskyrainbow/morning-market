@@ -38,8 +38,15 @@ def bars(sym):
             tz = timezone(timedelta(seconds=r["meta"].get("gmtoffset", 0)))
             rows = [(datetime.fromtimestamp(t, tz).strftime("%Y-%m-%d"), c, v) for t, c, v in zip(ts, q["close"], q["volume"]) if c]
             reg = r["meta"].get("currentTradingPeriod", {}).get("regular", {}); now = time.time()
-            if reg and reg.get("start", 0) <= now <= reg.get("end", 0) and len(rows) > 1:
-                rows = rows[:-1]  # 장중이면 미완성 봉 제외
+            live = bool(reg) and reg.get("start", 0) <= now <= reg.get("end", 0)
+            today = datetime.fromtimestamp(now, tz).strftime("%Y-%m-%d")
+            if live and len(rows) > 1 and rows[-1][0] == today:
+                rows = rows[:-1]  # 장중이면 오늘의 미완성 봉만 제외(지수처럼 오늘 봉이 없으면 그대로)
+            # 일봉이 늦게 채워지면 마지막 장 마감 시세로 보완
+            m = r["meta"]; mt = m.get("regularMarketTime"); mp = m.get("regularMarketPrice")
+            if mt and mp and rows and not live:
+                md = datetime.fromtimestamp(mt, tz).strftime("%Y-%m-%d")
+                if md > rows[-1][0]: rows.append((md, mp, m.get("regularMarketVolume") or 0))
             return rows
         except Exception as e:
             print("bars fail", sym, host, e, flush=True); time.sleep(1)
@@ -57,20 +64,22 @@ def stock(sym, name, mkt):
          "volx": r1(v[-1] / av) if av else None, "vol": int(v[-1]), "a50": c[-1] > ma50, "a20": c[-1] > ma20,
          "a50_5": (c[-6] > sum(c[-55:-5]) / 50) if len(c) > 56 else None, "hi": r1(pct(c[-1], max(c[-120:])))}
     return d, b
-def basket(series):
+def basket(series, bench):
     """종목별 종가열을 동일비중 일수익률 평균으로 합친 지수(마지막 64일, 시작 100)."""
     n = 64; rets = []
-    for s in series:
-        c = [x[1] for x in s][-n:]
-        if len(c) < n: continue
+    ms = [{x[0]: x[1] for x in s} for s in series if s and len(s) >= n]
+    if not ms or not bench: return None, None
+    bm = {x[0]: x[1] for x in bench}
+    ds = sorted(d for d in bm if all(d in m for m in ms))[-n:]   # 지수와 모든 종목에 값이 있는 날짜만
+    if len(ds) < n: return None, None
+    for m in ms:
+        c = [m[d] for d in ds]
         rets.append([c[i] / c[i - 1] - 1 for i in range(1, n)])
-    if not rets: return None
     idx = [100.0]
     for i in range(n - 1): idx.append(idx[-1] * (1 + sum(r[i] for r in rets) / len(rets)))
-    return idx
-def rs_calc(bk, bench):
-    if not bk or not bench or len(bench) < 64: return None
-    bc = [x[1] for x in bench][-64:]
+    return idx, [bm[d] for d in ds]
+def rs_calc(bk, bc):
+    if not bk or not bc: return None
     bi = [bc[i] / bc[0] * 100 for i in range(64)]
     rs = [bk[i] / bi[i] * 100 for i in range(64)]
     return {"b21": r1(pct(bi[-1], bi[-22])), "b63": r1(pct(bi[-1], bi[0])), "k21": r1(pct(bk[-1], bk[-22])), "k63": r1(pct(bk[-1], bk[0])),
@@ -108,7 +117,7 @@ def main(path):
                 else: print("no data", sym, flush=True)
         rs = {}
         for mkt in ("US", "KR"):
-            x = rs_calc(basket(ser[mkt]), bench[mkt]) if ser[mkt] else None
+            x = rs_calc(*basket(ser[mkt], bench[mkt])) if ser[mkt] else None
             if x: x["bench"] = BENCH[mkt][1]; rs[mkt] = x
         n = len(sts) or 1
         br = {"n": len(sts), "a50": round(sum(1 for s in sts if s["a50"]) / n * 100), "a20": round(sum(1 for s in sts if s["a20"]) / n * 100),
