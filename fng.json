@@ -1,11 +1,11 @@
 {
  "source": "https://edition.cnn.com/markets/fear-and-greed",
- "score": 50.49,
- "value": 50,
- "rating": "neutral",
- "rating_ko": "중립",
- "updated": "2026-12-31T00:38+09:00",
- "updated_label": "12/31 00:38",
+ "score": 44.03,
+ "value": 44,
+ "rating": "fear",
+ "rating_ko": "공포",
+ "updated": "2026-12-31T05:38+09:00",
+ "updated_label": "12/31 05:38",
  "previous_close": 49.17,
  "previous_1_week": 51.74,
  "previous_1_month": 30.03,
@@ -14,26 +14,26 @@
   {
    "key": "market_momentum_sp500",
    "name": "시장 모멘텀",
-   "score": 17.4,
+   "score": 14.4,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "stock_price_strength",
    "name": "주가 강도",
-   "score": 52.4,
+   "score": 51.6,
    "rating_ko": "중립"
   },
   {
    "key": "stock_price_breadth",
    "name": "주가 폭",
-   "score": 77.0,
-   "rating_ko": "극단적 탐욕"
+   "score": 74.2,
+   "rating_ko": "탐욕"
   },
   {
    "key": "put_call_options",
    "name": "풋/콜 옵션",
-   "score": 96.4,
-   "rating_ko": "극단적 탐욕"
+   "score": 66.2,
+   "rating_ko": "탐욕"
   },
   {
    "key": "market_volatility_vix",
@@ -44,13 +44,13 @@
   {
    "key": "junk_bond_demand",
    "name": "정크본드 수요",
-   "score": 15.4,
+   "score": 11.6,
    "rating_ko": "극단적 공포"
   },
   {
    "key": "safe_haven_demand",
    "name": "안전자산 수요",
-   "score": 44.8,
+   "score": 40.2,
    "rating_ko": "공포"
   }
  ],
@@ -89,11 +89,11 @@
   },
   {
    "date": "2026-12-30",
-   "value": 50.46
+   "value": 44.03
   },
   {
    "date": "2026-12-31",
-   "value": 50.49
+   "value": 44.03
   }
  ],
  "history": [
@@ -1103,13 +1103,13 @@
   },
   {
    "date": "2026-12-30",
-   "value": 50.5
+   "value": 44.0
   },
   {
    "date": "2026-12-31",
-   "value": 50.5
+   "value": 44.0
   }
  ],
  "manual": null,
- "fetched": "2026-12-31T00:41+09:00"
+ "fetched": "2026-12-31T05:40+09:00"
 }
