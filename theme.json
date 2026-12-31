@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:56:22+09:00",
+ "updated": "2027-01-01T03:46:35+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,11 +214,25 @@
    },
    "policy": [
     {
+     "t": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
+     "src": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
+     "d": "2026-12-31 18:48",
+     "cat": "규제·법안"
+    },
+    {
      "t": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
      "src": "지디넷코리아",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DTEROQ2ZkY3ZaNVpPclBOMTA3UGFKWUZYalk3d2tnZHExbE4tanRQb0pzUVRhaGRxNHB3QjlJT1NRcVdRWWJPZUlIdGxqQjZVUTBjOUNR?oc=5",
      "d": "2026-12-31 17:51",
      "cat": "예산·지원"
+    },
+    {
+     "t": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
+     "src": "인공지능신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LaXh5WnB2WGJaOTd0XzYwd3BiOExvUEdvU05XaVZYVU1XbXhlVUVvME1wdXdUSlBQelIyR29xOFNxUDdOMUstR3ZkVHltZTRaX0stZjFOMU9Ba2ZvYUYtWmlpWVJRUDQ?oc=5",
+     "d": "2026-12-31 17:39",
+     "cat": "정부 전략"
     },
     {
      "t": "[초점] 행안부 인공지능정부실, 올해 5725억 원 발주",
@@ -240,27 +254,20 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mQmVuY2pFNHBKc21lQnhROGhzWVRLUW02ZzgxNnlKZURleXRrZkt3eW5GalR2Z1BCd2xHck1COUNIVjhBNzhCMkduOXEybFR2NERSWnlycnZyUEQ3Z191RzRJalB4RWJBOFE?oc=5",
      "d": "2026-12-31 13:00",
      "cat": "예산·지원"
-    },
-    {
-     "t": "박연철 교수, ‘한의약산업 활성화 지원’ 복지부장관 표창 수상 > 뉴스",
-     "src": "한의신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEcDNXa2l0MzB2bVRYY3F4Z0R6c0NvejFTX1EtM1d6ZG9lM1MxazZ3LVNuVHRrQ2NBc2hlUHRGOU5jRVB6SmNyd2NLZjV3anIxdUdmdzl1b1dlang0aEJmeDBTaTRJNHY5b3NlMUNuZ013QQ?oc=5",
-     "d": "2026-12-31 12:51",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
-     "src": "경기청소년신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGQUJMT1JHMXZJYjhJM19xd3RjeHRqZi1qdnluU3hMX1ZrWjFuSVB5enVSNGIzQTJDY3p3TDJMeVNwSlFsdlNQUEtqUFBtSEl1RjJ0ampWX20wdko5cThiOHdTX2RUUFA5?oc=5",
-     "d": "2026-12-31 11:45",
-     "cat": "정책"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 2,
     "down": 0,
-    "n": 1,
+    "n": 2,
     "news": [
+     {
+      "t": "매출 전망 상향 조정이 스노우플레이크(SNOW) 투자자들에게 어떤 조치를 요구할까?",
+      "src": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVNuY1JvaHVpWEU1YXJUa3VfcDl0dkJRRHBVeHFoSkR1QXNpUGRoYjZrbUlMRV9FZWZxcjd6NWo0NkI5T3BQb3c3eWtTZVF6bWtaOEsyQjZvVVJiOTNVbnNBbW5xSjBHMUxYZVZBOEU3ckRsVlEzNlVLOFlWZ1lRTllZcVVUaXFOZURZMFZn0gGTAUFVX3lxTE5YQWk0YlBBR3UwRmtXLXltRTBBZjYtQ0g2ZE9ZWDhmMmpUX3IzUjdhRS1SUnZYd1ktenU3Z3V5bDlqNGZyeWhUelc0bWRhUEJETGVBb3BmZFV3ekN6WGRXSFJWVnY0TF9sYXJWSGw5ZVpyYnpacXhMNGI3LXhNNk9UQUhYd2NhQ0pGaEE2WmRCdEdNQQ?oc=5",
+      "d": "2026-12-31 15:09",
+      "dir": 1
+     },
      {
       "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
       "src": "note",
@@ -508,6 +515,20 @@
    },
    "policy": [
     {
+     "t": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳",
+     "src": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZDM0N2RJc19uNzUyZmpaRlpWNFFfWGNMQU9zR0F5cnRyclh5ejRFSEJHb3pLZzlubUQ3UW1rOWcwS1FWTDZoTnVyaG1FNEkyQ0lyQlE0QkdDejg0NXg0MA?oc=5",
+     "d": "2026-12-31 22:47",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "\"중국 반도체, 해외장비 의존 여전\"...美 새 규제 임박",
+     "src": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SWkhmdTNSWktydFlpaUdkYmhiOHlwcmV5VjdTMUhBWkR2bGp4STFfNV9SNjBWeU1hMm9JUzJoMkp1Z2pyVVFORzhCV280Zjl4Wm9mdzlR?oc=5",
+     "d": "2026-12-31 17:22",
+     "cat": "규제·법안"
+    },
+    {
      "t": "중고 장비 뜯어 부품 구하는 中 반도체…美 규제 임박에 '자립' 비상",
      "src": "뉴스핌",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LWHA1QTVlU09Rc1RISm4zdkpfNUh2YkxTZFYwTWs4anRDZHBKa1BTQm52V1ctWERZT3BIRkpnNnVNRDR1N0pQWW5hb1hfbFo0TUt5cWo5dU91SGVv?oc=5",
@@ -534,20 +555,6 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81LUNiWUtuNTRKVm92ajFDck5ESHNWT09XSWZkd21yMXJJODhsR19rMnRqMndmbW0wV1dLMzlzMUJfOEtDSGVZSWdvT3VONEhMZkpaYW1XWU9XU21HV19EM3lvWQ?oc=5",
      "d": "2026-12-31 10:24",
      "cat": "규제·법안"
-    },
-    {
-     "t": "美 반도체 규제 시행 땐, 中 단계적 보복도 열린다｜Global Money Club",
-     "src": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWFRnNUlsc1owRFI1NFZ4RGZQbGNqZ0N5eEIyTkRvYm4zTGFWNnVJNm9RZFNBRlgzRFBWWXlPbnVyN0NCUGNQTF9UTTBBLTh3Q3VXWUpraV9fVE0?oc=5",
-     "d": "2026-12-31 08:30",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "추미애 경기도지사, 신년사에서 철도·주택·반도체 정책 방향 제시",
-     "src": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQWJFTEJRbFNFX0pFc2twOVViaGp2TUgyMVRGY1hWWFU2Vzczck1rM19NVXVZWkRyeUdtQkVyVGFTLVB2cV94Y0lOZUhJZGMwLUhiLWVucDZnc2phTXhtaEF0dzU?oc=5",
-     "d": "2026-12-31 08:00",
-     "cat": "정책"
     }
    ],
    "eps": {
@@ -1704,10 +1711,18 @@
     }
    ],
    "eps": {
-    "up": 0,
+    "up": 1,
     "down": 0,
-    "n": 0,
-    "news": []
+    "n": 1,
+    "news": [
+     {
+      "t": "텍스트론, 4분기 이익 증가 전망…항공·방산 사업 성장세",
+      "src": "더페어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xYU9DMmRsc3l6VnVkTlBXYWxuaXhaeDRQdVVNM3VwMmZwU0xqS0tRbWFvaTVIVlJYLUdkb0FtUEUyTzdETENFWjI2MGRUVXNhZ21RaWF6allYLV9ScDVjQ21zR1lBX2U0UkNDUHFPbTbSAXRBVV95cUxQbnZJX0MyYkE5N0V5ZHdGNXBvOUpvR1BQZzIzSC1Kdmh1cFdkQ01KZEZ3N3pHWmpTZTdrSVMtZnVQeTVLN25HNGVIWm1iZzJlT05ELUMtcEJiZko4SUwxVTk2bk5SOU1nUzA1dV82MTdnR3BWZg?oc=5",
+      "d": "2027-01-01 00:00",
+      "dir": 1
+     }
+    ]
    }
   },
   {
@@ -2466,9 +2481,17 @@
    "policy": [],
    "eps": {
     "up": 0,
-    "down": 0,
-    "n": 0,
-    "news": []
+    "down": 1,
+    "n": 1,
+    "news": [
+     {
+      "t": "비트코인, 단기 상승에도 업계 주기적 침체 반영… 실적 전망 하향 조정 시점 주목",
+      "src": "민심뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52MGlhcWFzTTdPUjZuSmdBMFZfWUwxNlR5YnBXUllpcFpkNTlOTmpBQ1p2N3FIRF9uVk4xODFiYmNpZHB0SnhGZTkwcTJzdzdRdGZVZDFESDJEVVdndU9oR1VnYnNnNkhCZ0FNQ1Rn?oc=5",
+      "d": "2026-12-31 21:36",
+      "dir": -1
+     }
+    ]
    }
   }
  ],
@@ -2830,6 +2853,6 @@
     "n": 3
    }
   ],
-  "at": "2026-12-31 19:56"
+  "at": "2027-01-01 03:46"
  }
 }
