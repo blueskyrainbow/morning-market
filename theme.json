@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:43:27+09:00",
+ "updated": "2026-12-31T19:56:22+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,46 +214,46 @@
    },
    "policy": [
     {
-     "t": "한국장총, AI 정책에 장애인 인권기준 반영 촉구",
-     "src": "미디어생활",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lUFVxaVlvZWo0ME5SbnVhOUYtLXdhc1Q0LXJJdWRfSTd3Mk9wUWphVGVSbHl4Sm5MU2VDaG5mVFhUT0lRNmtXUGlvb1lrMFhjUGJwRzlsRVZ4dU5nM243SDdDNWswVDVOcllpaG5OQQ?oc=5",
-     "d": "2026-12-31 10:38",
-     "cat": "정책"
-    },
-    {
-     "t": "[AI·NET 임팩트 2026]정부 주도 실증 지원 다변화 필요…수요기반 사업화 전략 병행해야",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Hek5Gd1BLSVphb0gxdVhncDJ1YktQcTVfZmQ4cHRuNWdqR2hWYi0wb1VycWVpRFdBQjhRVzZzTm54eWY4ZVZ6WFlSNWdrQQ?oc=5",
-     "d": "2026-12-31 10:00",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[2027 새정책] 제조업 AI 자율화 본격 추진…국산 AI로봇 1400여대 공공부문 보급",
-     "src": "서울뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKSVFOT0lMZi1wUkNhYU9TT3VHdDFPMW1uZkFhWFg4Z05PaUR5eVRhUVhPY1Fid3RfM2lHbkZSS05EdUdfOW0zWEYwNWRCcUlwU3JPRG0zQUo4VWh1QmllRnYxMWlrY2RoaHNj?oc=5",
-     "d": "2026-12-31 10:00",
-     "cat": "정책"
-    },
-    {
-     "t": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다",
+     "t": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
      "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETElQMzN2SnVrRHRVOHh4clpuYmRTTVY1dWVXYklfVVRoNlhlVThvT25UWVpKMmNMZDZMMEsyT0M2aG01MEpqbDJ2VjJITGdDd1ZhSDNB?oc=5",
-     "d": "2026-12-31 09:40",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DTEROQ2ZkY3ZaNVpPclBOMTA3UGFKWUZYalk3d2tnZHExbE4tanRQb0pzUVRhaGRxNHB3QjlJT1NRcVdRWWJPZUlIdGxqQjZVUTBjOUNR?oc=5",
+     "d": "2026-12-31 17:51",
      "cat": "예산·지원"
     },
     {
-     "t": "\"AI, 사람이라면 처벌될 범죄도 규제가 없다\"-NYT 사설",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BdjhNOTEzVXBydnhmTDdtWGU0eE9QUTNfRDdmd2V6NlFDM0JNSW5PUGZQNmROSlo5Y2FVbWNCZXBIVTZFSmlsNWZmNXVGSGdMaWNRMmNsM0VYRVhyaEJ4b9IBeEFVX3lxTE5JYWU1UkN2bG5XWEtHSjJCbTJPUUFZSWhOMkRPMFlVTjRvV082amY3cVhWVzBVVk5GTUJHN0hDWDBXMG9HaG1saERJWFlFMDF1SldqSkphdFo4cW1Mdk9tS3RGc3VhbGlwN2JYdnVYQkp6YW1oRWYzNA?oc=5",
-     "d": "2026-12-31 07:50",
-     "cat": "규제·법안"
+     "t": "[초점] 행안부 인공지능정부실, 올해 5725억 원 발주",
+     "src": "컴퓨터월드",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rRDFoeHpBeEdhV0laMUR6RWhobEM3MHk1aHUtNmI2NFBFanJ6VW9mUmtRcFNZSTc2X0xmNEQ2dnRFekpZbGhrOG9TaXZ3TE5KYThIbFNIeVJfY2I0R29sNmNVdjRBOENBTmZWVg?oc=5",
+     "d": "2026-12-31 15:05",
+     "cat": "정부 전략"
     },
     {
-     "t": "채용 AI를 사서 쓰는 회사도 인공지능기본법의 사업자 책무를 질까",
-     "src": "사례뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WQUY0amstRFc0SEpvOE5sODNfaTdaTGg2N0VVUl91eFJtbXE1aEFVZFRBSWNhSEM4RFRqaklnQ1RGS1ZxcUI1U3pxNDljbUhNRVRZaU5XdjdmemIyZG1nS1E0eHI5MHdmYVpDZtIBb0FVX3lxTE1UTUZUd1luY09nNXl3ZFZ3VWlpZW5Da3VOSHRNcWJIU203X2hlQlZWWTBpNEk2ZDQxY2RrYWdHTjdfRDgxTGNVZGNldTZudHN6UDFUZWRiRmxhX0Jodm9VVWJDNzNJcTFwSFBKVy1jNA?oc=5",
-     "d": "2026-12-31 07:30",
-     "cat": "규제·법안"
+     "t": "AI 대재앙은 예고된 사고인가…냉전 핵위기에서 배우는 인공지능 안전 전략",
+     "src": "SDG뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10cHQ4aTRzOUktTzBQeHJHUE1xTDZWZ2VfMi1UaWFFZnJGbnFvQkg4OVM5MjdVU3hZVFRKNnRwS3RPaVozMmtmSFpjZkVaNlBQVjFfeXNReTg0RHFpcWE1Nm9kcEEtLUXSAWtBVV95cUxNbEtFWTRYaHNiTmM3RG12TDQycllpS3ctNnk5R1ZLX1IxbU1OdG9JRDFqRGpuaXZmN01jUm9vOUpkMXl3WXlhTUNidk5aOGFoYk1wOVpRTzdHVEsyTkFoTVRJYlAwR0Z3MlVTUQ?oc=5",
+     "d": "2026-12-31 14:04",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "새해 달라지는 정책 350건… 국내생산 세액공제·첨단산업 지원 확대",
+     "src": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mQmVuY2pFNHBKc21lQnhROGhzWVRLUW02ZzgxNnlKZURleXRrZkt3eW5GalR2Z1BCd2xHck1COUNIVjhBNzhCMkduOXEybFR2NERSWnlycnZyUEQ3Z191RzRJalB4RWJBOFE?oc=5",
+     "d": "2026-12-31 13:00",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "박연철 교수, ‘한의약산업 활성화 지원’ 복지부장관 표창 수상 > 뉴스",
+     "src": "한의신문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEcDNXa2l0MzB2bVRYY3F4Z0R6c0NvejFTX1EtM1d6ZG9lM1MxazZ3LVNuVHRrQ2NBc2hlUHRGOU5jRVB6SmNyd2NLZjV3anIxdUdmdzl1b1dlang0aEJmeDBTaTRJNHY5b3NlMUNuZ013QQ?oc=5",
+     "d": "2026-12-31 12:51",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "수원 청소년들, 인공지능(AI) 정책 만들어 수원시에 제안",
+     "src": "경기청소년신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGQUJMT1JHMXZJYjhJM19xd3RjeHRqZi1qdnluU3hMX1ZrWjFuSVB5enVSNGIzQTJDY3p3TDJMeVNwSlFsdlNQUEtqUFBtSEl1RjJ0ampWX20wdko5cThiOHdTX2RUUFA5?oc=5",
+     "d": "2026-12-31 11:45",
+     "cat": "정책"
     }
    ],
    "eps": {
@@ -508,6 +508,20 @@
    },
    "policy": [
     {
+     "t": "중고 장비 뜯어 부품 구하는 中 반도체…美 규제 임박에 '자립' 비상",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LWHA1QTVlU09Rc1RISm4zdkpfNUh2YkxTZFYwTWs4anRDZHBKa1BTQm52V1ctWERZT3BIRkpnNnVNRDR1N0pQWW5hb1hfbFo0TUt5cWo5dU91SGVv?oc=5",
+     "d": "2026-12-31 12:13",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "中, 美 반도체 규제에 단계적 보복 검토…\"초기엔 제한적 대응\"",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4a0tyOU1hMGtraHA0TWw3ekVoczlZUjdaSnV6TlN1ZF9LbFI4T1FtVFZVYy1oRDNoemxtbUJPa1JFZHdVcnI4LWlwek5SVF9sWmF0SWFYbFUwb2lXd3BSUUxKYWVFM3M?oc=5",
+     "d": "2026-12-31 11:33",
+     "cat": "규제·법안"
+    },
+    {
      "t": "中 \"美 반도체 규제, 기술 자립 계기\"…AI기업 국산칩 적용 확대",
      "src": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtU3FQbm9aQkVOcFdHdmVFYVNTUFBjakFWTUJNVm9reVlJNVc1UlpvMTIzUUhJaFpONmc1dlA4Z3QtbUtYWXVycnd5TFJSZTdPZVNKdUFRV0drWmpmazZZRDNyTWFkdDg?oc=5",
@@ -534,26 +548,12 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQWJFTEJRbFNFX0pFc2twOVViaGp2TUgyMVRGY1hWWFU2Vzczck1rM19NVXVZWkRyeUdtQkVyVGFTLVB2cV94Y0lOZUhJZGMwLUhiLWVucDZnc2phTXhtaEF0dzU?oc=5",
      "d": "2026-12-31 08:00",
      "cat": "정책"
-    },
-    {
-     "t": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에",
-     "src": "딜사이트",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ1RQRUs3cjMzZFJKS0VwX1kzUGZkT1lSbW1GT3JTbFh4bHZia2xydExEUkVGQWtNNUloYnJldlphNVNOLVhzSnVNY1F3Vnc?oc=5",
-     "d": "2026-12-31 08:00",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "산은, AI·반도체 등에 4조원 특별자금…지역 성장도 지원",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZzBJRnpfQ0ktQmhCQTU1aHhKWHFZRzhkbTBqV0NRUEtlbTdhQ2dXWHdtc0JJYzhNd0VVcTFQVEpsdzMzdmdxczk2cFgzMTdqNTRxRzdoM3d0WlnSAWBBVV95cUxNX2JZZmxJNzBXY2xqQW1wa1BCOVBCSDNRdVJOQ2VROVVZUU8zUUpkQV9mUGRSV1pzUWwxSFl6ZFhqdjJ0X1Nzc051R2U2Mlp1SDhOSHAycGtsaXpXWnNTbzQ?oc=5",
-     "d": "2026-12-30 17:18",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
     "up": 0,
     "down": 3,
-    "n": 4,
+    "n": 5,
     "news": [
      {
       "t": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
@@ -835,19 +835,12 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mWGt5QzVlZmswR0wtQWhHUW9fLXY5ejEzU1k3TG94bmZmSmZndWktaXBYdnlBZlZDVmlkVHZjeVNkNDFDMU10eUVTWmtZRVF3Mm9SNzNyQ2dKQ2VzMW9tWmNrZkxyb1hRYk8xbWRB?oc=5",
      "d": "2026-12-28 15:56",
      "cat": "정부 전략"
-    },
-    {
-     "t": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
-     "src": "에너지플랫폼뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2WnRrZlRIVWlSb2pEVmw4U2pRYThmdVZUNnVORnFmUWNEYzlySDdzSy1DZ3ZIdUdNQmsweTNqdFVhMGJIR25vTWFzUDJSaFR6YlI5Y1ZybEc1MUVLdHhIbHh0ZWhrcThmWEQ3dNIBcEFVX3lxTE1BdnUxX3ZrcFEzaEhCczQzMnNrb1dJVkU5SXNQX1k4djVneGdGUVltYzFqcVJkaUNYdThDVWEzT2xKWHZCZnc2UGtQbVgxQVQyYUhMNTdkQjVBcXZ4ZjhyaVdXSTBwR0V4UU5KWnJueGk?oc=5",
-     "d": "2026-12-24 15:11",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 1,
+    "n": 0,
     "news": []
    }
   },
@@ -1668,6 +1661,13 @@
    },
    "policy": [
     {
+     "t": "메인비즈협회 지원 11개사, 사업재편계획 승인",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XMDlaU0F1a0puSGYxcHRVZjZPeGlub1pDZkFXNzlYendCS2xPUDBud3hrZ1dWZ1dUc2hpNXJ1dVNtaW1iVFBWSjJkeEg2OWM0SWFRY0VaU2txUWprRURWdEdjdno?oc=5",
+     "d": "2026-12-31 14:27",
+     "cat": "예산·지원"
+    },
+    {
      "t": "국민성장펀드, 우주항공·양자산업 지원 확대…드론·위성산업 투자 기회 넓어진다",
      "src": "드론매거진 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDc1VyN1RLYllVRkUybGdfU2ZKUllGa1FrM21iVy02WHhiX2xyVkViSUxZZWJGSndNaXIxMWt2RldQQ0wtWGY4N1MxNEtlVC0tU2dDWXpYZ1M3SjBBbkhNS19iQUw?oc=5",
@@ -1698,31 +1698,16 @@
     {
      "t": "국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 늘려",
      "src": "매일경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMHBidFlwTUtVWnN1Y04xNkE3cEVER2dQNVNPeGsyd3k2UmEyUXJLYWo4QjRtTmNkUk81aExSRkhCRXhVdDlvWnBmcGlTYUhZQjJmRGZmT3VzMFBvUmFQUHM1bTlKTVh1MGt3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oV1JDQzFrTGxaNE9wSGxUb1NEY2VCSnRYcms5T3I3VGhzNHBNWHJOY1ZlMkwzWkFqVkZtTVBQcEhrdzJReEJXQXZYMXhmcWRSOGRaeEVHZmxrU2V0dVRyZ2tPeXpXdWlN?oc=5",
      "d": "2026-12-29 17:03",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "국민성장펀드, 우주항공·양자산업까지 지원…내년 40조원 조성",
-     "src": "헬스케어N",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUl9fMEhDa3hjN1M0cFptODlObmlyMkEwWlBTUXFFOEluelo3Vk0zRmdnZWxxNlJ3dWhLa2txaEd0a0pDTkNTLVE1VW1GS01SWFJPVVREV1pMbElXeXpmNl8tRDZtX29nUmNvdUU4ZHVnUkhS?oc=5",
-     "d": "2026-12-29 16:58",
      "cat": "예산·지원"
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 0,
     "down": 0,
-    "n": 2,
-    "news": [
-     {
-      "t": "에이치브이엠, 연간 매출 전망 5% 상향..올해 1250억원 예상",
-      "src": "한국정경신문",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lMHZPNTlBVFJ0VERidVV4bGhMN3ViUzVmMko2WkoyTEpNemlzXzdOUzhPcWRGT3NTYkpIS3pTVGh1VDdTOTdsckFFdS1Lc2JQLWc?oc=5",
-      "d": "2026-12-28 13:46",
-      "dir": 1
-     }
-    ]
+    "n": 0,
+    "news": []
    }
   },
   {
@@ -1962,52 +1947,52 @@
    },
    "policy": [
     {
+     "t": "[격변의 K-제약바이오, 2026 결산] 수출·신약 규제 문턱 낮췄지만…세제 빠진 CDMO법 '반쪽'",
+     "src": "딜사이트",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9scFVhV3VKWmROSno0eWpsS19XQ3hlN194SE9ZQ3hJbGFwNUtyRkhaTUpFeENmWnBSWUI4cGRkUWxyY2RKX0hMVzVzbGFJVVE?oc=5",
+     "d": "2026-12-31 17:00",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "신약 개발에 3886억원 신규 투자…바이오 정책펀드 1조원 조성 눈앞",
+     "src": "직썰",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZUhBcmtiOHBwdUsybXdrUlNiQ3o1Um5mVEdzMW82VHIyYkQ5dEZLT0tEVEVTU2J6T0NVcWF0SjVvaHhfOERPOEdEOHJwUExkZElNVEI2MnFBSGF2ZGVLQ2dCUFUxRDBH0gFsQVVfeXFMT2ZITlFTVnBuSGtLVjR3M0VoSmMySEVWTnZuRGlqTUw2M0V0enV6NXR3QmRNb3dBMmRXeDZRcG5ucTdlUzJDc1N2aDJ3c1VMQ01HRmwxUHEtTTljUXM0Ml9uM1E3WG1kWFJfZGhj?oc=5",
+     "d": "2026-12-31 14:05",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "신약 개발 자금난 뚫는다…정부, 정책펀드 3886억 가동",
+     "src": "청년의사",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQWZxSFFUVmFxQjdzRUxiZzhaV3A0MUswU2d0LWJKLTFZWl9MNGNJRDNiLUItRHIwckhiaGd4dV9FbHVvWmdmZTdUU05RbDh0UmNtS2pMR0QtYVg0NkpIWmpSZDNpR1R4M1lxSEtBNVTSAXRBVV95cUxQcDhILUNKRVNCLWhsRTVZUzNMRHlNNGtZc2FPREJYY25SdThONXFWMnhWcEpjWjNURVFRMGFkaGFZbUNXMVYxNG11YWxUNVpxX1lnSGFDLWdkYjdjYUp6MnBhSWZwQk80T184a0w5X01kd29WaA?oc=5",
+     "d": "2026-12-31 13:17",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "복지부, 제약바이오 육성에 3886억원 푼다…1조원 정책금융 시대 눈앞",
+     "src": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVUFzNGxmT2xHbDZ0OE5wLUhtMnZwN3o0UkpUVWt3ZnJraGhJekhxQnZ6NGtwc202cEJGaDlvanFjaDJ0cDZMVTRvbEVka3hrdDJzYmpYT2xmaHlXdWxrU2t4V1Z2U1A2WHVjWmhHREQ?oc=5",
+     "d": "2026-12-31 13:10",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "유망 제약바이오 기업 투자 정책펀드 내년 1월 누적 1조원 돌파",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FYmFQczR4eTUxcTAtNzgyQ2hwV09CZlc5aVRHU1pHNjJSTlZuVkdpWG1kejRCZFBkZDlyQ1lCWkZXNlRucGhGVV9hb3Z1S2FXS0g3ei1LekEyNG_SAWBBVV95cUxNUUFKUnlGdGQ2ZmtzU0gtSWM0MG1URU1MUVV4TU0wc0syeVJITVgtOWxuOFhzMGRXTk1VQ0tQa051WWk5dmNKclk4X0hsRG9uMHlKaHlWMVVmNkpBTUNGYVU?oc=5",
+     "d": "2026-12-31 11:36",
+     "cat": "예산·지원"
+    },
+    {
      "t": "제약바이오 '1조 메가펀드' 조성 눈앞…임상 3상에 2000억",
      "src": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcHNVVmdJc2RyTFh5STBzSHFueGZOZTJwdUd2WlpjclpmSU5lbmZ0VlZzUE1qT0wxVmZJbTNUdEhsb2hERWV2V3BaZHhyTFVLOWtlUk9DU2dSNmdK?oc=5",
      "d": "2026-12-31 11:28",
      "cat": "예산·지원"
-    },
-    {
-     "t": "K-바이오 1조 원 메가펀드 가시화…신약 개발 전주기 투자 본격화",
-     "src": "후생신보",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9sT1RCSlp3RkhUUkdfR0hZQk1NVWFxTGlWczB0OEpZTXplZnZveDJhdU5nLXJsX0RudmdWcnZwRFFPdndT?oc=5",
-     "d": "2026-12-31 11:01",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "국내 제약바이오 기업 전주기 지원 '1조원 메가펀드' 조성",
-     "src": "의협신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16N2pBT1F1QWR1QnNKbHZwQXVMM1pMbHA0ZVp3aDJsSXVrUGs2ZmdhSE1nYzBZME9DbEh2dlZCUzBtZ0JDdVNpY0l4djgwd1QyNkRNOFpuOFV2YmpVX3p5VWVBRWhpNXdaYkF0UXZUek9NQQ?oc=5",
-     "d": "2026-12-31 10:54",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "바이오 정책펀드 1조 눈앞⋯임상 3상에 2000억 투입",
-     "src": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EYnU4OVdyWVVpd2llb3c3aDVsNFlINGZMcFoxYlNGZldTZUZLYWlGNGd3T1d4c3FvaXZjY0wxR1IwLXo1ZEZtRkJwcmhoYTY4UmtSag?oc=5",
-     "d": "2026-12-31 10:42",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "562억 투입 보건의료 R&D 116개 과제 공모…신약개발·CRDMO 집중지원",
-     "src": "약사공론",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpN0d0dWFyYlJDaWs3clhCcmtKTzc5WDF0WDJqckN5Tk9LXzlXTnBLcmVKS2ljS2F2LU5ubWJVSlozWWswMWlqSFRKdHk4ZWE4V3czNDNXdXRMYkdFdUFiUUt5NWNvOXRqbG14cg?oc=5",
-     "d": "2026-12-30 15:44",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[2026 결산] 약가개편ㆍCSO 규제 ‘칼바람’ 속 신약 수출 ‘훈풍’",
-     "src": "메디소비자뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12UHpNYXJSbTdnOW9ERlpsTmhjNl9SNklLYllYSGVMcms1bmJ3N0thaW1TRVROMThhY3YyTEZxeDJoQ0xPZGxSY1FlTE93OGIyaVJHQ1pObDlIbWNDZVpyYVVvODVwZGRUSkJjZGNHckdqUdIBdkFVX3lxTE8zYWhhSF82OVdnSE05UHpnNWwtZ1g3UGRwVzlxRXpSbEFGQkFfcE1jYnJGUk9VbDB2TkV6TGJXMHMzT1lfalBmQS1OZ2RiSkM3ZGdRX1d6cUJKbVlTdkpjZmxEeFplWDZEdjQzWWpUNjFONDkxMXc?oc=5",
-     "d": "2026-12-30 05:18",
-     "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 1,
     "down": 0,
-    "n": 6,
+    "n": 3,
     "news": [
      {
       "t": "티씨케이, 실적 우상향에도 낸드·중국 리스크 우려",
@@ -2845,6 +2830,6 @@
     "n": 3
    }
   ],
-  "at": "2026-12-31 11:43"
+  "at": "2026-12-31 19:56"
  }
 }
