@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:20:54+09:00",
+ "updated": "2027-01-02T02:25:59+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,17 +214,38 @@
    },
    "policy": [
     {
-     "t": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
-     "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
-     "d": "2027-01-01 15:45",
+     "t": "채용 AI를 사서 쓰는 회사도 인공지능기본법의 사업자 책무를 질까",
+     "src": "사례뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WQUY0amstRFc0SEpvOE5sODNfaTdaTGg2N0VVUl91eFJtbXE1aEFVZFRBSWNhSEM4RFRqaklnQ1RGS1ZxcUI1U3pxNDljbUhNRVRZaU5XdjdmemIyZG1nS1E0eHI5MHdmYVpDZtIBb0FVX3lxTE1UTUZUd1luY09nNXl3ZFZ3VWlpZW5Da3VOSHRNcWJIU203X2hlQlZWWTBpNEk2ZDQxY2RrYWdHTjdfRDgxTGNVZGNldTZudHN6UDFUZWRiRmxhX0Jodm9VVWJDNzNJcTFwSFBKVy1jNA?oc=5",
+     "d": "2027-01-02 00:07",
      "cat": "규제·법안"
     },
     {
-     "t": "내년 3월 AI 데이터센터 특별법 시행…인허가·전력 규제 완화",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95MmtoU3BnLU9uVWd2d0lTUXZFeWQyRmZnaklpLTB4MzhzSGQ0dGdNdXlaN2ZyNXdPaGx3VEdEV2pVZzFrSngzbDJzRkRBWFhNa092ajM2SkJvb2F4emJYX2FMLXFZeWvSAWxBVV95cUxNejVMUHljREZqaUNfamdaQ0lEVk5QX1BzUE8zSERLRXotaU5kQlA3eU1MWnJ2NWZIdTByajM5UnRfbHRnMi1qRXhRS0xQUnF4eVl6Z1EySHUtNzRNUWVQT0xTTEhuYm4wNVhxTVE?oc=5",
-     "d": "2027-01-01 04:21",
+     "t": "중국, AI 통제불능 막는다…‘AI 강제 폐기’까지 법제화",
+     "src": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZnRiSFBnQ19NTXAyMkY3WkQxQThOa2ZrVnUzR0xYMmlnOEZ3MWJNaHNPLVBGZUF0SHQwWTVaYmpfaXNwT1FCVWlGYU5Db0ZmUzVGOVNGZmtxQVRWMlpGQUlhQnA?oc=5",
+     "d": "2027-01-01 21:47",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
+     "d": "2027-01-01 21:03",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "중국, AI 통제권 강화하는 기본법 추진…해외 기술 봉쇄에 보복 근거 마련",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBncVJtOTJxRHpFWlZtTGtJN1R0clB5MzNhYnFRc3lscEtVanN5bXFCeWZoSGp5dkl5VzBjLWhpYzUtZ0UxdERhejdxX3BkUng2WmZRNjkyLWg4dDROLWdkS09Iby16ZFE?oc=5",
+     "d": "2027-01-01 20:38",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
+     "src": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
+     "d": "2027-01-01 14:44",
      "cat": "규제·법안"
     },
     {
@@ -233,46 +254,18 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUlGVzVTVXpncDBqX25qbkVlU3RxWkxpbHE1V2E5OGtKbHJRRi01alo4R1VvRkZxeTVuVlpKV3FVTzN4VE93bXZ2XzJWdDUxYmticEdQV3lFQ1BPVC1VXy1qUzZYWEVZcXA0T3pxbk91MDZkREZoVkF3TXp6TUF1SkpUbG13YjUzMDVyQk5sMy0?oc=5",
      "d": "2027-01-01 01:50",
      "cat": "예산·지원"
-    },
-    {
-     "t": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
-     "src": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
-     "d": "2026-12-31 18:48",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DTEROQ2ZkY3ZaNVpPclBOMTA3UGFKWUZYalk3d2tnZHExbE4tanRQb0pzUVRhaGRxNHB3QjlJT1NRcVdRWWJPZUlIdGxqQjZVUTBjOUNR?oc=5",
-     "d": "2026-12-31 17:51",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "\"인공지능, 기존 암호체계를 위협한다\"…美 국가안보국 등 5개 기관, 양자내성암호 전환 긴급 촉구",
-     "src": "인공지능신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LaXh5WnB2WGJaOTd0XzYwd3BiOExvUEdvU05XaVZYVU1XbXhlVUVvME1wdXdUSlBQelIyR29xOFNxUDdOMUstR3ZkVHltZTRaX0stZjFOMU9Ba2ZvYUYtWmlpWVJRUDQ?oc=5",
-     "d": "2026-12-31 17:39",
-     "cat": "정부 전략"
     }
    ],
    "eps": {
-    "up": 2,
+    "up": 1,
     "down": 0,
-    "n": 2,
+    "n": 1,
     "news": [
      {
       "t": "매출 전망 상향 조정이 스노우플레이크(SNOW) 투자자들에게 어떤 조치를 요구할까?",
       "src": "Simply Wall St",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVNuY1JvaHVpWEU1YXJUa3VfcDl0dkJRRHBVeHFoSkR1QXNpUGRoYjZrbUlMRV9FZWZxcjd6NWo0NkI5T3BQb3c3eWtTZVF6bWtaOEsyQjZvVVJiOTNVbnNBbW5xSjBHMUxYZVZBOEU3ckRsVlEzNlVLOFlWZ1lRTllZcVVUaXFOZURZMFZn0gGTAUFVX3lxTE5YQWk0YlBBR3UwRmtXLXltRTBBZjYtQ0g2ZE9ZWDhmMmpUX3IzUjdhRS1SUnZYd1ktenU3Z3V5bDlqNGZyeWhUelc0bWRhUEJETGVBb3BmZFV3ekN6WGRXSFJWVnY0TF9sYXJWSGw5ZVpyYnpacXhMNGI3LXhNNk9UQUhYd2NhQ0pGaEE2WmRCdEdNQQ?oc=5",
       "d": "2026-12-31 15:09",
-      "dir": 1
-     },
-     {
-      "t": "경상이익 2.6배 상향 조정인데 시가총액은 겨우 16억 엔! 에이아이(4388)는 '음성 AI의 잠자는 원석'인가, 아니면 최종 이익 67% 감소가 가리키는 위험한 함정인가｜日本個別株デューデリジェンスセンター",
-      "src": "note",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMEpiampETENubUpmUmtEMFpqNVp1TmxRUk1PYldNTkQtNi03bkZuQ3o2emhXb1E4N3hldk1uUWV0Ym1zRm1tSGNRTHlvQUpiaEtPRU1qM3oyMGhWY2tkSFZxZw?oc=5",
-      "d": "2026-12-25 22:00",
       "dir": 1
      }
     ]
@@ -515,18 +508,18 @@
    },
    "policy": [
     {
-     "t": "쿠바 공습보다 오래갈 美반도체 규제…중국의 카드는[주末머니]",
-     "src": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oSHBQbUtoR2FYcFBDeVpiRElxWGNjUzBWTVRoYjc5eS00TWM2VmFkajdOQUZldER6VEtONFdKNU1UYnFtVXNWNlA5ajBSaGR5Ql9mZmdoS2FHMWRDWlFhdEV3?oc=5",
-     "d": "2027-01-01 15:47",
+     "t": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
+     "src": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZVMxWi1Tdzkxd21DZW55VmZkS2liNGRDTEs1ZVJXcUFvTHR4VTExQ2dZR2hsQTE3NG5HMXhSLWx5Z1E0N0dSRUZmTUNjcFh4cGfSAVNBVV95cUxNaGdxQ3lCTk14cFVKaWduMXBFSzJ6TGpBQ2pFMDN4RUdwNnZpSmFLaEpKY05za3dpZzZ6N0EzMGVUVU9RcDJ2VWRWQkpLZUlST1RSWQ?oc=5",
+     "d": "2027-01-01 21:44",
      "cat": "규제·법안"
     },
     {
-     "t": "김민석 “반도체 추가 세수, 국민께 돌려드릴 것…정부와 적극 협의”",
-     "src": "문화일보",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IWmFoSFlTc2pwLUFtbW5nYzFncTB3M18tMW1ucUQyWWtGbXNBaXRSY0VEcU01a3E2LWtSMkFGOUZzVXFpTDBtM0J5WjRwUWZj?oc=5",
-     "d": "2027-01-01 15:02",
-     "cat": "정부 전략"
+     "t": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박",
+     "src": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
+     "d": "2027-01-01 17:20",
+     "cat": "관세·통제"
     },
     {
      "t": "美 반도체 규제에 中 보복 카드?…삼전·닉스 '초긴장'",
@@ -560,7 +553,7 @@
    "eps": {
     "up": 0,
     "down": 3,
-    "n": 5,
+    "n": 3,
     "news": [
      {
       "t": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
@@ -822,6 +815,34 @@
     "a50_5": 78
    },
    "policy": [
+    {
+     "t": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+     "src": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwRjh3eTFRdXpsOElSdmdWS3FrX19RQmhpUkZfNWpaNUp2dDk5TzN0X0ducTl4LXNpSWhOX0hxMEJBV1VmRkpzTS1XT29SM1hHUDNDRGYtd3pNQ01fMUlXcnd1RTV1UQ?oc=5",
+     "d": "2027-01-02 00:00",
+     "cat": "정책"
+    },
+    {
+     "t": "[2027 신년 원자력 기획] 美 텍사스 데이터센터에 130GW 이상 전력 필요… AI 시대, 전력이 곧 국가경쟁력이다",
+     "src": "독립신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VSVFsTTAzazRWejJrT0dKeGRWa015Q2RPTkM0NGJmcFBTSDdxaUlkU0xTZm1kRDVKckwzZllOQWNEQnVwd2YzTVRrYXdlYkQ0Q3VDOV9aS3VjM1NfLUo5QTBtUGhDOEhRaGVV?oc=5",
+     "d": "2027-01-01 23:16",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "[2027 신년 원자력 기획] 독일, 탈원전은 깔끔하게 끝냈는데 왜 국가 활력과 산업경쟁력은 떨어지는가… 대한민국이 얻어야 할 교훈",
+     "src": "독립신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSnRMYmxBYmxHOExLVHdxc2RTbEY1SDg4dmd2Y0JLM2NDLXdLRGJsdXZrYjZnNG5lWDBHWEs2dDZFNkc3MDAyUTdTSGFNdktBUGlMWU54UFQzSS12dXNIZ3duQlJNa1pRb1ZJ?oc=5",
+     "d": "2027-01-01 21:03",
+     "cat": "정부 전략"
+    },
+    {
+     "t": "[데이터센터 REPORT ⑩] AI와 전력의 전쟁… 데이터센터가 대한민국 에너지 정책을 바꾼다",
+     "src": "https://www.climatepol.com/",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTMlAwOWhISDl4elV0ZW1fZE5OZDFxTGFQQVBBVmlaVUgwblJkcVliSG9qM1J4NDkzSTF2Y3pva0xpVEhzRVhVNUN5ZF92Y25NTDVQd2I3UlRhVzNRQTUtZHBYNlZIMW50azBFLQ?oc=5",
+     "d": "2027-01-01 18:41",
+     "cat": "정책"
+    },
     {
      "t": "[정책 비평] 햇빛과 바람으로 대한민국의 에너지 안보를 책임질 수 있는가",
      "src": "독립신문",
@@ -1124,18 +1145,10 @@
     }
    ],
    "eps": {
-    "up": 1,
+    "up": 0,
     "down": 0,
-    "n": 5,
-    "news": [
-     {
-      "t": "AEVEX, 해양 방산 기업 인수로 2026년 매출 전망치 상향",
-      "src": "데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWlNLLUpiWTI4TkRDdUNLX0RyX0lfdjA4bGZGXzhwd3REX0Myb1B0ZFc0Z1cwX3RGSUE2T1ZzOExCajVvSzlOenhUYlIxNjZHdzFfYmxVQlB6SGIwWnFEUDZPN2dhVDVwNkRRaWdfQ19iZkk?oc=5",
-      "d": "2026-12-29 10:27",
-      "dir": 1
-     }
-    ]
+    "n": 6,
+    "news": []
    }
   },
   {
@@ -1993,7 +2006,7 @@
      "t": "[격변의 K-제약바이오, 2026 결산] 수출·신약 규제 문턱 낮췄지만…세제 빠진 CDMO법 '반쪽'",
      "src": "딜사이트",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9scFVhV3VKWmROSno0eWpsS19XQ3hlN194SE9ZQ3hJbGFwNUtyRkhaTUpFeENmWnBSWUI4cGRkUWxyY2RKX0hMVzVzbGFJVVE?oc=5",
-     "d": "2026-12-31 17:00",
+     "d": "2026-12-31 17:47",
      "cat": "규제·법안"
     },
     {
@@ -2852,6 +2865,6 @@
     "n": 3
    }
   ],
-  "at": "2027-01-01 17:20"
+  "at": "2027-01-02 02:25"
  }
 }
