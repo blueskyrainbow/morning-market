@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:25:59+09:00",
+ "updated": "2027-01-02T08:39:07+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,20 @@
    },
    "policy": [
     {
+     "t": "미국 차기 하원의장, 첨단 AI 개발 일시 중단 요구…빅테크 규제 강화 예고",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZHROUTJ4Y0RfTWF3Rjl6REVyUXpacWZmZ25sMW55WTVxYzFOZGQwTEhVLXcyZkdQU1RDR1JxVzQxWmlGRjU0NTIxSWdOTWdYTERXa1lOdzZoRHowQnVSSDU3eG5RTFk?oc=5",
+     "d": "2027-01-02 08:01",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "美 뉴욕주, AI 규제 강화…중대 안전사고 발생 시 72시간 내 신고 의무화",
+     "src": "블루밍비트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QYy11c3g2WVFqRTM1LVhoMlZNcWFPNG5RUFp0Yk84aHRvRzVkZklsT3IyeUFScFktU3FyNDJPTEo2dktUbUZEclMwNVU3aGRR?oc=5",
+     "d": "2027-01-02 03:22",
+     "cat": "규제·법안"
+    },
+    {
      "t": "채용 AI를 사서 쓰는 회사도 인공지능기본법의 사업자 책무를 질까",
      "src": "사례뉴스",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WQUY0amstRFc0SEpvOE5sODNfaTdaTGg2N0VVUl91eFJtbXE1aEFVZFRBSWNhSEM4RFRqaklnQ1RGS1ZxcUI1U3pxNDljbUhNRVRZaU5XdjdmemIyZG1nS1E0eHI5MHdmYVpDZtIBb0FVX3lxTE1UTUZUd1luY09nNXl3ZFZ3VWlpZW5Da3VOSHRNcWJIU203X2hlQlZWWTBpNEk2ZDQxY2RrYWdHTjdfRDgxTGNVZGNldTZudHN6UDFUZWRiRmxhX0Jodm9VVWJDNzNJcTFwSFBKVy1jNA?oc=5",
@@ -240,20 +254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBncVJtOTJxRHpFWlZtTGtJN1R0clB5MzNhYnFRc3lscEtVanN5bXFCeWZoSGp5dkl5VzBjLWhpYzUtZ0UxdERhejdxX3BkUng2WmZRNjkyLWg4dDROLWdkS09Iby16ZFE?oc=5",
      "d": "2027-01-01 20:38",
      "cat": "규제·법안"
-    },
-    {
-     "t": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
-     "src": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZmk0ZWpHakhBbi1PSGdkWVpWNmVEcDczOWt1UDl5Q3VrNVZHSkRGVVBtWkFJRmRPVHVUdUsza2ZYUnJpMkhtdldvbEsyQzd0alhiaEp4ZFpWSVNxbGNFNUtvS2ZUbHhtQng4?oc=5",
-     "d": "2027-01-01 14:44",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "한국, 피지컬 AI 육성과 프런티어 AI 개발 추진",
-     "src": "Unite.AI",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUlGVzVTVXpncDBqX25qbkVlU3RxWkxpbHE1V2E5OGtKbHJRRi01alo4R1VvRkZxeTVuVlpKV3FVTzN4VE93bXZ2XzJWdDUxYmticEdQV3lFQ1BPVC1VXy1qUzZYWEVZcXA0T3pxbk91MDZkREZoVkF3TXp6TUF1SkpUbG13YjUzMDVyQk5sMy0?oc=5",
-     "d": "2027-01-01 01:50",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -515,6 +515,13 @@
      "cat": "규제·법안"
     },
     {
+     "t": "美 규제 임박했는데…中 반도체, 외국산 장비·인력 의존 여전",
+     "src": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wVkxfdm1Mb25Ib3pjUnd3TXRQbEdTek40TUdSVEh0eTVEYU5la1ozdzAteG41d0tuOGhpbGx3Ym1SR2Y0WG1rdzdaZmZJSHpUZWfSAVNBVV95cUxNeko3azZaZUJkd1dKOVlHSUFUdjVQYkFwQ21HRlRDZzN0TlN6WUREaVlmN2V4MGtWaGs2TmtyQ05xWDN3eEJNeUYteDgtZFhibHI3WQ?oc=5",
+     "d": "2027-01-01 21:43",
+     "cat": "규제·법안"
+    },
+    {
      "t": "작년 수출 역대 최대 1조1931억 달러…더 깊어진 반도체 쏠림, 트럼프는 관세 압박",
      "src": "중앙일보",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xWk4xOGp4NHhJRXExcmtpeW53bENlTk95QldsSTVDQkZycGJsLWgwOGhYV1JabEJSbDIyTXc4RVJCMHNNd1JMbGx3YUtjZlFYYkVTLTVR?oc=5",
@@ -529,31 +536,24 @@
      "cat": "규제·법안"
     },
     {
-     "t": "[정인호 객원기자칼럼] ‘반도체’ 여전히 의존...신년 경제 정책 방향은",
+     "t": "용인 반도체 36.8㎞ 물길 열렸다…이상일, 정부에 2단계 속도전 주문",
      "src": "주간한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jdjJ2cUNHbVlzSFV5cWlMYi1JaXdEbVotTGFsV0R3MDNvWmpMODJmRnRncTRUUFVaX1FtYWowUVFNVkVJS0tfMzFNdWRGcHhPZnZadE1OSzJTc3E5VW1lS3ZRdl81cF9XaXpmT2t0UWfSAXRBVV95cUxQV2llR0c3d3BCOFhRME9VRWNBNmlfMnhtQUtxajBwcXZNV1VGcHF1RG1OeEFiMWFueXRRbjBwRTUtSDBmMXFKTXBRZlZaSEJFMFAwdG84bkQ3NHk4WDl0cFhya0pVMGNwd1g0RENWaWh5d211bw?oc=5",
-     "d": "2027-01-01 07:30",
-     "cat": "정책"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eFJpa1dQSkg5V1RHeXN1cklQcDlSNG5NVmw5MFh1cXp1OU5iV0RfVUtWTDlPeWZmRmZrTUhkRXo0R0NDUjhDSGF5d1pscTVrbjU1bEJQVTduNE1KNkdmMHNmeU9TUjE2LW1US25fZ0LSAXRBVV95cUxNQk5JR3NNZFg1T2VPVFBTeDNlbExNQ2FDM0FXOHhIUnlLVGsyVE93dlJqSEMwVUcyU1dSYUVlRmlUTGMtWk5VcGwyOVBTMFl1OEd5bGhWdWxzWUg4clRDZEw1QzJsT2lIU3U0SkNOSlk3NUtHRA?oc=5",
+     "d": "2027-01-01 11:05",
+     "cat": "정부 전략"
     },
     {
-     "t": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳",
-     "src": "KBC광주방송",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZDM0N2RJc19uNzUyZmpaRlpWNFFfWGNMQU9zR0F5cnRyclh5ejRFSEJHb3pLZzlubUQ3UW1rOWcwS1FWTDZoTnVyaG1FNEkyQ0lyQlE0QkdDejg0NXg0MA?oc=5",
-     "d": "2026-12-31 22:47",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "\"중국 반도체, 해외장비 의존 여전\"...美 새 규제 임박",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SWkhmdTNSWktydFlpaUdkYmhiOHlwcmV5VjdTMUhBWkR2bGp4STFfNV9SNjBWeU1hMm9JUzJoMkp1Z2pyVVFORzhCV280Zjl4Wm9mdzlR?oc=5",
-     "d": "2026-12-31 17:22",
+     "t": "美 규제 앞둔 中 반도체, 외산 장비 의존 '여전'",
+     "src": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5NUljOE9vV3VZVGxnRE1YY1U0MDhpSHVSbUFLamRjbkREcU5hT0xZNVR4eFRhMzUwNGhqdTVWeEtnbHVZRU83blNnTEJ4aVZxTVhZWmt3T3ozLXNQQVBKT3FuNjVwOVVBMWxQdE5YTVHSAXRBVV95cUxNbWdfdENMcE1mLXo0ZTNaSFoycDRiZVRES1JiZDdIeUdvWnNOeTBJSmJBYnBsZm90bVYyNTF3VWFpZjFlcW05REEybXg0TEMwZ2ZVSFRWYVpUSlk4UFphUTllTEZDbjJrRzdIdmlWWUhCWW5hLQ?oc=5",
+     "d": "2027-01-01 09:16",
      "cat": "규제·법안"
     }
    ],
    "eps": {
     "up": 0,
     "down": 3,
-    "n": 3,
+    "n": 5,
     "news": [
      {
       "t": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
@@ -1102,6 +1102,13 @@
    },
    "policy": [
     {
+     "t": "中 로비안트 ‘로봇 두뇌’ 1.2조 유치… 韓 5년 예산 7배",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1h1UTBmSFBNTUNUSjBwRXFjQ1FIZENNaEZ4VU9DUUZZWDRCSXRsQ2lucHBDOUN6Z0p2TmM0NzhseG5QMFNVX0tfbEg5Z3R6dXJzcWNnNVdBM0Vfb0JSLWVNN3N6U1RGaVRldTVHTjFzX3VkalE3eTMxMXdlemZHck1idw?oc=5",
+     "d": "2027-01-02 06:08",
+     "cat": "예산·지원"
+    },
+    {
      "t": "'피지컬 AI 전략' BMW, 유럽 생산현장에 휴머노이드 로봇 도입",
      "src": "다나와 자동차",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CT3pqaEZhelB4TmFUV3AwbHVoNWxNOUh5WVUwX2Etb1hJdkNsc2ZPVmFFQUtwcy1VNGlwOEFBUHd5S0lqQmxwUHUzc2hwcUZ4YnJ6S2FuWjF5dmY2d1pLaUxxWnppSE5rX1hXV21BSmJrR2xNdG5RTg?oc=5",
@@ -1135,19 +1142,12 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcV9ySFcyVlhPcVh1NG5zalRuRG9RdHBmbnEtRXJ0QXNpLXVmbUpuSFVPMmtuVUowYWhjc3JQZUdCZTVqQXQxenZ5b2Zkb3JKRzdKdjNXak1vOE3SAWBBVV95cUxPRFNyTHFjU2gtUkYzSTZQclp3b2NDdGJGQWNDczJfRmhvZXZmVFlsOUhrSEQxemFzc2tzUTI1QlBXU082d0NoNlhBOUVmaFZWNHFLelNtdG42cjFIdTRvUEY?oc=5",
      "d": "2026-12-27 14:47",
      "cat": "예산·지원"
-    },
-    {
-     "t": "피지컬 AI 원년 앞두고 커지는 '로봇 공공구매·실증' 지원 목소리",
-     "src": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZDdfUlBSRXIzc0k3THpnS0Z6TmdmU0JFUTB4REZRZ3BSWXdpUGdVR2tya1J6MmJWSWgzOG5FYlZmVDRhYmFkNm9mdkROZ3prWW5tM0p1R1E0YzBWN0xsTjl1NUM?oc=5",
-     "d": "2026-12-27 00:54",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 6,
+    "n": 5,
     "news": []
    }
   },
@@ -1433,7 +1433,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 2,
+    "n": 3,
     "news": []
    }
   },
@@ -1702,37 +1702,30 @@
      "cat": "예산·지원"
     },
     {
+     "t": "국민성장펀드, 우주항공·양자까지 지원...첨단전략산업 14개로 확대",
+     "src": "www.ppss.kr",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QNzJseC1VSm1jS0VhZFJ1dTh4dnVoYWJKejZnLVM0ZWZkY216WXByYkV5QldqZDBsZ05adFNoanVEOGRzamtKQ25GQ2stUkFVejlxMFpZSV94Q3hFaTZHNUJodms?oc=5",
+     "d": "2026-12-29 22:52",
+     "cat": "예산·지원"
+    },
+    {
      "t": "국민성장펀드 지원 대상 확대…우주항공·양자산업 추가",
      "src": "포쓰저널",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIU3ZhRGRxU1AyMU44cEVtSEhkanhaOFFrejBxeHdVcVp6NGM2dVFuVlRlUnY0NlRSeDFob0ZuSHJ1VDNFc1p0b1U2UHYyaHpjOE8tenpwdzRnUGNSZHNQbDVuUVg?oc=5",
      "d": "2026-12-29 20:36",
      "cat": "예산·지원"
-    },
-    {
-     "t": "국민성장펀드, 우주항공·양자산업도 지원…14개 산업으로 늘려",
-     "src": "매일경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMHBidFlwTUtVWnN1Y04xNkE3cEVER2dQNVNPeGsyd3k2UmEyUXJLYWo4QjRtTmNkUk81aExSRkhCRXhVdDlvWnBmcGlTYUhZQjJmRGZmT3VzMFBvUmFQUHM1bTlKTVh1MGt3?oc=5",
-     "d": "2026-12-29 17:03",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
-    "up": 2,
+    "up": 1,
     "down": 0,
-    "n": 2,
+    "n": 1,
     "news": [
      {
       "t": "텍스트론, 4분기 이익 증가 전망…항공·방산 사업 성장세",
       "src": "더페어",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xYU9DMmRsc3l6VnVkTlBXYWxuaXhaeDRQdVVNM3VwMmZwU0xqS0tRbWFvaTVIVlJYLUdkb0FtUEUyTzdETENFWjI2MGRUVXNhZ21RaWF6allYLV9ScDVjQ21zR1lBX2U0UkNDUHFPbTbSAXRBVV95cUxQbnZJX0MyYkE5N0V5ZHdGNXBvOUpvR1BQZzIzSC1Kdmh1cFdkQ01KZEZ3N3pHWmpTZTdrSVMtZnVQeTVLN25HNGVIWm1iZzJlT05ELUMtcEJiZko4SUwxVTk2bk5SOU1nUzA1dV82MTdnR3BWZg?oc=5",
       "d": "2027-01-01 00:00",
-      "dir": 1
-     },
-     {
-      "t": "에이치브이엠, 연간 매출 전망 5% 상향..올해 1250억원 예상",
-      "src": "한국정경신문",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lMHZPNTlBVFJ0VERidVV4bGhMN3ViUzVmMko2WkoyTEpNemlzXzdOUzhPcWRGT3NTYkpIS3pTVGh1VDdTOTdsckFFdS1Lc2JQLWc?oc=5",
-      "d": "2026-12-28 13:46",
       "dir": 1
      }
     ]
@@ -2273,13 +2266,6 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41a09sVkZzcjNKWHVPNlhNaTdabFZ2VFVyMy1HY0FWUGxkRUJDZXljZ3o3SkNsZU8xWWpSbHk2OHhCR0xNcmotbDRNZTNmYkUwYURQZTNMSmhsdFVERXNUNm9hbFhnQUJhMFE?oc=5",
      "d": "2026-12-28 13:04",
      "cat": "규제·법안"
-    },
-    {
-     "t": "아직도 모호한 '에너지신산업'…37조 예산 중 사업화 0.3%뿐",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nV1lsX0dhM3VCalR6anBSWnAtdG9NbVNrXzd3VDdVb3huRkJwcFhQUVpmczRJRWY4NzBuMGlVT2QzZzBJMnJmUUlpQk90TV9jOFZ4blpGUVBnR0XSAWBBVV95cUxPN0owa2otZTlOUmFSWXZhdU9zbW5HMmhYZTV5SG5UV25wN1JOTWF3M3lNMkZ6RDNTNXg3TV9LU0I1eGpyVkhuQnlGZ0V2SVZWN0lpZFNWeGc5dElydnRaUWE?oc=5",
-     "d": "2026-12-26 08:13",
-     "cat": "예산·지원"
     }
    ],
    "eps": {
@@ -2865,6 +2851,6 @@
     "n": 3
    }
   ],
-  "at": "2027-01-02 02:25"
+  "at": "2027-01-02 08:39"
  }
 }
