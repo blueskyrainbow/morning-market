@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:51:26+09:00",
+ "updated": "2027-01-03T04:28:48+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,6 +214,20 @@
    },
    "policy": [
     {
+     "t": "김포시, 한국산업기술시험원과 AI 산업육성 협력…지역기업 기술지원 강화",
+     "src": "새한일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ON09GMHQxbFBrb0Y3U0dEWGJ0SVBtSUcyd0JHTG9YdzZGemFLTHgyQ0YwS0M1N3FkUFlCUDlqdEpvdHZsdXNOdUl2Qnp4WkhPb3dYRkh5MFhBX3ZQU0FiZkpQR2FoUdIBakFVX3lxTE82R1c1VU4wdk5ObEp0XzBZS0lCM050bUtEd3F2SG10V2dkRnZ1M3hTYk5YdFYxYlVfSldxbGg3RUEyUFNOWkRMRUtZS212QkRwdVdtQlU0NWNMVHFXVm0tNk0tNUdYTGdBd1E?oc=5",
+     "d": "2027-01-02 22:56",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "두 달 만에 이용자 50배…AI 비서 개발기업에 정부가 요구한 것은",
+     "src": "산학뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WZnlXZGJvNnhOaVJUeDBhMjZmcFo2anRXYjBYSFg5NUZZLWtJX21NWjM1QWtabGxUYWpfMDV3RHh0a1EtejVKbWRrd3hjSXdGcEExT0FpZ1RnYkhrVHFMazFRWm0zbUVRMXRv?oc=5",
+     "d": "2027-01-02 20:18",
+     "cat": "정부 전략"
+    },
+    {
      "t": "인공지능의 인간 통제권, 기술적 약속에서 법적 의무로...프런티어 AI 안전 규제의 새로운 국면",
      "src": "인공지능신문",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kNkFQeWwweGNFVnZqaEdLdml5WnYwS1FnRkZVS1d2RDBCUjlwRDhqc3RWNWdJWDVaTXJkcENMWkJ0WHJjOUNDNTdTdXpCUUdEU3dhTWRKN2M3OHphSDIzMXptT1Jta3c?oc=5",
@@ -239,20 +253,6 @@
      "src": "제민일보",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZHROUTJ4Y0RfTWF3Rjl6REVyUXpacWZmZ25sMW55WTVxYzFOZGQwTEhVLXcyZkdQU1RDR1JxVzQxWmlGRjU0NTIxSWdOTWdYTERXa1lOdzZoRHowQnVSSDU3eG5RTFk?oc=5",
      "d": "2027-01-02 08:01",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "채용 AI를 사서 쓰는 회사도 인공지능기본법의 사업자 책무를 질까",
-     "src": "사례뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WQUY0amstRFc0SEpvOE5sODNfaTdaTGg2N0VVUl91eFJtbXE1aEFVZFRBSWNhSEM4RFRqaklnQ1RGS1ZxcUI1U3pxNDljbUhNRVRZaU5XdjdmemIyZG1nS1E0eHI5MHdmYVpDZtIBb0FVX3lxTE1UTUZUd1luY09nNXl3ZFZ3VWlpZW5Da3VOSHRNcWJIU203X2hlQlZWWTBpNEk2ZDQxY2RrYWdHTjdfRDgxTGNVZGNldTZudHN6UDFUZWRiRmxhX0Jodm9VVWJDNzNJcTFwSFBKVy1jNA?oc=5",
-     "d": "2027-01-02 00:07",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "중국, AI 통제불능 막는다…‘AI 강제 폐기’까지 법제화",
-     "src": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZnRiSFBnQ19NTXAyMkY3WkQxQThOa2ZrVnUzR0xYMmlnOEZ3MWJNaHNPLVBGZUF0SHQwWTVaYmpfaXNwT1FCVWlGYU5Db0ZmUzVGOVNGZmtxQVRWMlpGQUlhQnA?oc=5",
-     "d": "2027-01-01 21:47",
      "cat": "규제·법안"
     }
    ],
@@ -529,18 +529,18 @@
      "cat": "예산·지원"
     },
     {
-     "t": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에 : 네이버 블로그",
-     "src": "Naver Blog",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0JXN09Nbi03UUZRb1VOSlhlUjdCb2JQZFlmdzN2SVQyRnU3YkFDNmhEOW9pVEpYNWsyb2laY3lNYnk4VWs1MzM2R05ZZGFoNEtFcERZd1hPWDFuUTZLZnNrVnVrdmpSR1cxU1ZVYUtNMlJqaTU2ejQyLUxaYzBTQW9tNUViZ0ZuMXplRzMxNA?oc=5",
-     "d": "2027-01-02 11:29",
-     "cat": "예산·지원"
-    },
-    {
      "t": "경기도의회 반도체산업 육성․지원 특별위원회 활동 개시 > 뉴스",
      "src": "더코리아",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03RHE1OE1iYlNmbXlYRS1OUTFnR0wzRWttZHlnZVJFdDdFVzdnRy1qMmZQWlVVaEo0Zll2MFRGak9uNEl4YXlNVUdIQQ?oc=5",
      "d": "2027-01-02 07:55",
      "cat": "예산·지원"
+    },
+    {
+     "t": "미국의 대중 반도체 규제, 법제화될 듯…무역 긴장 재고조 위험",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53bEpMa3JSRFNDWmZmNVg4WFlxZWo0WXhMTUEtNUM3VjU2Qi1qUXktWFZvR1BQWDBDcndyc1hoZWRvZUVFR2czb19FYndibmczWmttZEVGYmU5aFhhUlBkR0RVZWJ6by1LZ0dWVTZpUkNTS28xWm5V?oc=5",
+     "d": "2027-01-01 23:28",
+     "cat": "규제·법안"
     },
     {
      "t": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
@@ -553,7 +553,7 @@
    "eps": {
     "up": 0,
     "down": 3,
-    "n": 4,
+    "n": 5,
     "news": [
      {
       "t": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
@@ -816,10 +816,10 @@
    },
    "policy": [
     {
-     "t": "원전·전력망 등 AI 에너지 백년대계와 재정준칙 법제화로 미래 성장판 열고 ‘3고(高)’ 파고 넘어야",
-     "src": "한국시민기자협회 뉴스포털1",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CbHczdEtZai1FMk1YTmdYM3YzYUZ6anB1a1Z6WEU1RWVualNPMjJqY0pVLVYzTGtIRFEtMWEwTEd0ejZ3bWFWWjVSQldHVXRiR3Z1bDIwYjRZdXhlZUY5blc5emE2R0ZLM29RcGNRV2pGS03SAXdBVV95cUxPUUtHMTlaSHNva3JKU3FDWFpBVmZxOUVXZXBMVUNBSnJVSEFCNVZwTWxyQ2V6OEdGTkFxaGF6UVlpOXdsdVhnMmd5X09kZTNCbjMtREhwakczQzllckphakpjMGlSajh6QmtDNDl2d1FTN0lnbGNmbw?oc=5",
-     "d": "2027-01-02 10:32",
+     "t": "영국 80MW 인허가 공방·미국 엑스에너지 320MW 허가…소형원전 상용화 시험대",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDV4bzVJRFJGQ2t3STZUNm1tVm5Jb1FjM3Z5ZjhaQzJwMzNJdDAzZ05odkxydU5pRFNGaF9XVTVtQ0JQZmFxS2hKRERKU1Bpb1hrQWhXc1h0WVhMY2txZV9qM21HVE05VGxQTGxFV09SZml1RGVTVXNUS3g0Tk1HQ1lB?oc=5",
+     "d": "2027-01-03 02:50",
      "cat": "규제·법안"
     },
     {
@@ -1147,7 +1147,7 @@
    "eps": {
     "up": 0,
     "down": 0,
-    "n": 6,
+    "n": 5,
     "news": []
    }
   },
@@ -1390,7 +1390,7 @@
     {
      "t": "AI 해킹에 AI로 맞선다…국가 사이버 방어체계 재편",
      "src": "한스경제",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EZ2lGZW9VRWthTFBsck1ZR2lzVTc3OHE3dzFBQjZzekZxcnJQTkFxNVpkbkl0RmZJalpWQWdDbXZUVUREUDdhcjdQOGFkenlIQ3hSV0l4U3dOMkpJRDdXUzQ1SXVXbTMtY3E3VdIBb0FVX3lxTFBxUHQ2N2E5MTZQdDlQY25KdTlGbzZ2cEg5VTZpZS1FUTVmRkh0Si16SzdjMmxBdG5fdXRiQk9EblYwWHhZVDF6dlZwWDc5eWZwZjk1eFFCN29zZmJQWTFOUVZiaVVTWGdvX0FBMkpiSQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85MG5NRXdxR0NCb2JUM0w5OGxaVU9SRnZMdW9qRDhuMi1aMVlUUmYwbGEtX25SM2M5NDBTZ25yVDhBSUw4NGZ1YkhLRlZoekxmTExZV2M2bk9mZndXVDRia3ZiZ3o1Vk41ZDg00gFvQVVfeXFMUHFQdDY3YTkxNlB0OVBjbkp1OUZvNnZwSDlVNmllLUVRNWZGSHRKLXpLN2MybEF0bl91dGJCT0RuVjBYeFlUMXp2VnBYNzl5ZnBmOTV4UUI3b3NmYlBZMU5RVmJpVVNYZ29fQUEySmJJ?oc=5",
      "d": "2027-01-02 13:43",
      "cat": "정부 전략"
     },
@@ -1968,6 +1968,13 @@
    },
    "policy": [
     {
+     "t": "[신년기획] 제약·바이오 산업의 2027년 과제…약가 개편·연구개발·규제 대응",
+     "src": "메디포뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Nm8waENUZVlMMVJEcGM0ODM3cWxnT0s1anhkRVYxZUZXaHA0UzVuVXlldGliQl8wdC0wSy1LMXc5R1VsUl9MUktoTXZPalNGakluaDhKazhLdTYyczIxUHVocjE?oc=5",
+     "d": "2027-01-03 04:24",
+     "cat": "규제·법안"
+    },
+    {
      "t": "보건의료 R&D 예산 줄었지만…신약·재생의료 투자 26.2% 확대",
      "src": "메디컬투데이",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMlFFZXdHUXRGTXN5NHE3Rl95MUVOa2xic2haVnplRGZUT2Y1OVBvTEk2SllyblJjbDJQc0FscG4tUnhuVXhEcUs3bmJLRFF0UjROaXA0bVBleUw5ZGhkTVpKeUZJc25TSmpsTg?oc=5",
@@ -2000,13 +2007,6 @@
      "src": "의학신문",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EdWxpQnc4SzRfWjRHNUFuUWpQeDQ4eDBmM0s4WnFmZ3g4Ry1wMExoYnIzQ1F4OGIxQXRURnRWbkEzcjJxeFl4cGkyam1yRG5aNEVsS0lrdjVQUHllWVpfVFhfYlNmN1Fwdnc?oc=5",
      "d": "2027-01-01 00:03",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "신약 지원 '1조 메가펀드' 눈 앞…\"3상펀드 2천억 결성\"",
-     "src": "데일리팜",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZSEtHY3RkenpkSG51Z3BwMGMzaEZWTTViekdOZTd3dUhDc3dUcVJOcHZlUHNFRmZjdy1oNm4weG1zcDhsSDVRU1NObElGdkMx?oc=5",
-     "d": "2026-12-31 21:50",
      "cat": "예산·지원"
     }
    ],
@@ -2843,6 +2843,6 @@
     "n": 3
    }
   ],
-  "at": "2027-01-02 22:51"
+  "at": "2027-01-03 04:28"
  }
 }
