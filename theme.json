@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:39:07+09:00",
+ "updated": "2027-01-02T15:16:08+09:00",
  "bench": {
   "US": {
    "name": "S&P 500",
@@ -214,17 +214,31 @@
    },
    "policy": [
     {
+     "t": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
+     "d": "2027-01-02 14:03",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "미국 AI 안전규제 본격 시행…오픈AI·구글 등 중대 사고 72시간 내 신고 의무",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rTTNoTFlEMGhzejlsVXd5VlROV01oeFM3Y2JES2VTVUVOc0NFaVJYZ0pUbThOOFlWd0JGOXhJaTZQOC1IdnlFb3ZySmI3T1ZQeWpzcU5uaVhjNVR3b1ZKX0hSdVh1TEE?oc=5",
+     "d": "2027-01-02 09:23",
+     "cat": "규제·법안"
+    },
+    {
+     "t": "중국, AI법 초안 공개…위험 모델 차단·폐기 권한 명시",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdm0wcUo2S0s2eGtIZEhubkNwZ1NlZUg2aWtqOF9Zd1ZFTjhURHozR29zcGYtTU1JczE3TlM3SWM0LTlFRFdPQ0FCc281eURfT200SloyREdfc0xhZy1UVHFBc29FNk1kSDhiZFpNLWltX2xMNkVVUTJqMzJFQy05QQ?oc=5",
+     "d": "2027-01-02 08:54",
+     "cat": "규제·법안"
+    },
+    {
      "t": "미국 차기 하원의장, 첨단 AI 개발 일시 중단 요구…빅테크 규제 강화 예고",
      "src": "제민일보",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZHROUTJ4Y0RfTWF3Rjl6REVyUXpacWZmZ25sMW55WTVxYzFOZGQwTEhVLXcyZkdQU1RDR1JxVzQxWmlGRjU0NTIxSWdOTWdYTERXa1lOdzZoRHowQnVSSDU3eG5RTFk?oc=5",
      "d": "2027-01-02 08:01",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "美 뉴욕주, AI 규제 강화…중대 안전사고 발생 시 72시간 내 신고 의무화",
-     "src": "블루밍비트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QYy11c3g2WVFqRTM1LVhoMlZNcWFPNG5RUFp0Yk84aHRvRzVkZklsT3IyeUFScFktU3FyNDJPTEo2dktUbUZEclMwNVU3aGRR?oc=5",
-     "d": "2027-01-02 03:22",
      "cat": "규제·법안"
     },
     {
@@ -239,20 +253,6 @@
      "src": "포쓰저널",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZnRiSFBnQ19NTXAyMkY3WkQxQThOa2ZrVnUzR0xYMmlnOEZ3MWJNaHNPLVBGZUF0SHQwWTVaYmpfaXNwT1FCVWlGYU5Db0ZmUzVGOVNGZmtxQVRWMlpGQUlhQnA?oc=5",
      "d": "2027-01-01 21:47",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
-     "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
-     "d": "2027-01-01 21:03",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "중국, AI 통제권 강화하는 기본법 추진…해외 기술 봉쇄에 보복 근거 마련",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBncVJtOTJxRHpFWlZtTGtJN1R0clB5MzNhYnFRc3lscEtVanN5bXFCeWZoSGp5dkl5VzBjLWhpYzUtZ0UxdERhejdxX3BkUng2WmZRNjkyLWg4dDROLWdkS09Iby16ZFE?oc=5",
-     "d": "2027-01-01 20:38",
      "cat": "규제·법안"
     }
    ],
@@ -508,6 +508,20 @@
    },
    "policy": [
     {
+     "t": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNTJvNHRPOW0yS0ZZRE84Z2FscC11bDVqYzE1Rmk3V1NGeXpVNWNiaDdNcjdOcVJWdTJMempuZEs0Yy1rSG83UE5ScUhXdw?oc=5",
+     "d": "2027-01-02 11:36",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "경기도의회 반도체산업 육성․지원 특별위원회 활동 개시 > 뉴스",
+     "src": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03RHE1OE1iYlNmbXlYRS1OUTFnR0wzRWttZHlnZVJFdDdFVzdnRy1qMmZQWlVVaEo0Zll2MFRGak9uNEl4YXlNVUdIQQ?oc=5",
+     "d": "2027-01-02 07:55",
+     "cat": "예산·지원"
+    },
+    {
      "t": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과…반도체 배후 주거지 부상",
      "src": "서울경제",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZVMxWi1Tdzkxd21DZW55VmZkS2liNGRDTEs1ZVJXcUFvTHR4VTExQ2dZR2hsQTE3NG5HMXhSLWx5Z1E0N0dSRUZmTUNjcFh4cGfSAVNBVV95cUxNaGdxQ3lCTk14cFVKaWduMXBFSzJ6TGpBQ2pFMDN4RUdwNnZpSmFLaEpKY05za3dpZzZ6N0EzMGVUVU9RcDJ2VWRWQkpLZUlST1RSWQ?oc=5",
@@ -533,20 +547,6 @@
      "src": "금융소비자뉴스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Z0xHazRIVDF2d1ZuWXZkODhFTTZLLVNKV3huSmlza3FPZmE2ZHpsN1RTdHFQMDRBMVh1Z0xhdk5GRmg1cG1lTTdtMm84bzFIcnVRQ1I3Zm1VaEIzZWdKR1BINktvZlRHOVE?oc=5",
      "d": "2027-01-01 12:33",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "용인 반도체 36.8㎞ 물길 열렸다…이상일, 정부에 2단계 속도전 주문",
-     "src": "주간한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eFJpa1dQSkg5V1RHeXN1cklQcDlSNG5NVmw5MFh1cXp1OU5iV0RfVUtWTDlPeWZmRmZrTUhkRXo0R0NDUjhDSGF5d1pscTVrbjU1bEJQVTduNE1KNkdmMHNmeU9TUjE2LW1US25fZ0LSAXRBVV95cUxNQk5JR3NNZFg1T2VPVFBTeDNlbExNQ2FDM0FXOHhIUnlLVGsyVE93dlJqSEMwVUcyU1dSYUVlRmlUTGMtWk5VcGwyOVBTMFl1OEd5bGhWdWxzWUg4clRDZEw1QzJsT2lIU3U0SkNOSlk3NUtHRA?oc=5",
-     "d": "2027-01-01 11:05",
-     "cat": "정부 전략"
-    },
-    {
-     "t": "美 규제 앞둔 中 반도체, 외산 장비 의존 '여전'",
-     "src": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5NUljOE9vV3VZVGxnRE1YY1U0MDhpSHVSbUFLamRjbkREcU5hT0xZNVR4eFRhMzUwNGhqdTVWeEtnbHVZRU83blNnTEJ4aVZxTVhZWmt3T3ozLXNQQVBKT3FuNjVwOVVBMWxQdE5YTVHSAXRBVV95cUxNbWdfdENMcE1mLXo0ZTNaSFoycDRiZVRES1JiZDdIeUdvWnNOeTBJSmJBYnBsZm90bVYyNTF3VWFpZjFlcW05REEybXg0TEMwZ2ZVSFRWYVpUSlk4UFphUTllTEZDbjJrRzdIdmlWWUhCWW5hLQ?oc=5",
-     "d": "2027-01-01 09:16",
      "cat": "규제·법안"
     }
    ],
@@ -1388,6 +1388,13 @@
    },
    "policy": [
     {
+     "t": "AI 해킹에 AI로 맞선다…국가 사이버 방어체계 재편",
+     "src": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EZ2lGZW9VRWthTFBsck1ZR2lzVTc3OHE3dzFBQjZzekZxcnJQTkFxNVpkbkl0RmZJalpWQWdDbXZUVUREUDdhcjdQOGFkenlIQ3hSV0l4U3dOMkpJRDdXUzQ1SXVXbTMtY3E3VdIBb0FVX3lxTFBxUHQ2N2E5MTZQdDlQY25KdTlGbzZ2cEg5VTZpZS1FUTVmRkh0Si16SzdjMmxBdG5fdXRiQk9EblYwWHhZVDF6dlZwWDc5eWZwZjk1eFFCN29zZmJQWTFOUVZiaVVTWGdvX0FBMkpiSQ?oc=5",
+     "d": "2027-01-02 13:43",
+     "cat": "정부 전략"
+    },
+    {
      "t": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
      "src": "데일리시큐",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVHBhU3c3SS11bThXTjdadHRud3hUcFdMMWFhclotRjc4OHV3M0hldWNWTmNVTmdFLWU5cUVQeG1JT1VSUk5Rb0ozTWdCRk0zaG9mTkNWRjFFcXBoa3J2b00ybG5ZbmZoaWtjRA?oc=5",
@@ -1420,13 +1427,6 @@
      "src": "경기매일",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZnpmdFdLcFFaMXg3eWYwYldmTTdMTWF4RFNDTmI1aGdNOWFqYzFEZ1JJODFzaFVoejliUlVzMW9rRGdIbE1jcFNHNXFRRzRXY0pOaHlacGRWSE1nUEVtWjZDaTU5dUk?oc=5",
      "d": "2026-12-30 10:28",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "'해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까",
-     "src": "블로터",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IV1Z6bi1rclg0blRHTFVXai0wWFE4U2RFZllVUzdxU3VLdzIxeVJBMTdxNkktZDVfTTVBek5raVF1bWFENG9LTmw5VDBZdURyd0FDVU8xNzVrWFZEUExhSEhVSEFpeHB50gFsQVVfeXFMTUZMUUEtVjk0QVo0WTRDRWJMMkRVeWd4UDI0ZkplQ0dkeENSSEgxUGJQaFdNVTR1V0JvMXhZMmJLcEtaaWFacExjYl9JWDJQLTY3R3M5cWZXYUVncGRfU0w3TVctb25Uazk0eDMx?oc=5",
-     "d": "2026-12-30 09:08",
      "cat": "규제·법안"
     }
    ],
@@ -1968,6 +1968,20 @@
    },
    "policy": [
     {
+     "t": "보건의료 R&D 예산 줄었지만…신약·재생의료 투자 26.2% 확대",
+     "src": "메디컬투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMlFFZXdHUXRGTXN5NHE3Rl95MUVOa2xic2haVnplRGZUT2Y1OVBvTEk2SllyblJjbDJQc0FscG4tUnhuVXhEcUs3bmJLRFF0UjROaXA0bVBleUw5ZGhkTVpKeUZJc25TSmpsTg?oc=5",
+     "d": "2027-01-02 13:11",
+     "cat": "예산·지원"
+    },
+    {
+     "t": "[격변의 K-제약바이오, 2026 결산] 수출·신약 규제 문턱 낮췄지만…세제 빠진 CDMO법 '반쪽' : 네이버 블로그",
+     "src": "Naver Blog",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTGlQc2ZZWTR5OFlUWG9HRHpIMzhqSWNoclQ3QU43VkpuQl9PeG55UU9vTVFmdTZTbUF1RjU1SHlCazMzQ2h0aUswLURCYmVOSmg1a2JjVkZYYnYyUVY2dUFwMFFYc1hCUGoyQ1BBeXlMQnI2NDRjOTRQZHF0aHdqYlRaZXlyNlhGd3c5d0RnYw?oc=5",
+     "d": "2027-01-02 12:30",
+     "cat": "규제·법안"
+    },
+    {
      "t": "[2027 코리아] 수출로 성장 동력 찾는 K제약바이오…中 추격·美 정책 ‘변수’",
      "src": "에너지경제신문",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSZmpSdWlCamZrOUtmLUdqRUZGSmYtelE2QXV1dFlaa1J5SjVkbTZ3T0NfNlN6aHVVOTFEZEpObEw3MU9vQXRCaXRWRm9tVUF2T3BUWmFQZTJRUTg?oc=5",
@@ -1993,20 +2007,6 @@
      "src": "데일리팜",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZSEtHY3RkenpkSG51Z3BwMGMzaEZWTTViekdOZTd3dUhDc3dUcVJOcHZlUHNFRmZjdy1oNm4weG1zcDhsSDVRU1NObElGdkMx?oc=5",
      "d": "2026-12-31 21:50",
-     "cat": "예산·지원"
-    },
-    {
-     "t": "[격변의 K-제약바이오, 2026 결산] 수출·신약 규제 문턱 낮췄지만…세제 빠진 CDMO법 '반쪽'",
-     "src": "딜사이트",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9scFVhV3VKWmROSno0eWpsS19XQ3hlN194SE9ZQ3hJbGFwNUtyRkhaTUpFeENmWnBSWUI4cGRkUWxyY2RKX0hMVzVzbGFJVVE?oc=5",
-     "d": "2026-12-31 17:47",
-     "cat": "규제·법안"
-    },
-    {
-     "t": "신약 개발에 3886억원 신규 투자…바이오 정책펀드 1조원 조성 눈앞",
-     "src": "직썰",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZUhBcmtiOHBwdUsybXdrUlNiQ3o1Um5mVEdzMW82VHIyYkQ5dEZLT0tEVEVTU2J6T0NVcWF0SjVvaHhfOERPOEdEOHJwUExkZElNVEI2MnFBSGF2ZGVLQ2dCUFUxRDBH0gFsQVVfeXFMT2ZITlFTVnBuSGtLVjR3M0VoSmMySEVWTnZuRGlqTUw2M0V0enV6NXR3QmRNb3dBMmRXeDZRcG5ucTdlUzJDc1N2aDJ3c1VMQ01HRmwxUHEtTTljUXM0Ml9uM1E3WG1kWFJfZGhj?oc=5",
-     "d": "2026-12-31 14:05",
      "cat": "예산·지원"
     }
    ],
@@ -2851,6 +2851,6 @@
     "n": 3
    }
   ],
-  "at": "2027-01-02 08:39"
+  "at": "2027-01-02 15:16"
  }
 }
